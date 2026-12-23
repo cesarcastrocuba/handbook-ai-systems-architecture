@@ -1,0 +1,47 @@
+name: content
+
+# The content tier of the SDLC baseline, for the template, the books and the case sites.
+# Source: https://github.com/cesarcastrocuba/coreforge/blob/main/sdlc/README.md
+# Dependabot keeps the pinned commit current. Findings fail the job (`enforce: true`).
+#
+# This book also builds the edition preview on every pull request, exactly as release.yml builds
+# the release (release mode, page numbers required, GitHub edition), so a change that would break
+# the release or its reading site fails before the merge (CoreForge CF-DEC-015). Its HTML is
+# link-checked offline and uploaded as the `content-preview` artifact.
+#
+# Pull requests and pushes check links offline. The weekly scheduled run (Monday 06:17 UTC) also
+# checks external URLs; list URLs that must be skipped in `.lycheeignore` (one regex per line).
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: content-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  content:
+    permissions:
+      contents: read
+    uses: cesarcastrocuba/coreforge/.github/workflows/reusable-content.yml@9a8b6f8beb50cc2f9a27d4426dd9d634081d0d5a # v0.24.0
+    with:
+      enforce: true
+      external-links: ${{ github.event_name == 'schedule' }}
+      quarto-version: "1.11.9"
+      apt-packages: "qpdf poppler-utils libreoffice-writer unzip"
+      pip-requirements: requirements.txt
+      html-dir: site
+      build-command: |
+        version="$(python -c 'import yaml; print(yaml.safe_load(open("publishing/metadata.yaml"))["version"])')"
+        mkdir -p "$PREVIEW_DIR"
+        handbookforge build-book --repo "$GITHUB_WORKSPACE" --commit "$(git rev-parse HEAD)" \
+          --output "$PREVIEW_DIR/release" --version "$version" --quarto "$(command -v quarto)" \
+          --require-page-numbers --github-edition "$PREVIEW_DIR/github-edition"
+        unzip -q "$PREVIEW_DIR/release/book-html.zip" -d "$PREVIEW_DIR/site"
