@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ o [label="Proposes only,\ncompared"]; a [label="Acts after\napproval"]; l [class="focal", label="Acts within\nlimits, samples"]; f [label="Acts alone,\nmonitored"];
+ o -> a [label="evidence"]; a -> l [label="evidence"]; l -> f [label="evidence"]; l -> a [style=dashed, constraint=false, label="incident or new model"];
+}

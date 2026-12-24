@@ -10,6 +10,7 @@ chapters:
   - chapters/ch07-context-architecture.qmd
   - chapters/ch08-integration-and-tool-architecture.qmd
   - chapters/ch09-predictive-ml-solutions.qmd
+  - chapters/ch10-agent-architecture-patterns.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q1 [class="focal", label="Path unknown\nin advance?"]; q2 [label="Result verifiable,\nerror tolerable?"]; q3 [label="Worth the cost,\ntools available?"]; a [label="Agent with\nframe"]; w [label="Workflow"]; p [label="Prepare for\npeople"]; n [label="Not yet"];
+ q1 -> q2 [label="yes"]; q2 -> q3 [label="yes"]; q3 -> a [label="yes"]; q1 -> w [label="no", style=dashed]; q2 -> p [label="no", style=dashed]; q3 -> n [label="no", style=dashed];
+}
