@@ -209,6 +209,36 @@
       "png_sha256": "c7b76bae47703691ec41873992d30b863969372195c5ac939aac103b52725ea4",
       "source_sha256": "df37d0628ee8b2bea2189a6e279a8adb8f1bb685c74ad735c4aa03a65a021781",
       "styled_source_sha256": "69ffa0f06e9cb04141de0bbb47e90d0f39678ba17a8b6b8ba0ffc77b00dac1f2"
+    },
+    "ch08-gateway": {
+      "png_sha256": "30837d3bb4125c3de37edd3097f4878d643cdcd98c58285246a9af41ab9d3fde",
+      "source_sha256": "a3441bb1335976c061d05374cfccff94cb1d275ae0d791367a23f2cd973ef647",
+      "styled_source_sha256": "2670e65c910710f57370aaf385295af9c8594ded6b53dba24f65c93ec3303530"
+    },
+    "ch08-idempotency": {
+      "png_sha256": "5ec160dfc4998c38c8092548e1e48289dfb1a81efbf1749a481d81aad3d29b77",
+      "source_sha256": "a27e3908f8b2eda380e311551fb7acc38806a8a11f14df9ea2efc6091f97d3f2",
+      "styled_source_sha256": "9cacd9ff35be5d8112faf678d525ead4e3393b2fb75395fff4ed3ee18cb12ca7"
+    },
+    "ch08-mcp": {
+      "png_sha256": "95e5e5738200ae452d8086169e5932a3357ca8e9ab8a079e7b92ea1b6a75942c",
+      "source_sha256": "58d2462006b417338307188a2316d0872c93c94730a88609a8892ef51968859a",
+      "styled_source_sha256": "f7ac40d5e94ad0b255fea87e950d96640841c09f90b949187294dd353ec3e3f9"
+    },
+    "ch08-records": {
+      "png_sha256": "3dda93bb4118dc73a0e50c1133d2d3e2b98d270c0e42dddd1f9d86a36b549399",
+      "source_sha256": "e8af8b8cd400f4b1950c8b171773d18d17f1152ff8113d79f63180f467c02d97",
+      "styled_source_sha256": "9de68d16271729a13a4fff9f7e2abca7c6c7ac4f8f2a82d8f31756c07261804b"
+    },
+    "ch08-retailer-connection": {
+      "png_sha256": "d48e6dd79e8d4399b0338d5df02f25e8adf189015a1698aa8b427a99419d9bbf",
+      "source_sha256": "30a3813563a257ab43aefd55043651f4d7d8c65bc401fb3c3bbcc62191c46b12",
+      "styled_source_sha256": "393edfabea5d24d644b52d4be47b9e21327947f34cb15d56a92b3200f7fb9bc8"
+    },
+    "ch08-tool-call": {
+      "png_sha256": "1f2f0ae44394ae9573a02a64b1750ff066efc28a5d7d3f4ae8a824daa34f969a",
+      "source_sha256": "daa09a0a1199df7fd157c8c9cf4ed7839c3f01c39b9f28d0576b3ea8332cdb54",
+      "styled_source_sha256": "944bc1a767d7af4269fdabebd2586502d8029ff644b92f2ceff6fc43b15ce0db"
     }
   },
   "style": {

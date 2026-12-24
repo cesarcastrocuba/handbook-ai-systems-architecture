@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Application\nand person"]; g [class="focal", label="Tool gateway:\nidentity, permission,\nquantity"]; r [label="Tool register"]; s [label="Servers"]; y [label="Systems enforce\nbusiness rules"]; l [label="Log with one\nidentifier"];
+ a -> g; r -> g [style=dashed, label="approved tools"]; g -> s; s -> y; g -> l;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ i [label="Intention gets\none identifier"]; f [label="First attempt"]; r [label="Repetition by model,\nnetwork or user"]; s [class="focal", label="System: identifier\nknown?"]; e [label="Execute once,\nstore result"]; o [label="Return the\nstored result"];
+ i -> f; i -> r; f -> s; r -> s; s -> e [label="no"]; s -> o [label="yes"];
+}

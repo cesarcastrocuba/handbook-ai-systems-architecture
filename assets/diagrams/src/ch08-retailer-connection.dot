@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Order assistant"]; g [label="Gateway:\nlimits, log"]; o [label="Orders server:\n3 read, 3 write"]; s [label="Stock server:\n1 read"]; os [class="focal", label="Order system:\none return per\norder line"]; ss [label="Stock system"]; e [label="Employee above\n20 euros"];
+ a -> g; g -> o; g -> s; o -> os; s -> ss; g -> e [style=dashed];
+}

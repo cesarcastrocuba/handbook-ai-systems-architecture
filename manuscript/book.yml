@@ -8,6 +8,7 @@ chapters:
   - chapters/ch05-data-architecture-for-ai-systems.qmd
   - chapters/ch06-retrieval-and-knowledge-architecture.qmd
   - chapters/ch07-context-architecture.qmd
+  - chapters/ch08-integration-and-tool-architecture.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Assistant"]; r [label="Read: copy or cache\nwith time stamp"]; w [class="focal", label="Write: prepare,\nconfirm, execute,\nprove"]; s [label="Official service\nwith its checks"]; d [label="System of record"]; n [label="Not reachable:\nsay so, hand over"];
+ a -> r; a -> w; r -> s; w -> s; s -> d; a -> n [style=dashed];
+}
