@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ w [class="focal", label="Wrong answer:\nread the context"]; g [label="Gap"]; c [label="Conflict"]; d [label="Distraction"]; p [label="Contamination"]; l [label="Leakage"];
+ rg [label="Better selection"]; rc [label="Order of priority"]; rd [label="Filter, fewer parts"]; rp [label="Facts with origin"]; rl [label="One case, one person"];
+ w -> g; w -> c; w -> d; w -> p; w -> l; g -> rg; c -> rc; d -> rd; p -> rp; l -> rl;
+}

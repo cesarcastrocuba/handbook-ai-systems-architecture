@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ i [label="Instruction,\nexamples, tools"]; k [label="Knowledge:\npassages, records"]; s [label="State and\nhistory"]; q [label="Question"]; b [class="focal", label="Assembly with\nlimit per part"]; m [label="Model"]; a [label="Answer,\nlimited"]; e [label="Evaluation:\nis it worth it?"];
+ i -> b; k -> b; s -> b; q -> b; b -> m; m -> a; e -> b [style=dashed, label="decides growth"];
+}

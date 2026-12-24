@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Possible source"]; o [label="Owner and\nauthority"]; p [label="Purpose and\npermission"]; c [class="focal", label="Data contract"]; k [label="Automatic check\nat each delivery"]; u [label="Used in one role:\nknowledge, training,\nevaluation, record"]; x [label="Not connected"];
+ s -> o; o -> p [label="clear"]; o -> x [label="none", style=dashed]; p -> c; c -> k; k -> u; k -> o [style=dashed, constraint=false, label="alarm"];
+}

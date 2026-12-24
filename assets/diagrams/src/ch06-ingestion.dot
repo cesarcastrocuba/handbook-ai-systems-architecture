@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [label="Document"]; x [label="Extract with\nstructure"]; c [class="focal", label="Divide along\nheadings, keep\ntables whole"]; e [label="Add context\nand attributes"]; t [label="Understandable\nalone?"]; p [label="Publish"];
+ d -> x; x -> c; c -> e; e -> t; t -> p [label="yes"]; t -> c [label="no", style=dashed, constraint=false];
+}

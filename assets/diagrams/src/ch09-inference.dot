@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [class="focal", label="How much time\nis left to react?"]; b [label="Batch: known cases,\nfixed times"]; o [label="Online: input arises\nwith the request"]; s [label="Streaming: event\ndemands a reaction"]; h [label="Hybrid: prepare,\nthen adapt"]; f [label="Same functions\nfor all values"];
+ q -> b; q -> o; q -> s; b -> h; o -> h; h -> f; s -> f;
+}

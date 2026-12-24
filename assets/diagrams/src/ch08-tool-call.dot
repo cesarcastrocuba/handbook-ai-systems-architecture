@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Model proposes\na call"]; c [class="focal", label="Application checks:\ntool, values, rights,\napproval"]; t [label="Tool executes"]; s [label="System"]; r [label="Short result or\nhelpful error"];
+ m -> c; c -> t [label="allowed"]; t -> s; s -> r; c -> r [style=dashed, label="refused"]; r -> m [style=dashed, constraint=false];
+}

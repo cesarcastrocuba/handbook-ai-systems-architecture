@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Security:\nlimits"]; b [label="Business: terms,\ntone, examples"]; t [label="Team: structure,\nform"]; v [class="focal", label="Versioned\ntemplate"]; e [label="Evaluation and\nsecond person"]; r [label="Release or\nreturn"]; f [label="Facts and guarantees:\nsources, code, rights"];
+ s -> v; b -> v; t -> v; v -> e; e -> r; f -> v [style=dashed, dir=none, label="stay outside"];
+}

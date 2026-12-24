@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Question"]; p [label="Passages"]; m [class="focal", label="Same embedding\nmodel"]; f [label="Filter: country,\nvalidity, rights"]; n [label="Nearest vectors,\napproximate"]; o [label="Candidates\nin order"];
+ q -> m; p -> m; m -> f; f -> n; n -> o;
+}

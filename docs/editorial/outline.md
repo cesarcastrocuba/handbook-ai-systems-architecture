@@ -87,7 +87,7 @@ Embedding Stores · 5.4 Data Quality, Lineage and Versioning · 5.5 Feedback Dat
 Data Flows of Two AI Systems
 
 **Sources:** Huyen, C. *Designing Machine Learning Systems*. O'Reilly, 2022; Tranquillin, M., Lakshmanan, V.
-and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly, 2024; Kleppmann, M. *Designing
+and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly, 2023; Kleppmann, M. *Designing
 Data-Intensive Applications*. O'Reilly; ISO/IEC 5259 series (2024), *Data quality for analytics and machine
 learning*; Sambasivan, N. et al. "Everyone Wants to Do the Model Work, Not the Data Work: Data Cascades in
 High-Stakes AI". CHI, 2021.
@@ -134,7 +134,7 @@ Example — Demand Forecasting for Fresh Food
 
 **Sources:** Huyen, C. *Designing Machine Learning Systems*. O'Reilly, 2022; Lakshmanan, V., Robinson, S.
 and Munn, M. *Machine Learning Design Patterns*. O'Reilly, 2020; Tranquillin, M., Lakshmanan, V. and
-Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly, 2024; Hyndman, R. and
+Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly, 2023; Hyndman, R. and
 Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021; Covington, P., Adams, J.
 and Sargin, E. "Deep Neural Networks for YouTube Recommendations". RecSys, 2016; Makridakis, S. et al. "M5
 Accuracy Competition: Results, Findings, and Conclusions". International Journal of Forecasting, 2022.

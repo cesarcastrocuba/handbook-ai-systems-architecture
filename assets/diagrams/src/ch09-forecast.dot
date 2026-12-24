@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [label="Decision:\nwho, when, what"]; h [label="Horizon and\nlevel of detail"]; f [class="focal", label="Forecast with\nrange"]; b [label="Simple\nbenchmark"]; r [label="Rules: costs,\npackages, space"]; o [label="Order"]; a [label="Actual demand"];
+ d -> h; h -> f; b -> f [style=dashed, label="compared"]; f -> r; r -> o; o -> a; a -> f [style=dashed, constraint=false, label="learn"];
+}

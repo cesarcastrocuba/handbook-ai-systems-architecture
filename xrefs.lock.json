@@ -38,6 +38,21 @@
       "title": "1.3 Quality Attribute Scenarios and Budgets",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch01-architecture-requirements.html#sec_1_3"
     },
+    "SA:10.3": {
+      "number": "10.3",
+      "title": "10.3 Reliable Delivery and Distributed Consistency",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch10-integration-architecture.html#sec_10_3"
+    },
+    "SA:10.4": {
+      "number": "10.4",
+      "title": "10.4 Resilience, Ordering and Recovery",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch10-integration-architecture.html#sec_10_4"
+    },
+    "SA:10.6": {
+      "number": "10.6",
+      "title": "10.6 Integration Platforms and Legacy Connectivity",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch10-integration-architecture.html#sec_10_6"
+    },
     "SA:12.6": {
       "number": "12.6",
       "title": "12.6 Edge and IoT Architecture",
@@ -53,20 +68,60 @@
       "title": "19.2 AI Solution Architecture Patterns",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_2"
     },
+    "SA:19.3": {
+      "number": "19.3",
+      "title": "19.3 Data and Knowledge Architecture for AI",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_3"
+    },
     "SA:19.4": {
       "number": "19.4",
       "title": "19.4 Model and Platform Selection",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_4"
+    },
+    "SA:9.1": {
+      "number": "9.1",
+      "title": "9.1 Data Principles",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_1"
     },
     "SA:9.3": {
       "number": "9.3",
       "title": "9.3 Trusted Data",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_3"
     },
+    "SA:9.4": {
+      "number": "9.4",
+      "title": "9.4 Distributed Data Fundamentals",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_4"
+    },
+    "SEC:14.5": {
+      "number": "14.5",
+      "title": "14.5 Securing Analytics and Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-securing-analytics"
+    },
+    "SEC:16.4": {
+      "number": "16.4",
+      "title": "16.4 Retention, Deletion and Sanitization",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-retention-deletion"
+    },
     "SEC:20.1": {
       "number": "20.1",
       "title": "20.1 The AI Threat Landscape",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-threat-landscape"
+    },
+    "SEC:20.2": {
+      "number": "20.2",
+      "title": "20.2 Securing Models, Data and Retrieval",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-securing-models-retrieval"
+    },
+    "SEC:20.3": {
+      "number": "20.3",
+      "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:9.5": {
+      "number": "9.5",
+      "title": "9.5 Identity for AI Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-ai-agent-identity"
     },
     "SW:25.1": {
       "number": "25.1",

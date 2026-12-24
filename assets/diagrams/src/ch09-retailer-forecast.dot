@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Sales until\n02:00"]; k [class="focal", label="Sold out early?\nEstimate real demand"]; f [label="1.1 million quantities,\nthree quantiles"]; r [label="Rules: package,\nspace"]; o [label="Orders by\n05:00"]; p [label="Planner above\n20% deviation"]; x [label="2% ordered\nslightly higher"];
+ s -> k; k -> f; f -> r; r -> o; r -> p; p -> o; x -> r [style=dashed];
+}

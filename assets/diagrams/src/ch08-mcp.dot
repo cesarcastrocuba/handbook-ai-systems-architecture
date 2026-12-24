@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Store assistant"]; b [label="Order assistant"]; c [label="Supplier\nassistant"]; p [class="focal", label="Model Context\nProtocol"]; o [label="Orders server,\nowner: logistics"]; d [label="Products server,\nowner: assortment"]; e [label="Supplier's server,\nexamined"];
+ a -> p; b -> p; c -> p; p -> o; p -> d; p -> e;
+}

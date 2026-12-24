@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Case"]; m [label="Model with\ncalibrated value"]; t [class="focal", label="Two thresholds\nfrom costs"]; a [label="Automatic: yes"]; p [label="Person examines"]; n [label="Automatic: no"]; s [label="Random sample\nfor the truth"];
+ c -> m; m -> t; t -> a [label="high"]; t -> p [label="between"]; t -> n [label="low"]; n -> s [style=dashed];
+}

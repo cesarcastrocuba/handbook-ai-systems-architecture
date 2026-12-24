@@ -1,0 +1,768 @@
+---
+title: "8. Integration and Tool Architecture"
+profile: standard
+---
+
+# 8. Integration and Tool Architecture {#sec-integration-tools}
+
+A model on its own can only write text. It becomes useful to an enterprise when it can read an
+order, check a stock level or start a return. The connection to systems is made by tools: functions
+that the model may ask for and that the application carries out. This sounds like ordinary
+integration, and most of it is. The patterns that Gregor Hohpe and Bobby Woolf collected in 2003
+still apply. One thing is new. The caller is not a program whose behaviour is known but a model that
+reads a description and decides for itself. It may choose the wrong tool, invent a parameter or
+repeat a call because it became impatient. Interfaces must be built for such a caller. This chapter
+covers tools as interfaces and the Model Context Protocol, gateways and registries, access to
+systems of record, and events and repetition. The closing case connects the order and stock systems
+and shows what a timeout of eight seconds can cost.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- An assistant is to read data from systems or trigger actions in them.
+- Several teams are connecting the same systems in their own ways.
+- Suppliers offer ready-made connections through a protocol.
+- The model often chooses the wrong tool or fills in wrong values.
+- An action was carried out twice or not at all.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Build few tools with clear purposes, and design them for a caller that errs. Rights, limits and the
+prevention of double execution belong in the tool or behind it. Use the standard protocol for the
+connection, a gateway for control and the existing interfaces for the truth.
+:::
+
+## 8.1 Tools as System Interfaces {#sec-tools-interfaces}
+
+A tool is an interface whose documentation is read at runtime. This section shows how it is designed
+so that a model uses it correctly.
+
+![Figure 8.1 — The model proposes, the application checks and executes](../../assets/diagrams/rendered/ch08-tool-call.png){#fig-8-1 width="100%"}
+
+### 8.1.1 How a Tool Call Works
+
+**Definition.** A tool call is a structured proposal of the model to execute a named function with
+certain parameters.
+
+**Purpose.** Understanding the sequence shows where control is possible.
+
+**What it includes.** The application gives the model a list of tools with descriptions. The model
+answers either with text or with a call. The application checks this proposal, executes it and
+returns the result to the context. The model continues. It never touches a system itself. Between
+proposal and execution, there is a point at which code decides: is the tool allowed, are the values
+valid, does the user have the right, is approval necessary?
+
+**Why it is needed.** People say "The model accesses the database." This picture leads to wrong
+architectures, as it sounds as if the model had to be trusted. In truth, it writes a slip of paper
+with a wish, and the application is the counter. All protection stands at this counter. Whoever
+leaves it out has not given the model power but has given up their own.
+
+### 8.1.2 Cutting Tools
+
+**Definition.** The cut of a tool determines which task it covers and how much it does in one call.
+
+**Purpose.** It makes the choice easy for the model and the effect manageable for the enterprise.
+
+**What it includes.** Tools along tasks and not along existing interfaces: "find order of the
+customer" instead of three calls for customer, list and details. Reading separate from writing. A
+small number: up to about ten per step are usually distinguished well. Beyond that, they are grouped
+or found by search. Clear differences: if a person hesitates between two tools, the model will as
+well. No universal tool with a parameter "action".
+
+| Cut | Example | Assessment |
+| :--- | :--- | :--- |
+| Too fine | `get_customer`, `get_order_ids`, `get_order` | Many steps, many chances for error |
+| Too coarse | `order_service(action, data)` | Effects unclear, rights hard to limit |
+| Task-oriented | `find_customer_orders(period)` | One decision, one result |
+| Writing, narrow | `create_return(order_line, reason)` | Effect and limit are obvious |
+
+**Why it is needed.** The simplest path converts all 120 operations of an interface into 120 tools.
+The model then reads 60,000 tokens of descriptions before it answers "Good morning". In tests by
+Anthropic, loading tools through a search instead of all at once saved about 85% of these tokens.
+The hit rate rose at the same time. The better way is not to have most of them at all.
+
+### 8.1.3 Names, Descriptions and Parameters
+
+**Definition.** The description of a tool is the text from which the model learns when and how to
+use it.
+
+**Purpose.** It is the most effective means of improving the correct use.
+
+**What it includes.** A name that says what happens. Two to four sentences: what the tool does, when
+it is used and when it is not. Parameters with unambiguous names, types, permitted values and an
+example. As few mandatory parameters as possible. Values that the application knows, such as the
+customer number, are not parameters at all. Wording as for a new colleague who does not know the
+internal abbreviations. Tests with evaluation cases, because a changed half-sentence can shift the
+choice.
+
+**Why it is needed.** The parameter was called `date`, and the model entered the order date instead
+of the delivery date. With `delivery_date_from`, the error disappeared. For programs, such names are
+a question of taste, as a developer reads the manual once. The model reads the description anew at
+each call and has nothing else.
+
+### 8.1.4 Results and Errors
+
+**Definition.** The answer of a tool is the information with which the model continues to work,
+including in the event of an error.
+
+**Purpose.** It keeps the context small and helps the model to correct itself.
+
+**What it includes.** Only the fields needed, with readable values. Limits on length and a note if
+there is more: "12 of 48 results, narrow the period". Error messages that say what to do: "Order not
+found. Check whether the number has nine digits." No internal details or traces. Distinction between
+three cases: wrong input, not permitted, system unavailable. For "unavailable", the instruction to
+say so and not to guess. For writing tools, a clear statement of what has happened.
+
+**Why it is needed.** On "Error 500", a model reacts like an impatient person: it tries again, five
+times. On "The stock system is not reachable, inform the user", it does the right thing. An error
+message is an instruction to the model. It should therefore be written as carefully as the system
+instruction.
+
+### 8.1.5 Testing Tools
+
+**Definition.** Tool evaluation measures whether a model chooses the right tool, fills in the
+parameters correctly and handles the result properly.
+
+**Purpose.** It finds errors in the interface that a unit test cannot see.
+
+**What it includes.** Cases with the expected tool and the expected parameters. Cases without a
+tool, in which the model should simply answer. Ambiguous cases, in which it should ask. Simulated
+errors and empty results. Measures: correct choice, correct parameters, number of calls, unnecessary
+calls. A test environment with artificial data for writing tools. The conventional tests of the
+function remain. Both together are part of the release.
+
+**Why it is needed.** The function is perfect, and all unit tests are green. The model never uses
+it, since its description resembles that of another tool. This error lies between the parts, where
+neither the developers of the interface nor those of the assistant look. Thirty cases reveal it in
+ten minutes.
+
+**Example.** The first version of the order assistant had 23 tools, generated from the interface
+description of the order system. The right tool was chosen in 71% of cases, and an answer took 4.1
+calls on average. The team examined 100 conversations and found six tasks. It built six tools for
+them, of which four read and two write. The customer number disappeared from all parameters. The
+right tool was then chosen in 97% of cases, and 1.4 calls were sufficient. The descriptions shrank
+from 14,000 to 1,100 tokens. The order system itself remained unchanged.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The existing interface as a tool. An interface was built for programs that call it exactly as
+intended. A generator turns it into tools in a minute, including deletion and 14 optional
+parameters. Start with the tasks of the assistant, and write a thin layer that offers exactly these.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how the model obtains its tools.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Few fixed tools | Clear task, external users | Predictable, small context, easy to test |
+| Search for tools as required | Dozens of tools, general assistant | Scales; the search can miss the right one |
+| Writing and running code | Large data, many combined calls | Powerful and economical; needs a secured environment |
+:::
+
+## 8.2 The Model Context Protocol {#sec-mcp}
+
+If each application connects each system in its own way, many connections arise. This section
+describes the standard that has established itself for this purpose, and its limits.
+
+![Figure 8.2 — One protocol between many applications and many systems](../../assets/diagrams/rendered/ch08-mcp.png){#fig-8-2 width="100%"}
+
+### 8.2.1 What the Protocol Provides
+
+**Definition.** The Model Context Protocol (MCP) is an open standard with which AI applications
+discover and use tools, data and templates of servers.
+
+**Purpose.** It replaces individual connections with one interface that all sides understand.
+
+**What it includes.** A *server* offers capabilities. A *client* in the application uses them.
+Servers offer *tools*, which the model calls, *resources*, which are read, and *prompts*, which
+people select. A description of the input with a schema. Local connection on the same computer or
+remote connection through HTTP. Anthropic introduced the protocol in 2024. It is now maintained by
+the Agentic AI Foundation under the Linux Foundation, with the participation of many providers.
+
+**Why it is needed.** Five assistants and eight systems result in up to 40 connections, each with
+its own errors. With a common protocol, there are 13 parts. The real gain comes later: a new
+assistant finds the tools of the enterprise ready-made. A new system is available to all assistants
+at once. Exactly this ease also demands control (Section 8.3).
+
+### 8.2.2 The Stateless Version
+
+**Definition.** Since the version of 28 July 2026, every request in the protocol stands on its own,
+without a preceding handshake and without a session.
+
+**Purpose.** Knowing this change prevents new servers from being built on an outdated basis.
+
+**What it includes.** Each request carries the version and the capabilities of the client. Servers
+that need state issue their own identifiers, which are passed as ordinary parameters. Requests can
+therefore be distributed to any server instance and can be cached. Lists of tools carry a period of
+validity. If a server needs further information, it returns a corresponding result, and the client
+repeats the request with the answer. Long-running tasks are an official extension. Some older
+functions are deprecated, with a minimum period of twelve months before removal.
+
+**Why it is needed.** Earlier versions kept a session, which made operation behind load balancers
+laborious. Anyone who follows an instruction from 2025 today builds exactly that. A standard that
+develops so quickly calls for two habits. The version is recorded in the register of servers, and a
+library absorbs the changes instead of own code.
+
+### 8.2.3 Own Servers
+
+**Definition.** An own MCP server offers the capabilities of an internal system to the AI
+applications of the enterprise.
+
+**Purpose.** It makes access reusable and leaves responsibility with the owner of the system.
+
+**What it includes.** One server per business area, such as orders or products, built and operated
+by its owner. Few tasks instead of a copy of the interface. The same rules as for any interface:
+login, rights, limits, logs, versions. Tools with separate rights for reading and writing. Tests
+with models, as described above. A published description with examples. A preannouncement of
+changes, since the tool list of others depends on them.
+
+**Why it is needed.** If the team of the assistant builds the connection to the order system, its
+assumptions about orders become part of it. The next team does this again, slightly differently. The
+owner of the system knows that status 7 does not always mean "delivered". This knowledge belongs in
+the server once and not in each assistant.
+
+### 8.2.4 Servers from Others
+
+**Definition.** Third-party servers are MCP servers from suppliers or from the public that are
+connected to own applications.
+
+**Purpose.** They provide functions quickly and bring foreign code and foreign texts into the
+system.
+
+**What it includes.** Examination before use: who operates it, which data flow there, which rights
+does it demand? The descriptions of the tools are read by the model and can contain instructions.
+They are therefore untrusted. Fixing of the version and comparison with every change: a description
+may have been altered since the examination. Preference for servers operated by the supplier itself.
+Isolation of local servers. An approved list. Chapter 16 treats attacks through this path, and
+{SEC:20.3} describes the protection against them.
+
+**Why it is needed.** Installing a server takes a line of configuration. It then runs with the
+rights of the user and speaks to the model in every conversation. In effect, it is a new supplier
+who sits at the table. The enterprise examines suppliers for less. The ease of connection is the
+reason why the examination must be easy as well: an approved list that is up to date.
+
+### 8.2.5 When the Protocol Is Not Needed
+
+**Definition.** Direct integration connects a tool within the application, without a separate
+protocol server.
+
+**Purpose.** It avoids effort where nobody else will use the connection.
+
+**What it includes.** Criteria: only one application uses the tool. The function belongs to the
+application itself. Response time matters down to the millisecond. The call is determined by code
+and not by the model. In all these cases, an ordinary function or an ordinary interface is
+sufficient. Later conversion is easy if the tool has been cut well. The table shows the comparison.
+
+| Criterion | Direct function | MCP server |
+| :--- | :--- | :--- |
+| Users | One application | Several applications or tools of others |
+| Owner | Team of the application | Owner of the system |
+| Release | Together with the application | Independent |
+| Additional time | None | Usually 10–50 milliseconds |
+| Control | In the application | Common, through a gateway |
+
+**Why it is needed.** A standard tempts people to use it everywhere. For a function that rounds a
+price, it means a network connection, a login and a deployment. The question "Who else needs this?"
+is enough for the decision. If the answer is "perhaps, some day", the function stays where it is.
+
+**Example.** The retailer decided on the protocol for four areas: orders, products and stock,
+customers, and supplier documents. Each area built its server with two people in three to six weeks.
+The third assistant that used the order server needed two days for the connection instead of five
+weeks. For calculations within an assistant, the teams kept using ordinary functions. After the
+change to the stateless version, the order server was moved in four days. The sessions that had
+caused two faults in the spring disappeared.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Confusing the protocol with security. "We use MCP, so access is regulated." The protocol describes
+how to log in and how to call. It does not decide who may do what and whether a value makes sense.
+This remains the task of server, gateway and system.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how a system is offered to AI applications.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Direct function | One user, close connection | Fast and simple; no reuse |
+| Own MCP server | Several applications, clear owner | Reusable and controllable; one more service to run |
+| Server of a supplier | Standard software, limited data | Quickly available; examination and dependence |
+:::
+
+## 8.3 Gateways and Tool Registries {#sec-gateways-registries}
+
+As soon as several assistants use several servers, somebody needs an overview. This section
+describes the central place for access, rules and knowledge about tools.
+
+![Figure 8.3 — A gateway knows who is calling, what is allowed and what happened](../../assets/diagrams/rendered/ch08-gateway.png){#fig-8-3 width="100%"}
+
+### 8.3.1 The Tool Gateway
+
+**Definition.** A tool gateway is a component through which all tool calls of AI applications pass.
+
+**Purpose.** It enforces common rules without building them into each application.
+
+**What it includes.** Login of the application and forwarding of the user's identity. Permitted
+tools per application. Limits for number, value and time. Logging with parameters and result, in a
+form without unnecessary personal data. Switching off a tool for everyone within a minute. Masking
+of fields. It resembles the model gateway from Chapter 4 and is often the same platform, but it
+answers a different question. Business rules do not belong here but in the system.
+
+**Why it is needed.** On a Thursday, the product team notices that a tool returns wrong prices.
+Which assistants use it, and how can it be switched off? Without a gateway, this means seven
+telephone calls. With one, it is a switch. The second benefit appears later, when somebody asks what
+the assistants really did last month.
+
+### 8.3.2 The Tool Register
+
+**Definition.** A tool register lists all approved tools with owner, version, effect, data class and
+users.
+
+**Purpose.** It makes tools findable and responsibility visible.
+
+**What it includes.** For each tool: name, description, server, owner, reading or writing, highest
+effect, confidentiality, version of the protocol and the last examination. Which assistants use it.
+Status: test, approved, deprecated. Connection to the enterprise's inventory of AI uses.
+Applications read the permitted tools from here, so that the register does not become outdated. The
+*Enterprise AI Governance Handbook* describes the governance of agents that is built on it.
+
+**Why it is needed.** Without a register, the same connection is built three times, and the worst
+version survives. More important is the reverse question. If the order server is changed, who is
+affected? A list that is maintained by hand answers with last year's state. A register from which
+the applications start is always right.
+
+### 8.3.3 Identity Through All Layers
+
+**Definition.** Identity propagation passes on who is acting, through application, gateway and tool
+to the system.
+
+**Purpose.** It ensures that an assistant can never do more than the person for whom it works.
+
+**What it includes.** Two identities in each call: the application and the person. The effective
+right is the intersection of the two. Short-lived tokens issued for one target only. No passing on
+of the user's token to third parties. For processes without a person, an own identity with narrow
+rights. The identity comes from the login and never from the model's parameters. {SEC:9.5} covers
+identity for AI agents.
+
+**Why it is needed.** An assistant with a technical account sees all customers. Whether it shows
+only the right one then depends on the instruction. With the customer's identity in the call, the
+system returns only that customer's orders, even if the model asks for another number. The error
+becomes an empty result instead of an incident.
+
+### 8.3.4 Limits and Effects
+
+**Definition.** Effect limits restrict how much a tool may cause per call, per case and per period.
+
+**Purpose.** They keep the damage of an error small, whatever its cause.
+
+**What it includes.** Classification by effect: read, prepare, change reversibly, change
+irreversibly. For each class, limits and an approval rule. Amount per call, sum per customer and
+day, sum over all cases per hour. The last limit protects against errors that repeat themselves in a
+thousand cases. Preparation instead of execution where a person is supposed to decide. Checks in the
+system itself and not only in the gateway. Chapter 13 treats approvals.
+
+| Effect | Example | Typical protection |
+| :--- | :--- | :--- |
+| Read | Order status | Identity, selection of fields |
+| Prepare | Draft of a return | None beyond the identity |
+| Reversible change | Change of a delivery slot | Limit per case, message to the user |
+| Irreversible change | Payment, dispatch, e-mail outside | Amount limit, approval, total limit |
+
+**Why it is needed.** A person who errs does so once and notices it. An assistant errs with the same
+calm 400 times in an hour. The limit per case does not help, as each case is small. Only the limit
+on the total notices that something is happening that has never happened before.
+
+### 8.3.5 Logging Calls
+
+**Definition.** Tool logging records for each call who caused it, with which parameters, on what
+basis and with what result.
+
+**Purpose.** It makes effects explainable and errors reversible.
+
+**What it includes.** An identifier that connects conversation, model call, tool call and
+transaction in the system. The current version of the Model Context Protocol describes how the trace
+of a distributed system is passed along. Parameters and results without passwords and with masked
+personal data. Approvals with name and time. Storage separate from the application and unchangeable
+for writing tools. Evaluations: failed calls, unusual quantities, tools that are never used.
+
+**Why it is needed.** "Why was this order cancelled?" The system says: by the technical user
+"assistant". The conversation log says: the customer was satisfied. Only a common identifier
+connects the two and shows that the model had confused two order lines. Without it, the search ends
+with assumptions.
+
+**Example.** The retailer placed the four servers behind the existing gateway. The introduction took
+five weeks. In the first month, the logs showed three surprises. An assistant in the test
+environment called the real customer server 300 times a day. A tool for changing addresses had not
+been used once and was removed. The supplier assistant repeatedly asked for documents of other
+suppliers and received empty results, because the identity had been passed on. The last finding had
+been a harmless error in the instruction. With a technical account, it would have been a reportable
+incident.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+A gateway that wants to know everything. After a year, the gateway contains rules for returns,
+discounts and opening hours, because it was convenient. Now each change of a business rule needs the
+platform team. Let the gateway check identity, permission and quantity. The decision about whether a
+return is justified belongs to the returns system.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Determine where a rule for tools is enforced.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| In the system of record | Business rules, amounts, final rights | Applies to everyone; changes take longer |
+| In the gateway | Permitted tools, quantities, switching off | Uniform and fast; does not know the business |
+| In the application | Order of steps, dialogue, display | Close to the user; can be circumvented |
+:::
+
+## 8.4 Reaching Systems of Record {#sec-systems-of-record}
+
+The most important data lie in systems that are older than the AI application and more important.
+This section shows how they are used without endangering them.
+
+![Figure 8.4 — Protection for the system, reliability for the assistant](../../assets/diagrams/rendered/ch08-records.png){#fig-8-4 width="100%"}
+
+### 8.4.1 Through the Front Door
+
+**Definition.** Access through official interfaces uses the services that the owner of a system
+provides, instead of its database or screens.
+
+**Purpose.** It preserves the rules and checks of the system.
+
+**What it includes.** Use of existing services, extended if necessary by the owner. For reading, a
+published copy or view if the load is too high. For writing, always the service with its checks. No
+direct access to tables. Where no interface exists: a small layer, as with other legacy systems.
+{SA:10.6} covers their connection. The operation of screens by a model is a last resort, slow and
+fragile, for systems without any alternative.
+
+**Why it is needed.** Direct access to the database saves three weeks. It bypasses the check that a
+cancelled order cannot be returned, for this rule lives in the service. The model does not know it,
+and the developer of the assistant did not either. Six months later, there are returns for orders
+that never existed.
+
+### 8.4.2 Load and Protection
+
+**Definition.** Load protection limits the demands that AI applications place on a system and makes
+them predictable.
+
+**Purpose.** It prevents an assistant from slowing down the checkout.
+
+**What it includes.** An estimate: conversations per hour at peak, times calls per conversation.
+Limits per application at the gateway. Caching for data that change slowly. Priority for the
+existing processes. Time limits and interruption after repeated failures, so that a weak system can
+recover. A load test before each extension. Attention to agents: a loop generates more requests in a
+minute than a person does in a week.
+
+**Why it is needed.** The order system was built for 200 employees who look up 30 orders an hour.
+Suddenly 50,000 customers ask on Black Friday, each with three calls. The owner of the system learns
+about it when it stops. The estimate would have taken a quarter of an hour, and a conversation with
+the owner another one.
+
+### 8.4.3 Consistency and Time of Data
+
+**Definition.** Data age states how old a value is when it is used for an answer or an action.
+
+**Purpose.** It prevents correct statements about a past state.
+
+**What it includes.** The time of the value in every result. A classification: which statements
+tolerate minutes, which do not? Reading from a copy for information, checking at the source
+immediately before an action. The action states the assumption on which it is based: "cancel, if the
+status is still *open*". If the state has changed, the system refuses, and the assistant explains
+it. Wording for users: "According to the state at 14:05".
+
+**Why it is needed.** The customer hears "in stock", drives to the store and stands in front of an
+empty shelf. The statement was correct at four in the morning. In a conversation, this problem is
+greater than on a page, because the customer relies on a promise. In the case of actions, minutes
+pass between reading and doing, in which the warehouse continues to work.
+
+### 8.4.4 When a System Is Missing
+
+**Definition.** Behaviour in the event of failure determines what the assistant says and does if a
+tool does not respond.
+
+**Purpose.** It keeps the assistant honest and useful, even with gaps.
+
+**What it includes.** For each tool, a determined substitute: an older value with date, a partial
+answer, a hand-over or a refusal. A clear signal to the model that the information is missing.
+Recognition of a longer fault, so that not every customer waits for eight seconds. Tests by
+deliberately switching off each tool. Measurement of how often the assistant answers although it had
+no data. This value should be zero.
+
+**Why it is needed.** A model without data does not fall silent. It writes "Your order is on its
+way", since this is the most probable sentence in this situation. In classical software, a missing
+system produces an error page, which is annoying and honest. Here, honesty must be built. The test
+costs an hour per tool, and it finds something almost every time.
+
+### 8.4.5 Writing with Care
+
+**Definition.** Safe writing connects a proposal of the model with checks, confirmation and proof
+before a system is changed.
+
+**Purpose.** It makes sure that exactly what was intended is done once.
+
+**What it includes.** Four steps. *Prepare*: the tool calculates the effect and returns a summary.
+*Confirm*: the user or an employee sees order, article, amount. *Execute*: with an identifier that
+prevents a second execution. *Prove*: the system returns a number, and only then does the assistant
+report success. The summary comes from the system and not from the model. For small reversible
+actions, the second step may be omitted.
+
+**Why it is needed.** "I have cancelled your order" is a sentence that a model can also say without
+having done it. This happens rarely and destroys trust completely. If the message of success is only
+possible with a number from the system, code can check it. The user sees the number as well and can
+refer to it.
+
+**Example.** Before the assistant for returns was connected, the owner of the order system
+calculated the load. At the peak, 1,900 conversations an hour with 1.4 calls were expected, in
+addition to 6,000 requests an hour from employees. The system could handle 11,000. However, a test
+with real conversations showed that 9% of customers asked for the status several times a minute. A
+cache of 30 seconds for the status removed a third of the requests. The limit at the gateway was set
+to 4,000 an hour. In December, it was reached twice, and customers were told that the status was
+from a few minutes ago.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Success without proof. The tool returns "OK" as soon as the request has been accepted, and the
+assistant announces that everything has been done. Later, the processing fails, and nobody tells the
+customer. Distinguish between "accepted" and "done" in the result, and let the assistant use exactly
+these words.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how current data reach the assistant.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Direct query to the system | Few requests, exact current state | Always right; load and dependence |
+| Copy for reading | High load, tolerates minutes | Fast and decoupled; state must be named |
+| Short cache | Repeated questions on the same matter | Strong relief; must contain the identity in the key |
+:::
+
+## 8.5 Events, Asynchrony and Idempotency {#sec-events-idempotency}
+
+Not everything happens within a conversation. This section treats actions that take time, are
+repeated or fail halfway.
+
+![Figure 8.5 — A repeated request finds the first result](../../assets/diagrams/rendered/ch08-idempotency.png){#fig-8-5 width="100%"}
+
+### 8.5.1 Timeouts and What They Mean
+
+**Definition.** A timeout is the decision to stop waiting for an answer, without knowing whether the
+action has been carried out.
+
+**Purpose.** Understanding this uncertainty is the basis of all safe repetitions.
+
+**What it includes.** Three possible situations: the request never arrived, it was carried out and
+the answer was lost, or it is still running. The caller cannot distinguish them. Time limits that
+are coordinated along the chain: the outer one is longer than the inner one. For reading, repetition
+is harmless. For writing, first ask or repeat with an identifier. The message to the model must say
+"unknown" and not "failed".
+
+**Why it is needed.** "Timeout, please try again" has been read by everyone who has ever paid twice.
+Programs that were written carefully treat this case. A model reads "failed" and does what sounds
+sensible: it tries again. The error lies in the word. The system did not know the result and claimed
+to know it.
+
+### 8.5.2 Idempotency
+
+**Definition.** An operation is idempotent if carrying it out several times has the same effect as
+carrying it out once.
+
+**Purpose.** It makes repetition safe, whoever repeats it.
+
+**What it includes.** An identifier for the intention, created once and sent with every attempt. The
+system stores it with the result and returns this result for a repetition. The identifier comes from
+the application, derived from case, action and object. It never comes from the model, which would
+invent a new one each time. A period of storage. In addition, business rules: at most one return per
+order line. {SA:10.3} explains the principle in distributed systems.
+
+**Why it is needed.** With AI, there are more repeaters than before: the network, the library, the
+gateway, the model and the user, who writes "Hello? Did it work?" Each of them means well. It is
+hopeless to prevent all repetitions. It is simple to make them harmless, provided the system
+recognizes the intention.
+
+### 8.5.3 Long-Running Actions
+
+**Definition.** Asynchronous processing separates the acceptance of an order from its completion.
+
+**Purpose.** It enables actions that last longer than a conversation can wait.
+
+**What it includes.** Immediate return of an order number. Status: accepted, running, waiting for
+approval, done, failed. Query of the status by the model or, better, notification through an event.
+For the Model Context Protocol, an extension for tasks with exactly this pattern. The conversation
+may end; the result reaches the user by another way. A maximum duration, after which somebody looks.
+The state is held by the system and not by the context of the model.
+
+**Why it is needed.** Approval by an employee takes 20 minutes, a comparison of 300 contracts takes
+an hour. If the model waits, it blocks a connection and loses everything when it breaks. A model
+that asks every five seconds "Finished yet?" consumes a small fortune. An order number is an old
+invention, and it fits here perfectly.
+
+### 8.5.4 Events as Triggers
+
+**Definition.** Event-driven AI starts a model when something has happened, instead of when a person
+asks.
+
+**Purpose.** It integrates AI functions into existing processes without a conversation.
+
+**What it includes.** Events such as "delivery note received" or "delivery delayed". A queue that
+absorbs peaks, since model calls are slow. Processing several times is possible and must do no harm.
+Order is not guaranteed. Failed messages go to a separate queue that somebody looks at. Limits for
+the number and cost per hour. Protection against circles: an event triggers an agent, whose action
+produces the same event. {SA:10.4} treats ordering and recovery.
+
+**Why it is needed.** Most of the retailer's AI volume has no conversation. It reads delivery notes
+and summarizes calls. For this, a queue is much better suited than an assistant. The greatest danger
+lies in the circle. An e-mail assistant answered an automatic reply, which was again answered
+automatically. Overnight, 6,400 messages arose, politely worded throughout.
+
+### 8.5.5 Compensation Instead of Transactions
+
+**Definition.** Compensation reverses the completed steps of a process by opposite actions if a
+later step fails.
+
+**Purpose.** It keeps several systems consistent without a common transaction.
+
+**What it includes.** For each writing tool, the opposite action: cancel, credit, release. A process
+in code that knows the order and the state, and not the model. For irreversible steps: do them last.
+If compensation fails: a case for a person with all details. The model may explain and propose. The
+execution of the reversal belongs to a reliable process. The table shows the division.
+
+| Task | Model | Code |
+| :--- | :--- | :--- |
+| Understand the request | Yes | No |
+| Propose the action | Yes | No |
+| Order and repetition of steps | No | Yes |
+| Reverse in the event of an error | No | Yes |
+| Explain the result | Yes | No |
+
+**Why it is needed.** The return is registered, the label is printed, and the credit fails. A model
+that is supposed to "sort this out" improvises, each time in a different way. In this situation,
+nobody wants creativity. Process engines have solved this task for 20 years. The model is the
+friendly voice in front of them.
+
+**Example.** The call summaries were switched from immediate processing to a queue. Previously, a
+delay at the provider had blocked the telephone system for 40 seconds, twice in a month. Now each
+ended call creates an event, and the summary is available within three minutes on average. During an
+outage of the provider of 50 minutes, 610 calls accumulated and were processed within 25 minutes
+afterwards. Five were processed twice. Because the identifier of the call served as the key, there
+was nevertheless only one summary per call.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Trusting the model not to repeat. The instruction says "Never call the refund tool twice", and it
+works for months. Then the network library repeats the call, without the model knowing about it.
+Protection against repetition belongs in the system that has the effect. It is the only place that
+sees all attempts.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how an action is carried out from a conversation.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Immediately, with an answer | Takes less than two seconds | Simple dialogue; the unknown result must be handled |
+| Order with number and notification | Takes minutes or needs approval | Robust; the user must be reached later |
+| Through a process engine | Several systems, reversal needed | Reliable and traceable; more components |
+:::
+
+## 8.6 Worked Example — Connecting Order and Stock Systems {#sec-connecting-order-stock}
+
+**Context and constraints.** The order assistant was to be extended from information to actions:
+create a return, send a label and change a delivery slot. Two systems were involved. The order
+system is 14 years old and has a stable service interface. The stock system is new, delivers events
+and updates its values every few minutes. The assistant was not allowed to exceed the refund limit
+of 20 euros without an employee. The peak was expected in the week after Christmas, with four times
+the usual number of returns.
+
+**Alternatives considered.** Three forms of connection were compared.
+
+| Option | Advantage | Reason for the decision |
+| :--- | :--- | :--- |
+| Generated tools from both interfaces | Ready in a week | Rejected: 41 tools, deletion possible |
+| Assistant only prepares, employees execute | Very safe | Rejected: no relief during the peak |
+| Two servers with seven tools behind the gateway | Limited effects, reusable | Chosen |
+
+**Outcome.** The order server offers three reading and three writing tools, and the stock server
+offers one reading tool. The table shows the tools with their protection.
+
+| Tool | Effect | Protection |
+| :--- | :--- | :--- |
+| Find orders, delivery, return status | Read | Identity of the customer |
+| Check availability | Read | Time of the value in the result |
+| Change delivery slot | Reversible | Only before loading, status is checked again |
+| Create return with label | Reversible | One per order line |
+| Refund up to 20 euros | Irreversible | Limits per case, day and hour |
+
+![Figure 8.6 — Seven tools, two servers and one place for control](../../assets/diagrams/rendered/ch08-retailer-connection.png){#fig-8-6 width="100%"}
+
+**Costs and measures.** Construction took nine weeks for four people. In the first two months, the
+assistant created 38,000 returns. The right tool was chosen in 97% of cases. The average time until
+a label was sent fell from eleven hours to two minutes. The two servers are now used by three
+further applications.
+
+**Failure scenario.** On 28 December, the order system became slow. Creating a return took between
+six and eleven seconds instead of one. The gateway waited for eight seconds and then returned an
+error: "Request failed: timeout." The assistant did what its instruction demanded. It apologized and
+tried again. Often, the second attempt also took longer than eight seconds. After the third, it
+handed over to an employee, who created the return by hand.
+
+In the order system, all these attempts had arrived and been processed. For 1,140 order lines, there
+were two to four returns, each with its own label. Customers received several e-mails with different
+labels, and many asked which one was valid. The return centre expected 2,900 parcels that would
+never arrive. In 212 cases, the automatic credit for the postage was paid several times. The amounts
+were small, 1,050 euros in total. The 3,400 additional contacts in the busiest week of the year were
+not.
+
+The rule "one per order line" had been agreed. It stood in the description of the tool: "Do not
+create a second return for the same order line." The model had read this and complied, since as far
+as it knew, no return existed. The review found three errors in three places. The gateway had called
+an unknown result a failure. The assistant repeated without asking about the status first. The order
+system had no protection, because employees had never pressed the button twice within ten seconds.
+
+The repair took six days. Each intention now carries an identifier formed from the order line and
+the conversation. The order system returns the existing return with the same number for a
+repetition. A timeout is reported as "result unknown, check the status". Tests before each release
+include slowness and not only failure. The architect added a line to the guidelines for tools that
+has often been quoted since: "A rule that must never be broken must not be written only for a
+reader."
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Integration and Tool Architecture"}
+- [ ] Tools follow the tasks of the assistant, not the existing interface.
+- [ ] Names, parameters and error messages were tested with a model.
+- [ ] Values that the application knows are not parameters of the model.
+- [ ] Every tool has an owner, a class of effect and an entry in the register.
+- [ ] The identity of the person reaches the system of record.
+- [ ] Limits apply per case and to the total of all cases.
+- [ ] Third-party servers are examined, fixed to a version and approved.
+- [ ] Every writing operation recognizes a repetition.
+- [ ] A timeout is treated as an unknown result.
+- [ ] Failure and slowness of each tool have been tested.
+:::
+
+## 8.7 Chapter Review
+
+### 8.7.1 Key Takeaways
+
+- The model proposes a call, and the application decides whether to execute it.
+- A few task-oriented tools are better than a complete interface.
+- Descriptions and error messages are instructions to the model.
+- The Model Context Protocol unifies connections, and it does not replace rights or checks.
+- Identity, limits and logs belong in a common gateway, business rules in the system.
+- Without data, a model answers anyway, unless its absence is made explicit.
+- Repetition cannot be prevented, but it can be made harmless.
+
+### 8.7.2 Review Questions
+
+1. At which point of a tool call can the enterprise exercise control (Section 8.1)?
+2. What changed for servers with the stateless version of the protocol (Section 8.2)?
+3. Why is a limit per case not sufficient (Section 8.3)?
+4. Which four steps make a writing action safe (Section 8.4)?
+5. Which three errors together produced the duplicate returns (Section 8.6)?
+
+## 8.8 Further Reading
+
+- Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
+- Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
+- Anthropic. "Writing Effective Tools for Agents — with Agents". 2025.
+- Anthropic. "Introducing Advanced Tool Use on the Claude Developer Platform". 2025.
+- Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *Advances in
+  Neural Information Processing Systems 36*, 2023.
+- Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
+- Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
+  2018.
+- W3C. *Trace Context*. W3C Recommendation, 2021.

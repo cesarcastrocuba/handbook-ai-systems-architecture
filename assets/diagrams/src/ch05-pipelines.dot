@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ s [label="Sources with\ncontracts"]; c [label="Common checks,\nlineage, deletion"];
+ t [label="Training\npipeline"]; r [label="Retrieval\npipeline"]; e [class="focal", label="Evaluation\npipeline"];
+ m [label="Model"]; i [label="Index"]; v [label="Confirmed\ncases"]; y [label="System\nin operation"];
+ s -> c; c -> t; c -> r; c -> e; t -> m; r -> i; e -> v; m -> y; i -> y; v -> y [label="judges", style=dashed];
+}

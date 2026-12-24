@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ o [label="Original data\nkept"]; d [class="focal", label="One definition\nin code"]; h [label="History for\ntraining"]; n [label="Current values\nfor operation"]; v [label="Vectors with\nmodel version"]; m [label="Models"]; q [label="Search"];
+ o -> d; d -> h; d -> n; d -> v; h -> m; n -> m; v -> q;
+}

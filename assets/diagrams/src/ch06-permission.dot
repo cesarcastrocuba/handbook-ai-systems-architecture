@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ u [label="User identity"]; r [class="focal", label="May this person\nread it?"]; v [label="Valid today?"]; e [label="Enough to\nanswer?"]; m [label="Model answers\nwith citation"]; c [label="Citation\nchecked"]; n [label="Honest refusal,\ngap recorded"];
+ u -> r; r -> v; v -> e; e -> m [label="yes"]; m -> c; e -> n [label="no", style=dashed];
+}

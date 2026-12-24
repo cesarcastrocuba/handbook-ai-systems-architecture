@@ -5,6 +5,11 @@ chapters:
   - chapters/ch02-framing-the-problem-and-requirements.qmd
   - chapters/ch03-solution-patterns-and-selection.qmd
   - chapters/ch04-model-selection-and-sourcing.qmd
+  - chapters/ch05-data-architecture-for-ai-systems.qmd
+  - chapters/ch06-retrieval-and-knowledge-architecture.qmd
+  - chapters/ch07-context-architecture.qmd
+  - chapters/ch08-integration-and-tool-architecture.qmd
+  - chapters/ch09-predictive-ml-solutions.qmd
 back: []
 appendices: []
 references: []

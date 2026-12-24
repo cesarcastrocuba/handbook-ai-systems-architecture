@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="17 contracts,\n11 shared"]; c [label="Common checks\nand lineage"]; f [label="Three years of history,\nnightly"]; p [label="Policies and\norder queries"]; fm [label="Fresh-food\nforecast"]; oa [label="Order\nassistant"]; w [class="focal", label="Wall: role and\nsimilarity check"]; e [label="1,100 cases"];
+ s -> c; c -> f; c -> p; f -> fm; p -> w; w -> oa [label="index"]; e -> w [style=dashed]; e -> oa [style=dashed, label="judges"];
+}

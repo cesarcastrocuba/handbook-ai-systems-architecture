@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="46 tables"]; r [class="focal", label="610 records with\nvalue, unit, source"]; p [label="Rules in prose"]; h [label="Passages along\nheadings"]; s [label="Hybrid search\nand reranker"]; a [label="Answer shows\nthe record value"]; o [label="Expert checks\nevery record"];
+ t -> r; p -> h; r -> s; h -> s; s -> a; o -> r [style=dashed];
+}

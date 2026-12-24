@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [class="focal", label="Type of question"]; p [label="Passages:\nwhat does it say?"]; d [label="Database: how many,\nwhich ones?"]; g [label="Graph: what\ndepends on what?"]; s [label="Summaries:\nwhat overall?"]; a [label="Answer with\nmarked origin"];
+ q -> p; q -> d; q -> g; q -> s; p -> a; d -> a; g -> a; s -> a;
+}
