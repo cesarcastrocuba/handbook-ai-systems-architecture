@@ -1,0 +1,6 @@
+digraph G { rankdir=TB;
+ subgraph cluster_p { label="Protect: contract check, second opinion, hand-over, fallback, bounded action"; 
+ d [label="Decide or estimate"]; u [label="Understand and write"]; a [class="focal", label="Act"];
+ d1 [label="Classify, forecast,\nrank, detect"]; u1 [label="Extract, transform,\ndraft, answer"]; a1 [label="Assist, workflow,\nagent, intervene"]; }
+ d -> d1; u -> u1; a -> a1;
+}

@@ -3,6 +3,7 @@ front: []
 chapters:
   - chapters/ch01-ai-systems-architecture-foundations.qmd
   - chapters/ch02-framing-the-problem-and-requirements.qmd
+  - chapters/ch03-solution-patterns-and-selection.qmd
 back: []
 appendices: []
 references: []

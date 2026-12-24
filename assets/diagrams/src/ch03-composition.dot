@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ subgraph cluster_a { label="Chain"; a1 [label="Read"]; a2 [label="Check"]; a3 [label="Write"]; a1 -> a2 -> a3; }
+ subgraph cluster_b { label="Routing"; b1 [label="Sort"]; b2 [label="Simple path"]; b3 [label="Thorough path"]; b4 [label="Person"]; b1 -> b2; b1 -> b3; b1 -> b4; }
+ subgraph cluster_c { label="Parallel"; c1 [label="Input"]; c2 [label="Answer"]; c3 [label="Risk check"]; c4 [label="Combine"]; c1 -> c2 -> c4; c1 -> c3 -> c4; }
+ subgraph cluster_d { label="Loop"; d1 [label="Produce"]; d2 [class="focal", label="External check"]; d3 [label="Done, or limit"]; d1 -> d2 -> d3; d2 -> d1 [label="error"]; }
+}

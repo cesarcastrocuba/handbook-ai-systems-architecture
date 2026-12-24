@@ -1,0 +1,7 @@
+digraph G { rankdir=LR;
+ t [label="One step\nof the task"]; 
+ r [label="Rules"]; c [label="Classical models"]; g [label="Generative models"];
+ r1 [label="Exact, free,\nexplainable"]; c1 [label="Tables and series,\nfast, needs labels"]; g1 [label="Language and variety,\ncostly, hard to explain"];
+ m [class="focal", label="Same cases,\nsame measures"];
+ t -> r; t -> c; t -> g; r -> r1; c -> c1; g -> g1; r1 -> m; c1 -> m; g1 -> m;
+}

@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ n [label="Delivery note"]; c [label="Service call"]; p [label="Missing product"];
+ n1 [class="focal", label="Model reads,\nwithout the order"]; n2 [label="Rules compare"]; c1 [label="Model summarizes"]; c2 [label="Check amounts,\ndates"]; p1 [label="Trained ranking"]; p2 [label="Rules exclude\nallergens"];
+ s [label="Shared parts:\ncontract, traces,\nevaluation, hand-over"];
+ n -> n1 -> n2 -> s; c -> c1 -> c2 -> s; p -> p1 -> p2 -> s;
+}

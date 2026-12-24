@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ f [class="focal", label="Fifty failed\ncases, read"];
+ k [label="Knowledge missing"]; u [label="Misunderstood"]; b [label="Wrong form"]; e [label="Inexact value"]; r [label="Rule unclear"];
+ k1 [label="Retrieval, sources"]; u1 [label="Instruction,\nstronger model"]; b1 [label="Examples,\nlater tuning"]; e1 [label="Tool or code"]; r1 [label="Decision by\nthe business"];
+ f -> k -> k1; f -> u -> u1; f -> b -> b1; f -> e -> e1; f -> r -> r1;
+}

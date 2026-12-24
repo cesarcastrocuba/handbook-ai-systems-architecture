@@ -43,6 +43,11 @@
       "title": "19.1 AI Architecture Fundamentals",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_1"
     },
+    "SA:19.2": {
+      "number": "19.2",
+      "title": "19.2 AI Solution Architecture Patterns",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_2"
+    },
     "SA:9.3": {
       "number": "9.3",
       "title": "9.3 Trusted Data",

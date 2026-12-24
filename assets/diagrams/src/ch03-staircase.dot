@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ s0 [label="0 No AI"]; s1 [label="1 One call"]; s2 [label="2 Call with\nretrieval or tool"]; s3 [label="3 Fixed\nworkflow"]; s4 [label="4 Agent\nwithin limits"]; s5 [label="5 Several\nagents"];
+ q [class="focal", label="Requirement missed, and\nnext stage repairs it?"];
+ s0 -> s1 -> s2 -> s3 -> s4 -> s5; q -> s1 [style=dashed, constraint=false]; q -> s2 [style=dashed]; q -> s3 [style=dashed, constraint=false];
+}
