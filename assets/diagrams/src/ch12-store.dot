@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Model proposes"]; u [label="User confirms"]; g [class="focal", label="Memory service:\nrules, origin,\nexpiry"]; f [label="Fields in the\ncustomer system"]; t [label="Short confirmed\nstatements"]; p [label="Procedures with\nversions"]; v [label="Page for the user"];
+ m -> g; u -> g; g -> f; g -> t; g -> p; f -> v; t -> v;
+}

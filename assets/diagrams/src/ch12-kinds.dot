@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [class="focal", label="Needed later?"]; l [label="In a leading\nsystem: look it up"]; w [label="Working state:\nminutes to days"]; e [label="Episodes: what\nhappened"]; f [label="Facts and\npreferences"]; p [label="Procedures,\nfor everyone"]; r [label="Consent, display,\ncorrection, expiry"];
+ q -> l; q -> w; q -> e; q -> f; q -> p; e -> r; f -> r;
+}

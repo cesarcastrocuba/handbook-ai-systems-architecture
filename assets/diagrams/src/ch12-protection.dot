@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ h [label="Health, belief,\nconclusions"]; d [label="Instructions in\ndocuments"]; o [label="Other people on\nthe same account"]; g [class="focal", label="Filter by source,\nperson, content"]; m [label="Memory as data,\nnever as a right"]; r [label="Origin allows\nremoval and reset"];
+ h -> g; d -> g; o -> g; g -> m; m -> r;
+}

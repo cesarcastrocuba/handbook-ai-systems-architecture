@@ -98,6 +98,11 @@
       "title": "14.5 Securing Analytics and Data Products",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-securing-analytics"
     },
+    "SEC:16.3": {
+      "number": "16.3",
+      "title": "16.3 Data Subject Rights at Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-data-subject-rights"
+    },
     "SEC:16.4": {
       "number": "16.4",
       "title": "16.4 Retention, Deletion and Sanitization",

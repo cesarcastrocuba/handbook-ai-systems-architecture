@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ u [label="User or event"]; a [label="Application\nloads state"]; m [label="Model proposes\ntransition"]; c [class="focal", label="Code checks\nand stores"]; s [label="State: fields,\nstep, version"]; h [label="Person or other\nsystem continues"];
+ u -> a; a -> m; m -> c; c -> s; s -> h; s -> a [style=dashed, constraint=false, label="next message"];
+}
