@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Articles 9 to 15"]; d [class="focal", label="Design property:\ngates, views,\nrecords, limits"]; o [label="Operation\nproduces proof"]; f [label="File per version"]; c [label="Change", shape=box]; q [label="Planned in\nadvance?", shape=diamond]; n [label="Release"]; w [label="New assessment"];
+ a -> d; d -> o; o -> f; f -> c; c -> q; q -> n [label="yes"]; q -> w [label="no"];
+}

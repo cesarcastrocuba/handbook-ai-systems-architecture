@@ -145,7 +145,8 @@ serves 400 people and has neither an owner nor a test.
 topic, the hire of tools. The results were excellent: 95%. In production, they were 81%. The
 comparison of the configurations showed no difference. The difference lay in the questions. In the
 rehearsal, six store managers had asked, who had written the rules for hiring themselves. They used
-the right terms. In the stores, people asked: "Customer has the drill back one day late, what now?" the question went. The team now collects 60 questions for each new topic from people who do
+the right terms. In the stores, people asked: "Customer has the drill back one day late, what now?"
+the question went. The team now collects 60 questions for each new topic from people who do
 not
 know the rules. The recruiting is done by the trainees. They enjoy it, and nobody asks more
 honestly.
@@ -694,7 +695,8 @@ the number of the bundle. Going back means that the old answers are found again 
 not. This one field replaced a page in the operating manual.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Repairing forwards under pressure. "It is only one word, that is quicker than going back", somebody says. The word is changed without evaluation, it has a side effect, and a second word
+Repairing forwards under pressure. "It is only one word, that is quicker than going back", somebody
+says. The word is changed without evaluation, it has a side effect, and a second word
 follows. After three corrections, the state is one that nobody has ever tested. First back, then
 repair.
 :::

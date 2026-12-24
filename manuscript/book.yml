@@ -22,6 +22,7 @@ chapters:
   - chapters/ch19-reliability-and-resilience.qmd
   - chapters/ch20-deployment-and-release-architecture.qmd
   - chapters/ch21-observability-and-production-evaluation.qmd
+  - chapters/ch22-system-governance-and-evidence.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ e [label="Event in\nthe system"]; s [label="Stream with\ntime and bundle"]; t [label="Trace: detailed,\n90 days"]; r [class="focal", label="Record: small,\nunalterable,\nby schedule"]; n [label="Statistic:\nwithout persons"]; i [label="Improvement"]; p [label="Proof"]; v [label="Reports"];
+ e -> s; s -> t; s -> r; s -> n; t -> i; r -> p; n -> v;
+}

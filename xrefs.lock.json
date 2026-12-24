@@ -179,6 +179,21 @@
       "title": "19.6 Reliability, Evaluation and Operations",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_6"
     },
+    "SA:4.4": {
+      "number": "4.4",
+      "title": "4.4 Architecture Review and Assurance",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_4"
+    },
+    "SA:4.9": {
+      "number": "4.9",
+      "title": "4.9 Audit Readiness and Compliance Evidence",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_9"
+    },
+    "SA:5.3": {
+      "number": "5.3",
+      "title": "5.3 Documentation Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html#sec_5_3"
+    },
     "SA:9.1": {
       "number": "9.1",
       "title": "9.1 Data Principles",
@@ -228,6 +243,11 @@
       "number": "20.3",
       "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:20.4": {
+      "number": "20.4",
+      "title": "20.4 AI Security Frameworks and Regulation",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-frameworks-regulation"
     },
     "SEC:9.5": {
       "number": "9.5",

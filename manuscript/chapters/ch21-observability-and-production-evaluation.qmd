@@ -51,7 +51,9 @@ for agents a third one connects the runs of a case. {SA:14.1} describes the cons
 telemetry in general. In AI systems, the trace is more important than the other two kinds. Metrics
 say that something is wrong, and logs report single events. Only the trace shows the path.
 
-**Why it is needed.** A wrong answer has at least six possible origins. The question may have been understood wrongly, the passage not found, the wrong one chosen or the right one ignored. A tool may have reported nonsense, or a check changed the text. Without the trace, the search begins with
+**Why it is needed.** A wrong answer has at least six possible origins. The question may have been
+understood wrongly, the passage not found, the wrong one chosen or the right one ignored. A tool may
+have reported nonsense, or a check changed the text. Without the trace, the search begins with
 opinions. With it, one looks at the steps from the top, and in most cases the fourth click shows
 the point at which right became wrong.
 
@@ -583,7 +585,8 @@ it.
 
 ### 21.5.1 What Counts as an Incident
 
-**Definition.** An AI incident is an event in which the results, actions or absence of a system cause damage or almost cause it.
+**Definition.** An AI incident is an event in which the results, actions or absence of a system
+cause damage or almost cause it.
 
 **Purpose.** A clear definition ensures that wrong answers are reported and not only failures.
 
@@ -594,7 +597,8 @@ to be reported by law. For high-risk systems, periods of between 2 and 15 days a
 severity. The book *Enterprise AI Governance* deals with these duties. The procedure is the same as
 for other incidents (compare {SA:14.3}), and only the questions differ.
 
-**Why it is needed.** "The system was available the whole time, so this was not an incident", somebody said. By then, 1,140 customers had received wrong information. If the definition only knows
+**Why it is needed.** "The system was available the whole time, so this was not an incident",
+somebody said. By then, 1,140 customers had received wrong information. If the definition only knows
 outages, wrong answers become "improvements" in a list with 200 others. The definition decides
 whether anyone looks.
 
@@ -667,7 +671,8 @@ it applies.
 **Purpose.** It lets an enterprise pay for each lesson only once.
 
 **What it includes.** Every measure is sorted: only for this system, for all of the kind, or for the
-platform. The second and third lead to new test cases in the common set or a new line in the failure catalogue (Chapter 19). Others change a building block or a standard. A short collection of
+platform. The second and third lead to new test cases in the common set or a new line in the failure
+catalogue (Chapter 19). Others change a building block or a standard. A short collection of
 incidents, written as stories and searchable. Every new design is compared with it. A look at public
 collections of AI incidents, since others also pay. Once a year, an evaluation: which kinds have
 become rarer, and which have not?
@@ -745,7 +750,8 @@ was missing. She counted. The index contained 3,380 passages. There should have 
 
 The cause was twelve days old. On a Wednesday night, the index had been rebuilt because of a new
 vector model. The provider for the vectors had a limit per hour. After 3,380 passages, it rejected
-further requests. The job had been written so that it skips a passage in the event of an error and continues. A single broken document should not stop everything. It skipped 1,820 passages, one
+further requests. The job had been written so that it skips a passage in the event of an error and
+continues. A single broken document should not stop everything. It skipped 1,820 passages, one
 after the other. At the end, it reported: "Rebuild completed, 0 fatal errors". The new index went
 into operation automatically.
 
@@ -757,7 +763,8 @@ were slightly unusual. The fixed questions had also reported a decline, from 30 
 The
 threshold for an alarm was 26.
 
-In twelve days, about 2,700 answers had been affected, since most of the missing topics were seldom asked about. In 31 cases, a customer had been refused a
+In twelve days, about 2,700 answers had been affected, since most of the missing topics were seldom
+asked about. In 31 cases, a customer had been refused a
 free repair or granted one wrongly. All of them were found in the traces and corrected, at a cost of
 5,800 euros. The review noted that the trace had contained everything that had happened. It had not
 contained what had not happened.
