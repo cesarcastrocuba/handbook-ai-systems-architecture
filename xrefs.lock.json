@@ -58,11 +58,6 @@
       "title": "12.6 Edge and IoT Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_6"
     },
-    "SA:13.3": {
-      "number": "13.3",
-      "title": "13.3 Authorization and Privileged Access",
-      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_3"
-    },
     "SA:19.1": {
       "number": "19.1",
       "title": "19.1 AI Architecture Fundamentals",
@@ -93,6 +88,11 @@
       "title": "9.3 Trusted Data",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_3"
     },
+    "SA:9.4": {
+      "number": "9.4",
+      "title": "9.4 Distributed Data Fundamentals",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_4"
+    },
     "SEC:14.5": {
       "number": "14.5",
       "title": "14.5 Securing Analytics and Data Products",
@@ -112,6 +112,11 @@
       "number": "20.2",
       "title": "20.2 Securing Models, Data and Retrieval",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-securing-models-retrieval"
+    },
+    "SEC:20.3": {
+      "number": "20.3",
+      "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
     },
     "SEC:9.5": {
       "number": "9.5",

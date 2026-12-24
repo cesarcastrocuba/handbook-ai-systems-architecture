@@ -232,7 +232,7 @@ does it demand? The descriptions of the tools are read by the model and can cont
 They are therefore untrusted. Fixing of the version and comparison with every change: a description
 may have been altered since the examination. Preference for servers operated by the supplier itself.
 Isolation of local servers. An approved list. Chapter 16 treats attacks through this path, and
-{SEC:20.2} describes the protection against them.
+{SEC:20.3} describes the protection against them.
 
 **Why it is needed.** Installing a server takes a line of configuration. It then runs with the
 rights of the user and speaks to the model in every conversation. In effect, it is a new supplier
@@ -338,8 +338,8 @@ to the system.
 **What it includes.** Two identities in each call: the application and the person. The effective
 right is the intersection of the two. Short-lived tokens issued for one target only. No passing on
 of the user's token to third parties. For processes without a person, an own identity with narrow
-rights. The identity comes from the login and never from the model's parameters. {SA:13.3} covers
-the principles of authorization.
+rights. The identity comes from the login and never from the model's parameters. {SEC:9.5} covers
+identity for AI agents.
 
 **Why it is needed.** An assistant with a technical account sees all customers. Whether it shows
 only the right one then depends on the instruction. With the customer's identity in the call, the

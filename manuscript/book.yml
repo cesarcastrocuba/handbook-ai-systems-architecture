@@ -9,6 +9,7 @@ chapters:
   - chapters/ch06-retrieval-and-knowledge-architecture.qmd
   - chapters/ch07-context-architecture.qmd
   - chapters/ch08-integration-and-tool-architecture.qmd
+  - chapters/ch09-predictive-ml-solutions.qmd
 back: []
 appendices: []
 references: []

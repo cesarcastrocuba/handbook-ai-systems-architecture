@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="All items"]; c [label="Candidates:\na few hundred"]; r [label="Rules: stock,\nallergens, law"]; m [class="focal", label="Ranking model"]; t [label="Ten places,\none for exploration"]; u [label="Shown and\nchosen, recorded"];
+ a -> c; c -> r; r -> m; m -> t; t -> u; u -> m [style=dashed, constraint=false, label="corrected for position"];
+}

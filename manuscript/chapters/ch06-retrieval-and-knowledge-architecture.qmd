@@ -555,8 +555,8 @@ the source system.
 the user in every search, set by the application and not by the model. Filter before the search and
 not after the answer. Updating of rights within a defined time, for sensitive collections
 immediately. A check with test users: does a person without the right find anything? Behaviour in
-the event of a refusal: no hint that a document exists. {SEC:9.5} treats authorization of
-applications.
+the event of a refusal: no hint that a document exists. {SEC:20.2} treats the security of models,
+data and retrieval.
 
 **Why it is needed.** The instruction "Do not reveal salary data" is a request to a model that has
 the data in front of it. A clever question circumvents it. What the model has never received, it
