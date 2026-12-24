@@ -52,7 +52,7 @@ the current edition before you rely on a field name, a clause or a date.
 
 : References on safety and security
 
-The threat catalogues overlap. One of them as a final check is sufficient, after the own channels
+The threat catalogues overlap. One of them as a final check is sufficient, after your own channels
 and effects have been examined (Section 16.1.4).
 
 ## G.4 Protocols and Data Formats
@@ -80,7 +80,7 @@ and effects have been examined (Section 16.1.4).
 | EN 301 549 | ETSI, CEN and CENELEC, V4.1.1, 2026 | Accessibility of products and services in Europe | 13 |
 | ISO 9241-210 | ISO, 2019 | Human-centred design of interactive systems | 13 |
 | People + AI Guidebook | Google PAIR | Questions for the design of interaction, as a labelled example | 13 |
-| Agentic AI framework | IMDA, Singapore, 2026 | Responsibility and supervision of agents | 10, 13 |
+| Agentic AI framework | IMDA, Singapore, January 2026, updated May 2026 | Responsibility and supervision of agents | 10, 13 |
 
 : References on people, interaction and accessibility
 
@@ -94,7 +94,7 @@ the subject of the *Enterprise AI Governance Handbook*. The legal function decid
 | AI Act, Articles 9 to 15 | Regulation (EU) 2024/1689, amended by (EU) 2026/1744; high-risk uses of Annex III from 2 December 2027, products of Annex I from 2 August 2028 | Risk management, data, documentation, records, information, oversight, accuracy and security | 22 |
 | AI Act, Article 14 | As above | People can understand, override and stop the system | 13, 15, 22 |
 | AI Act, Articles 18, 19 and 26 | As above | Documents for ten years, logs for at least six months | 22 |
-| AI Act, Article 50 | In force since 2 August 2026 | Notice that one speaks with an AI; marking of generated content | 13 |
+| AI Act, Article 50 | Applies since 2 August 2026; marking by systems already on the market since 2 December 2026 | Notice that one speaks with an AI; marking of generated content | 13 |
 | AI Act, Article 73 | As above, for high-risk systems | Report of serious incidents | 21 |
 | General Data Protection Regulation | Regulation (EU) 2016/679 | Purpose, minimization, deletion, information, automated decisions | 5, 12, 16 |
 | EDPB Opinion 28/2024 | December 2024 | Personal data in models | 16 |
@@ -108,12 +108,12 @@ the subject of the *Enterprise AI Governance Handbook*. The legal function decid
 
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC 24970 | ISO/IEC, final stage of approval in December 2026 | Logging in AI systems; not yet published | 22 |
+| ISO/IEC 24970 | ISO/IEC, approved, under publication in December 2026 | Logging in AI systems; not yet published | 22 |
 | EN 18286 | CEN and CENELEC, 2026 | Quality management of providers for Article 17 of the AI Act | 22 |
 | ISO/IEC 42001 | ISO/IEC, 2023 | Management system of the enterprise for AI | 22 |
 | ISO/IEC 42005 | ISO/IEC, 2025 | Impact assessment of AI systems | 15, 22 |
 | ISO/IEC 23894 | ISO/IEC, 2023 | Guidance on risk management for AI | 15 |
-| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | Planned successor of the AI Risk Management Framework; draft | 22 |
+| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | "SI" for super intelligence, the term now used by US agencies; planned successor of the AI Risk Management Framework; draft | 22 |
 
 : References on records, evidence and management
 
@@ -123,15 +123,15 @@ the subject of the *Enterprise AI Governance Handbook*. The legal function decid
 | :--- | :--- | :--- | :--- |
 | Well-architected frameworks | AWS, Google Cloud and Microsoft, as labelled examples | Questions for AI workloads | 1, 4 |
 | FinOps for AI | FinOps Foundation, 2026 | Allocation and control of cost | 18 |
-| Site Reliability Engineering | Google, 2016 | Service levels and error budgets | 19 |
+| Site Reliability Engineering | Google, 2nd edition 2026 | Service levels and error budgets | 19 |
 | MLOps overview | Kreuzberger, Kühl and Hirschl, 2023 | Roles and parts of the delivery of models | 20 |
 
 : Architecture and operation references
 
 ## G.9 Keeping the Catalogue Current
 
-**Put a layer in between.** Field names, protocols and formats change faster than systems. An own
-name inside and a translation at the edge limit each change to one place (Section 21.2.3).
+**Put a layer in between.** Field names, protocols and formats change faster than systems. A
+separate name inside and a translation at the edge limit each change to one place (Section 21.2.3).
 
 **Read the status and not the title.** A specification in development may rename a field next month.
 A final draft of a standard is not a standard. A law may be in force and not yet applicable.

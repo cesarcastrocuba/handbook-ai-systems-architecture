@@ -55,9 +55,10 @@ architectures, as it sounds as if the model had to be trusted. In truth, it writ
 with a wish, and the application is the counter. All protection stands at this counter. Whoever
 leaves it out has not given the model power but has given up their own.
 
-### 8.1.2 Cutting Tools
+### 8.1.2 Scoping Tools
 
-**Definition.** The cut of a tool determines which task it covers and how much it does in one call.
+**Definition.** The scope of a tool determines which task it covers and how much it does in one
+call.
 
 **Purpose.** It makes the choice easy for the model and the effect manageable for the enterprise.
 
@@ -137,9 +138,9 @@ ten minutes.
 **Example.** The first version of the order assistant had 23 tools, generated from the interface
 description of the order system. The right tool was chosen in 71% of cases, and an answer took 4.1
 calls on average. The team examined 100 conversations and found six tasks. It built six tools for
-them, of which four read and two write. The customer number disappeared from all parameters. The
-right tool was then chosen in 97% of cases, and 1.4 calls were sufficient. The descriptions shrank
-from 14,000 to 1,100 tokens. The order system itself remained unchanged.
+them, all of which read or prepare. The customer number disappeared from all parameters. The right
+tool was then chosen in 97% of cases, and 1.4 calls were sufficient. The descriptions shrank from
+14,000 to 1,100 tokens. The order system itself remained unchanged.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The existing interface as a tool. An interface was built for programs that call it exactly as
@@ -199,11 +200,11 @@ functions are deprecated, with a minimum period of twelve months before removal.
 **Why it is needed.** Earlier versions kept a session, which made operation behind load balancers
 laborious. Anyone who follows an instruction from 2025 today builds exactly that. A standard that
 develops so quickly calls for two habits. The version is recorded in the register of servers, and a
-library absorbs the changes instead of own code.
+library absorbs the changes instead of your own code.
 
 ### 8.2.3 Own Servers
 
-**Definition.** An own MCP server offers the capabilities of an internal system to the AI
+**Definition.** An in-house MCP server offers the capabilities of an internal system to the AI
 applications of the enterprise.
 
 **Purpose.** It makes access reusable and leaves responsibility with the owner of the system.
@@ -211,8 +212,8 @@ applications of the enterprise.
 **What it includes.** One server per business area, such as orders or products, built and operated
 by its owner. Few tasks instead of a copy of the interface. The same rules as for any interface:
 login, rights, limits, logs, versions. Tools with separate rights for reading and writing. Tests
-with models, as described above. A published description with examples. A preannouncement of
-changes, since the tool list of others depends on them.
+with models, as described above. A published description with examples. Advance notice of changes,
+since the tool list of others depends on them.
 
 **Why it is needed.** If the team of the assistant builds the connection to the order system, its
 assumptions about orders become part of it. The next team does this again, slightly differently. The
@@ -249,7 +250,7 @@ protocol server.
 **What it includes.** Criteria: only one application uses the tool. The function belongs to the
 application itself. Response time matters down to the millisecond. The call is determined by code
 and not by the model. In all these cases, an ordinary function or an ordinary interface is
-sufficient. Later conversion is easy if the tool has been cut well. The table shows the comparison.
+sufficient. Later conversion is easy if the tool has a clear scope. The table shows the comparison.
 
 | Criterion | Direct function | MCP server |
 | :--- | :--- | :--- |
@@ -282,7 +283,7 @@ Decide how a system is offered to AI applications.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Direct function | One user, close connection | Fast and simple; no reuse |
-| Own MCP server | Several applications, clear owner | Reusable and controllable; one more service to run |
+| In-house MCP server | Several applications, clear owner | Reusable and controllable; one more service to run |
 | Server of a supplier | Standard software, limited data | Quickly available; examination and dependence |
 :::
 
@@ -302,8 +303,9 @@ describes the central place for access, rules and knowledge about tools.
 **What it includes.** Login of the application and forwarding of the user's identity. Permitted
 tools per application. Limits for number, value and time. Logging with parameters and result, in a
 form without unnecessary personal data. Switching off a tool for everyone within a minute. Masking
-of fields. It resembles the model gateway from Chapter 4 and is often the same platform, but it
-answers a different question. Business rules do not belong here but in the system.
+of fields. It resembles the model gateway, which the *Enterprise AI Governance Handbook* describes,
+and is often the same platform, but it answers a different question. Business rules do not belong
+here but in the system.
 
 **Why it is needed.** On a Thursday, the product team notices that a tool returns wrong prices.
 Which assistants use it, and how can it be switched off? Without a gateway, this means seven
@@ -337,9 +339,9 @@ to the system.
 
 **What it includes.** Two identities in each call: the application and the person. The effective
 right is the intersection of the two. Short-lived tokens issued for one target only. No passing on
-of the user's token to third parties. For processes without a person, an own identity with narrow
-rights. The identity comes from the login and never from the model's parameters. {SEC:9.5} covers
-identity for AI agents.
+of the user's token to third parties. For processes without a person, a separate identity with
+narrow rights. The identity comes from the login and never from the model's parameters. {SEC:9.5}
+covers identity for AI agents.
 
 **Why it is needed.** An assistant with a technical account sees all customers. Whether it shows
 only the right one then depends on the instruction. With the customer's identity in the call, the
@@ -446,9 +448,9 @@ them predictable.
 
 **What it includes.** An estimate: conversations per hour at peak, times calls per conversation.
 Limits per application at the gateway. Caching for data that change slowly. Priority for the
-existing processes. Time limits and interruption after repeated failures, so that a weak system can
-recover. A load test before each extension. Attention to agents: a loop generates more requests in a
-minute than a person does in a week.
+existing processes. Time limits and a circuit breaker, which stops calls after repeated failures so
+that a weak system can recover. A load test before each extension. Attention to agents: a loop
+generates more requests in a minute than a person does in a week.
 
 **Why it is needed.** The order system was built for 200 employees who look up 30 orders an hour.
 Suddenly 50,000 customers ask on Black Friday, each with three calls. The owner of the system learns
@@ -509,12 +511,12 @@ possible with a number from the system, code can check it. The user sees the num
 refer to it.
 
 **Example.** Before the assistant for returns was connected, the owner of the order system
-calculated the load. At the peak, 1,900 conversations an hour with 1.4 calls were expected, in
-addition to 6,000 requests an hour from employees. The system could handle 11,000. However, a test
+calculated the load. At the peak, 400 conversations an hour with 1.4 calls were expected, in
+addition to 6,000 requests an hour from employees. The system could handle 7,000. However, a test
 with real conversations showed that 9% of customers asked for the status several times a minute. A
 cache of 30 seconds for the status removed a third of the requests. The limit at the gateway was set
-to 4,000 an hour. In December, it was reached twice, and customers were told that the status was
-from a few minutes ago.
+to 800 an hour. In December, it was reached twice, and customers were told that the status was from
+a few minutes ago.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Success without proof. The tool returns "OK" as soon as the request has been accepted, and the
@@ -568,8 +570,9 @@ carrying it out once.
 **What it includes.** An identifier for the intention, created once and sent with every attempt. The
 system stores it with the result and returns this result for a repetition. The identifier comes from
 the application, derived from case, action and object. It never comes from the model, which would
-invent a new one each time. A period of storage. In addition, business rules: at most one return per
-order line. {SA:10.3} explains the principle in distributed systems.
+invent a new one each time. A period of storage. In addition, business rules: never more units
+returned than delivered, and at most one open return per order line. {SA:10.3} explains the
+principle in distributed systems.
 
 **Why it is needed.** With AI, there are more repeaters than before: the network, the library, the
 gateway, the model and the user, who writes "Hello? Did it work?" Each of them means well. It is
@@ -606,10 +609,10 @@ Order is not guaranteed. Failed messages go to a separate queue that somebody lo
 the number and cost per hour. Protection against circles: an event triggers an agent, whose action
 produces the same event. {SA:10.4} treats ordering and recovery.
 
-**Why it is needed.** Most of the retailer's AI volume has no conversation. It reads delivery notes
-and summarizes calls. For this, a queue is much better suited than an assistant. The greatest danger
-lies in the circle. An e-mail assistant answered an automatic reply, which was again answered
-automatically. Overnight, 6,400 messages arose, politely worded throughout.
+**Why it is needed.** Much of the retailer's AI work has no conversation. Models read delivery
+notes, summarize calls and forecast demand. For this, a queue is much better suited than an
+assistant. The greatest danger lies in the circle. An e-mail assistant answered an automatic reply,
+which was again answered automatically. Overnight, 6,400 messages arose, politely worded throughout.
 
 ### 8.5.5 Compensation Instead of Transactions
 
@@ -639,8 +642,8 @@ friendly voice in front of them.
 **Example.** The call summaries were switched from immediate processing to a queue. Previously, a
 delay at the provider had blocked the telephone system for 40 seconds, twice in a month. Now each
 ended call creates an event, and the summary is available within three minutes on average. During an
-outage of the provider of 50 minutes, 610 calls accumulated and were processed within 25 minutes
-afterwards. Five were processed twice. Because the identifier of the call served as the key, there
+outage of the provider of 50 minutes, 160 calls accumulated and were processed within seven minutes
+afterwards. Two were processed twice. Because the identifier of the call served as the key, there
 was nevertheless only one summary per call.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -685,8 +688,8 @@ offers one reading tool. The table shows the tools with their protection.
 | Find orders, delivery, return status | Read | Identity of the customer |
 | Check availability | Read | Time of the value in the result |
 | Change delivery slot | Reversible | Only before loading, status is checked again |
-| Create return with label | Reversible | One per order line |
-| Refund up to 20 euros | Irreversible | Limits per case, day and hour |
+| Create return with label | Reversible | One open return per order line |
+| Refund up to 20 euros | Irreversible | Limit per payment, totals per day and hour |
 
 ![Figure 8.6 — Seven tools, two servers and one place for control](../../assets/diagrams/rendered/ch08-retailer-connection.png){#fig-8-6 width="100%"}
 
@@ -714,12 +717,12 @@ as it knew, no return existed. The review found three errors in three places. Th
 an unknown result a failure. The assistant repeated without asking about the status first. The order
 system had no protection, because employees had never pressed the button twice within ten seconds.
 
-The repair took six days. Each intention now carries an identifier formed from the order line and
-the conversation. The order system returns the existing return with the same number for a
-repetition. A timeout is reported as "result unknown, check the status". Tests before each release
-include slowness and not only failure. The architect added a line to the guidelines for tools that
-has often been quoted since: "A rule that must never be broken must not be written only for a
-reader."
+The repair took six days. Each intention now carries an identifier formed from the case, the action
+and the order line. The order system itself refuses a second open return for the same line, whoever
+asks, and returns the existing one with its number. A timeout is reported as "result unknown, check
+the status". Tests before each release include slowness and not only failure. The architect added a
+line to the guidelines for tools that has often been quoted since: "A rule that must never be broken
+must not be written only for a reader."
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Integration and Tool Architecture"}
 - [ ] Tools follow the tasks of the assistant, not the existing interface.

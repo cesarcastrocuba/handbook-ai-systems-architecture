@@ -20,6 +20,8 @@ in the version that was current in December
 - Dettmers, T. et al. "QLoRA: Efficient Finetuning of Quantized LLMs". *Advances in Neural
   Information Processing Systems 36*, 2023.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
+- Hinton, G., Vinyals, O. and Dean, J. "Distilling the Knowledge in a Neural Network". arXiv
+  1503.02531, 2015.
 - Hu, E. et al. "LoRA: Low-Rank Adaptation of Large Language Models". *International Conference on
   Learning Representations (ICLR)*, 2022.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
@@ -160,7 +162,7 @@ in the version that was current in December
 - Anthropic. "Demystifying Evals for AI Agents". January 2026.
 - Beurer-Kellner, L. et al. "Design Patterns for Securing LLM Agents against Prompt Injections".
   arXiv 2506.08837, 2025.
-- Beyer, B. et al. *Site Reliability Engineering*. O'Reilly, 2016.
+- Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
 - Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt
   Reduction". *IEEE International Conference on Big Data*, 2017.
 - Chen, L., Zaharia, M. and Zou, J. "FrugalGPT: How to Use Large Language Models While Reducing Cost
@@ -169,6 +171,8 @@ in the version that was current in December
   2307.09009, 2023.
 - Cottier, B. et al. "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks". Epoch
   AI, 2025.
+- Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
+  KI-Systeme mit RAG-Methode*. October 2025.
 - Dean, J. and Barroso, L. A. "The Tail at Scale". *Communications of the ACM*, 56(2), 2013.
 - Debenedetti, E. et al. "Defeating Prompt Injections by Design". arXiv 2503.18813, 2025.
 - ETSI. *EN 304 223 V2.1.1: Securing Artificial Intelligence — Baseline Cyber Security Requirements
@@ -239,15 +243,16 @@ in the version that was current in December
 - EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
   Purposes*.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
-- ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. In the final stage of approval,
+- ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication in
   December 2026.
 - Kim, H. L. "When the Model Retires: An Empirical Study of LLM Migration in Open-Source
   Applications". arXiv 2609.31288, 2026.
 - Kreuzberger, D., Kühl, N. and Hirschl, S. "Machine Learning Operations (MLOps): Overview,
   Definition, and Architecture". *IEEE Access*, 2023.
-- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
-- National Institute of Standards and Technology. *SI RMF 2.0*. SP 2400-101, initial public draft,
-  December 2026.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
+- National Institute of Standards and Technology. *Super Intelligence Risk Management Framework (SI
+  RMF) 2.0*. SP 2400-101, initial public draft, December 2026. Planned successor of the AI Risk
+  Management Framework.
 - OpenTelemetry. *Semantic Conventions for Generative AI*. Version 0.1.0 (Development status),
   November 2026.
 - OWASP Foundation. *CycloneDX: Machine Learning Bill of Materials*.

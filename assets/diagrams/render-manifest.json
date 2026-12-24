@@ -291,9 +291,9 @@
       "styled_source_sha256": "deaadf637c750efb4c2aae617369e09d0104c7cc0422e598f351c4ec399dab8b"
     },
     "ch10-retailer-agent": {
-      "png_sha256": "84753e384bf5de067ac814116c243c4036eab56af09fc92f80fd40ea20546256",
-      "source_sha256": "2bcd851414f91ccd1a0d01ae6b475332cd30b49e4bf0cf071db718805f16a8ff",
-      "styled_source_sha256": "a0eba529529d1402e005df08e00395d33f44dc3a3a59df335aa690e6ed0fa7d9"
+      "png_sha256": "ee7af9034313b960b7d4087fdbc182ae7047e8830dacf3841644b8c2c76484d8",
+      "source_sha256": "13c7eb7b8294cc4e820ba459eebeec6fe055bd9432b2377497ab5efffb7a5723",
+      "styled_source_sha256": "6d22cc8e4bd01c49006c306b75519a4528dc70dfbce9c5b136aa75f3813eb170"
     },
     "ch10-spectrum": {
       "png_sha256": "9b8e8a889f4a39fbfd2c394b3ebe74984a6a2f163596f270308257c5edd9c3af",
@@ -396,9 +396,9 @@
       "styled_source_sha256": "96ba94cb97141bdbfddfd365be460dac3ce16e3b254a0817abba53722cb034c3"
     },
     "ch14-gates": {
-      "png_sha256": "283ba25a8b1e4087f3f98885b35d7cdc973a2e18f1832ac1010fab6f87bc88b6",
-      "source_sha256": "2f944d9079e67ae3bd927415efecbbe805701d9d80a9658491291da4711cc47b",
-      "styled_source_sha256": "c7d8d3b278bf0afcfe2415f6353a07ab4d0d07e4ccdf55b79540a681daea2c20"
+      "png_sha256": "180d51f6f5fd811cc7732cb51355271e64e1c37ebab1ba23e0c8fd86b57b3cbf",
+      "source_sha256": "d6870ca8b28bea1b441375cc8b70b15ede0524e9617fa8ea7c928524555a96fa",
+      "styled_source_sha256": "53d7ab66e5a783e7db7a3d52beab41f606743f5e3f28c2f124d7e8f96182ec9f"
     },
     "ch14-human": {
       "png_sha256": "6d89badb81af07bff86899b9b5ab52a148c96b0312c261aa6f9b6b4eb4367726",

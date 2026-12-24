@@ -233,7 +233,7 @@ correcting it.
 **What it includes.** Money, time, health, legal consequences and trust. Who pays: the enterprise,
 an employee or a customer? Can the error be reversed? Rough classes are sufficient, such as trivial,
 annoying, expensive and unacceptable. Estimates come from the people who deal with today's errors.
-Unacceptable errors receive no price. They receive a limit and an own mechanism.
+Unacceptable errors receive no price. They receive a limit and a separate mechanism.
 
 **Why it is needed.** Models are optimized for a measure that treats all errors alike, unless
 somebody says otherwise. For a fraud check, a missed case may cost 300 euros and a false alarm four
@@ -263,8 +263,9 @@ and service without knowing it.
 automatically when the model reported more than 90% certainty. A check of 1,000 invoices showed that
 at this level 3.8% were wrong. A wrong payment cost about 60 euros to correct, and a manual check
 1.80 euros. The limit for automatic processing was therefore 3%. The team calibrated the certainty
-with its own data and set the threshold at 96.5% of reported certainty. From then on, 64% of
-invoices passed without a person, and 1.1% of those contained an error.
+with its own data and found that a reported certainty of 96.5% corresponds to a true rate of 97%.
+The threshold was set there. From then on, 64% of invoices passed without a person, and 1.1% of
+those contained an error.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Asking the model how certain it is. A language model that writes "I am 95% sure" produces a
@@ -411,7 +412,7 @@ Choose how detailed the requirements are before the first experiment.
 
 ## 2.4 Acceptance Criteria for Probabilistic Behaviour {#sec-acceptance-criteria}
 
-When is a system good enough that sometimes errs? The answer cannot be left to the mood on the day
+When is a system that sometimes errs good enough? The answer cannot be left to the mood on the day
 of release. This section shows how acceptance criteria are written that business, developers and
 assurance can apply in the same way.
 
@@ -695,7 +696,8 @@ was so small that its failure cost only four points of the average.
 At that time, the requirement still said "90% correct". The system fulfilled it. Two members of the
 team argued that the pilot could begin and the weakness could be repaired in parallel. The date had
 been announced, and the average was excellent. The head of store operations asked a single question:
-"Would you eat the fish?" The pilot was postponed by three weeks.
+"Would you eat the fish?" The pilot was postponed by three weeks, and it then began without food
+safety.
 
 The change to the requirements was larger than the change to the system. The threshold per topic,
 shown in the table, was written on the following day. Food safety received 90 additional cases, and

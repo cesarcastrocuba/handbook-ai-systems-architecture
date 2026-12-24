@@ -18,6 +18,8 @@ weill = "weill"
 aks = "aks"
 packt = "packt"
 technics = "technics"
+# German word in the title of a cited source.
+methode = "methode"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]

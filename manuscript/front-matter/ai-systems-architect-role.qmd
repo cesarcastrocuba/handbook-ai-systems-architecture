@@ -20,7 +20,7 @@ how the role works. The rest of the handbook describes the knowledge that it app
    was rejected (Chapters 3 and 4).
 3. **Knowledge and context.** Decide which sources are authoritative, how they are found and what
    the model sees in each step (Chapters 5 to 7).
-4. **Connections.** Design tools with a small cut, clear effects and identity through all layers
+4. **Connections.** Design tools with a narrow scope, clear effects and identity through all layers
    (Chapter 8). Place predictions where they change a decision (Chapter 9).
 5. **Authority.** Define what the system may do alone, with which limits and with which people
    beside it (Chapters 10 to 13).
@@ -68,7 +68,7 @@ allocation (R responsible, A accountable, C consulted, I informed).
 | Sources and their owners | R | A | C | I |
 | Evaluation cases and gates | A | C | R | C |
 | Tools, rights and limits | A | C | R | C |
-| Prompts, code and tests | C | I | A | I |
+| Prompts, code and tests | C | I | A/R | I |
 | Threat model and harm analysis | A | C | R | C |
 | Release to production | C | A | R | R |
 | Service levels and traces | C | C | R | A |

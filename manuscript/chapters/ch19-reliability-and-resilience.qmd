@@ -13,7 +13,7 @@ that run for hours and must survive an interruption in the middle. This chapter 
 of failure and shows how a system survives the loss of its model provider. It then deals with
 gradual decline, and with service levels for results that are only right most of the time. A section
 on the recovery of tasks follows. In the closing case, the switch to the second provider succeeds in
-40 seconds. For 640 customers, this is where the trouble begins.
+40 seconds. For 140 customers, this is where the trouble begins.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Important work stops if one model provider does not answer.
@@ -226,9 +226,9 @@ been tested for exactly this purpose.
 **What it includes.** The layers in the table. The text of the instruction is the smallest
 difference. Agents need equality of behaviour with tools: format of parameters, several calls at
 once, reaction to errors. The history of a conversation must be in a neutral format, as each
-provider structures it differently. An own version of the instruction for each model, with a common
-core. Use in daily operation, for example 3% of the traffic, so that it is known to work. The same
-gates as for the main path. A sufficient quota, requested in advance, for the entire load.
+provider structures it differently. A separate version of the instruction for each model, with a
+common core. Use in daily operation, for example 3% of the traffic, so that it is known to work. The
+same gates as for the main path. A sufficient quota, requested in advance, for the entire load.
 
 | Layer | What differs | Test |
 | :--- | :--- | :--- |
@@ -350,9 +350,10 @@ provider makes without the customer's action.
 **What it includes.** Use of fixed versions and not of names that move along. Reading the notices,
 by a named person. Knowledge that a fixed version is not a fixed behaviour either. Hardware,
 software and settings underneath it change. Lingjiao Chen and others compared two versions of the
-same model in 2023, three months apart. In one task, accuracy had fallen from 84% to 51%. In
-September 2025, Anthropic described three overlapping faults in the operation of its models. They
-had impaired quality for weeks, and the usual evaluations had not shown them.
+same model in 2023, three months apart. In one task, recognizing prime numbers, accuracy had fallen
+from 84% to 51%. Critics saw a change of habit rather than of ability, but for a user the effect is
+the same. In September 2025, Anthropic described three overlapping faults in the operation of its
+models. They had impaired quality for weeks, and the usual evaluations had not shown them.
 
 **Why it is needed.** Providers want to improve, and on average they succeed. Your use is not the
 average. A model that has become more careful refuses questions that it used to answer. One that has
@@ -367,11 +368,11 @@ against the live system.
 **Purpose.** They separate changes in the system from changes in use.
 
 **What it includes.** 20 to 40 cases from the regression set, covering all paths: languages, topics,
-tools, second model. Checks by code as far as possible. A run every hour, at a cost of a few cents.
-A comparison with the last days and not only with a threshold. Marks on the calls, so that they are
-excluded from statistics and trigger no actions. Alarm if two runs in succession deviate. Since the
-questions remain the same, any change has its cause in the system: model, index, tool or
-configuration.
+tools, second model. Checks by code as far as possible. A run every hour, which costs between twenty
+cents and a few euros. A comparison with the last days and not only with a threshold. Marks on the
+calls, so that they are excluded from statistics and trigger no actions. Alarm if two runs in
+succession deviate. Since the questions remain the same, a change beyond the usual variation has its
+cause in the system: model, index, tool or configuration.
 
 **Why it is needed.** In normal traffic, everything varies: questions, times of day, people. A fall
 by three points may be Monday. The fixed questions have no Mondays. They are the cheapest instrument
@@ -413,7 +414,7 @@ the first.
 **Why it is needed.** A slow decline has no moment at which it becomes an incident. In each weekly
 meeting, it is noted that the values are "somewhat lower, to be watched". After two months, eight
 such sentences stand in the minutes. A value and a deadline agreed beforehand create the moment
-artificially. On the third week in "watch", it automatically becomes "examine".
+artificially. In the third week on "watch", it automatically becomes "examine".
 
 **Example.** In October, the share of refused answers in the store assistant rose from 6% to 9%
 within three weeks. The canary cases were unchanged, so the system was the same. The comparison of
@@ -746,7 +747,7 @@ the other sends the label. The first model calls them one after the other. The s
 both in a single message, which its interface permits and which even saves time. The frame of the
 agent had been written for the first model. It executed the first call and ignored the second,
 without an error. The model received one result, assumed that both had been completed, and wrote:
-"Your label is on its way to you by email." This happened 640 times.
+"Your label is on its way to you by email." This happened 140 times.
 
 There was a second group. When the switch took place, 312 conversations were in progress. Their
 history was stored in the session of the first provider. The second model began without knowledge.
@@ -766,7 +767,7 @@ every day. And 45 tool cases have been added to the evaluation. They contain par
 results and a change of model in the middle of the conversation. In the first run, 11 of the 45
 failed.
 
-The 640 customers received their label on Thursday evening, with an apology and a voucher for five
+The 140 customers received their label on Thursday evening, with an apology and a voucher for five
 euros. The next exercise took place at two in the afternoon. It lasted an hour, and at the end two
 employees counted returns and labels. There were 217 of each. The entry in the risk register is
 yellow. The head of architecture finds this colour more reassuring than the green of the summer.
@@ -808,7 +809,7 @@ yellow. The head of architecture finds this colour more reassuring than the gree
 
 - Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
   2018.
-- Beyer, B. et al. *Site Reliability Engineering*. O'Reilly, 2016.
+- Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
   Essentials*. Addison-Wesley, 2025.

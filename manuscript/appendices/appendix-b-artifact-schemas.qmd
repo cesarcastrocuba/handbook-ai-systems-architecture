@@ -49,7 +49,8 @@ The sheet turns a use case into something that can be fulfilled or missed (Chapt
 
 ## B.2 Architecture Description
 
-Six views describe the system for different readers (Section 1.5). Ten pages are usually enough.
+The first six sections are the views of Section 1.5. Budgets, decisions and risks complete them. Ten
+pages are usually enough.
 
 | Section | What to write | Quality check |
 | :--- | :--- | :--- |
@@ -250,7 +251,7 @@ all corrections of this book (Appendix A.3).
 | Goal and end | Decide on returns outside the simple path; finished when the system of record confirms the state |
 | Why an agent | A workflow solves 82% of returns; the rest needs a varying number of questions and queries |
 | Actions | Create a return and label: alone. Refund up to 20 euros: alone. 20 to 150 euros: after four hours, with objection. Above 150 euros or contradictory: a person |
-| Limits | 60 euros per customer in 30 days; stop of all refunds at 500 an hour; enforced in the payment service |
+| Limits | Without review, 60 euros per customer in 30 days; delayed refunds, 200 euros; stop of all refunds at 500 an hour; enforced in the payment service |
 | Budget | 60 cents for one case, across all runs |
 | Memory and state | State of the case, 30 days after completion; no memory about the person |
 | Identity | Own identity, with the customer as principal; rights end with the case |

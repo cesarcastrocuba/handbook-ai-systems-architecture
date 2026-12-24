@@ -210,9 +210,10 @@ agent runs gain most, since every step repeats the entire history. Separation be
 checked: in 2025, researchers found seven providers whose cache could be observed across accounts.
 
 **Why it is needed.** This cache is the rare case of an improvement without a disadvantage for
-quality. The result is the same as without it. It only requires discipline in the order. A date in
-the first line, an unsorted list of tools or a user name at the top cancel it completely, without
-any error message. Only the invoice shows it.
+quality. The result is the same as without it. With some providers, writing to the cache costs more
+than normal reading, so it pays only for beginnings that are used again soon. It also requires
+discipline in the order. A date in the first line, an unsorted list of tools or a user name at the
+top cancel it completely, without any error message. Only the invoice shows it.
 
 ### 17.2.3 Reusing Answers
 
@@ -543,11 +544,11 @@ becomes slower, or it falls over. The former can be explained to customers.
 
 **Example.** Before Black Friday, the retailer expected six times the usual load for the order
 assistant. The test reached the limit at 3.8 times. The model still had reserves. The search service
-permitted only 200 connections, and each waited for the model although it had long since finished
-its work. After the correction, the next limit was at 5.5, the provider's quota for output. An
-increase was applied for, and in addition answers were shortened from 140 to 90 words. On the actual
-day, the load rose to 7.1 times the usual level. Accompanying suggestions were switched off for two
-hours, as agreed. Nobody asked about them.
+permitted only 200 connections, and each connection stayed open until the model had answered,
+although the search had long since finished. After the correction, the next limit was at 5.5, the
+provider's quota for output. An increase was applied for, and in addition answers were shortened
+from 140 to 90 words. On the actual day, the load rose to 7.1 times the usual level. Accompanying
+suggestions were switched off for two hours, as agreed. Nobody asked about them.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Reserving for the average. Capacity was bought for the mean load, since it looked favourable. At the
@@ -675,10 +676,11 @@ important application depends on it, and not as a result of its failure.
 **Example.** The retailer examined its own operation of a model for product texts. The invoice of
 the provider was 5,200 euros a month. Two rented machines would have cost 5,800, plus half a
 position. For general texts, this was not worthwhile. For one step, it was. Assigning 48,000
-articles to 1,400 categories needed 2.1 million short calls a month, with a small model trained for
-the purpose. It ran on one machine at 71% use, mostly at night, and cost 900 euros instead of 2,600.
-The other steps remained with the provider. The architecture record contains the date on which this
-calculation will be repeated.
+articles to 1,400 categories needed 2.1 million short calls a month. Articles are checked again
+after every change of price, text or supplier. A small model trained for the purpose ran on one
+smaller machine at 71% use, mostly at night. It cost 900 euros instead of 2,600, including two days
+of care a month. The other steps remained with the provider. The architecture record contains the
+date on which this calculation will be repeated.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Comparing the price of a machine with the price per token. The machine costs money even when nobody
@@ -722,6 +724,9 @@ no more than 10%.
 | Search and ranking | 1,150 ms | 450 ms |
 | Reading by the model until the first word | 1,240 ms | 800 ms |
 | Check of the first sentence | 640 ms | 250 ms |
+
+The shares come from requests near the 95% value, since percentiles of single steps cannot simply be
+added.
 
 ![Figure 17.6 — The path to the first word after the revision, with the corrected cache](../../assets/diagrams/rendered/ch17-retailer-response.png){#fig-17-6 width="100%"}
 
@@ -778,7 +783,7 @@ has been reading the measure "wrong hits" every month since then, before the mea
 - [ ] Each step uses the smallest model that reaches its threshold.
 - [ ] Quotas, priorities and reduced functions were agreed before the peak.
 - [ ] The load test covered the whole system beyond the expected peak.
-- [ ] Own operation was calculated with the measured use, people and reserve.
+- [ ] Self-hosting was calculated with the measured use, people and reserve.
 :::
 
 ## 17.7 Chapter Review

@@ -10,10 +10,10 @@ architect, this news is less important than it seems. The question is not which 
 but which one is sufficient for a certain task, under certain conditions, at a justifiable price. It
 also matters how easily the answer can be revised. This chapter gives an overview of model families
 as far as an architect needs it. It describes criteria for the choice and a procedure for comparing
-models with own data. It then discusses where a model runs: with a provider, in the enterprise's own
-environment or on a device. Finally, it explains when it is worth adapting a model. The closing case
-chooses models for the store assistant. The comparison was careful, and it still missed a third of
-the employees.
+models with your own data. It then discusses where a model runs: with a provider, in the
+enterprise's own environment or on a device. Finally, it explains when it is worth adapting a model.
+The closing case chooses models for the store assistant. The comparison was careful, and it still
+missed a third of the employees.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A model must be chosen, and the arguments come from public rankings.
@@ -60,7 +60,7 @@ often.
 
 ### 4.1.2 Tokens and the Context Window
 
-**Definition.** The context window is the maximum amount of tokens that a model can take into
+**Definition.** The context window is the maximum number of tokens that a model can take into
 account in one call, including input and output.
 
 **Purpose.** It limits what the model can see, and it is the unit of cost and time.
@@ -102,10 +102,10 @@ images, audio and video.
 **Purpose.** They open tasks in which the information is not available as text.
 
 **What it includes.** The table shows typical uses with their weak points. Before a multimodal model
-is used, a special one should be examined, for example for text recognition or speech. Combinations
-are frequent: a special model reads, and a general one understands. Images and speech contain more
-personal data than text. A photo of a damaged parcel shows an address, and a voice can identify a
-person.
+is used, a specialized one should be examined, for example for text recognition or speech.
+Combinations are frequent: a specialized model reads, and a general one understands. Images and
+speech contain more personal data than text. A photo of a damaged parcel shows an address, and a
+voice can identify a person.
 
 | Modality | Typical use | Weak point |
 | :--- | :--- | :--- |
@@ -129,9 +129,9 @@ sorting search results or recognizing categories.
 
 **What it includes.** Embedding models turn content into numbers, so that similar content lies close
 together. Rerankers judge how well a passage fits a question. Classifiers detect language, topic or
-risk. Forecasting models estimate quantities. They have between a few thousand and some hundred
-million parameters and can run on ordinary servers. In most systems, several of them work beside one
-generative model.
+risk. Forecasting models estimate quantities. Many have fewer than a billion parameters and run on
+ordinary servers. Some recent embedding models and rerankers have several billion and need an
+accelerator. In most systems, several of them work beside one generative model.
 
 **Why it is needed.** The large model receives the attention, and the small ones often decide on
 quality. In a system with retrieval, a better embedding model can bring more than a better language
@@ -191,7 +191,7 @@ against each other.
 
 **Purpose.** They make the choice between several permitted models comprehensible.
 
-**What it includes.** The criteria in the table, always measured for the own task. The weight
+**What it includes.** The criteria in the table, always measured for the task at hand. The weight
 follows from the drivers of the requirements. Two criteria are frequently forgotten. Steerability
 means how reliably the model follows instructions and formats. Stability means how little the
 behaviour varies between runs and versions. {SA:19.4} treats the choice of model and platform for a
@@ -209,9 +209,8 @@ complete solution.
 
 **Why it is needed.** A price list compares tokens, and an enterprise pays for solved cases. A model
 with half the price per token that needs two attempts and longer instructions is not cheaper. The
-calculation per successful case changes the ranking in about one of three comparisons. It also
-corrects the opposite error, in which an expensive model saves so much correction that it is the
-most economical.
+calculation per successful case can change the ranking. It also corrects the opposite error, in
+which an expensive model saves so much correction that it is the most economical.
 
 ### 4.2.3 What Public Benchmarks Say
 
@@ -228,8 +227,8 @@ uncertainty. Settings of the test are often chosen by the provider.
 
 **Why it is needed.** Benchmarks are useful for the question "is this model in the right class?" and
 unsuitable for "is it right for us?". A model may be first in mathematics and ignore an instruction
-about the return period. Two hours spent with own cases say more than two days of reading tables.
-The tables save time only if they are read as a preliminary selection.
+about the return period. Two hours spent with your own cases say more than two days of reading
+tables. The tables save time only if they are read as a preliminary selection.
 
 ### 4.2.4 The Smallest Sufficient Model
 
@@ -268,10 +267,10 @@ lies in being able to repeat it.
 
 **Example.** For product descriptions, five models passed the exclusion criteria. The strongest
 achieved 84% usable texts at 1.9 cents each. A medium one achieved 79% at 0.3 cents. Each unusable
-text cost an editor about 1.10 euros of rework. Per usable text, the strong model therefore cost 23
-cents and the medium one 30 cents. The expensive model was the cheaper one. For shortening the texts
-to 160 characters, the calculation gave the opposite result, since even the smallest model was
-almost always right.
+text cost an editor about 1.10 euros of rework. Including rework, a usable text therefore cost 19.5
+cents with the strong model and 23.4 cents with the medium one. The expensive model was the cheaper
+one. For shortening the texts to 160 characters, the calculation gave the opposite result, since
+even the smallest model was almost always right.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 One model for everything. The team chooses the best model on average and uses it for each of the
@@ -415,8 +414,9 @@ Choose who judges the outputs of a comparison.
 
 ## 4.4 Hosted, Self-Hosted and Edge Models {#sec-hosted-self-hosted-edge}
 
-The same model can run at a provider, in a rented cloud environment, in an own data centre or on a
-device. The place changes cost, control and responsibility. This section compares the possibilities.
+The same model can run at a provider, in a rented cloud environment, in the enterprise's data centre
+or on a device. The place changes cost, control and responsibility. This section compares the
+possibilities.
 
 ![Figure 4.4 — The place of the model shifts control and responsibility](../../assets/diagrams/rendered/ch04-hosting.png){#fig-4-4 width="100%"}
 
@@ -425,7 +425,7 @@ device. The place changes cost, control and responsibility. This section compare
 **Definition.** A hosted model is operated by a provider and used through an interface, with payment
 by consumption.
 
-**Purpose.** It gives immediate access to strong models without own operation.
+**Purpose.** It gives immediate access to strong models without the effort of running them.
 
 **What it includes.** Access through the provider of the model or through a cloud platform. Payment
 per token, or reserved capacity for predictable load. Commitments on data use, storage and region.
@@ -438,7 +438,7 @@ Capacity grows with demand, and new models arrive without any investment. The pr
 somebody else's calendar and on their availability. It must be managed consciously, through tests, a
 second provider and pinned versions.
 
-### 4.4.2 Models in the Own Environment
+### 4.4.2 Self-Hosted Models
 
 **Definition.** A self-hosted model runs with available parameters on infrastructure that the
 enterprise controls.
@@ -448,8 +448,8 @@ enterprise controls.
 **What it includes.** An open-weight model whose licence permits the use. "Open" can mean very
 different things, so the licence is read. Accelerators, rented or bought. Serving software, scaling,
 monitoring and updates. Own responsibility for safety filters and for checking the origin of files.
-Two to four people with rare skills. In exchange: no change without an own decision, fixed costs,
-data in a known place. Chapter 17 discusses serving.
+Two to four people with rare skills. In exchange: no change without your decision, fixed costs, data
+in a known place. Chapter 17 discusses serving.
 
 **Why it is needed.** Reasons that carry weight are strict requirements for the location of data,
 very high constant volume, and adapted models. "It is free" is not one of them. The licence costs
@@ -482,7 +482,7 @@ hour.
 
 **What it includes.** Consumption, or hourly price times hours, including those in which nobody
 asks. Utilization, which is the decisive quantity. Reserve for peaks and failures. Work for
-operation, security and updates. An example: an own server for a medium model costs about 3,070
+operation, security and updates. An example: a dedicated server for a medium model costs about 3,070
 euros a month. If a hosted question costs 1.2 cents, the server is worthwhile from around 256,000
 questions a month. This is without personnel. With a quarter of an engineer's time, the figure rises
 to about 460,000.
@@ -507,10 +507,10 @@ availability.
 
 **Purpose.** It uses the advantages of each form where they count.
 
-**What it includes.** Division by data class: sensitive tasks in the own environment, others at the
-provider. Division by load: base load on own capacity, peaks at the provider. Division by
-availability: a small local model as a reserve. One interface for all, so that the application does
-not know the place. Separate evaluation for each combination, since two models never behave
+**What it includes.** Division by data class: sensitive tasks in the enterprise's environment,
+others at the provider. Division by load: base load on own capacity, peaks at the provider. Division
+by availability: a small local model as a reserve. One interface for all, so that the application
+does not know the place. Separate evaluation for each combination, since two models never behave
 identically. Clear rules on which case may go where.
 
 **Why it is needed.** An all-or-nothing decision is seldom necessary. Two of 40 uses may have strict
@@ -521,14 +521,15 @@ and no more than two or three places.
 **Example.** The recruiting functions and the analysis of complaints about employees were not to
 leave Europe or be processed by a provider outside European jurisdiction. The retailer examined an
 own server for them. With about 9,000 calls a month, utilization would have been 2%, and one call
-would have cost 34 cents. A European provider with contractual commitments cost 1.1 cents. The own
-server was not bought. The exit plan notes from which volume and under which legal change the
-calculation will be repeated.
+would have cost 34 cents. A European provider with contractual commitments cost 1.1 cents. The
+dedicated server was not bought. The exit plan notes from which volume and under which legal change
+the calculation will be repeated.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Self-hosting for the feeling of safety. An unmaintained model server with a shared password stands
-in the own data centre and is considered safe because it is there. Location is only one property of
-protection. Compare access control, patches, logs and staff at both places before you decide.
+in the enterprise's data centre and is considered safe because it is there. Location is only one
+property of protection. Compare access control, patches, logs and staff at both places before you
+decide.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -537,14 +538,14 @@ Choose where the model runs.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Provider or cloud platform | Variable load, quick access to new models | Low effort; dependence on versions and availability |
-| Own environment | Constant high load, strict location, adapted model | Control and fixed cost; skills and reserve needed |
+| Self-hosted | Constant high load, strict location, adapted model | Control and fixed cost; skills and reserve needed |
 | Device or store server | No network, very low delay, sensitive raw data | Independent; small models and a fleet to maintain |
 :::
 
 ## 4.5 Fine-Tuning and Distillation {#sec-fine-tuning-distillation}
 
 Adapting a model has become technically easy. The decision about it has not. This section describes
-the methods, the conditions and the permanent obligations that arise from an own model.
+the methods, the conditions and the permanent obligations that arise from a model of one's own.
 
 ![Figure 4.5 — From confirmed examples to an adapted model and back](../../assets/diagrams/rendered/ch04-tuning.png){#fig-4-5 width="100%"}
 
@@ -572,7 +573,7 @@ are now the examples, the evaluation and the repetition.
 **Definition.** Conditions for success are properties of task, data and organization that must exist
 before an adaptation is worthwhile.
 
-**Purpose.** They protect against starting a training project as a flight from a different problem.
+**Purpose.** They protect against starting a training project to avoid a different problem.
 
 **What it includes.** Five questions, all of which should be answered with yes. Have instruction,
 examples and context been exhausted? Is the behaviour stable for at least a year? Are there at least
@@ -613,18 +614,18 @@ training a small one with its verified results.
 **What it includes.** Operation with the large model until enough confirmed cases exist. Selection
 of cases in which the large one was right. Training of the small model for exactly this task.
 Comparison on separate cases. Gradual takeover, with the large model for uncertain cases. A check of
-the provider's terms, since some prohibit training competing models with their outputs. The idea
-goes back to earlier work on transferring knowledge between networks.
+the provider's terms, since some prohibit training competing models with their outputs. Geoffrey
+Hinton and others described the idea in 2015.
 
-**Why it is needed.** This is the most frequent economic reason for an own model. With high volume,
-a small model that costs one twentieth pays for the project within weeks. It is limited to what it
-has learned. When the task changes, it does not notice, and the large model that could have noticed
-is no longer asked. A permanent sample with the large model is therefore part of the design.
+**Why it is needed.** This is the most frequent economic reason for training a model. With high
+volume, a small model that costs one twentieth pays for the project within weeks. It is limited to
+what it has learned. When the task changes, it does not notice, and the large model that could have
+noticed is no longer asked. A permanent sample with the large model is therefore part of the design.
 
 ### 4.5.5 The Obligation Afterwards
 
-**Definition.** The follow-up obligation comprises everything that an own adapted model requires
-during its lifetime.
+**Definition.** The follow-up obligation comprises everything that an adapted model requires during
+its lifetime.
 
 **Purpose.** It makes the permanent price of a one-time success visible.
 
@@ -632,8 +633,9 @@ during its lifetime.
 Examples kept current when rules change. A renewed evaluation, also of properties that nobody wanted
 to change, such as refusals. Storage of data, code and versions for reproduction. Deletion requests
 that concern training data. Possibly a new legal role, because substantial changes can make the
-enterprise a provider of a model or system. The *Enterprise AI Governance Handbook* explains these
-roles.
+enterprise a provider of a model or system. For general-purpose models, the Commission's guidelines
+set the mark at about one third of the original training compute, which ordinary tuning does not
+reach. The *Enterprise AI Governance Handbook* explains these roles.
 
 **Why it is needed.** An instruction can be adapted to a new base model in a day. An adapted model
 must be trained, tested and approved again. A portfolio of 15 adapted models means a renewal nearly
@@ -667,21 +669,21 @@ Decide whether a model is adapted.
 ## 4.6 Worked Example — Choosing Models for the Assistant {#sec-choosing-models-assistant}
 
 **Context and constraints.** The store assistant had met its requirements in the laboratory with a
-large model. The expected use of 9,000 questions a day at full extension would have cost about
-230,000 euros a year. The budget for operation was 60,000. The first reaction had to appear within
-three seconds. Only models from the catalogue of the platform were permitted, processed within the
-European Union. Three steps needed a model: understanding the question, sorting the passages and
-writing the answer.
+large model. At full extension, 9,000 questions a day were expected, about 50 per store, since most
+had never been asked by telephone. This would have cost about 230,000 euros a year. The budget for
+operation was 60,000. The first reaction had to appear within three seconds. Only models from the
+catalogue of the platform were permitted, processed within the European Union. Three steps needed a
+model: understanding the question, sorting the passages and writing the answer.
 
 **Alternatives considered.** Of nine models in the catalogue, five passed the exclusion criteria.
-The team compared them with 330 cases, 90 of them on food safety.
+The team compared them with 330 cases, 116 of them on food safety.
 
 | Option for writing the answer | Correct | Food safety | First words | Cost per question |
 | :--- | ---: | ---: | ---: | ---: |
 | Large model (previous) | 95% | 98% | 2.9 s | 7.0 cents |
 | Medium model | 94% | 97% | 1.4 s | 1.6 cents |
 | Small model | 89% | 91% | 0.7 s | 0.3 cents |
-| Small model, medium for food safety | 92% | 97% | 0.9 s | 0.5 cents |
+| Small model, medium for food safety | 91% | 97% | 0.9 s | 0.5 cents |
 
 **Outcome.** The fourth option was chosen. A small classifier recognizes the topic. Questions about
 food safety go to the medium model, and all others to the small one. A specialized reranker sorts
@@ -691,9 +693,10 @@ only once a night.
 ![Figure 4.6 — Three tasks, three sizes of model and one judge](../../assets/diagrams/rendered/ch04-retailer-models.png){#fig-4-6 width="100%"}
 
 **Costs and measures.** The comparison took nine days and cost 640 euros for calls. The expected
-operating cost fell to about 17,000 euros a year. The decision record named three triggers for a new
+operating cost fell to about 16,000 euros a year. The decision record named three triggers for a new
 comparison: end of support, a new topic, and a weakest group below its threshold. The pilot in
-twelve stores began on schedule.
+twelve stores began on its new date with three topics. Food safety followed when its tables had been
+repaired (Section 6.6).
 
 **Failure scenario.** After five weeks, the sample from the pilot showed 93% correct answers. In
 three stores, however, hardly anyone used the assistant any longer. The contact persons there
@@ -714,9 +717,10 @@ The correction took three weeks. Cases were added for 12 languages, written by e
 stores during paid hours. Questions in other languages than the official one now go to the medium
 model. For the rarest eleven, the assistant shows the rule in the official language with a simple
 translation of the key sentence. It also offers a call. Across all languages, 92% was reached, and
-90% for the weakest group. The cost per question rose to 0.9 cents. The report on samples now begins
-with the number of answers that were not assessed. The team had asked which model was the best for
-its cases. It had not asked whose cases they were.
+90% for the weakest group. The cost per question rose to 0.9 cents, or about 30,000 euros a year,
+still within the budget. The report on samples now begins with the number of answers that were not
+assessed. The team had asked which model was the best for its cases. It had not asked whose cases
+they were.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Model Selection and Sourcing"}
 - [ ] Exclusion criteria were checked with documents before any test.
@@ -737,7 +741,7 @@ its cases. It had not asked whose cases they were.
 
 - A language model continues patterns. It does not look anything up and does not know what it does
   not know.
-- Exclude first, compare then, and choose the smallest sufficient model for every step.
+- Exclude first, then compare, and choose the smallest sufficient model for every step.
 - Public benchmarks help with the preliminary selection and not with the decision.
 - The composition of the comparison set determines the winner.
 - Cost per successful case can reverse a comparison of prices per token.
@@ -764,6 +768,8 @@ its cases. It had not asked whose cases they were.
   Learning Representations (ICLR)*, 2022.
 - Dettmers, T. et al. "QLoRA: Efficient Finetuning of Quantized LLMs". *Advances in Neural
   Information Processing Systems 36*, 2023.
+- Hinton, G., Vinyals, O. and Dean, J. "Distilling the Knowledge in a Neural Network". arXiv
+  1503.02531, 2015.
 - Liang, P. et al. "Holistic Evaluation of Language Models". *Transactions on Machine Learning
   Research*, 2023.
 - Petrov, A. et al. "Language Model Tokenizers Introduce Unfairness Between Languages". *Advances in

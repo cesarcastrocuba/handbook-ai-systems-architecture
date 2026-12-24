@@ -24,7 +24,7 @@ limits or ownership for years. Write the expiry into the record (Sections 1.5.3 
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Decide how the parts of the system are obtained. | Complete product with own configuration; Platform services with own orchestration; Own composition of components | 1.1 |
+| Decide how the parts of the system are obtained. | Complete product with your configuration; Platform services with your orchestration; Self-assembled components | 1.1 |
 | Choose what happens when an output violates its contract. | Repeat with a hint about the error; Simpler deterministic path; Hand over to a person | 1.2 |
 | Decide which quality leads when qualities conflict. | Task quality leads; Runtime leads; Control leads | 1.3 |
 | Choose along which dimension the first version is limited. | Few topics, all users; Few users, all topics; Suggestions only, no actions | 1.4 |
@@ -63,7 +63,7 @@ limits or ownership for years. Write the expiry into the record (Sections 1.5.3 
 | Choose the type of model for a step. | Specialized small model; General model without long reasoning; Reasoning model | 4.1 |
 | Decide how the model choice is prepared for the future. | One model, change when necessary; Second model tested with each release; Second model with a share of real traffic | 4.2 |
 | Choose who judges the outputs of a comparison. | Experts, blind; Rules; Calibrated model judge | 4.3 |
-| Choose where the model runs. | Provider or cloud platform; Own environment; Device or store server | 4.4 |
+| Choose where the model runs. | Provider or cloud platform; Self-hosted; Device or store server | 4.4 |
 | Decide whether a model is adapted. | No adaptation, better context; Adapt a small model to a narrow task; Adapt a large model | 4.5 |
 
 : Decisions from Chapter 4
@@ -85,7 +85,7 @@ limits or ownership for years. Write the expiry into the record (Sections 1.5.3 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose the method of division. | Fixed length with overlap; Along the structure; Small passage, large context | 6.1 |
-| Decide how the search by meaning is operated. | Embedding from the provider, index in the database; Own embedding model; No search by meaning | 6.2 |
+| Decide how the search by meaning is operated. | Embedding from the provider, index in the database; Self-hosted embedding model; No search by meaning | 6.2 |
 | Determine the depth of the search for a use. | One method, few passages; Hybrid with reranker; Search in several rounds by the model | 6.3 |
 | Choose how the system obtains structured facts. | Prepared queries; Generated queries; Knowledge graph | 6.4 |
 | Decide where permissions are checked. | Rights as attributes in the index; Check in the source for each hit; Separate index per group | 6.5 |
@@ -109,7 +109,7 @@ limits or ownership for years. Write the expiry into the record (Sections 1.5.3 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose how the model obtains its tools. | Few fixed tools; Search for tools as required; Writing and running code | 8.1 |
-| Decide how a system is offered to AI applications. | Direct function; Own MCP server; Server of a supplier | 8.2 |
+| Decide how a system is offered to AI applications. | Direct function; In-house MCP server; Server of a supplier | 8.2 |
 | Determine where a rule for tools is enforced. | In the system of record; In the gateway; In the application | 8.3 |
 | Choose how current data reach the assistant. | Direct query to the system; Copy for reading; Short cache | 8.4 |
 | Choose how an action is carried out from a conversation. | Immediately, with an answer; Order with number and notification; Through a process engine | 8.5 |

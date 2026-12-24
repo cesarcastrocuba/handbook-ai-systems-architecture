@@ -45,9 +45,9 @@ deliver useful results in the long term.
 
 **What it includes.** The groups in the table. The proportions differ: in a system with little use,
 the fixed part dominates, and in a large one, consumption does. Human work is often the largest item
-and stands in a different budget. The book *Enterprise AI Governance* treats the economics of a use
-as a whole. {EA:17.4} describes total cost in general. This chapter concentrates on the part that is
-determined by the architecture.
+and stands in a different budget. The *Enterprise AI Governance Handbook* treats the economics of a
+use as a whole. {EA:17.4} describes total cost in general. This chapter concentrates on the part
+that is determined by the architecture.
 
 | Group | Examples | Grows with |
 | :--- | :--- | :--- |
@@ -77,8 +77,9 @@ for tools of the provider, such as web search, and fees for reserved capacity.
 
 **Why it is needed.** "Three euros per million tokens" says little until the relation is known. A
 grounded answer typically reads 5,000 tokens and writes 200. A summary reads 20,000 and writes 500.
-A coding task writes 10,000. For the first, the context is the lever, and for the last, the length
-of the output. Whoever does not know the relation optimizes the wrong side.
+A single call that generates code may write 10,000. For the first, the context is the lever, and for
+the last, the length of the output. For agents, reading dominates again (Section 18.5). Whoever does
+not know the relation optimizes the wrong side.
 
 ### 18.1.3 Hidden Consumption
 
@@ -141,7 +142,7 @@ The nightly evaluation used 27%, as it ran over all cases each night, even if no
 test environment with an old agent caused 19%. It had been checking for new documents every five
 minutes since the spring. Repetitions after timeouts made up 11%, and the rest was development. The
 evaluation now runs only after changes, and the old agent was switched off. The invoice fell to
-3,000 euros. For the users, nothing changed.
+3,900 euros. For the users, nothing changed.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The calculation from the price list. Price times expected questions gives a small number, and the
@@ -187,14 +188,15 @@ served worse is not a unit but a trap.
 
 ### 18.2.2 Calculating One Case
 
-**Definition.** The unit calculation adds up all costs that arise for a case and divides them by the
-share of successful cases.
+**Definition.** The unit calculation adds up all costs of a group of cases, including those that
+people finish, and divides them by the solved cases.
 
 **Purpose.** It delivers one number that can be explained line by line.
 
 **What it includes.** Consumption per case, measured. Shares of fixed costs, at the real volume.
 Human work for cases that were not solved. Failure cost for those solved wrongly. The table shows a
-simple example for two designs. Design B consumes three times as much and is cheaper overall. The
+simple example for two designs. Design B consumes three times as much and is cheaper overall. Per
+case solved correctly without a person (57 and 66), it costs 1.86 euros and design A 2.56. The
 calculation is a small table that everyone can check, with a source for every number. It is updated
 when a measurement deviates by more than 15%.
 
@@ -543,9 +545,9 @@ for new colleagues.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The budget as an alarm at the end of the month. 80% of the monthly amount triggers a message. In a
-normal month, it comes on the 24th, and after an error on the 3rd as well as on the 24th. In both
-cases, the amount has been spent. Measure speed and not level: consumption per hour compared with
-the usual one.
+normal month, it comes on the 24th, when nothing can be done any more. After an error, it comes on
+the 3rd, when the money is already gone. Measure speed and not level: consumption per hour compared
+with the usual one.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -573,7 +575,7 @@ square of the number of steps. Each step reads the entire history.
 **Purpose.** It explains why long tasks are disproportionately expensive.
 
 **What it includes.** The table calculates an agent that starts with 6,000 tokens and adds 2,000 per
-step. Twice as many steps cost more than three times as much. Countermeasures: short results from
+step. Twice as many steps cost three times as much or more. Countermeasures: short results from
 tools, a stable beginning in the cache, summarizing after a section, division into independent parts
 with their own small contexts. The cache lowers the price of repetition and does not change the
 shape of the curve. The most effective measure is fewer steps, for example by a tool that does in

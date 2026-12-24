@@ -93,8 +93,7 @@ well it does it and what it cannot do.
 help with orders and deliveries, not with invoices." Hints about quality where it varies. The state
 of the knowledge: "Prices as of this morning." An honest answer at the limit, with a way forward.
 Saleema Amershi and others published 18 guidelines for human-AI interaction in 2019. The first two
-are still the most frequently violated: make clear what the system can do, and how well it can do
-it.
+are easily neglected: make clear what the system can do, and how well it can do it.
 
 **Why it is needed.** People test a new assistant with two or three questions. If these lie outside
 its field, it is considered useless for a long time. If they succeed by chance, it is considered
@@ -258,16 +257,17 @@ before it begins, and results are evaluated by group.
 
 **Why it is needed.** It is commonly assumed that person plus system is better than either. This is
 often not the case. People overrule correct proposals and accept wrong ones, and the result may be
-worse than the system alone. Only the table reveals this. The two fields on the diagonal that nobody
-reports are the interesting ones.
+worse than the system alone. Only the table reveals this. The two fields that nobody reports, too
+much and too little reliance, are the interesting ones.
 
-**Example.** The planners of fresh goods could overrule the proposed quantities (Chapter 9). They
-did so in 18% of the cases. The team examined 1,000 of these changes. In 41%, the change improved
-the result, mostly before local festivals and in bad weather. In 59%, it made the result worse. The
-changes were not forbidden. Instead, the screen now asks for one of five reasons and shows what the
-planner's last ten changes with this reason had achieved. After three months, planners changed only
-9% of the quantities. Of these changes, 68% were improvements. Nobody had been told to trust the
-system more. They had been shown when they knew better.
+**Example.** The planners of fresh goods at head office could overrule the proposed quantities.
+Their changes were less successful than those of the store managers in Chapter 9, who knew local
+events. They did so in 18% of the cases. The team examined 1,000 of these changes. In 41%, the
+change improved the result, mostly before local festivals and in bad weather. In 59%, it made the
+result worse. The changes were not forbidden. Instead, the screen now asks for one of five reasons
+and shows what the planner's last ten changes with this reason had achieved. After three months,
+planners changed only 9% of the quantities. Of these changes, 68% were improvements. Nobody had been
+told to trust the system more. They had been shown when they knew better.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Trust as a campaign. Use is low, so posters, training and a friendly name are to increase
@@ -304,8 +304,9 @@ result with information, time and authority.
 cases, recognizability of an error. An approval only makes sense if the person can recognize the
 error with the available information. Otherwise, a rule or a second system is needed at this point.
 For high-risk systems, Article 14 of the AI Act requires oversight by people who understand the
-limits of the system. They must be able to disregard its output and to stop it. The article names
-the tendency to rely automatically on the output explicitly.
+limits of the system. This applies from 2 December 2027 at the earliest. They must be able to
+disregard its output and to stop it. The article names the tendency to rely automatically on the
+output explicitly.
 
 | Form | How it works | Suited for |
 | :--- | :--- | :--- |
@@ -399,7 +400,7 @@ complaints. For two weeks, the team planted 40 errors among 2,600 texts: wrong a
 too much, a confused name. The employees found 63%. Wrong names were found nearly always, and wrong
 amounts only in one third of the cases. The reason was visible on the screen. The amount in the
 order stood on a different tab. The team placed both amounts side by side and let code mark
-differences. The share rose to 91%. Nobody had been trained. The error had been impossible to see,
+differences. The share rose to 90%. Nobody had been trained. The error had been impossible to see,
 and now it was possible.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -603,11 +604,11 @@ operate a system equally well.
 
 **What it includes.** The Web Content Accessibility Guidelines (WCAG) 2.2, level AA, as the basis.
 The European Accessibility Act has applied since June 2025, for online shops among others. The
-European standard EN 301 549, version 4.1.1 of September 2026, refers to WCAG 2.2. Particular to AI
-interfaces: text that appears gradually must not overwhelm a screen reader. New messages are
-announced. Time limits can be extended. Every spoken function can be used in writing, and vice
-versa. Unusual pronunciation and spelling belong in the evaluation. Generated content also needs
-alternative texts and a structure.
+European standard EN 301 549, version 4.1.1 of September 2026, refers to WCAG 2.2. Its citation in
+the Official Journal was still pending in December 2026. Particular to AI interfaces: text that
+appears gradually must not overwhelm a screen reader. New messages are announced. Time limits can be
+extended. Every spoken function can be used in writing, and vice versa. Unusual pronunciation and
+spelling belong in the evaluation. Generated content also needs alternative texts and a structure.
 
 **Why it is needed.** A good assistant can be a great relief for people with disabilities. It reads
 aloud, describes pictures and replaces a complicated form. A bad one is a new wall, for speech

@@ -14,8 +14,8 @@ wants to do the model work, not the data work. This chapter describes the part o
 that nobody wants to do. It covers sources and their owners, and the pipelines for training,
 retrieval and evaluation. It explains stores for features and embeddings, and quality, lineage and
 versions. It then treats feedback, the only data that the system produces itself. The closing case
-follows the data of two very different systems and shows how a test became perfect because the
-answers had leaked into it.
+follows the data of two very different systems and shows how a test result became excellent through
+leaked answers.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A prototype with exported files is to become a system with live data.
@@ -136,10 +136,10 @@ which they are missing.
 
 **Example.** For the service copilot, 14 sources had been requested. The architect asked three
 questions about each: who owns it, what happens in the event of a contradiction, and which question
-can only this source answer? Five sources had no owner, and four could be derived from others. Two
-were contradictory copies of the same rule. The system started with five sources. The answers were
-better than in the prototype with 14, because the model no longer had to choose between versions of
-the truth.
+can only this source answer? Four sources had no owner, and four could be derived from others. Two
+were contradictory copies of the same rule, and one of them was dropped. The system started with
+five sources. The answers were better than in the prototype with 14, because the model no longer had
+to choose between versions of the truth.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Connect everything that is available. More sources appear to mean more knowledge. In practice, each
@@ -349,7 +349,8 @@ because vectors of different models are not comparable.
 Construction of a second index beside the first. Comparison with evaluation cases for search.
 Switching at one moment, with a way back. Calculation of duration and cost: 600,000 passages take a
 few hours and rarely cost more than a small amount. The same procedure applies for a new division of
-the texts. A mixed index with two models is not possible.
+the texts. A mixed index with two models is not possible, unless the provider guarantees a common
+space for a family of models.
 
 **Why it is needed.** Providers retire embedding models as they retire others. An organization with
 40 indexes and without the original texts then has a serious problem. If the pipeline can rebuild
@@ -432,8 +433,8 @@ formally perfect and have simply changed.
 
 **What it includes.** An experiment for each suspected defect: what happens to the result if it is
 repaired for 100 cases? Ranking by effect. Tolerance for harmless defects. Special attention to
-groups with few data. A distinction between random errors, which often balance out, and systematic
-ones, which are learned. The table shows defects and their typical effect.
+groups with few data. A distinction between random errors, which often do less damage, and
+systematic ones, which are learned. The table shows defects and their typical effect.
 
 | Defect | Forecast | Grounded answer |
 | :--- | :--- | :--- |
@@ -540,9 +541,9 @@ of a result.
 **Purpose.** They replace the missing exception: they show where an answer did not help.
 
 **What it includes.** *Explicit* signals, such as a thumb or a comment. *Implicit* ones, such as a
-repeated question, a termination, a copied text or a call shortly afterwards. *Corrections*, in
-which a person changes the result. *Outcomes*, which become known later, such as the actual sale or
-a complaint. The table compares them.
+repeated question, an abandoned conversation, a copied text or a call shortly afterwards.
+*Corrections*, in which a person changes the result. *Outcomes*, which become known later, such as
+the actual sale or a complaint. The table compares them.
 
 | Signal | Quantity | Reliability |
 | :--- | :--- | :--- |
@@ -631,8 +632,8 @@ month, and hardly anyone will miss it.
 they were stored and ignored. Then an accountant looked at 100 of them for two hours every week.
 After four weeks, a pattern was clear: 41% of the corrections concerned three suppliers who printed
 the delivery date above the invoice date. Three examples in the instruction solved it. Corrections
-fell to 380 a week. The most effective instrument of improvement had been a person with a list and
-two hours of time.
+fell to about 420 a week. The most effective instrument of improvement had been a person with a list
+and two hours of time.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Automatic learning from users. The system is retrained every night with everything that users have
@@ -676,7 +677,7 @@ The table shows the two profiles.
 | Training data | None, model of a provider | Three years of sales, weather, promotions |
 | Evaluation | 1,100 cases, by contact reason | Comparison with actual sales, by product group |
 | Feedback | Hand-overs, repeated contacts, samples | Waste and sold-out times |
-| Personal data | Yes, deleted after 30 days | None, totals per store |
+| Personal data | Yes, deleted after 90 days, and within 30 days of a request | None, totals per store |
 
 ![Figure 5.6 — Common beginning, separate last step and a wall in front of the evaluation](../../assets/diagrams/rendered/ch05-retailer-flows.png){#fig-5-6 width="100%"}
 

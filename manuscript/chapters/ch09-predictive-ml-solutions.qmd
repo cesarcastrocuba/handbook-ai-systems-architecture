@@ -299,9 +299,10 @@ with 90%, nine out of ten should be right. Small trained models for large volume
 for few examples or frequently changing classes.
 
 **Why it is needed.** The service centre had 64 contact reasons that had grown over years. Two
-experienced employees agreed on 58% of the cases. A model cannot be better than this agreement.
-After the reduction to 14 reasons with different processing, people agreed in 91% and the model in
-89% of cases. The most effective step was a meeting and not a training run.
+experienced employees agreed on 58% of the cases. With such labels, a model can hardly be trained,
+and its quality cannot be measured. After the reduction to 14 reasons with different processing,
+people agreed in 91% and the model in 89% of cases. The most effective step was a meeting and not a
+training run.
 
 ### 9.3.2 Thresholds from Costs
 
@@ -455,14 +456,15 @@ constantly.
 **Purpose.** It recognizes developments while they can still be influenced.
 
 **What it includes.** An event platform, windows over time and stored intermediate states. Treatment
-of late or duplicate events. Typical uses: refrigeration, fraud in payments, stock on promotion
-days. Results themselves become events to which others react. High demands on operation, monitoring
-and knowledge. Tests by replaying recorded streams. {SA:9.4} treats the fundamentals of distributed
-data.
+of late or duplicate events. Typical uses: fraud in payments, disruptions in delivery, stock on
+promotion days. Results themselves become events to which others react. High demands on operation,
+monitoring and knowledge. Tests by replaying recorded streams. {SA:9.4} treats the fundamentals of
+distributed data.
 
-**Why it is needed.** A freezer warms up at 02:40. The nightly run at 01:00 saw nothing, and nobody
-asks a question. Only a system that listens can save the goods. For this, the additional effort is
-justified. For the weekly analysis of the same data, it is not.
+**Why it is needed.** A stolen card is used five times within two minutes. The nightly run sees it
+the next morning, and nobody asks a question before then. Only a system that listens can stop the
+third payment. For this, the additional effort is justified. For the weekly analysis of the same
+data, it is not.
 
 ### 9.4.4 Hybrid Ways
 

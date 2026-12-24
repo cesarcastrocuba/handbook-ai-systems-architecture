@@ -125,9 +125,9 @@ information that it needs.
 
 **What it includes.** Division of a task: classify, search, answer, check. Each step with a short
 instruction and the smallest suitable model. Handover as a structured result and not as a complete
-conversation. Checking steps do not see what they are supposed to confirm (Chapter 3). Untrusted
-content is processed in steps without tools (Chapter 16). Not too many steps: each handover loses
-something, and each costs time.
+conversation. Reading steps do not see the value with which their result will be compared (Chapter
+3). Untrusted content is processed in steps without tools (Chapter 16). Not too many steps: each
+handover loses something, and each costs time.
 
 **Why it is needed.** An instruction with 40 rules for all cases leads to the model applying rule 23
 where rule 7 was meant. Four instructions with ten rules each are easier to understand, for people
@@ -136,16 +136,15 @@ something went wrong.
 
 **Example.** The first version of the store assistant sent 19,000 tokens with each question: the
 whole instruction, 20 passages, the descriptions of nine tools and the last 15 messages. The team
-removed parts one at a time and repeated the evaluation each time. Twelve passages, seven tools and
+removed parts one at a time and repeated the evaluation each time. Fifteen passages, seven tools and
 half of the instruction could go without any loss. With 5,800 tokens, the share of correct answers
 was two points higher than before. The cost per question fell by 64%. The first word appeared after
 0.9 seconds instead of 2.2.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Adding a sentence for every error. A user complains, a developer adds "Never mention X", and the
-case is solved. The 50 other cases that have become slightly worse are noticed by nobody. Change the
-instruction only with a run of the complete evaluation, and look for the cause in search and data
-first.
+Raw tool output in the context. An interface returns 400 fields, and all of them go to the model
+because this is easy. The three that matter drown, and the history carries the rest through every
+later step. Let the tool return only the fields that the task needs.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -444,9 +443,9 @@ continues.
 **Purpose.** It makes room and preserves what is needed for the rest of the task.
 
 **What it includes.** A trigger well before the limit, for example at 60%. A fixed form for the
-summary: goal, decisions, facts with source, open points, next step. Literal adoption of numbers,
-names and identifiers by code, not by rewording. The last messages remain complete. A reference to
-the original record. A test: does the system answer ten questions about the task after compaction as
+summary: goal, decisions, facts with source, open points, next step. Numbers, names and identifiers
+are copied verbatim by code and not reworded. The last messages remain complete. A reference to the
+original record. A test: does the system answer ten questions about the task after compaction as
 before?
 
 **Why it is needed.** A free summary keeps the story and loses the details. "The customer is annoyed
@@ -679,9 +678,9 @@ rejects contexts that exceed a limit.
 ![Figure 7.6 — The budget and the boundary between two employees](../../assets/diagrams/rendered/ch07-retailer-context.png){#fig-7-6 width="100%"}
 
 **Costs and measures.** The first 1,600 tokens are identical for all stores and come from the cache
-in 94% of calls. The first word appears after 0.9 seconds on average. Quality with 240 cases
-remained at the level of the generous version. The operating cost at full extension was estimated at
-29,000 euros a year, less than half of the budget.
+in 94% of calls. The first word appears after 0.9 seconds on average and after 1.7 seconds for 95%
+of the questions. Quality with 240 cases was two points higher than with the generous version. The
+operating cost at full extension was estimated at 29,000 euros a year, less than half of the budget.
 
 **Failure scenario.** Six weeks after the extension, a store manager in the north reported an odd
 answer. An employee had asked at 14:10: "How long may I keep it out?" The question concerned cream

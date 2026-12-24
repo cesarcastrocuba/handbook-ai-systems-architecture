@@ -314,8 +314,8 @@ behalf it works.
 
 **Purpose.** It enables target systems to decide correctly and to prove who did what.
 
-**What it includes.** An own identity for each agent, issued by the platform and never shared. The
-identity of the principal, taken from the login. Both arrive at the target system together. For
+**What it includes.** A separate identity for each agent, issued by the platform and never shared.
+The identity of the principal, taken from the login. Both arrive at the target system together. For
 processes without a person, the owner of the process takes this place. A statement in the text of
 the conversation is never an identity: "I am the branch manager" is a sentence. {SEC:9.5} describes
 the technical procedures in detail. In October 2026, NIST published ten design principles for the
@@ -446,9 +446,9 @@ the model.
 **What it includes.** A decision for each field: is it needed for this answer? Reference numbers in
 place of names. Placeholders that code replaces with the real values after the answer. Age groups in
 place of dates of birth. Removal of signatures, account numbers and private remarks from attached
-mails. The conference of the German data protection authorities gave the same advice for retrieval
-in 2025: only the data needed for each query. Fewer data are also cheaper and usually lead to better
-answers (Chapter 7).
+mails. The conference of the German data protection authorities gave the same advice in its guidance
+on retrieval of 2025: only the data needed for each query. Fewer data are also cheaper and usually
+lead to better answers (Chapter 7).
 
 **Why it is needed.** The customer record has 140 fields. It is handed over as a whole, since it is
 available as a whole. For the question "Where is my parcel?", three are needed. The other 137 travel
@@ -601,7 +601,7 @@ retailer's periods and is not a recommendation for others.
 | :--- | :--- | :--- |
 | Conversation in the cache | 4 minutes after the last entry | Shared devices |
 | State of an open case | 30 days after closing | Queries from customers |
-| Trace with content | 90 days | Errors and complaints |
+| Trace with content | 90 days; store assistant 30 days, as agreed with the works council | Errors and complaints |
 | Record of an action | As the business transaction | Proof |
 | Evaluation case from operation | 24 months, without names | Comparison of versions |
 
@@ -671,12 +671,12 @@ written in five minutes. If not, it can no longer be found, because the same que
 a different answer today.
 
 **Example.** The retailer tested its deletion with an artificial customer named Zebediah Quill. He
-had ordered, complained, used the assistant and stated a preference. After the deletion request,
-seven of nine storage places reported completion within two days. A search for the unusual name
-found him in two others. One was a summary of "difficult cases of the week". The other was a set of
-test cases for the judge model. Both were added to the register. Zebediah has been ordering and
-vanishing every month since then. In the first year, he survived his deletion twice. Each time, a
-team had created a new storage place without entering it.
+had ordered, complained, used the assistant and stated a preference. After the deletion request, all
+nine registered storage places reported completion within two days. A search for the unusual name
+nevertheless found him in two places that were not in the register. One was a summary of "difficult
+cases of the week". The other was a set of test cases for the judge model. Both were added to the
+register. Zebediah has been ordering and vanishing every month since then. In the first year, he
+survived his deletion twice. Each time, a team had created a new storage place without entering it.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Privacy as a document at the end. The impact assessment is written when the system is ready and
@@ -712,11 +712,11 @@ nine days in total.
 | Data flow with channels and worst cases | Close to this system | Chosen |
 
 **Outcome.** The data flow showed the customer, the agent, seven systems and the employees. The team
-found 41 threats and agreed on 12 measures. The agent received an own identity with delegated rights
-of the customer. The field for the customer number was removed from every tool. Texts written by
-customers were marked as foreign, and a reader without tools turned them into fixed fields. Links in
-answers were limited to three domains. A test with 300 manipulated messages did not lead to a single
-unauthorized action.
+found 41 threats and agreed on 12 measures. The agent received its own identity with delegated
+rights of the customer. The field for the customer number was removed from every tool. Texts written
+by customers were marked as foreign, and a reader without tools turned them into fixed fields. Links
+in answers were limited to three domains. A test with 300 manipulated messages did not lead to a
+single unauthorized action.
 
 ![Figure 16.6 — The returns agent after the second analysis](../../assets/diagrams/rendered/ch16-retailer-returns.png){#fig-16-6 width="100%"}
 
@@ -733,10 +733,11 @@ to tick "in order" when she noticed the brown ring of a coffee cup in the corner
 Tuesday, in another country.
 
 The search found 118 cases with the same slip, or with a copy of it, in three weeks. They had been
-opened from 37 accounts. The refunds amounted to 11,300 euros. The headphones, razors and
-toothbrushes had presumably arrived in perfect condition. The template had been offered in a forum
-for 15 euros, with the advice to photograph it "slightly at an angle". Six of the cases had already
-been in the weekly sample. Five had been accepted, as the slip had convinced people as well.
+opened from 37 accounts. The refunds amounted to 11,300 euros, about 300 euros per account. The
+headphones, razors and toothbrushes had presumably arrived in perfect condition. The template had
+been offered in a forum for 15 euros, with the advice to photograph it "slightly at an angle". Six
+of the cases had already been in the weekly sample. Five had been accepted, as the slip had
+convinced people as well.
 
 The team opened its data flow diagram again. An arrow led from the customer to the agent, labelled
 "message, foreign". Beside it ran a second arrow, labelled "photo". It had no mark. In the workshop,
@@ -754,10 +755,11 @@ passed on. If there is any, a person looks at the case. The rule for consistency
 one source that the customer cannot influence, such as the scan of the carrier. Without one, goods
 worth more than 50 euros must come back.
 
-Similar pictures are now compared across accounts, which is an old method from insurance. It found
-two further series in the first month. The retailer filed a complaint and recovered 3,900 euros. The
-slip with the coffee ring hangs framed in the team's office. Beneath it is written: "Who can write
-here?"
+The limit of 60 euros per customer had covered only refunds without review. Nobody had set one for
+the delayed refunds. It is now 200 euros per customer in 30 days. Similar pictures are also compared
+across accounts, which is an old method from insurance. It found two further series in the first
+month. The retailer filed a complaint and recovered 3,900 euros. The slip with the coffee ring hangs
+framed in the team's office. Beneath it is written: "Who can write here?"
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Security and Privacy by Design"}
 - [ ] Every channel into the model has an entry stating who can write there.
@@ -816,4 +818,6 @@ here?"
 - Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
 - European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
   Processing of Personal Data in the Context of AI Models*. December 2024.
+- Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
+  KI-Systeme mit RAG-Methode*. October 2025.
 - Regulation (EU) 2016/679 (General Data Protection Regulation), Articles 5, 17, 22, 25 and 35.

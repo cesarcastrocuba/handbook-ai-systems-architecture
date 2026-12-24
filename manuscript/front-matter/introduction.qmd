@@ -22,8 +22,8 @@ The handbook aims to help an architect who is responsible for an AI system:
 ::: {.rc2-list-group}
 1. Turn a use case into a goal, requirements and acceptance criteria that a probabilistic system can
    fulfil or fail.
-2. Choose the simplest sufficient pattern and the smallest sufficient model, with evidence from own
-   cases.
+2. Choose the simplest sufficient pattern and the smallest sufficient model, with evidence from your
+   own cases.
 3. Design data, retrieval, context and tools so that the model sees what it needs and nothing else.
 4. Give agents a bounded authority, with memory, supervision and cooperation that people can follow.
 5. Achieve quality, safety, security, speed, cost and reliability by design and not by appeal to the
