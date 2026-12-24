@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ f [label="Full"]; a [label="With approval"]; r [class="focal", label="Read only"]; x [label="Fixed answers"]; o [label="Off: people\ntake over"]; k [label="Conditions met:\ncause known,\ncorrection tested"];
+ f -> a [label="unusual"]; a -> r [label="doubt"]; r -> x [label="model fails"]; x -> o [label="harm"]; o -> k; k -> f [label="in steps", style=dashed, constraint=false];
+}

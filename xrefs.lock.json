@@ -1,5 +1,13 @@
 {
   "books": {
+    "DIR": {
+      "edition": "1.6.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
+      "slug": "detection-response-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "f48a258ff640ff1b84357e8625cdfb212074f6f8846403e5ef671fd157809ed9",
+      "tag": "v1.6.1"
+    },
     "SA": {
       "edition": "6.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
@@ -28,6 +36,11 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "DIR:21": {
+      "number": "21",
+      "title": "21. Detection and Response in the Age of AI",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-detection-response-ai"
+    },
     "SA:1.1": {
       "number": "1.1",
       "title": "1.1 Functional Requirements",
@@ -58,6 +71,21 @@
       "title": "12.6 Edge and IoT Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_6"
     },
+    "SA:13.1": {
+      "number": "13.1",
+      "title": "13.1 Threat Modeling and Security Requirements",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_1"
+    },
+    "SA:16.1": {
+      "number": "16.1",
+      "title": "16.1 Test Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_1"
+    },
+    "SA:16.2": {
+      "number": "16.2",
+      "title": "16.2 Environments, Data and Pipelines",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_2"
+    },
     "SA:19.1": {
       "number": "19.1",
       "title": "19.1 AI Architecture Fundamentals",
@@ -83,6 +111,11 @@
       "title": "19.5 AI Security, Privacy and Governance",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_5"
     },
+    "SA:19.6": {
+      "number": "19.6",
+      "title": "19.6 Reliability, Evaluation and Operations",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_6"
+    },
     "SA:9.1": {
       "number": "9.1",
       "title": "9.1 Data Principles",
@@ -102,6 +135,11 @@
       "number": "14.5",
       "title": "14.5 Securing Analytics and Data Products",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-securing-analytics"
+    },
+    "SEC:16.1": {
+      "number": "16.1",
+      "title": "16.1 Privacy Threat Modelling",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-privacy-threat-modelling"
     },
     "SEC:16.3": {
       "number": "16.3",

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Agent proposes\nan action"]; g [class="focal", label="Check outside\nthe model"]; c [label="Limits, counters,\npreconditions in\nsystems of record"]; s [label="System acts"]; a [label="Person\napproves"]; e [label="Path ends,\nhandover by code"]; l [label="Log with rule\nand version"];
+ m -> g; c -> g; g -> s [label="permit"]; g -> a [label="approval"]; g -> e [label="reject"]; a -> s; s -> l;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Read 50 outputs\nwith free notes"]; g [class="focal", label="Assessment guide:\none page"]; t [label="Two people assess\nindependently"]; a [label="Do they\nagree?", shape=diamond]; d [label="Discuss and\nclarify the rule"]; j [label="Model judge with\nthe same guide"]; w [label="Weekly random\nsample"];
+ r -> g; g -> t; t -> a; a -> d [label="no"]; d -> g [constraint=false]; a -> j [label="yes"]; j -> w [label="compare"];
+}

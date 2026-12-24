@@ -14,6 +14,9 @@ chapters:
   - chapters/ch11-multi-agent-systems-and-protocols.qmd
   - chapters/ch12-memory-and-state-architecture.qmd
   - chapters/ch13-human-ai-interaction-design.qmd
+  - chapters/ch14-evaluation-architecture.qmd
+  - chapters/ch15-safety-and-guardrail-architecture.qmd
+  - chapters/ch16-security-and-privacy-by-design.qmd
 back: []
 appendices: []
 references: []

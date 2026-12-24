@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Customer record"]; p [class="focal", label="Prompt with only\nthe needed fields"]; m [label="Model provider"]; c [label="Cache"]; g [label="Memory"]; t [label="Trace"]; i [label="Index and\nvectors"]; e [label="Evaluation\ncases"];
+ r -> p; r -> i; p -> m; p -> c; p -> g; p -> t; t -> e;
+}

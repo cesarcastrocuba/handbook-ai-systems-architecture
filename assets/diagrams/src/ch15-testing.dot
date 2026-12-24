@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [label="Dangerous cases"]; h [label="Harmless cases\nthat look alike"]; g [class="focal", label="Guardrail"]; s [label="Silent start on\nreal traffic"]; e [label="Enforce in steps"]; w [label="Daily look at\n20 blocked cases"]; r [label="Red team that\nknows the rules"];
+ d -> g; h -> g; r -> g; g -> s [label="both errors\nmeasured"]; s -> e; e -> w; w -> h [label="new cases", style=dashed, constraint=false];
+}

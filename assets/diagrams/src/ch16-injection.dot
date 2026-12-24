@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ f [label="Foreign content:\nmail, photo, web"]; r [label="Reader without\ntools and data"]; x [class="focal", label="Fixed fields,\nvalues from lists"]; a [label="Acting part\nwith tools"]; d [label="Sensitive data"]; o [label="Listed recipients\nand addresses"];
+ f -> r; r -> x; x -> a; d -> a; a -> o;
+}

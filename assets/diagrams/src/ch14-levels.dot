@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Change"]; p [label="Parts:\nsearch, tool,\nextraction"]; s [class="focal", label="Complete system:\nresult and path"]; r [label="Release"]; e [label="Effect in\ndaily work"]; n [label="New cases from\nsurprises"];
+ c -> p; p -> s [label="explains"]; s -> r [label="decides"]; r -> e; e -> n; n -> p [style=dashed, constraint=false];
+}

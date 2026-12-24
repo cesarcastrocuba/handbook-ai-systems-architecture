@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Affected\nparties"]; h [label="Possible harm\nin one sentence"]; r [class="focal", label="Safety requirement:\nevent and limit"]; q [label="Is the ability\nneeded?", shape=diamond]; x [label="Remove it"]; w [label="Place outside\nthe model"]; t [label="Proof by test\nor design"]; a [label="Remaining risk\naccepted by name"];
+ p -> h; h -> r; r -> q; q -> x [label="no"]; q -> w [label="yes"]; w -> t; t -> a;
+}

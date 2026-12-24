@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Person:\nall own rights"]; a [label="Agent:\nrights of its role"]; s [class="focal", label="Smaller set for\nthis task, valid\nfor minutes"]; t [label="Target system\ndecides"]; c [label="Confirmation in\nthe app for\ncritical steps"]; l [label="Record: person,\nagent, version,\nright"];
+ p -> s; a -> s; s -> t; c -> t; t -> l;
+}

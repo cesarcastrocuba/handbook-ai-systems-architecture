@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Customer\nmessage"]; i [class="focal", label="Safety rule:\ninjury, fire,\nelectric shock"]; p [label="Person within\n15 minutes and\nproduct safety"]; f [label="Filter as signal:\nmanipulation?"]; a [label="Returns agent"]; r [label="Agent without\ntools, employee\nlooks"]; l [label="Payment service:\nlimits per case,\ncustomer, hour"];
+ m -> i; i -> p [label="yes"]; i -> f [label="no"]; f -> a [label="no"]; f -> r [label="suspicion"]; a -> l;
+}

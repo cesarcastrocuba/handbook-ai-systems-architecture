@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Request or\nend of period"]; v [label="Verify the\nperson"]; g [class="focal", label="Register of\nderived data"]; s [label="Systems of\nrecord"]; i [label="Passages, vectors,\nsummaries"]; m [label="Memory, cache,\ntraces"]; e [label="Test cases"]; c [label="Confirmations\nand final search"];
+ q -> v; v -> g; g -> s; g -> i; g -> m; g -> e; s -> c; i -> c; m -> c; e -> c;
+}
