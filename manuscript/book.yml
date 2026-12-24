@@ -19,6 +19,7 @@ chapters:
   - chapters/ch16-security-and-privacy-by-design.qmd
   - chapters/ch17-performance-latency-and-capacity.qmd
   - chapters/ch18-cost-architecture.qmd
+  - chapters/ch19-reliability-and-resilience.qmd
 back: []
 appendices: []
 references: []
