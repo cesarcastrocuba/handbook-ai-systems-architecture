@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Manual: 5,200\npassages"]; j [label="Rebuild counts\nadded and\nskipped"]; d [class="focal", label="Difference\nbelow 1%?", shape=diamond]; n [label="New index in\nthe bundle"]; o [label="Old index stays,\nalarm"]; q [label="Nightly: one\nquestion per\npage"]; t [label="Trace: version\nand size"];
+ m -> j; j -> d; d -> n [label="yes"]; d -> o [label="no"]; n -> q; n -> t;
+}

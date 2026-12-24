@@ -94,15 +94,45 @@
       "title": "13.1 Threat Modeling and Security Requirements",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_1"
     },
+    "SA:14.1": {
+      "number": "14.1",
+      "title": "14.1 Telemetry Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_1"
+    },
     "SA:14.2": {
       "number": "14.2",
       "title": "14.2 Service-Level Management",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_2"
     },
+    "SA:14.3": {
+      "number": "14.3",
+      "title": "14.3 Incident Response",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_3"
+    },
     "SA:14.4": {
       "number": "14.4",
       "title": "14.4 Reliability and Capacity Engineering",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_4"
+    },
+    "SA:14.5": {
+      "number": "14.5",
+      "title": "14.5 Business Observability and Learning",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_5"
+    },
+    "SA:15.1": {
+      "number": "15.1",
+      "title": "15.1 Delivery Pipelines and Release Strategies",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_1"
+    },
+    "SA:15.2": {
+      "number": "15.2",
+      "title": "15.2 Safe Change and Configuration",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_2"
+    },
+    "SA:15.4": {
+      "number": "15.4",
+      "title": "15.4 Change Enablement and Approval",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_4"
     },
     "SA:16.1": {
       "number": "16.1",
@@ -114,10 +144,20 @@
       "title": "16.2 Environments, Data and Pipelines",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_2"
     },
+    "SA:18.1": {
+      "number": "18.1",
+      "title": "18.1 Modernization and Migration",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_1"
+    },
     "SA:18.2": {
       "number": "18.2",
       "title": "18.2 Architecture Economics and Sourcing",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_2"
+    },
+    "SA:18.3": {
+      "number": "18.3",
+      "title": "18.3 Sustainable Evolution and Roadmaps",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_3"
     },
     "SA:19.1": {
       "number": "19.1",
@@ -148,6 +188,21 @@
       "number": "19.6",
       "title": "19.6 Reliability, Evaluation and Operations",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_6"
+    },
+    "SA:4.4": {
+      "number": "4.4",
+      "title": "4.4 Architecture Review and Assurance",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_4"
+    },
+    "SA:4.9": {
+      "number": "4.9",
+      "title": "4.9 Audit Readiness and Compliance Evidence",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_9"
+    },
+    "SA:5.3": {
+      "number": "5.3",
+      "title": "5.3 Documentation Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html#sec_5_3"
     },
     "SA:9.1": {
       "number": "9.1",
@@ -199,6 +254,11 @@
       "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
     },
+    "SEC:20.4": {
+      "number": "20.4",
+      "title": "20.4 AI Security Frameworks and Regulation",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-frameworks-regulation"
+    },
     "SEC:9.5": {
       "number": "9.5",
       "title": "9.5 Identity for AI Agents",
@@ -208,6 +268,11 @@
       "number": "15.2",
       "title": "15.2 Sagas: Orchestration and Choreography",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch15-distributed-workflows-resilience.html#sec-sagas"
+    },
+    "SW:21.5": {
+      "number": "21.5",
+      "title": "21.5 Feature Flags and Progressive Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-feature-flags"
     },
     "SW:25.1": {
       "number": "25.1",

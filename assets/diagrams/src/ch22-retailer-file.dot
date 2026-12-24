@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ b [label="New bundle"]; g [label="33 statements\ngenerated"]; h [label="13 statements\nby people"]; q [class="focal", label="Affected ones\nconfirmed?", shape=diamond]; r [label="Release with\nits own file"]; s [label="Release stops"]; a [label="File of any day\ncan be called up"]; c [label="Quarterly: ten\nstatements against\nthe system"];
+ b -> g; b -> h; g -> q; h -> q; q -> r [label="yes"]; q -> s [label="no"]; r -> a; r -> c;
+}

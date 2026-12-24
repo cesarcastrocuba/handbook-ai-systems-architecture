@@ -20,6 +20,10 @@ chapters:
   - chapters/ch17-performance-latency-and-capacity.qmd
   - chapters/ch18-cost-architecture.qmd
   - chapters/ch19-reliability-and-resilience.qmd
+  - chapters/ch20-deployment-and-release-architecture.qmd
+  - chapters/ch21-observability-and-production-evaluation.qmd
+  - chapters/ch22-system-governance-and-evidence.qmd
+  - chapters/ch23-evolving-ai-systems.qmd
 back: []
 appendices: []
 references: []

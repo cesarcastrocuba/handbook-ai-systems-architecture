@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Request,\nclock starts"]; k [label="Clarify: system,\nperiod, purpose"]; c [label="Collect from\nthe file of\nthat day"]; v [class="focal", label="Second person\ncompares with the\nrunning system"]; l [label="Legal check"]; s [label="Answer, copy\nkept"]; f [label="Deviation:\ncorrect, say so"];
+ r -> k; k -> c; c -> v; v -> l [label="agrees"]; v -> f [label="differs"]; f -> l; l -> s;
+}

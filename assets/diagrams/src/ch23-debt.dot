@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ i [label="Grown\ninstruction"]; d [label="Hidden\nconsumers"]; g [label="Glue between\nframeworks"]; o [label="Outdated cases"]; v [label="Forgotten\nvariants"]; s [class="focal", label="Slower changes:\nmore tests, people,\ncourage"]; r [label="Register with\ninterest"]; p [label="A fifth of\ncapacity"]; m [label="Next model\nchange"];
+ i -> s; d -> s; g -> s; o -> s; v -> s; s -> r; r -> p; r -> m;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ k [label="Calendar:\n180, 90, 30 days"]; c [label="Candidates:\nsuccessor, smaller,\nother provider"]; a [label="Instruction:\nremove, then add"]; p [class="focal", label="Compare in pairs:\nwon and lost\nby segment"]; s [label="Shadow, steps"]; r [label="Clean up, note\nthe days needed"];
+ k -> c; c -> a; a -> p; p -> a [style=dashed, label="lost cases", constraint=false]; p -> s; s -> r;
+}

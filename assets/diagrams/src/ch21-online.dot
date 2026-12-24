@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ f [label="Real cases"]; r [label="Rules: all"]; j [label="Judge: sample"]; p [label="People: 60\na week"]; b [label="Behaviour: all"]; m [class="focal", label="Assessments on\nthe trace"]; t [label="New test\ncases"]; i [label="Improvement"];
+ f -> r; f -> j; f -> p; f -> b; r -> m; j -> m; p -> m; b -> m; m -> t; m -> i; p -> j [style=dashed, label="check", constraint=false];
+}

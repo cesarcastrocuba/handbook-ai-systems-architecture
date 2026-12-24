@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Customer"]; g [label="Gateway assigns\nby customer"]; o [label="Bundle 4: old\ninstruction,\nold index"]; n [label="Bundle 5: new\ninstruction,\nnew index"]; v [class="focal", label="Three values:\nnew, old, old in\nthe week before"]; s [label="Stop if the old\none moves by\n3 points"]; w [label="Next step"];
+ c -> g; g -> o [label="95%"]; g -> n [label="5%"]; o -> v; n -> v; v -> s; v -> w;
+}

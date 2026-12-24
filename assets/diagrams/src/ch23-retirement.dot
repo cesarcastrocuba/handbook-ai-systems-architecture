@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Criterion\nreached"]; f [class="focal", label="Find users:\nregister, trace,\npauses"]; h [label="Hand over work:\nsystem, people"]; r [label="Withdraw keys\nand rights"]; d [label="Delete index,\nmemory, copies"]; k [label="Keep records\nfor their period"]; e [label="Closing review,\ncases for others"];
+ c -> f; f -> h; h -> r; r -> d; r -> k; d -> e; k -> e;
+}

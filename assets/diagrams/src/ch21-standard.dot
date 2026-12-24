@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Own agents"]; g [label="Gateway"]; s [label="Purchased\nsystems"]; c [class="focal", label="Collector with\nadapter: 25\nstable fields"]; o [label="Operation"]; e [label="Evaluation\nof cases"]; k [label="Costs"]; x [label="Security"];
+ a -> c [label="open format"]; g -> c [label="open format"]; s -> c [label="translated"]; c -> o; c -> e; c -> k; c -> x;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Model card\n(provider)"]; d [label="Data cards"]; t [label="Tool contracts"]; e [label="Own evaluation"]; s [class="focal", label="System card:\ntwo pages,\none version"]; u [label="Users"]; x [label="Examiners"]; b [label="List of parts\nfor machines"]; q [label="Where is this\nmodel used?"];
+ m -> s; d -> s; t -> s; e -> s; s -> u; s -> x; s -> b; b -> q;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Shadow:\nnobody sees\nthe results"]; c [class="focal", label="5% of customers,\nfixed group"]; q [label="25%, 50%"]; a [label="All"]; v [label="Compare: new, old,\nold last week"]; b [label="Back to the\nprevious bundle"];
+ s -> c; c -> v; v -> q [label="passed"]; q -> a; v -> b [label="failed"]; q -> v [style=dashed, constraint=false];
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Pipeline: parts,\nresults, approvals"]; r [label="Register: tools,\nrights, periods"]; h [label="People: purpose,\nlimits, reasons"]; c [class="focal", label="Statements with\nsource, date,\nexpiry"]; a [label="AI Act view"]; d [label="Data protection\nview"]; k [label="Customer view"]; s [label="System card"];
+ p -> c; r -> c; h -> c; c -> a; c -> d; c -> k; c -> s;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Request: case,\nbundle, use"]; s [class="focal", label="Search: passages,\nindex version\nand size"]; m [label="Model call:\ntokens, end,\nwhat was cut"]; t [label="Tool: sent,\nreceived,\npassed on"]; c [label="Check: rule,\nvalue, decision"]; a [label="Answer\nand effect"]; e [label="Assessment,\nlater contact"];
+ q -> s; s -> m; m -> t; t -> m [style=dashed, constraint=false]; t -> c; c -> a; a -> e [label="same number"];
+}
