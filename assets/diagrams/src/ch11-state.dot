@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Agent A"]; b [label="Agent B"]; c [label="Agent C"]; k [label="Code checks\nevery entry"]; r [class="focal", label="Common record:\nfacts, assumptions,\nopen points"]; p [label="Person sees\none page"]; f [label="Final result"];
+ a -> k; b -> k; c -> k; k -> r; r -> p; r -> f;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Own agent"]; c [label="Agent card:\nabilities, login"]; t [class="focal", label="Task with state"]; b [label="Other agent,\nopaque"]; r [label="Result with\nevidence"]; k [label="Check against\nown data"]; m [label="Mandate and\ncontract"];
+ a -> c [label="discovers"]; c -> t; t -> b; b -> r; r -> k; m -> t [style=dashed, label="limits"];
+}

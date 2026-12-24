@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="1,400 queries\na week"]; r [class="focal", label="Routing by a\nsmall model"]; a [label="One agent, tools of\none area"]; m [label="Two or three in\nparallel, by code"]; s [label="Structured results\nwith evidence"]; e [label="Employee releases\nmoney matters"]; o [label="Answer"];
+ q -> r; r -> a [label="88%"]; r -> m [label="12%"]; a -> s; m -> s; s -> o; s -> e; e -> o;
+}

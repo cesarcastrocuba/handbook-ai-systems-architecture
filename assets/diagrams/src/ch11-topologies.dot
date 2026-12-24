@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ t [label="Task"]; o [class="focal", label="Orchestrator\nand workers"]; s [label="Sequence\nand handover"]; v [label="Voting"]; n [label="Hierarchy\nor network"];
+ o1 [label="Dividable,\none owner"]; s1 [label="Specialists,\none after another"]; v1 [label="Rare, important\ncases"]; n1 [label="Exploration only"];
+ t -> o; t -> s; t -> v; t -> n; o -> o1; s -> s1; v -> v1; n -> n1;
+}

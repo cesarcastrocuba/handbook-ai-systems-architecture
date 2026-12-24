@@ -11,6 +11,7 @@ chapters:
   - chapters/ch08-integration-and-tool-architecture.qmd
   - chapters/ch09-predictive-ml-solutions.qmd
   - chapters/ch10-agent-architecture-patterns.qmd
+  - chapters/ch11-multi-agent-systems-and-protocols.qmd
 back: []
 appendices: []
 references: []

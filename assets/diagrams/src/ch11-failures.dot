@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [label="Design: unclear roles,\nno end"]; c [label="Cooperation:\nlost restrictions"]; v [label="Verification:\ntoo early, too shallow"]; e [class="focal", label="Error grows at\neach transition"]; s [label="Fewer transitions"]; b [label="Evidence travels\nwith the statement"]; o [label="One owner of\nthe result"];
+ d -> e; c -> e; v -> e; e -> s; e -> b; e -> o;
+}
