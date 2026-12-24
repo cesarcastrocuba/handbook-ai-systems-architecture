@@ -78,6 +78,11 @@
       "title": "19.4 Model and Platform Selection",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_4"
     },
+    "SA:19.5": {
+      "number": "19.5",
+      "title": "19.5 AI Security, Privacy and Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_5"
+    },
     "SA:9.1": {
       "number": "9.1",
       "title": "9.1 Data Principles",

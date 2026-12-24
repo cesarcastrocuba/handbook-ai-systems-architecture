@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Person"]; n [class="focal", label="First contact:\n\"You are talking\nto an AI\""]; a [label="Accessible in\nwriting and speech"]; o [label="Origin shown on\neach contribution"]; w [label="Another way:\nperson, form,\ntelephone"]; g [label="Goal reached"];
+ p -> n; n -> a; n -> w; a -> o; o -> g; w -> g;
+}

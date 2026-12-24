@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="620 refunds a week\nabove 20 euros"]; b [label="Before: approve all,\n4 seconds,\n3 of 20 errors found"]; c [class="focal", label="After: sort by amount\nand evidence"]; d [label="About 480: four hours\nto object, 5% sample"]; h [label="About 140: person\nsees the evidence"]; m [label="41 seconds,\n17 of 20 errors found"];
+ r -> b; r -> c; c -> d; c -> h; h -> m;
+}
