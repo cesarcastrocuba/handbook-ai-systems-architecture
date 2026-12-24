@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Most doubtful\nstep"]; i [label="Strong model,\nideal context"]; q [class="focal", label="Good enough?", shape=diamond]; s [label="Stop\nand observe"]; r [label="Real context from\nreal systems"]; q2 [label="Still good?", shape=diamond]; k [label="Improve data\nand integration"]; f [label="Reduce cost,\ndesign the system"];
+ a -> i; i -> q; q -> s [label="no"]; q -> r [label="yes"]; r -> q2; q2 -> k [label="no"]; q2 -> f [label="yes"];
+}

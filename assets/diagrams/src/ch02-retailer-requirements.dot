@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ v [label="Four days in stores\n240 cases"]; b [label="Baseline\n91% by phone"]; e [label="Error costs\nper topic"];
+ t1 [label="Returns, promotions,\ncash: 88 to 90%"]; t2 [class="focal", label="Food safety: 97%,\nnone dangerous"]; l [label="Three limits:\nallergens, source, block"]; s [label="Six scenarios:\nchange within 60 minutes"]; p [label="Pilot in\n12 stores"];
+ v -> b; v -> e; b -> t1; e -> t1; e -> t2; e -> l; v -> s; t1 -> p; t2 -> p; l -> p; s -> p;
+}

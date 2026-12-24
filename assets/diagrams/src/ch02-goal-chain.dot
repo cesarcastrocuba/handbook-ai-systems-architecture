@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ b [class="focal", label="Business\nfewer calls to\nregional offices"]; u [label="User\nemployees ask\nthe assistant"]; s [label="System\ncorrect answers\nin the sample"]; m [label="Parts\nright passage\nfound"];
+ h [label="Hypothesis at each step,\ntested with real use"];
+ b -> u [label="needs"]; u -> s [label="needs"]; s -> m [label="needs"]; h -> u [style=dashed, dir=none]; h -> s [style=dashed, dir=none];
+}
