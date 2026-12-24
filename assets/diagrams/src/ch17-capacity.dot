@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ d [label="Demand at\nthe peak"]; p [class="focal", label="Admission\nby class"]; c [label="Critical:\nown share"]; i [label="Interactive:\nshort queue"]; a [label="Accompanying:\noff first"]; b [label="Background:\nwaits for night"]; m [label="Quota or\nown capacity"]; x [label="Simpler answer"];
+ d -> p; p -> c; p -> i; p -> a; p -> b; c -> m; i -> m; b -> m; i -> x [label="queue full"];
+}
