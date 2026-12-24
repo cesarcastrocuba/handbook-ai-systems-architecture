@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | **Proposed** — Gate 2 |
+| Status | **Approved** — Gate 2, 2026-12-23 |
 | Version | 0.1 |
 | Date | 2026-12-23 |
 | Depends on | [Editorial brief](brief.md) approval (Gate 1) |

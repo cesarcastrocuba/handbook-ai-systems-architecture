@@ -54,7 +54,7 @@ not open a pull request.
 
 ## 5. Write the manuscript
 
-1. Replace `manuscript/chapters/01-example.qmd` with your first chapter.
+1. The first chapter is `manuscript/chapters/ch01-ai-systems-architecture-foundations.qmd`.
 2. Add one file per chapter under `manuscript/chapters/` and list every file exactly once in
    `manuscript/book.yml`, under `chapters`, `appendices` or `back`.
 3. Keep `book.yaml` `status` at `draft` while you write. The descriptor, reading order and
@@ -120,7 +120,7 @@ instead of replacing files.
 
 The toolkit supplies a web cover, part groups, caption list pages, edition footer and social
 metadata. Keep the canonical reading order focused on your manuscript; do not add generated pages
-to manuscript/book.yml. See [Figures](figures.md) for the original example illustration and image
-format/alt-text guidance. Metadata subtitle/author/status and optional site_url, release_url and
+to manuscript/book.yml. See [Figures](figures.md) for image format, alt-text
+and chapter diagram guidance. Metadata subtitle/author/status and optional site_url, release_url and
 edition_urls belong in publishing/metadata.yaml. Supply release/download URLs only after they are
 known; preview builds omit them.

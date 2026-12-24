@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ q [label="Questions of\nreaders"];
+ subgraph cluster_v { label="Views of one system"; a [label="Context"]; b [label="Components"]; c [label="Data and\nknowledge"]; d [class="focal", label="Behaviour of\none request"]; e [label="Evaluation"]; f [label="Operation"]; }
+ r [label="Decision records\nwith evidence"]; s [label="System card"];
+ q -> a; q -> b; q -> c; q -> d; q -> e; q -> f; a -> s; d -> s; e -> s; e -> r; b -> r;
+}

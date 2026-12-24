@@ -1,0 +1,6 @@
+digraph G { rankdir=TB;
+ g [class="focal", label="Useful and\nacceptable system"];
+ t [label="Task quality"]; s [label="Safety, security,\nprivacy"]; r [label="Speed, cost,\nreliability"]; h [label="Control by\npeople"];
+ t1 [label="Correct, grounded,\nrobust"]; s1 [label="No harm, no leak,\nno misuse"]; r1 [label="Within budget,\neven under load"]; h1 [label="Understand, correct,\nstop"];
+ g -> t; g -> s; g -> r; g -> h; t -> t1; s -> s1; r -> r1; h -> h1;
+}
