@@ -5,7 +5,9 @@ profile: standard
 
 # 20. Deployment and Release Architecture {#sec-deployment-release}
 
-In ordinary software, a release changes code. In a system with a model, one sentence in an instruction can change more than a thousand lines of code. It is often altered in a text field on a Friday. A new version of the index changes the answers without anyone calling it a release. A
+In ordinary software, a release changes code. In a system with a model, one sentence in an
+instruction can change more than a thousand lines of code. It is often altered in a text field on a
+Friday. A new version of the index changes the answers without anyone calling it a release. A
 provider replaces a model, and the change comes from outside. This chapter treats all of these as
 what they are: changes to production. It describes the environments in which they are tested and the
 versions that belong together. It then follows the path of a change through the gates, its cautious
@@ -143,7 +145,7 @@ serves 400 people and has neither an owner nor a test.
 topic, the hire of tools. The results were excellent: 95%. In production, they were 81%. The
 comparison of the configurations showed no difference. The difference lay in the questions. In the
 rehearsal, six store managers had asked, who had written the rules for hiring themselves. They used
-the right terms. In the stores, people asked: "Customer has the drill back one day late, what now?" The team now collects 60 questions for each new topic from people who do
+the right terms. In the stores, people asked: "Customer has the drill back one day late, what now?" the question went. The team now collects 60 questions for each new topic from people who do
 not
 know the rules. The recruiting is done by the trainees. They enjoy it, and nobody asks more
 honestly.
@@ -517,12 +519,16 @@ cannot wait 25 days for two points should not claim to have checked them.
 
 ### 20.4.4 Comparing Correctly
 
-**Definition.** A valid comparison sets the new version against the old one at the same time, and the old one against its own past.
+**Definition.** A valid comparison sets the new version against the old one at the same time, and
+the old one against its own past.
 
 **Purpose.** It separates the effect of the release from everything else.
 
-**What it includes.** Simultaneous comparison with comparable groups, as days of the week and campaigns affect both. A
-control group of the same size and composition. A third value: the old version last week. If the old one falls while the new one runs, the introduction itself may have damaged it. Possible paths are a shared index, a common quota or a cache. Several measures: quality, repeated contact, costs, time,
+**What it includes.** Simultaneous comparison with comparable groups, as days of the week and
+campaigns affect both. A
+control group of the same size and composition. A third value: the old version last week. If the old
+one falls while the new one runs, the introduction itself may have damaged it. Possible paths are a
+shared index, a common quota or a cache. Several measures: quality, repeated contact, costs, time,
 complaints. The criteria are written down before the start. Evaluation by segment. A person reads 30
 conversations from each group.
 
@@ -688,7 +694,7 @@ the number of the bundle. Going back means that the old answers are found again 
 not. This one field replaced a page in the operating manual.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Repairing forwards under pressure. "It is only one word, that is quicker than going back." The word is changed without evaluation, it has a side effect, and a second word
+Repairing forwards under pressure. "It is only one word, that is quicker than going back", somebody says. The word is changed without evaluation, it has a side effect, and a second word
 follows. After three corrections, the state is one that nobody has ever tested. First back, then
 repair.
 :::
@@ -706,7 +712,9 @@ Choose how long the previous version is kept ready.
 ## 20.6 Worked Example — Releasing a New Assistant Version {#sec-releasing-assistant-version}
 
 **Context and constraints.** The customer assistant of the retailer was to receive version 5. It had
-45,000 conversations a month in nine countries. Two parts were new. The search divided the texts into smaller passages. The country was no longer in the first line of the text but in a field of its own. The instruction had been adapted: it used the field. In the evaluation, version 5 achieved
+45,000 conversations a month in nine countries. Two parts were new. The search divided the texts
+into smaller passages. The country was no longer in the first line of the text but in a field of its
+own. The instruction had been adapted: it used the field. In the evaluation, version 5 achieved
 93% compared with 91% for version 4. The introduction was to take two weeks, without an interruption
 for customers.
 

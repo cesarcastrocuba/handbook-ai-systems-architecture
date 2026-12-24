@@ -94,15 +94,30 @@
       "title": "13.1 Threat Modeling and Security Requirements",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_1"
     },
+    "SA:14.1": {
+      "number": "14.1",
+      "title": "14.1 Telemetry Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_1"
+    },
     "SA:14.2": {
       "number": "14.2",
       "title": "14.2 Service-Level Management",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_2"
     },
+    "SA:14.3": {
+      "number": "14.3",
+      "title": "14.3 Incident Response",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_3"
+    },
     "SA:14.4": {
       "number": "14.4",
       "title": "14.4 Reliability and Capacity Engineering",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_4"
+    },
+    "SA:14.5": {
+      "number": "14.5",
+      "title": "14.5 Business Observability and Learning",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_5"
     },
     "SA:15.1": {
       "number": "15.1",

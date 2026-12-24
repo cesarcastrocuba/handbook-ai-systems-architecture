@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ a [label="How many,\nsince when?"]; b [label="What changed\nbefore?"]; c [class="focal", label="Passage\nexists?"]; d [label="Found and\ngiven?"]; e [label="Used\ncorrectly?"]; f [label="Delivered\nunchanged?"];
+ c1 [label="Index, source"]; d1 [label="Search, filter,\nspace"]; e1 [label="Instruction,\nmodel"]; f1 [label="Guardrail,\ndisplay, cache"];
+ a -> b -> c -> d -> e -> f; c -> c1 [label="no"]; d -> d1 [label="no"]; e -> e1 [label="no"]; f -> f1 [label="no"];
+}

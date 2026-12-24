@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Report or\nalarm"]; l [label="Limit: switch off,\ngo back"]; w [label="Find all those\naffected"]; k [label="Correct and\ninform"]; v [class="focal", label="Review: why, why\nnot earlier, why\nso large"]; t [label="Test case,\ncheck"]; o [label="Other systems,\nbuilding block,\nstandard"];
+ r -> l; l -> w; w -> k; l -> v; v -> t; v -> o;
+}
