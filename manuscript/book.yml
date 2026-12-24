@@ -20,6 +20,7 @@ chapters:
   - chapters/ch17-performance-latency-and-capacity.qmd
   - chapters/ch18-cost-architecture.qmd
   - chapters/ch19-reliability-and-resilience.qmd
+  - chapters/ch20-deployment-and-release-architecture.qmd
 back: []
 appendices: []
 references: []

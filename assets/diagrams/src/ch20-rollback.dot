@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Problem\nnoticed"]; k [label="Only one topic\nor tool?", shape=diamond]; s [label="Switch it off"]; b [class="focal", label="Previous bundle,\nall parts,\nunder 5 minutes"]; f [label="Fixed questions\nconfirm"]; n [label="Find by number:\nactions, memory,\ncache, answers"]; r [label="Correct, delete,\ninform"]; u [label="Examine cause\nin the shadow"];
+ p -> k; k -> s [label="yes"]; k -> b [label="no"]; s -> f; b -> f; f -> n; n -> r; f -> u;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Proposal:\ntext, index,\nmodel, code"]; f [label="Format, secrets:\nseconds"]; s [label="60 fast cases:\nminutes"]; g [class="focal", label="Complete cases\non the bundle:\n35 minutes"]; l [label="Attacks, load:\nhours"]; h [label="Approval\nby risk"]; r [label="Introduction\nin steps"];
+ a -> f; f -> s; s -> g; g -> l [label="model, tools"]; l -> h; g -> h; h -> r;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ w [label="Workshop:\nartificial data,\nimitated tools"]; e [class="focal", label="Evaluation:\nfull index, same\nmodel, no effect"]; r [label="Rehearsal:\nreal questions,\ntest systems"]; p [label="Production:\nreal, with limits"]; x [label="Comparison of\nconfigurations"];
+ w -> e [label="same version"]; e -> r [label="same version"]; r -> p [label="same version"]; e -> x [style=dashed]; p -> x [style=dashed];
+}

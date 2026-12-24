@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Model, dated"]; i [label="Instruction"]; k [label="Index build"]; t [label="Tool contracts"]; s [label="Settings,\nthresholds"]; b [class="focal", label="Bundle 5.0:\none number"]; e [label="Evaluation\nresult"]; r [label="Running system"]; c [label="Trace, cache key,\nwritten records"];
+ m -> b; i -> b; k -> b; t -> b; s -> b; b -> e; b -> r; r -> c [label="carries number"];
+}
