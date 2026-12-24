@@ -1,5 +1,8 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/ai-systems-architect-role.qmd
 chapters:
   - chapters/ch01-ai-systems-architecture-foundations.qmd
   - chapters/ch02-framing-the-problem-and-requirements.qmd
@@ -24,6 +27,16 @@ chapters:
   - chapters/ch21-observability-and-production-evaluation.qmd
   - chapters/ch22-system-governance-and-evidence.qmd
   - chapters/ch23-evolving-ai-systems.qmd
-back: []
-appendices: []
-references: []
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-ai-system-cases.qmd
+  - appendices/appendix-b-artifact-schemas.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

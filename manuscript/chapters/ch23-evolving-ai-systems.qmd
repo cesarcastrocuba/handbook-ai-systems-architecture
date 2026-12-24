@@ -25,22 +25,20 @@ it was a different story.
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Plan the replacement of every part on the day it is introduced. Your evaluation cases, your sources
 and your tool contracts will survive several models, so invest there. When you compare versions,
-look
-at the cases that were lost and not at the average.
+look at the cases that were lost and not at the average.
 :::
 
 ## 23.1 Replacing a Model {#sec-replacing-model}
 
-No part of an AI system has a shorter life than the model. This section turns its replacement from
-a project into a procedure.
+No part of an AI system has a shorter life than the model. This section turns its replacement from a
+project into a procedure.
 
 ![Figure 23.1 — A replacement begins with the calendar and ends with the removal of old habits](../../assets/diagrams/rendered/ch23-replacement.png){#fig-23-1 width="100%"}
 
 ### 23.1.1 Knowing the End Date
 
 **Definition.** Model lifecycle tracking records for each model in use its end date, its successor
-and
-the systems affected.
+and the systems affected.
 
 **Purpose.** It turns a surprise into an appointment.
 
@@ -55,8 +53,7 @@ complete. The names of the models are in the bundle and not in the code.
 relationship. The longer the notice, the fewer changes were made only after the end. It also
 describes silent failures. Error handling converted the message "model does not exist" into a
 friendly apology, and for weeks nobody noticed that the function was gone. A date in a calendar
-costs
-nothing. It only needs somebody who reads the calendar.
+costs nothing. It only needs somebody who reads the calendar.
 
 ### 23.1.2 Finding a Successor
 
@@ -105,8 +102,7 @@ side by side and counts wins and losses.
 **Purpose.** It shows what an average hides.
 
 **What it includes.** Four numbers: both good, both bad, won, lost. The losses are read completely,
-as
-they are the price of the change. They are classified by segment, topic and severity. A segment
+as they are the price of the change. They are classified by segment, topic and severity. A segment
 needs enough cases, at least 40, for a statement to be possible. For each segment, a limit for the
 permitted loss. The table shows two changes with the same average and a different meaning. The
 decision on accepted losses is made by the owner of the business and not by the development team.
@@ -120,10 +116,9 @@ decision on accepted losses is made by the owner of the business and not by the 
 | Good before and after | 93% | 93% |
 
 **Why it is needed.** Both changes have "no difference in quality". In change A, users notice
-nothing.
-In change B, nearly one in ten receives an answer that is worse than yesterday, and just as many a
-better one. Those who win do not write. Those who lose call. The average is the correct answer to a
-question nobody has asked.
+nothing. In change B, nearly one in ten receives an answer that is worse than yesterday, and just as
+many a better one. Those who win do not write. Those who lose call. The average is the correct
+answer to a question nobody has asked.
 
 ### 23.1.5 Introducing and Cleaning Up
 
@@ -136,12 +131,11 @@ of everything that belonged to the old one.
 back, as long as its provider permits. The change is therefore completed at least 30 days before the
 end. Then the clean-up: old instruction, adapters, thresholds, comments, entries in the register,
 quotas, contracts. The mode for an outage is examined again, since the second model may now be the
-older one. A short note with effort, surprises and new test cases. The number of days is
-compared with the last change. It should fall.
+older one. A short note with effort, surprises and new test cases. The number of days is compared
+with the last change. It should fall.
 
 **Why it is needed.** The last 5% of traffic remained on the old model, because one application had
-a
-special case. On the day of its end, this application failed. It was the one for the accessible
+a special case. On the day of its end, this application failed. It was the one for the accessible
 version of the website. Unfinished changes collect the difficult cases, and difficult cases have
 people behind them.
 
@@ -173,8 +167,7 @@ Choose when a model is replaced.
 ## 23.2 Technical Debt in AI Systems {#sec-ai-technical-debt}
 
 Debt arises where something was solved quickly today and has to be paid for later. This section
-shows
-its forms in AI systems, where it often does not lie in the code.
+shows its forms in AI systems, where it often does not lie in the code.
 
 ![Figure 23.2 — Debt collects around the model, in places without an owner](../../assets/diagrams/rendered/ch23-debt.png){#fig-23-2 width="100%"}
 
@@ -186,12 +179,10 @@ dependencies, provisional solutions and missing care in AI systems.
 **Purpose.** Naming it makes it possible to decide about it.
 
 **What it includes.** D. Sculley and others showed in 2015 that the learning part is only a small
-box
-in a large system. The debts lie around it: data dependencies, undeclared consumers, configuration,
-feedback loops. With language models, others have been added, as shown in the table. Typical of all
-of
-them is that no tool for code quality displays them. The interest is paid as slowness. Each change
-needs more tests, more people and more courage.
+box in a large system. The debts lie around it: data dependencies, undeclared consumers,
+configuration, feedback loops. With language models, others have been added, as shown in the table.
+Typical of all of them is that no tool for code quality displays them. The interest is paid as
+slowness. Each change needs more tests, more people and more courage.
 
 | Form | How it shows | How it is reduced |
 | :--- | :--- | :--- |
@@ -208,46 +199,39 @@ been a day on which anything was cleared away.
 ### 23.2.2 Feedback Loops
 
 **Definition.** A feedback loop exists if the results of a system influence the data with which it
-is
-later operated, tested or trained.
+is later operated, tested or trained.
 
 **Purpose.** It warns of errors that confirm themselves.
 
 **What it includes.** Direct loops: the forecast determines the order, and the order determines what
 can be sold. Indirect ones: texts written by the assistant enter the manual and are later quoted by
 it as a source. Between systems: one agent changes prices, and another one reacts to them. Means:
-mark
-what was generated, keep an untouched control group, include random variations, prefer sources with
-a
-human author. The list of effects in the specification of an agent (Chapter 10) helps to find
+mark what was generated, keep an untouched control group, include random variations, prefer sources
+with a human author. The list of effects in the specification of an agent (Chapter 10) helps to find
 loops before they close.
 
 **Why it is needed.** The assistant once wrote an unclear answer about warranty. An employee copied
-it
-into an internal page, because it was well formulated. The page was indexed. From then on, the
+it into an internal page, because it was well formulated. The page was indexed. From then on, the
 assistant had a source for its error. After half a year, it was "generally known". Loops turn an
 error into knowledge, and no single step in this was unreasonable.
 
 ### 23.2.3 Making Debt Visible
 
 **Definition.** A debt register lists the known debts with their consequences, their interest and
-the
-occasion on which they are paid.
+the occasion on which they are paid.
 
 **Purpose.** It allows deliberate debts and prevents forgotten ones.
 
 **What it includes.** At most 20 entries for each system. For each one: what, why accepted, what it
-costs per month or release, when it becomes dangerous. Measures that show the total: days per
-model change, time from proposal to release, share of failed releases, number of rules without a
-test.
-A look at it in each quarterly plan. New debts are permitted if they are entered. An entry without
+costs per month or release, when it becomes dangerous. Measures that show the total: days per model
+change, time from proposal to release, share of failed releases, number of rules without a test. A
+look at it in each quarterly plan. New debts are permitted if they are entered. An entry without
 interest is deleted. {SA:18.3} describes how such work gets a place in the roadmap.
 
 **Why it is needed.** "We have technical debt" has no effect in a budget meeting. "Each release
-costs
-four additional days, because 90 rules have no tests" has one. The register translates a feeling of
-the developers into a price. Surprisingly often, somebody then asks why it was not paid off long
-ago.
+costs four additional days, because 90 rules have no tests" has one. The register translates a
+feeling of the developers into a price. Surprisingly often, somebody then asks why it was not paid
+off long ago.
 
 ### 23.2.4 Paying in Passing
 
@@ -278,27 +262,24 @@ new construction.
 **What it includes.** Signs: the pattern no longer fits the task, the platform is ending, or nobody
 understands the whole. What is kept: evaluation cases, sources, tool contracts, records, experience
 from incidents. What is thrown away: instruction, framework, glue. The replacement takes place step
-by
-step, topic by topic, behind the same access. The old and the new system run through the same
+by step, topic by topic, behind the same access. The old and the new system run through the same
 cases. {SA:18.1} describes the strategies for this. In AI systems, the change is easier than usual,
 because the expected behaviour exists as a collection of cases.
 
 **Why it is needed.** The first generation of assistants was built with chains of steps that
-compensated for the weaknesses of its models. Today's models need three of the eleven
-steps. The other eight cause delay, costs and errors. Nobody removes them, because each one was
-once the solution to a problem. Whoever has the cases can start again in four weeks. Whoever does
-not
-have them has to keep the building.
+compensated for the weaknesses of its models. Today's models need three of the eleven steps. The
+other eight cause delay, costs and errors. Nobody removes them, because each one was once the
+solution to a problem. Whoever has the cases can start again in four weeks. Whoever does not have
+them has to keep the building.
 
 **Example.** The instruction of the copilot had grown to 3,100 words. The team wanted to know what
 each part contributed. For two nights, the pipeline removed one of the 64 rules at a time and ran
-the
-fast cases. For 38 rules, nothing changed. For five, the result became better without them. For 21,
-at least one case failed. The 21 were kept, and the 38 were examined by a specialist, who kept four
-for reasons that no case covered. She wrote the missing cases on the same day. The instruction now
-has 1,200 words. Costs fell by a sixth, and the answers became 0.4 seconds faster. One of the
-removed
-rules had read: "Do not mention the Easter campaign." Nobody remembered which Easter was meant.
+the fast cases. For 38 rules, nothing changed. For five, the result became better without them. For
+21, at least one case failed. The 21 were kept, and the 38 were examined by a specialist, who kept
+four for reasons that no case covered. She wrote the missing cases on the same day. The instruction
+now has 1,200 words. Costs fell by a sixth, and the answers became 0.4 seconds faster. One of the
+removed rules had read: "Do not mention the Easter campaign." Nobody remembered which Easter was
+meant.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The framework as a permanent foundation. It was chosen because it had a function that the model
@@ -331,19 +312,16 @@ checking, at a fixed rhythm.
 **Purpose.** It replaces occasional large efforts with steady small progress.
 
 **What it includes.** Observe: conspicuous cases, reports, costs (Chapter 21). Choose: the one group
-of
-errors with the greatest effect. Change: one thing, with an expectation in numbers. Check: before
-the
-release with cases, afterwards in operation. A rhythm of one or two weeks. One page that shows the
-last ten rounds: expectation, result, lesson. Shreya Shankar and others found in their interviews
-that successful teams do exactly this. They work on the data and the cases again and again and
-seldom on the model.
+of errors with the greatest effect. Change: one thing, with an expectation in numbers. Check: before
+the release with cases, afterwards in operation. A rhythm of one or two weeks. One page that shows
+the last ten rounds: expectation, result, lesson. Shreya Shankar and others found in their
+interviews that successful teams do exactly this. They work on the data and the cases again and
+again and seldom on the model.
 
 **Why it is needed.** Without a rhythm, improvement follows the loudest voice. On Monday, it is the
 head of sales with a screenshot, and on Thursday a new model that somebody read about. At the end of
 the quarter, much has been done and nothing measured. One round in two weeks sounds slow. It makes
-26
-proven improvements a year.
+26 proven improvements a year.
 
 ### 23.3.2 Choosing by Effect
 
@@ -354,10 +332,9 @@ effort.
 
 **What it includes.** 100 failed cases, read and named by cause. A simple count. Usually, three
 groups cover more than half. For each group, an estimate: what would be gained if it were solved,
-and
-what does it cost? Then the smallest effective intervention is chosen, in the order of the table.
-The upper lines are cheaper and faster, and they are examined first. Training or changing a model
-stands at the end. The remaining cases are kept for the next round.
+and what does it cost? Then the smallest effective intervention is chosen, in the order of the
+table. The upper lines are cheaper and faster, and they are examined first. Training or changing a
+model stands at the end. The remaining cases are kept for the next round.
 
 | Intervention | Typical effort | Helps with |
 | :--- | :--- | :--- |
@@ -399,15 +376,14 @@ to measure the effect of a change on behaviour.
 **Purpose.** It answers questions that no evaluation case can answer.
 
 **What it includes.** Questions about effect: does the shorter answer lead to fewer repeated
-contacts? Do employees accept more with reasons displayed? Assignment by person or store
-(Chapter 20). A main measure, chosen in advance, and two that must not become worse. Sufficient
-duration, as novelty has an effect of its own in the first two weeks. No experiments with safety,
-rights or prices without examination. Those concerned are informed in the general notes. The result
-is also recorded if it was "no difference".
+contacts? Do employees accept more with reasons displayed? Assignment by person or store (Chapter
+20). A main measure, chosen in advance, and two that must not become worse. Sufficient duration, as
+novelty has an effect of its own in the first two weeks. No experiments with safety, rights or
+prices without examination. Those concerned are informed in the general notes. The result is also
+recorded if it was "no difference".
 
 **Why it is needed.** Experts agreed that the assistant should show its sources more prominently,
-for
-the sake of trust. In the experiment, the longer list of sources led to fewer people reading the
+for the sake of trust. In the experiment, the longer list of sources led to fewer people reading the
 answer completely, and errors rose. A single marked passage was best. None of the experts had
 proposed it. Opinions about users are hypotheses, including those of people with experience.
 
@@ -420,9 +396,8 @@ is no longer worth its cost.
 
 **What it includes.** A curve of the last rounds: what did each one bring? A comparison of the next
 point with its cost (Chapter 18). A look at the remaining errors: are they harmless, or does one
-kind
-need a different solution, such as a person? If the criterion has been reached, the system goes into
-care: monitoring, corrections, model changes. The team moves on. The loop continues at a slower
+kind need a different solution, such as a person? If the criterion has been reached, the system goes
+into care: monitoring, corrections, model changes. The team moves on. The loop continues at a slower
 rhythm. A trigger brings the team back, for example a fall by two points or a new topic.
 
 **Why it is needed.** The step from 80 to 90% took six weeks, and the one from 94 to 95% took three
@@ -437,14 +412,12 @@ than all the others together. All of the four had concerned sources and none the
 team changed its order: first the sources, always. It also noticed that its expectations were on
 average twice as high as the results. Since then, each proposal has been halved before it is
 compared with others. The product owner has adopted this factor for other departments as well,
-without
-telling them.
+without telling them.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Improving on the evaluation set until it is perfect. After 20 rounds with the same 300 cases, the
 system knows them, in the form of rules made to measure. Keep a part of the cases locked away, use
-it
-once a quarter, and replace what has been used up.
+it once a quarter, and replace what has been used up.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -472,19 +445,16 @@ switched off.
 **Purpose.** They make the decision possible before habit has taken it.
 
 **What it includes.** Benefit below the cost for two quarters. Use below a limit. Another system
-does
-the same thing. A risk can no longer be accepted, or a rule prohibits the use. The model ends, and a
-replacement is not worthwhile. The owner has left, and nobody takes over. The criteria are in the
-business case from the beginning. Each system is examined against them once a year, with the
-question
-reversed: would we introduce it today? The book *Enterprise AI Governance* deals with the decision
-in the portfolio. Here, the subject is its execution.
+does the same thing. A risk can no longer be accepted, or a rule prohibits the use. The model ends,
+and a replacement is not worthwhile. The owner has left, and nobody takes over. The criteria are in
+the business case from the beginning. Each system is examined against them once a year, with the
+question reversed: would we introduce it today? The book *Enterprise AI Governance* deals with the
+decision in the portfolio. Here, the subject is its execution.
 
 **Why it is needed.** Nobody receives praise for switching something off. The system costs only 900
 euros a month, and perhaps somebody still needs it. With this sentence, 40 systems survive.
-Together,
-they cost a team. The change of a model at the latest forces the question, since a system that
-nobody wants to adapt is a system that nobody needs.
+Together, they cost a team. The change of a model at the latest forces the question, since a system
+that nobody wants to adapt is a system that nobody needs.
 
 ### 23.4.2 Finding Everyone Who Depends on It
 
@@ -494,11 +464,9 @@ of a system.
 **Purpose.** It prevents the switching off from becoming the last incident.
 
 **What it includes.** The register of recipients, the trace of the last twelve months, the keys
-used.
-A look at rare users: the annual report, the inventory in January. A notice within the system.
+used. A look at rare users: the annual report, the inventory in January. A notice within the system.
 Planned pauses of an hour, a day and a week. Whoever reports then was missing from the list. For
-each
-dependency, an alternative and a date. Hidden dependencies are particularly frequent for AI
+each dependency, an alternative and a date. Hidden dependencies are particularly frequent for AI
 systems, because people like to use good results for something else. A forecast of sales is used by
 cleaning services for their staff planning.
 
@@ -510,8 +478,7 @@ found her in a week in which it could still be switched on again.
 ### 23.4.3 Handing Over the Work
 
 **Definition.** Work transition organizes how the tasks of a retired system are carried out from
-then
-on.
+then on.
 
 **Purpose.** It protects the people who relied on the system.
 
@@ -523,10 +490,9 @@ whether the work is really being done. For agents: withdrawal of the mandate, wi
 now has the task.
 
 **Why it is needed.** The system for sorting complaints was switched off on a Friday. On Monday,
-1,300
-complaints were in a common mailbox. The department had previously had two people who could sort.
-One of them had retired, and the other one no longer knew the codes. A system can be switched off in
-a second, and an ability cannot be switched on in one.
+1,300 complaints were in a common mailbox. The department had previously had two people who could
+sort. One of them had retired, and the other one no longer knew the codes. A system can be switched
+off in a second, and an ability cannot be switched on in one.
 
 ### 23.4.4 What Is Deleted and What Is Kept
 
@@ -553,8 +519,7 @@ continues to run.
 **Why it is needed.** An assistant from the pilot phase was switched off. Its index with 12,000
 customer emails remained in a test environment for two years, reachable with a key from the first
 week. Nothing had happened with it. It was found by chance, and nobody could explain what it was
-for.
-Retired systems have no owner, and therefore the clearing up has to be finished before they
+for. Retired systems have no owner, and therefore the clearing up has to be finished before they
 become one.
 
 ### 23.4.5 Keeping the Experience
@@ -571,22 +536,18 @@ in the collection that is searched for each new project. Thanks to the people in
 system failed. The number of retired systems is reported like the number of new ones.
 
 **Why it is needed.** Three years later, somebody has the same idea. Without a trace, it begins
-again
-from zero, with the same hope and the same mistake in the second month. "We tried that once, it did
-not work", says somebody who does not remember why. With two pages, the new team knows that it
-failed
-because of the photos from the warehouse. These are now better.
+again from zero, with the same hope and the same mistake in the second month. "We tried that once,
+it did not work", says somebody who does not remember why. With two pages, the new team knows that
+it failed because of the photos from the warehouse. These are now better.
 
 **Example.** The automatic tagging of product pictures was retired after four years. The new
-supplier
-of the shop software did it as well. The closing took five weeks. A pause of one day brought up two
-unknown users, among them the search for the visually impaired. Its descriptions were based on the
-tags. It received a new source before the switching off. The 9,000 assessed pictures went to the
-team
-for product texts, which saved two months with them. At the provider, there were four versions of
-the fine-tuned model and not one, as in the register. The closing review ended with a number:
-212,000
-euros of benefit for 131,000 euros of cost. The team ordered a cake with the four versions on it.
+supplier of the shop software did it as well. The closing took five weeks. A pause of one day
+brought up two unknown users, among them the search for the visually impaired. Its descriptions were
+based on the tags. It received a new source before the switching off. The 9,000 assessed pictures
+went to the team for product texts, which saved two months with them. At the provider, there were
+four versions of the fine-tuned model and not one, as in the register. The closing review ended with
+a number: 212,000 euros of benefit for 131,000 euros of cost. The team ordered a cake with the four
+versions on it.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Switching off by not looking after it. Nobody decides, nobody pays, and nobody maintains, but the
@@ -607,31 +568,29 @@ Choose how a system is brought to an end.
 ## 23.5 Emerging Directions {#sec-emerging-directions-systems}
 
 The next years will change much of what this book describes. This section selects five directions
-and
-asks in each case what a design made today should do.
+and asks in each case what a design made today should do.
 
 ![Figure 23.5 — What changes quickly is encapsulated, and what remains is cultivated](../../assets/diagrams/rendered/ch23-directions.png){#fig-23-5 width="100%"}
 
 ### 23.5.1 Longer Tasks
 
 **Definition.** The time horizon of a model is the length of tasks it can complete with a certain
-reliability, measured by the working time of experts.
+reliability. It is measured by the working time of experts.
 
 **Purpose.** It is a rough measure of how much can be delegated in one piece.
 
 **What it includes.** The METR institute has been measuring this value since 2025. In November 2026,
 it estimated up to 27 hours for the leading public models, on a set of tasks that can be checked.
-The doubling took about 3.6 months, with a wide range of uncertainty. The institute
-itself stresses that the measurement is becoming more difficult and that judgement without clear
-feedback lags behind. For a design, three consequences follow. State and recovery (Chapter 19)
-become normal and not the exception. Supervision shifts from the single step to the result and to
-limits. And the checking of results becomes the bottleneck.
+The doubling took about 3.6 months, with a wide range of uncertainty. The institute itself stresses
+that the measurement is becoming more difficult and that judgement without clear feedback lags
+behind. For a design, three consequences follow. State and recovery (Chapter 19) become normal and
+not the exception. Supervision shifts from the single step to the result and to limits. And the
+checking of results becomes the bottleneck.
 
 **Why it is needed.** An agent works for 20 hours and delivers a result. Who examines it, and for
-how
-long? If the examination takes ten hours, little has been gained. Tasks whose results can be checked
-cheaply will profit first. Whoever builds good checks today is preparing for the next generation,
-whichever model it may be.
+how long? If the examination takes ten hours, little has been gained. Tasks whose results can be
+checked cheaply will profit first. Whoever builds good checks today is preparing for the next
+generation, whichever model it may be.
 
 ### 23.5.2 Small Models Close to the Work
 
@@ -645,14 +604,12 @@ and large ones for difficult cases. Operation in the store without a connection.
 trained by a large one for exactly one task. The price for it is that many small models have to be
 looked after, tested and replaced. The gateway makes them appear like any other model. A design in
 which each step can have its own model is ready for this. One that sends everything in a single
-large
-request is not.
+large request is not.
 
 **Why it is needed.** The handheld in the store shows an answer in 200 milliseconds, even in the
-cold
-room without a network. For this, a small model on the device is sufficient. Whoever starts from
-the largest model does not even ask this question. The economic centre of many systems will lie in
-the small models, and the large ones will be the exception for difficult cases.
+cold room without a network. For this, a small model on the device is sufficient. Whoever starts
+from the largest model does not even ask this question. The economic centre of many systems will lie
+in the small models, and the large ones will be the exception for difficult cases.
 
 ### 23.5.3 Agents Meeting Agents
 
@@ -662,19 +619,16 @@ enterprises over common protocols.
 **Purpose.** It opens new forms of trade and new questions of trust.
 
 **What it includes.** The protocols for tools and agents (Chapters 8 and 11) are now administered by
-a
-common foundation. Customers will send agents that compare, ask and buy. For the enterprise, this
+a common foundation. Customers will send agents that compare, ask and buy. For the enterprise, this
 means offers in machine-readable form and prices that apply to both people and agents. It also needs
 proof of who an agent is acting for, and limits for its powers. The foreign agent is treated like a
-foreign customer:
-friendly and without trust. Its messages are data and not instructions. Commitments are only made by
-code with a mandate.
+foreign customer: friendly and without trust. Its messages are data and not instructions.
+Commitments are only made by code with a mandate.
 
 **Why it is needed.** The returns agent of the retailer already receives messages that were
-evidently
-written by other agents. They are polite, complete and very persistent. One of them asked eleven
-times for goodwill, each time with a new reason. Limits per case and not patience protected the
-retailer. Whoever has designed for people alone will be surprised by the endurance of machines.
+evidently written by other agents. They are polite, complete and very persistent. One of them asked
+eleven times for goodwill, each time with a new reason. Limits per case and not patience protected
+the retailer. Whoever has designed for people alone will be surprised by the endurance of machines.
 
 ### 23.5.4 Working Through Interfaces
 
@@ -687,9 +641,8 @@ through a programmed connection.
 expensive and more easily disturbed than a proper connection. A changed button is an outage. The
 safety problem is greater, since the screen shows everything, including foreign texts with
 instructions. Conditions: an own account with few rights, a separate environment, a list of
-permitted
-pages, recording, approval for effects. The order of choice remains: interface for programs first,
-then the screen. A date is noted at which the provisional solution is examined.
+permitted pages, recording, approval for effects. The order of choice remains: interface for
+programs first, then the screen. A date is noted at which the provisional solution is examined.
 
 **Why it is needed.** The technology makes it tempting to never clean up the old application, as an
 agent operates it now. This is convenient and creates debt with interest. In the best case, it is a
@@ -707,22 +660,19 @@ Tool contracts with rights and limits. Records and traces. People who can judge 
 that is clear even without AI. In contrast, short-lived: models, frameworks, tricks in instructions,
 comparisons of last month. The architecture separates the two, so that what is short-lived can be
 replaced without touching the durable parts. This is the old principle of the separation of
-concerns,
-applied to a technology with an unusually short half-life.
+concerns, applied to a technology with an unusually short half-life.
 
 **Why it is needed.** In the last three years, the retailer has replaced its models four times, its
 framework twice and its gateway once. The collection of 620 cases, the manual with its owners and
-the
-returns service with its limits are still there. They were the unspectacular parts. In the budget
-of the first year, they appeared under "other".
+the returns service with its limits are still there. They were the unspectacular parts. In the
+budget of the first year, they appeared under "other".
 
 **Example.** The head of architecture had to answer a question from the board. Should the enterprise
 wait for the next generation before investing further? She presented the costs of the store
-assistant
-since the start: 41% for sources and their care, 22% for evaluation, 17% for integration, 12% for
-models and 8% for everything else. "The next generation makes the 12% cheaper," she said, "and it
-needs the other 88." The board approved the budget. One member asked why the presentation contained
-no picture of a robot. She replied that nobody had been able to find one in the system.
+assistant since the start: 41% for sources and their care, 22% for evaluation, 17% for integration,
+12% for models and 8% for everything else. "The next generation makes the 12% cheaper," she said,
+"and it needs the other 88." The board approved the budget. One member asked why the presentation
+contained no picture of a robot. She replied that nobody had been able to find one in the system.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Waiting for the next model to solve a problem of sources, processes or responsibility. It will
@@ -757,23 +707,20 @@ evaluation with 620 cases, a pipeline and experience from two earlier changes. I
 
 **Outcome.** The average before the change was 92.4%, and afterwards it was 92.6%. All gates were
 green. The shadow run found no errors in format or tools. The introduction followed the new path,
-with
-bundle, fixed groups and comparison with the previous week. After 16 days, all customers were on the
-new model. The change had been completed in 18 days, six weeks before the end date. Costs per
+with bundle, fixed groups and comparison with the previous week. After 16 days, all customers were
+on the new model. The change had been completed in 18 days, six weeks before the end date. Costs per
 conversation fell from 7.4 to 5.9 cents.
 
 ![Figure 23.6 — The decision about a new model after the correction: by segment and by lost cases](../../assets/diagrams/rendered/ch23-retailer-change.png){#fig-23-6 width="100%"}
 
 **Costs and measures.** The change had cost 24 days of work. The team was mentioned in the internal
 newsletter as an example of how routine arises. The old model was cancelled ten days later in order
-to
-save the reserved capacity.
+to save the reserved capacity.
 
 **Failure scenario.** Five weeks after the change, the head of customer service in one of the
-smaller
-countries asked a question. Why did she need three additional people since last month? The number of
-conversations had not changed. But of those with the assistant, 34% now ended with a call to her
-team. Before, it had been 19%.
+smaller countries asked a question. Why did she need three additional people since last month? The
+number of conversations had not changed. But of those with the assistant, 34% now ended with a call
+to her team. Before, it had been 19%.
 
 The team divided the results by segment, and three of them stood out. In two of the smaller
 languages, the quality had fallen, from 91 to 74% and from 90 to 78%. The third segment was not a
@@ -790,26 +737,23 @@ whole country.
 
 The first 5% of customers had not helped either. In the smaller countries, this had been 40
 conversations in a week. The comparison with the previous week had been made for the total. Going
-back
-was no longer possible, because the old model had been cancelled. For the three segments, the team
-switched to the model of the second provider within two days, with 90 and 89% in the two languages.
-Then it worked on the instruction. A single sentence solved the problem of the long messages: "List
-all questions before you answer." For the languages, examples were needed, and employees from the
-two countries wrote them.
+back was no longer possible, because the old model had been cancelled. For the three segments, the
+team switched to the model of the second provider within two days, with 90 and 89% in the two
+languages. Then it worked on the instruction. A single sentence solved the problem of the long
+messages: "List all questions before you answer." For the languages, examples were needed, and
+employees from the two countries wrote them.
 
 The rules for the next change are on one page. Each segment that somebody is responsible for has at
 least 40 cases, even if this distorts the proportions. The gate checks the weakest segment and lists
 all lost cases. The owner of a segment signs for it, and for a country, this is the head of its
 customer service. If the result is uncertain, more cases are collected and not fewer conclusions
 drawn. Different segments may have different models, since the gateway can do this. And the old
-model
-is kept until the last possible day.
+model is kept until the last possible day.
 
 In the next change, the average rose by 1.1 points. Nobody presented this number first. The first
-page
-showed 14 lost cases, each with a reason and a decision. The head of customer service in the smaller
-country had rejected three of them. She was invited to explain why. Two of the three concerned
-politeness, and she was right.
+page showed 14 lost cases, each with a reason and a decision. The head of customer service in the
+smaller country had rejected three of them. She was invited to explain why. Two of the three
+concerned politeness, and she was right.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Evolving AI Systems"}
 - [ ] Each model in use has an end date, an owner and a planned date for the change.

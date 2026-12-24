@@ -1,0 +1,143 @@
+# Appendix G — Standards, Frameworks and Regulations
+
+This appendix brings together the standards, specifications, laws and guidelines that matter for the
+design of an AI system. Each entry gives the edition on which the text relies, its use for a design
+and the chapters to which it belongs. Some entries are not discussed in a chapter and complete the
+picture. The References give the full details of the sources that the chapters recommend.
+
+**How to read the catalogue.** *Laws* bind, within their scope. *Standards* describe requirements or
+guidance that can be adopted. *Specifications* define protocols and formats. *Frameworks and
+catalogues* help to ask complete questions. None of them replaces a test with your own cases.
+
+**Editions.** The state is December 2026. Drafts and specifications in development are marked. Check
+the current edition before you rely on a field name, a clause or a date.
+
+## G.1 Concepts, Lifecycle and Quality
+
+| Reference | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 22989 | ISO/IEC, 2022 | Concepts and terms of AI | 1 |
+| ISO/IEC 23053 | ISO/IEC, 2022 | Framework for systems with machine learning | 1, 9 |
+| ISO/IEC 5338 | ISO/IEC, 2023 | Life cycle processes of AI systems | 1, 20 |
+| ISO/IEC 25059 | ISO/IEC, 2023 | Quality model for AI systems | 1, 2, 14 |
+| ISO/IEC 25010 | ISO/IEC, 2023 | General quality model for software and systems | 1, 2 |
+| ISO/IEC/IEEE 42010 | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 1 |
+| ISO/IEC 5259 series | ISO/IEC, 2024 and 2025 | Data quality for analytics and machine learning | 5 |
+
+: References on concepts, lifecycle and quality
+
+## G.2 Evaluation and Testing
+
+| Reference | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC TS 42119-2 | ISO/IEC, 2025 | Overview of testing AI systems | 14 |
+| ISO/IEC TS 4213 | ISO/IEC, 2022 | Measures for classification | 9, 14 |
+| AI Testing Guide | OWASP, version 1, November 2025 | Test cases for models, data and applications | 14, 15 |
+| Generative AI Profile | NIST AI 600-1, 2024 | Risks and actions, also as a source of test questions | 15, 22 |
+
+: References on evaluation and testing
+
+## G.3 Safety and Security
+
+| Reference | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| Top 10 for LLM Applications | OWASP, edition 2026 | Common weaknesses of applications with language models | 16 |
+| Top 10 for Agentic Applications | OWASP, for 2026 | Common weaknesses of agents | 10, 16 |
+| Agent Control Standard | OWASP, 2026 | Controls for agents | 15, 16 |
+| AI Exchange | OWASP, updated continuously | Threats and controls in one overview | 16 |
+| ATLAS | MITRE, updated continuously | Techniques of attackers against AI systems | 16 |
+| AI 100-2 | NIST, edition E2025 | Taxonomy of attacks and mitigations | 16 |
+| EN 304 223 | ETSI, V2.1.1, 2025 | Baseline security of models and systems | 16, 20 |
+| ISO/IEC 27001 | ISO/IEC, 2022 | Management of information security around the system | 16 |
+
+: References on safety and security
+
+The threat catalogues overlap. One of them as a final check is sufficient, after the own channels
+and effects have been examined (Section 16.1.4).
+
+## G.4 Protocols and Data Formats
+
+| Specification | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| Model Context Protocol | Agentic AI Foundation, version 2026-07-28 | Connection of applications with tools and data | 8 |
+| Agent2Agent Protocol | Agentic AI Foundation, version 1.0, 2026 | Tasks between agents of different origin | 11, 23 |
+| OAuth 2.0 | IETF RFC 6749, 2012 | Authorization for access to interfaces | 8, 16 |
+| OAuth 2.0 Token Exchange | IETF RFC 8693, 2020 | Rights on behalf of a person | 8, 16 |
+| JSON Schema | Draft 2020-12 | Form of outputs and tool parameters | 1, 8 |
+| Trace Context | W3C Recommendation, 2021 | One trace across services | 8, 21 |
+| Semantic conventions for generative AI | OpenTelemetry, version 0.1.0, November 2026; status Development | Names of fields in traces | 21 |
+| SPDX | SPDX, version 3.0, 2024, with AI and Dataset profiles | List of parts with models and data sets | 22 |
+| CycloneDX | OWASP Foundation, machine learning bill of materials | List of parts with models and data sets | 22 |
+| FOCUS | FinOps Foundation, version 1.5, December 2026 | Common format of cost and usage data | 18 |
+
+: Protocols and data formats
+
+## G.5 People, Interaction and Accessibility
+
+| Reference | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| Web Content Accessibility Guidelines | W3C, version 2.2, 2023 | Accessible conversations, notices and forms | 13 |
+| EN 301 549 | ETSI, CEN and CENELEC, V4.1.1, 2026 | Accessibility of products and services in Europe | 13 |
+| ISO 9241-210 | ISO, 2019 | Human-centred design of interactive systems | 13 |
+| People + AI Guidebook | Google PAIR | Questions for the design of interaction, as a labelled example | 13 |
+| Agentic AI framework | IMDA, Singapore, 2026 | Responsibility and supervision of agents | 10, 13 |
+
+: References on people, interaction and accessibility
+
+## G.6 Laws
+
+The table lists what a design must provide. Which duties apply to an enterprise, and from when, is
+the subject of the *Enterprise AI Governance Handbook*. The legal function decides.
+
+| Law | Edition and state | Consequence for a design | See |
+| :--- | :--- | :--- | :--- |
+| AI Act, Articles 9 to 15 | Regulation (EU) 2024/1689, amended by (EU) 2026/1744; high-risk uses of Annex III from 2 December 2027, products of Annex I from 2 August 2028 | Risk management, data, documentation, records, information, oversight, accuracy and security | 22 |
+| AI Act, Article 14 | As above | People can understand, override and stop the system | 13, 15, 22 |
+| AI Act, Articles 18, 19 and 26 | As above | Documents for ten years, logs for at least six months | 22 |
+| AI Act, Article 50 | In force since 2 August 2026 | Notice that one speaks with an AI; marking of generated content | 13 |
+| AI Act, Article 73 | As above, for high-risk systems | Report of serious incidents | 21 |
+| General Data Protection Regulation | Regulation (EU) 2016/679 | Purpose, minimization, deletion, information, automated decisions | 5, 12, 16 |
+| EDPB Opinion 28/2024 | December 2024 | Personal data in models | 16 |
+| General product safety | Regulation (EU) 2023/988 | Reports of danger must reach a person quickly | 15 |
+| Accessibility | Directive (EU) 2019/882 | Services that everybody can use | 13 |
+| Data Act | Regulation (EU) 2023/2854 | Switching between providers of data processing | 4, 19 |
+
+: Laws with consequences for the design of AI systems
+
+## G.7 Records, Evidence and Management
+
+| Reference | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 24970 | ISO/IEC, final stage of approval in December 2026 | Logging in AI systems; not yet published | 22 |
+| EN 18286 | CEN and CENELEC, 2026 | Quality management of providers for Article 17 of the AI Act | 22 |
+| ISO/IEC 42001 | ISO/IEC, 2023 | Management system of the enterprise for AI | 22 |
+| ISO/IEC 42005 | ISO/IEC, 2025 | Impact assessment of AI systems | 15, 22 |
+| ISO/IEC 23894 | ISO/IEC, 2023 | Guidance on risk management for AI | 15 |
+| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | Planned successor of the AI Risk Management Framework; draft | 22 |
+
+: References on records, evidence and management
+
+## G.8 Architecture and Operation
+
+| Reference | Issuer and edition | Use for a design | See |
+| :--- | :--- | :--- | :--- |
+| Well-architected frameworks | AWS, Google Cloud and Microsoft, as labelled examples | Questions for AI workloads | 1, 4 |
+| FinOps for AI | FinOps Foundation, 2026 | Allocation and control of cost | 18 |
+| Site Reliability Engineering | Google, 2016 | Service levels and error budgets | 19 |
+| MLOps overview | Kreuzberger, Kühl and Hirschl, 2023 | Roles and parts of the delivery of models | 20 |
+
+: Architecture and operation references
+
+## G.9 Keeping the Catalogue Current
+
+**Put a layer in between.** Field names, protocols and formats change faster than systems. An own
+name inside and a translation at the edge limit each change to one place (Section 21.2.3).
+
+**Read the status and not the title.** A specification in development may rename a field next month.
+A final draft of a standard is not a standard. A law may be in force and not yet applicable.
+
+**Test after each change.** A new protocol version is an external change like a new model. It passes
+through the same gates (Section 20.3.5).
+
+**Let one person watch.** An hour a month is enough for the few entries that concern a system. The
+enterprise function that watches laws and standards supplies the rest.

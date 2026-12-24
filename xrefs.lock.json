@@ -32,6 +32,14 @@
       "source_sha256": "a69dce00b7f5824feeac033a76da1e2a7ab1434d8db1aad570af019accbeb85e",
       "tag": "v1.6.1"
     },
+    "SSD": {
+      "edition": "1.6.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
+      "slug": "secure-software-delivery-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "3c3d5df663e41b3098804550e80c0f1d0d1c36a8625ab94be3aca9e8463d68d3",
+      "tag": "v1.6.1"
+    },
     "SW": {
       "edition": "1.4.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
@@ -159,6 +167,11 @@
       "title": "18.3 Sustainable Evolution and Roadmaps",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_3"
     },
+    "SA:19": {
+      "number": "19",
+      "title": "19. AI and Machine Learning Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_ch_19"
+    },
     "SA:19.1": {
       "number": "19.1",
       "title": "19.1 AI Architecture Fundamentals",
@@ -239,6 +252,11 @@
       "title": "16.4 Retention, Deletion and Sanitization",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-retention-deletion"
     },
+    "SEC:20": {
+      "number": "20",
+      "title": "20. Security Architecture for AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-systems-security"
+    },
     "SEC:20.1": {
       "number": "20.1",
       "title": "20.1 The AI Threat Landscape",
@@ -263,6 +281,11 @@
       "number": "9.5",
       "title": "9.5 Identity for AI Agents",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-ai-agent-identity"
+    },
+    "SSD:10": {
+      "number": "10",
+      "title": "10. Securing AI-Assisted Development",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-securing-ai-assisted-development"
     },
     "SW:15.2": {
       "number": "15.2",

@@ -1,0 +1,297 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring decisions on AI systems from the Decision & Trade-off callouts of
+each chapter, with the options that the chapter compares. It is a starting point for a decision
+record. Find the decision and read the options and their consequences in the cited section. Then
+record the choice with its context, its evidence and the event that would reopen it (Appendix B.3).
+
+**Using the catalogue.** Go through the chapters that concern your system before the first design is
+finished. Mark the decisions that you have already taken without noticing. These are the interesting
+ones. A default setting of a framework is a decision as well, taken by somebody who did not know
+your case. For each marked line, ask whether your own cases support the choice. If no evidence
+exists, the smallest experiment is often a matter of hours.
+
+**Which decisions are hard to reverse.** Most choices in this catalogue can be changed within days.
+The condition is that interfaces, cases and sources are kept apart from models and products. A few
+cannot. They concern what is stored about people and which effects a system may cause. They also
+concern who holds the state of running tasks and what users have been told. Spend the time of the
+review on these.
+
+**Which decisions expire.** A comparison of models or prices is valid for months, and a decision on
+limits or ownership for years. Write the expiry into the record (Sections 1.5.3 and 4.2.5).
+
+## F.1 Chapter 1: AI Systems Architecture Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how the parts of the system are obtained. | Complete product with own configuration; Platform services with own orchestration; Own composition of components | 1.1 |
+| Choose what happens when an output violates its contract. | Repeat with a hint about the error; Simpler deterministic path; Hand over to a person | 1.2 |
+| Decide which quality leads when qualities conflict. | Task quality leads; Runtime leads; Control leads | 1.3 |
+| Choose along which dimension the first version is limited. | Few topics, all users; Few users, all topics; Suggestions only, no actions | 1.4 |
+| Decide how much is documented. | System card and path of one request; All six views and decision records; Complete technical documentation | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: Framing the Problem and Requirements
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how the goal is limited at the beginning. | One task completely; One step in many tasks; Exploration with an open goal | 2.1 |
+| Decide which kind of error the system should rather make. | Rather refuse; Rather answer with a warning; Rather raise a false alarm | 2.2 |
+| Choose how detailed the requirements are before the first experiment. | Goal, limits and 20 cases; Drivers, scenarios and 100 cases; Complete specification | 2.3 |
+| Choose the basis for acceptance. | Fixed threshold; At least as good as people; No worse than the previous version | 2.4 |
+| Decide how to proceed when feasibility is uncertain. | Reduce the scope to the feasible part; Improve the conditions first; Stop and observe | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Solution Patterns and Selection
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the form in which the system supports a task. | Estimate or classify in the background; Answer or draft for a person; Act within limits | 3.1 |
+| Choose the family for a new classification task. | Rule first, model for the rest; Generative model by description; Trained small model | 3.2 |
+| Choose the next step for a system with insufficient quality. | Improve context; Larger model or additional step; Tuning | 3.3 |
+| Decide who determines the order of the steps. | Code, always the same order; Code with routing; Model, within limits | 3.4 |
+| Decide at which stage a team begins. | At the bottom; At a stage proven for this pattern; At the top, to explore the limit | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Model Selection and Sourcing
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the type of model for a step. | Specialized small model; General model without long reasoning; Reasoning model | 4.1 |
+| Decide how the model choice is prepared for the future. | One model, change when necessary; Second model tested with each release; Second model with a share of real traffic | 4.2 |
+| Choose who judges the outputs of a comparison. | Experts, blind; Rules; Calibrated model judge | 4.3 |
+| Choose where the model runs. | Provider or cloud platform; Own environment; Device or store server | 4.4 |
+| Decide whether a model is adapted. | No adaptation, better context; Adapt a small model to a narrow task; Adapt a large model | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Data Architecture for AI Systems
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how the system reaches the data of a source. | Query at the moment of need; Copy with regular updates; Stream of changes | 5.1 |
+| Decide how often a pipeline runs. | Fixed schedule; On each change; On demand after a signal | 5.2 |
+| Choose where embeddings are stored. | Extension of the existing database; Existing search engine with vectors; Specialized vector store | 5.3 |
+| Decide what happens when a data check fails. | Stop and use the last good state; Continue and mark; Exclude the affected part | 5.4 |
+| Choose what is mainly done with confirmed feedback. | Repair sources and rules; Add evaluation cases; Use as training examples | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Retrieval and Knowledge Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the method of division. | Fixed length with overlap; Along the structure; Small passage, large context | 6.1 |
+| Decide how the search by meaning is operated. | Embedding from the provider, index in the database; Own embedding model; No search by meaning | 6.2 |
+| Determine the depth of the search for a use. | One method, few passages; Hybrid with reranker; Search in several rounds by the model | 6.3 |
+| Choose how the system obtains structured facts. | Prepared queries; Generated queries; Knowledge graph | 6.4 |
+| Decide where permissions are checked. | Rights as attributes in the index; Check in the source for each hit; Separate index per group | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Context Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how generously the context is filled. | Small, strictly selected; Complete document; Several small steps | 7.1 |
+| Choose how desired behaviour is conveyed. | Rules with reasons; Examples; Trained model | 7.2 |
+| Decide who selects the context. | Code, by fixed rules; Search by the question; The model, with tools | 7.3 |
+| Choose how a long history is handled. | Cut after a number of messages; Compact with a fixed form; Notes and separate contexts | 7.4 |
+| Determine how long a session keeps its context. | Each question on its own; Session per case or person; Continuing over days | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Integration and Tool Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how the model obtains its tools. | Few fixed tools; Search for tools as required; Writing and running code | 8.1 |
+| Decide how a system is offered to AI applications. | Direct function; Own MCP server; Server of a supplier | 8.2 |
+| Determine where a rule for tools is enforced. | In the system of record; In the gateway; In the application | 8.3 |
+| Choose how current data reach the assistant. | Direct query to the system; Copy for reading; Short cache | 8.4 |
+| Choose how an action is carried out from a conversation. | Immediately, with an answer; Order with number and notification; Through a process engine | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Predictive ML Solutions
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how the forecast becomes a decision. | People see it as information; Proposal that can be changed; Automatic within limits | 9.1 |
+| Choose the basis of a ranking. | Rules and popularity; Learned ranking with context; Language model as ranker | 9.2 |
+| Decide which kind of model classifies. | Rules; Trained small model; Language model | 9.3 |
+| Choose the way of calculating by the time that remains for a reaction. | Batch; Online; Streaming | 9.4 |
+| Choose the division of labour between the two families. | Predictive only; Generative reads, predictive calculates; Predictive calculates, generative explains | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Agent Architecture Patterns
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the degree of freedom. | Workflow with model steps; Workflow with a free step; Agent with a frame | 10.1 |
+| Determine how the end of a task is recognized. | Code checks a criterion; Second model evaluates; Person accepts | 10.2 |
+| Decide how far ahead an agent plans. | No plan, step by step; Plan with adaptation; Fixed plan, approved | 10.3 |
+| Choose how an action is released to the agent. | Approval of every case; Limits with samples; Free with monitoring | 10.4 |
+| Decide where agents are used first in an enterprise. | Internal, reading only; Internal with approval; Towards customers with limits | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Multi-Agent Systems and Protocols
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide whether a task is divided among several agents. | One agent; One agent with subtasks; Several independent agents | 11.1 |
+| Choose who coordinates. | Code; Central agent; Agents among themselves | 11.2 |
+| Determine how two agents are connected. | One as a tool of the other; Common state, managed by code; Agent protocol | 11.3 |
+| Choose how agents share knowledge about a task. | Only through assignments and results; Common record with rules; Direct messages | 11.4 |
+| Determine where a group's work is checked. | At every transition, by code; At the end, by a model with other information; At the end, by a person | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Memory and State Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how much a system remembers. | Only the current session; Open cases; Lasting preferences | 12.1 |
+| Choose where the state of long tasks is kept. | Table in the existing database; Process engine; Checkpoints of the agent framework | 12.2 |
+| Choose the form in which lasting information is stored. | Named fields; Short confirmed statements; Statements with time and relationships | 12.3 |
+| Determine who decides on what is remembered. | Only on explicit request; Proposal with confirmation; Automatic for permitted fields | 12.4 |
+| Decide how memory is shared among several users. | Strictly personal; Shared within a team; Shared by all after release | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Human-AI Interaction Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where users meet the system. | Within the existing application; Separate assistant; In the background with results | 13.1 |
+| Choose how a proposal is presented. | Result with source; Result with marked doubts; Own judgement first | 13.2 |
+| Choose the oversight for an action of an agent. | Approval of each case; Delay with a right to object; Limits, samples and alarms | 13.3 |
+| Choose how a case reaches a person. | Directly, during the conversation; Callback at an agreed time; Case in a queue with a message | 13.4 |
+| Choose how the presence of AI is made visible. | Notice at the start and permanent sign; Mark on each contribution; Explanation on request | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Evaluation Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where the effort for evaluation goes first. | Complete system; Parts; Effect in operation | 14.1 |
+| Choose how the reference set is built. | Small, written by experts; Large, sampled from operation; Generated from tables and variants | 14.2 |
+| Choose the instrument for a criterion. | Code; Model judge; People | 14.3 |
+| Choose who assesses. | Specialists from the business; Trained external assessors; Users in operation | 14.4 |
+| Choose what happens if a gate shows a narrow result. | Block automatically; A named person decides; Release to a small share of users | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Safety and Guardrail Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how a harm is prevented. | Remove the ability; Enforce a rule before the effect; Detect and react | 15.1 |
+| Choose the instrument for a check of text. | Rules and lists; Small specialized model; Large model with a criterion | 15.2 |
+| Choose where the rules for actions are enforced. | In the system that acts; In a common gateway for tools; In the frame of the agent | 15.3 |
+| Choose what happens if a guardrail does not answer. | Stop the request; Continue with reduced abilities; Continue and check afterwards | 15.4 |
+| Choose how strictly a guardrail intervenes. | Strict, many findings; Moderate, with restriction; Lenient, with observation | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Security and Privacy by Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the depth of the threat analysis. | Short check with channels and worst case; Workshop with data flow and catalogue; Workshop plus external test | 16.1 |
+| Choose how the effect of injection is contained. | Remove one of the three abilities; Separate reader and actor; Person confirms the critical step | 16.2 |
+| Choose with whose rights an agent works. | Delegated rights of the person; Own narrow rights; Both, the smaller set applies | 16.3 |
+| Choose how much content is stored in traces. | No content, only technical data; Content with personal data removed; Full content, few readers, short period | 16.4 |
+| Choose where knowledge about persons is stored. | Only in the system of record, read when needed; In the memory of the assistant; In the model by training | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Performance, Latency and Capacity
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose what is promised to the user. | Fast first word; Fast complete result; Reliable time later | 17.1 |
+| Choose how repeated questions are answered. | Prepared answers; Cache with fields as the key; Semantic cache | 17.2 |
+| Choose how requests are distributed among models. | One model for the step; Routing before the call; Cascade with examination | 17.3 |
+| Choose how capacity is obtained from a provider. | On demand; Reserved; Two providers | 17.4 |
+| Choose where a model runs. | Interface of a model provider; Open model operated by a service; Own hardware | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Cost Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where the search for savings begins. | Failure cost and human work; Hidden consumption; Price per call | 18.1 |
+| Choose the unit for the regular report. | Cost per solved case; Cost per user and month; Cost per call | 18.2 |
+| Choose how a system that is too expensive is changed. | Revise the process; Smaller models per step; Reduce the scope | 18.3 |
+| Choose what happens when a daily limit is reached. | Hard stop; Switch to a simpler mode; Alert and a person decides | 18.4 |
+| Choose how the cost of long agent tasks is limited. | Divide into independent runs; Summarize the history regularly; Fixed process with few free steps | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Reliability and Resilience
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose what happens when a helpful part fails. | Continue without it and say so; Continue without it and record it; Stop | 19.1 |
+| Choose how a second model is kept ready. | Constantly in use with a small share; Tested monthly, otherwise unused; None, only the mode without a model | 19.2 |
+| Choose how a changed model version is handled. | Fixed version until its end; Regular change after a test; Name that moves along | 19.3 |
+| Choose what is agreed with the users of a system. | Availability and time only; Shares of useful results with samples; No agreement, only published values | 19.4 |
+| Choose what happens to tasks in progress during an outage. | Wait for the first model; Continue with the second model; Hand over to people | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Deployment and Release Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how close the evaluation environment is to production. | Same index, same model, imitated tools; Reduced index; Production itself with marked test users | 20.1 |
+| Choose where instructions are kept. | In the repository with the code; In a register with versions, loaded at start; In the database, changeable at any time | 20.2 |
+| Choose how releases are timed. | Each change alone, as soon as ready; Collected, for example every week; Fixed dates with a freeze | 20.3 |
+| Choose how a new version is introduced. | Shadow, then steps; Steps only; All at once after the evaluation | 20.4 |
+| Choose how long the previous version is kept ready. | Running in parallel for some days; Stored, can be started in minutes; Rebuilt from the repository | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Observability and Production Evaluation
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose what is recorded of the contents. | Structure and identifiers only; Contents without personal details; Complete contents, protected | 21.1 |
+| Choose the basis for telemetry. | Open conventions with an adapter; Format of a platform; Own format | 21.2 |
+| Choose how much of the operation is assessed. | All cases by rules, a sample by judge; All cases by judge; People only, few cases | 21.3 |
+| Choose who is on call for the quality of an AI system. | The team that builds it; Central operation with instructions; Office hours, with automatic switching off | 21.4 |
+| Choose which incidents are examined in depth. | All above a level of damage; Serious ones and selected near misses; All of them | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: System Governance and Evidence
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how documentation is produced. | Generated facts, written reasons; Written by hand with a checklist; Written by a central department | 22.1 |
+| Choose who gets to see the system card. | Public; Internal, for all employees; For examiners and partners on request | 22.2 |
+| Choose where records are stored. | Central store for all AI systems; With each system, common format; At the supplier | 22.3 |
+| Choose how to deal with a use at the boundary of high risk. | Fulfil the requirements anyway; Change the design so that it is clearly outside; Document why it is not high-risk | 22.4 |
+| Choose how much is disclosed on request. | Exactly what was asked, with context; The complete file; Summary and offer of a conversation | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Evolving AI Systems
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose when a model is replaced. | As soon as a better one has been tested; Once a year at a fixed time; Only before the end date | 23.1 |
+| Choose how to deal with a debt that has been found. | Pay now; Pay at the next occasion; Accept | 23.2 |
+| Choose how a system is looked after following the first year. | Own team, regular rounds; Care by a common team; Only corrections and model changes | 23.3 |
+| Choose how a system is brought to an end. | Pauses of increasing length, then the end; Fixed date with a successor; Immediately | 23.4 |
+| Choose how to deal with a new ability of the models. | Test at once with one's own cases; Adopt early in one harmless use; Wait until standards exist | 23.5 |
+
+: Decisions from Chapter 23

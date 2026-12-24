@@ -91,11 +91,11 @@ work at the same time.
 **Purpose.** It shows that many good parts can make up a mediocre whole.
 
 **What it includes.** Multiplication of the individual values, as in the table. A distinction
-between necessary and helpful parts: if the ranking fails, the unranked order is used. Each
-helpful part has a time limit, after which work continues without it. The number of necessary parts
-is reduced before each of them is improved. The values are measured from one's own point of view and
-not copied from a contract. The path to the provider also belongs to them. {SA:14.2}
-explains the usual measures and their agreements.
+between necessary and helpful parts: if the ranking fails, the unranked order is used. Each helpful
+part has a time limit, after which work continues without it. The number of necessary parts is
+reduced before each of them is improved. The values are measured from one's own point of view and
+not copied from a contract. The path to the provider also belongs to them. {SA:14.2} explains the
+usual measures and their agreements.
 
 | Necessary parts | Each 99.5% available | Each 99.9% available |
 | ---: | ---: | ---: |
@@ -182,8 +182,7 @@ and continues to work.
 ### 19.2.1 Recognizing the Failure
 
 **Definition.** Failure detection decides from one's own observations whether a provider is usable
-at
-the moment.
+at the moment.
 
 **Purpose.** It triggers the right reaction within seconds and not after a telephone conference.
 
@@ -205,19 +204,17 @@ day ends the discussion. It may be imperfect. It is available immediately.
 
 **Purpose.** It treats a short disturbance differently from a long one.
 
-**What it includes.** First, one repetition after a short, random wait, for reading calls only.
-Then a breaker: if errors accumulate, no further calls are made for some time, except for individual
+**What it includes.** First, one repetition after a short, random wait, for reading calls only. Then
+a breaker: if errors accumulate, no further calls are made for some time, except for individual
 probes. Then the alternative. Finally, the simplified mode (Chapter 15). Each step has a time limit
 that fits into the total budget (Chapter 17). Michael Nygard described these patterns for ordinary
 systems. For models, two features are added. Repetition costs money, and the second answer may
-differ
-from the first. The sequence is implemented once, in the gateway.
+differ from the first. The sequence is implemented once, in the gateway.
 
 **Why it is needed.** If each application invents its own reaction, twelve variants arise. Three
 repeat endlessly, two never switch, and one switches after a single error. In an outage, they
 disturb each other. One common sequence is less elegant than the best of the twelve. But it is
-known,
-tested, and can be explained at three in the morning.
+known, tested, and can be explained at three in the morning.
 
 ### 19.2.3 The Second Model
 
@@ -275,8 +272,7 @@ switch, the alternative and the return.
 **What it includes.** Start small: one application, in the morning, announced. Later without notice
 and with everything. Not only a model is switched off but also a region, a login or an index.
 Measures: time until recognition, time until the switch, errors, quality in the alternative, tasks
-in
-progress. The return is part of it, with a gradual increase, since the recovering provider is
+in progress. The return is part of it, with a gradual increase, since the recovering provider is
 overloaded at first. A list of findings with owners. {SA:14.4} describes such experiments in
 general. At least two per year for critical systems.
 
@@ -290,9 +286,8 @@ service on a Wednesday at ten. The gateway switched after 35 seconds. The answer
 quality was as expected. After twelve minutes, the second provider began to reject requests. The
 quota had been calculated for the average and not for ten in the morning. The simplified mode took
 over and showed only passages. An employee called and asked who had improved the assistant, as it
-was
-now so pleasantly brief. The quota was tripled. The comment went to the product owner, who shortened
-the answers two weeks later.
+was now so pleasantly brief. The quota was tripled. The comment went to the product owner, who
+shortened the answers two weeks later.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Switching off as the test. The first model is blocked, the second one answers, and the exercise has
@@ -342,9 +337,8 @@ approximate speed are noted.
 
 **Why it is needed.** "The model has become worse" is the usual suspicion. At the retailer, it was
 right in one of five cases. The wrong diagnosis leads to weeks of work on instructions, while the
-cause is a
-document that nobody has updated since the spring. A table with five rows and one measurement each
-answers the question in an hour.
+cause is a document that nobody has updated since the spring. A table with five rows and one
+measurement each answers the question in an hour.
 
 ### 19.3.2 Changes at the Provider
 
@@ -409,12 +403,11 @@ correction and to the new test case.
 
 **Purpose.** It prevents weeks of watching.
 
-**What it includes.** Three levels: watch, examine, act, each with a value and a deadline. On
-"act", the scope is first limited, for example by removing the topic or using the previous version
-(Chapter 20). Then the cause is sought (Chapter 21). A question about the past: since when, and who
-was affected? Information to these people if the consequences matter. A new canary case. A
-reflection
-on why it was not noticed earlier. For learning systems, new training is one possible answer and not
+**What it includes.** Three levels: watch, examine, act, each with a value and a deadline. On "act",
+the scope is first limited, for example by removing the topic or using the previous version (Chapter
+20). Then the cause is sought (Chapter 21). A question about the past: since when, and who was
+affected? Information to these people if the consequences matter. A new canary case. A reflection on
+why it was not noticed earlier. For learning systems, new training is one possible answer and not
 the first.
 
 **Why it is needed.** A slow decline has no moment at which it becomes an incident. In each weekly
@@ -482,8 +475,7 @@ from their own work that nobody is right every time, and they are grateful for a
 ### 19.4.2 Measuring by Samples
 
 **Definition.** Quality indicators for operation are estimated from samples, with an uncertainty
-that
-belongs to the report.
+that belongs to the report.
 
 **Purpose.** They make a statement possible although not every result can be examined.
 
@@ -513,10 +505,9 @@ permits within a period.
 
 **What it includes.** Two separate budgets: for unavailability and for quality. At 99.5%, the first
 is about 3.6 hours a month. At 94% useful answers and 9,000 questions a day, the second is 540 a
-day.
-The speed of consumption triggers alarms. An agreement on what happens when a budget has been used
-up: no new functions, work on reliability only. Unused budget may be used for experiments, such as a
-new model for a small group. {SA:14.2} describes the method with its usual alarm values.
+day. The speed of consumption triggers alarms. An agreement on what happens when a budget has been
+used up: no new functions, work on reliability only. Unused budget may be used for experiments, such
+as a new model for a small group. {SA:14.2} describes the method with its usual alarm values.
 
 **Why it is needed.** "540 useless answers a day" sounds alarming, and it is what was agreed. The
 number makes it possible to speak about it. Is this acceptable? What would 270 cost? Without a
@@ -539,8 +530,7 @@ alternative.
 
 **Why it is needed.** A sales department promises a partner 99.9% for an assistant that rests on a
 service with 99.5%. This is arithmetic that cannot work out, and it is found in signed contracts.
-The
-second surprise is the credit. For five hours without an assistant in the Christmas business, a
+The second surprise is the credit. For five hours without an assistant in the Christmas business, a
 retailer received 212 euros. The contract had been fulfilled to the letter.
 
 ### 19.4.5 Informing Users
@@ -551,8 +541,7 @@ general.
 **Purpose.** It enables them to adapt their behaviour.
 
 **What it includes.** In general: what the system does well, and where checking is worthwhile. At
-the
-moment: a restriction in plain words, where the user is. Afterwards: a correction for people who
+the moment: a restriction in plain words, where the user is. Afterwards: a correction for people who
 received a wrong result, if it matters. A status page for internal users with quality beside
 availability. The same facts for the service staff before customers call. No apology without a
 statement on what happens next. Honest statements about uncertainty do not damage trust in the long
@@ -561,17 +550,16 @@ run, whereas a single concealed week does.
 **Why it is needed.** On the day after a faulty release, 1,900 customers have a wrong delivery date.
 The team corrects the error and is relieved. The 1,900 are still waiting at home on the wrong day.
 The technical correction ends the cause and not the consequence. Whoever can find the affected
-people
-in the trace can write to them. This is the last step of every recovery, and it is often forgotten.
+people in the trace can write to them. This is the last step of every recovery, and it is often
+forgotten.
 
 **Example.** The assistant for product questions had a target of 95% useful answers per month. In
 the second week of May, the sample showed 91%. The quality budget for the month was consumed by the
 19th. According to the agreement, the team stopped a planned function, a comparison of products with
 pictures, and searched for the cause. A supplier had delivered 6,000 data sheets in a new layout, in
 which units were missing. The correction took four days. The product owner was not enthusiastic
-about
-the postponement. She admitted later that without the rule, there would have been a comparison with
-pictures and wrong centimetres.
+about the postponement. She admitted later that without the rule, there would have been a comparison
+with pictures and wrong centimetres.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 One number for everything. "Our AI has a reliability of 97.3%." This was calculated from
@@ -605,11 +593,10 @@ continued elsewhere after an interruption.
 
 **What it includes.** The stored state: goal, completed steps with results, open steps, budget used,
 versions. Storage before and after each action with an effect. Storage under one's own control and
-not
-only in the session of a provider. Results of the model are stored as well, since a repetition would
-produce different ones. Tools for this have existed for ordinary processes for years, and since 2025
-they have been widely used for agents. The rule from Chapter 12 applies: state in fields, not as a
-transcript of the conversation.
+not only in the session of a provider. Results of the model are stored as well, since a repetition
+would produce different ones. Tools for this have existed for ordinary processes for years, and
+since 2025 they have been widely used for agents. The rule from Chapter 12 applies: state in fields,
+not as a transcript of the conversation.
 
 **Why it is needed.** After 40 minutes, the server is restarted because of an update. Without a
 stored state, the agent begins again, with other words, other steps and a second email to the
@@ -682,8 +669,7 @@ consistent state after a major loss.
 **Purpose.** It prepares for the day on which more than one process is gone.
 
 **What it includes.** What must be backed up: configuration, instructions, evaluation cases, state
-of
-the tasks, memory, register of derived data. What can be created again: indexes and vectors, with
+of the tasks, memory, register of derived data. What can be created again: indexes and vectors, with
 the time needed. This time is measured, as for large collections it can be days. The order: state
 before agents, rights before search. A deletion list that is applied after restoring (Chapter 16). A
 check with the canary cases before users return. Targets for the permitted loss and the permitted
@@ -692,19 +678,17 @@ duration. {SA:12.4} describes recovery in general.
 **Why it is needed.** "The index can be rebuilt from the documents at any time." This is true. For
 two million passages, it takes 31 hours, if the provider for the vectors permits the quota and its
 model still exists in that version. Nobody had calculated this. A copy of the index costs a few
-euros
-a month and is restored in 20 minutes. Such calculations are made on a quiet afternoon or on the
-worst day of the year.
+euros a month and is restored in 20 minutes. Such calculations are made on a quiet afternoon or on
+the worst day of the year.
 
 **Example.** The agent for supplier master data processed 800 changes a night. After an update of
 the platform, the process stopped at number 312. The night shift started it again, and it began with
 number one. The target system recognized 290 repetitions by their identifiers. For 22 others, there
 was none, since the tool for bank details had been added later. These 22 suppliers received a second
 letter asking for confirmation. Eleven called, two of them suspecting fraud. The identifier has
-since
-been mandatory for every tool that has an effect, and the platform rejects registrations without it.
-In the next test, the run was interrupted 50 times at random points. The result was the same each
-time.
+since been mandatory for every tool that has an effect, and the platform rejects registrations
+without it. In the next test, the run was interrupted 50 times at random points. The result was the
+same each time.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The state at the provider. The session with its history is comfortably stored in the provider's
@@ -759,12 +743,10 @@ more often than usual. The callers all had the same question. Where was the labe
 
 The trace provided the explanation. For a return, two tools are needed: one creates the return, and
 the other sends the label. The first model calls them one after the other. The second model calls
-both
-in a single message, which its interface permits and which even saves time. The frame of the agent
-had been written for the first model. It executed the first call and ignored the second, without an
-error. The model received one result, assumed that both had been completed, and wrote: "Your label
-is
-on its way to you by email." This happened 640 times.
+both in a single message, which its interface permits and which even saves time. The frame of the
+agent had been written for the first model. It executed the first call and ignored the second,
+without an error. The model received one result, assumed that both had been completed, and wrote:
+"Your label is on its way to you by email." This happened 640 times.
 
 There was a second group. When the switch took place, 312 conversations were in progress. Their
 history was stored in the session of the first provider. The second model began without knowledge.
@@ -779,8 +761,7 @@ morning, when no conversation was in progress.
 Five changes followed. The history is now stored by the retailer in a neutral format, and each
 adapter translates it for its model. An unknown or additional tool call is an error and is no longer
 ignored. The agent may only say that something has been done if the system of record confirms it.
-The
-sentence is created by code from the confirmed state. The second model handles 3% of all returns
+The sentence is created by code from the confirmed state. The second model handles 3% of all returns
 every day. And 45 tool cases have been added to the evaluation. They contain parallel calls, empty
 results and a change of model in the middle of the conversation. In the first run, 11 of the 45
 failed.

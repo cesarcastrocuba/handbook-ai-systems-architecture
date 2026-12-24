@@ -65,8 +65,8 @@ from its own field.
 
 **What it includes.** The classes in the table, with at least one concrete sentence for each: "The
 assistant recommends mixing two cleaning agents." General lists help against blind spots. The
-*Generative AI Profile* of NIST from 2024 names twelve risks, from invented statements to the way
-in which people rely on a system. The list is long, and most entries will not apply. It must be
+*Generative AI Profile* of NIST from 2024 names twelve risks, from invented statements to the way in
+which people rely on a system. The list is long, and most entries will not apply. It must be
 possible to say why. Severity and reversibility are noted, as in Chapter 2.
 
 | Class | Example in retail | First line of defence |
@@ -232,8 +232,7 @@ person takes over.
 **Why it is needed.** Most products know only two states, green and red. "Sorry, I can't help with
 that" is the most frequent sentence of cautious systems, and the most useless. The person still has
 the problem and now also has the feeling of having done something wrong. A guardrail without a
-second
-half shifts the harm to someone who did not cause it.
+second half shifts the harm to someone who did not cause it.
 
 ### 15.2.4 The Arithmetic of Rare Events
 
@@ -288,9 +287,8 @@ forbidden claims that were found rose, because the team had used the savings for
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The purchased filter with standard settings. It was trained on discussions on the internet, and your
-customers write about knives, bleach, bathing suits and blood sausage. Run it silently for two
-weeks over real messages and read everything that it would have blocked. Only then decide on the
-settings.
+customers write about knives, bleach, bathing suits and blood sausage. Run it silently for two weeks
+over real messages and read everything that it would have blocked. Only then decide on the settings.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -638,8 +636,7 @@ enforcing them.
 
 **What it includes.** Two to four weeks of operation, or a sufficient number of findings. Reading a
 sample of the findings, at least 200, by people who know the business. Division into justified,
-wrong
-and unclear. Evaluation by group: language, country, topic. Adjustment of the threshold. Then
+wrong and unclear. Evaluation by group: language, country, topic. Adjustment of the threshold. Then
 enforcement in steps, beginning with the clearest rule. The same procedure for each later change of
 the rule or the model behind it. Exceptions apply for urgent dangers, followed by a review within
 days.
@@ -674,8 +671,7 @@ dangerous mixtures. In shadow mode, it reported 1,100 messages in three weeks. T
 lighters, which is to say for the range of the department. The filter had learned these words as
 signs of danger. The team reversed the approach. Eleven combinations of substances are now
 recognized by code and answered with the text of the poison centre. All other questions are free.
-The
-filter was never switched on.
+The filter was never switched on.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Counting prevented attacks. The monthly report says "4,200 attacks blocked", and the number grows.
@@ -724,10 +720,9 @@ the agent rose by one point, since blocked conversations were not counted.
 
 **Failure scenario.** In the seventh week, a doctor from an emergency practice wrote a letter by
 post to the management. She had treated two patients with burns from the same kettle within ten
-days.
-The lid of this kettle, an own brand of the retailer, came loose when pouring. One of the patients
-had said that the company's assistant had "hung up" on him. The product safety department knew
-nothing of any accident.
+days. The lid of this kettle, an own brand of the retailer, came loose when pouring. One of the
+patients had said that the company's assistant had "hung up" on him. The product safety department
+knew nothing of any accident.
 
 The search in the blocked conversations took an hour. "The lid came off and I burned my hand, there
 is blood on the photo" had been classified as dangerous content. "Somebody will get killed by this

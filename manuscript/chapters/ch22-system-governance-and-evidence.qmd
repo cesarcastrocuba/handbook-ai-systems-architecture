@@ -25,9 +25,8 @@ fourteen months.
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Create evidence where the fact arises, and connect it to the version. What a machine knows, a
-machine
-should write: versions, results, approvals, numbers. People write what only they know: purpose,
-reasons, limits. Each statement has a source and a date on which it expires.
+machine should write: versions, results, approvals, numbers. People write what only they know:
+purpose, reasons, limits. Each statement has a source and a date on which it expires.
 :::
 
 ## 22.1 Technical Documentation {#sec-technical-documentation}
@@ -40,17 +39,15 @@ system. This section states what it contains and how it stays true.
 ### 22.1.1 Questions Before Chapters
 
 **Definition.** Question-led documentation is organized by the questions its readers will ask and
-not
-by the structure of a template.
+not by the structure of a template.
 
 **Purpose.** It prevents pages that nobody needs, and gaps that everybody notices.
 
 **What it includes.** The readers in the table with their questions. For each question, a place
-where
-the answer is, and only one. The other places refer to it. A first page with the most important
-facts: purpose, users, limits, responsible persons, current version, last evaluation. {SA:5.3}
-discusses scope and form in general. The special questions in AI systems concern the origin of the
-data, measured quality, limits of use and supervision by people.
+where the answer is, and only one. The other places refer to it. A first page with the most
+important facts: purpose, users, limits, responsible persons, current version, last evaluation.
+{SA:5.3} discusses scope and form in general. The special questions in AI systems concern the origin
+of the data, measured quality, limits of use and supervision by people.
 
 | Reader | Asks | Finds it in |
 | :--- | :--- | :--- |
@@ -61,11 +58,9 @@ data, measured quality, limits of use and supervision by people.
 | Affected person | What was decided about me? | Record of the case |
 
 **Why it is needed.** A template with 60 headings is filled in with 60 paragraphs. Under
-"robustness",
-it says that the system is robust. Nobody has asked this question, and no reader learns anything.
-If,
-on the other hand, the heading is "What happens if the search finds nothing?", an honest answer
-almost writes itself.
+"robustness", it says that the system is robust. Nobody has asked this question, and no reader
+learns anything. If, on the other hand, the heading is "What happens if the search finds nothing?",
+an honest answer almost writes itself.
 
 ### 22.1.2 The Design and Its Reasons
 
@@ -97,10 +92,9 @@ data at each release.
 segment, gates passed, approvals with names, open deviations. The list of tools with rights comes
 from the register and the sources from the index. The drawing of the data flows comes from the
 configuration, as far as possible. The output is a readable page and a file for machines. It bears
-the number
-of
-the bundle and cannot be edited afterwards. Whoever wants to change a statement has to change the
-system. The generation is a station of the pipeline: without the page, there is no release.
+the number of the bundle and cannot be edited afterwards. Whoever wants to change a statement has to
+change the system. The generation is a station of the pipeline: without the page, there is no
+release.
 
 **Why it is needed.** Every document that is maintained by hand becomes wrong. It is only a question
 of when. The person responsible has a release on Thursday and wants to adapt the document on Friday.
@@ -128,15 +122,13 @@ sentence can only come from a person. It should be short, and it should have cos
 ### 22.1.5 One Source, Several Outputs
 
 **Definition.** Evidence reuse derives the forms required by different regulations and customers
-from
-one common set of facts.
+from one common set of facts.
 
 **Purpose.** It avoids contradictions between documents and multiple work.
 
 **What it includes.** A collection of statements with identifiers, sources and dates. Views on it
-for
-the AI Act, data protection, information security, customers and works council. A table that shows
-which statement fulfils which requirement. The book *Enterprise AI Governance* describes the
+for the AI Act, data protection, information security, customers and works council. A table that
+shows which statement fulfils which requirement. The book *Enterprise AI Governance* describes the
 common controls behind it. The view adds an order and wording but no facts. If a fact changes, all
 the views become new. {SA:4.9} describes the general principle of evidence that is ready at any
 time.
@@ -147,11 +139,10 @@ Each was right on the day on which it was written. An examiner needs ten minutes
 contradiction. After that, they believe none of the three.
 
 **Example.** The documentation of the copilot had 210 pages in 14 files. A new developer was asked
-to
-note for two weeks what she looked up. She had opened four of the 14 files. She had found answers to
-11 of 38 questions there, and she had asked colleagues the others. The team turned her 38 questions
-into the table of contents. The new documentation has 31 pages, of which 12 are generated at each
-release. The old files were archived and have been asked for once. It was a question about a
+to note for two weeks what she looked up. She had opened four of the 14 files. She had found answers
+to 11 of 38 questions there, and she had asked colleagues the others. The team turned her 38
+questions into the table of contents. The new documentation has 31 pages, of which 12 are generated
+at each release. The old files were archived and have been asked for once. It was a question about a
 company logo.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -193,9 +184,9 @@ to those who build systems with them. It covers capabilities, limits and technic
 information belongs in the file.
 
 **Why it is needed.** The cards of large models are now over 100 pages long and are read by very few
-people. They deal in detail with risks that do not concern a retailer. The statement that a
-language of a small country was not evaluated may be in a table on page 87. For one of the nine
-countries, this is the only sentence that matters.
+people. They deal in detail with risks that do not concern a retailer. The statement that a language
+of a small country was not evaluated may be in a table on page 87. For one of the nine countries,
+this is the only sentence that matters.
 
 ### 22.2.2 The System Card
 
@@ -261,8 +252,7 @@ names the frameworks that recommend such lists.
 
 **Why it is needed.** A provider announces the end of a model with 60 days' notice. In enterprise A,
 a query gives six systems and their owners. In enterprise B, an email goes to 400 people. After
-three
-weeks, eleven systems are known. The twelfth reports itself on day 61.
+three weeks, eleven systems are known. The twelfth reports itself on day 61.
 
 ### 22.2.5 Reading Other People's Cards
 
@@ -287,15 +277,14 @@ retailer had asked.
 department. It said that the assistant "supports colleagues reliably in all situations". The works
 council asked for a section on weaknesses. The team resisted for a week and then wrote three points:
 it knows no prices or local agreements, it is weaker in questions with several articles, and it may
-be wrong when it sounds certain. The card was printed and hung beside
-the devices. Questions about prices fell by 80%. The number of users rose slightly. A store manager
-explained this at a meeting: "Since I have known what it can't do, I believe it about the rest."
+be wrong when it sounds certain. The card was printed and hung beside the devices. Questions about
+prices fell by 80%. The number of users rose slightly. A store manager explained this at a meeting:
+"Since I have known what it can't do, I believe it about the rest."
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The card without a date. It describes the model of the pilot, with its results from that time, and
-is
-now in every presentation. Print version and date in the same size as the title. A number without a
-date is an advertisement.
+is now in every presentation. Print version and date in the same size as the title. A number without
+a date is an advertisement.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -323,12 +312,10 @@ and a fixed purpose.
 **Purpose.** It remains credible when operation and memory have long moved on.
 
 **What it includes.** The comparison in the table. The record is smaller and stricter than the
-trace.
-It contains what will be asked about: which version, which input, which result, which person
-decided,
-when. It refers to the documents of the time by identifiers and versions, and these are kept as
-well. It is written at the moment of the event, by the system and not by the person who is checked.
-Subsequent additions are visible as additions, with a new date.
+trace. It contains what will be asked about: which version, which input, which result, which person
+decided, when. It refers to the documents of the time by identifiers and versions, and these are
+kept as well. It is written at the moment of the event, by the system and not by the person who is
+checked. Subsequent additions are visible as additions, with a new date.
 
 | | Trace | Record |
 | :--- | :--- | :--- |
@@ -346,8 +333,7 @@ cost little if they are planned from the start.
 ### 22.3.2 Which Events Are Recorded
 
 **Definition.** The logging scope determines the events that must be recorded for traceability
-during
-the entire life of the system.
+during the entire life of the system.
 
 **Purpose.** It makes sure that risks, changes and supervision can be reconstructed.
 
@@ -359,26 +345,23 @@ logging in AI systems, was in the final stage of approval at the end of 2026. Th
 useful for other systems as well. For agents, each action with an effect is added, with its mandate.
 
 **Why it is needed.** Recording is often equated with "log everything". Then there are terabytes,
-and
-the most important event is missing: that the recruiter did not follow the recommendation, and why.
-A list of events that is derived from the questions is short. For the retailer's returns agent, it
-has 14 entries.
+and the most important event is missing: that the recruiter did not follow the recommendation, and
+why. A list of events that is derived from the questions is short. For the retailer's returns agent,
+it has 14 entries.
 
 ### 22.3.3 How Long
 
 **Definition.** A retention schedule assigns a period, a reason and a manner of deletion to each
-kind
-of record.
+kind of record.
 
 **Purpose.** It resolves the conflict between the duty to keep and the duty to delete.
 
 **What it includes.** For high-risk systems, at least six months for the automatically generated
-logs,
-for providers and deployers. Other laws may require more. The technical documentation has to be kept
-for ten years after the system has been placed on the market or put into service. For personal data:
-no longer than necessary for the purpose. The solution lies in separation: the record contains a
-pseudonym, and the assignment to the person is deleted earlier. In a dispute, a hold stops the
-deletion for certain cases. Deletion itself is recorded.
+logs, for providers and deployers. Other laws may require more. The technical documentation has to
+be kept for ten years after the system has been placed on the market or put into service. For
+personal data: no longer than necessary for the purpose. The solution lies in separation: the record
+contains a pseudonym, and the assignment to the person is deleted earlier. In a dispute, a hold
+stops the deletion for certain cases. Deletion itself is recorded.
 
 **Why it is needed.** Two departments are right. One wants to keep everything, since an authority
 might ask. The other one wants to delete everything, since a customer has the right to it. Without a
@@ -399,8 +382,7 @@ is a change noticed? Gaps are recorded too, for instance if the recording was do
 honest gap is less harmful than a closed one.
 
 **Why it is needed.** Before an audit, 31 missing notes on supervision were added at the retailer,
-in
-good faith and with the correct content. They bore the date of the event and not the date of the
+in good faith and with the correct content. They bore the date of the event and not the date of the
 entry. The book *Enterprise AI Governance* tells how it was disclosed. The architecture could have
 prevented it. A system that sets the time itself cannot be backdated, not even with good intentions.
 
@@ -414,9 +396,9 @@ what they decided.
 **What it includes.** What was displayed to the person, in the version of that time. The
 recommendation of the system. The decision and, in the event of a deviation, a short reason. The
 duration. Everything arises as a by-product of the work and not through an additional form. The
-evaluation shows patterns: share of deviations, time, planted errors (Chapter 13). It is agreed
-with employees what the data is used for. It is not used for measuring individuals. The person can
-see their own records.
+evaluation shows patterns: share of deviations, time, planted errors (Chapter 13). It is agreed with
+employees what the data is used for. It is not used for measuring individuals. The person can see
+their own records.
 
 **Why it is needed.** "A human always decides" is a sentence that stands in many descriptions. If
 the record shows 1,200 confirmations with an average of four seconds, it has been refuted. That is
@@ -424,17 +406,15 @@ unpleasant and valuable. The enterprise discovers it itself, a year before someb
 
 **Example.** A customer claimed in a dispute that the returns agent had promised a full refund and
 later paid only half. The trace of the conversation had been deleted after 90 days, and the
-complaint
-came on day 140. The record existed. It contained the case, the bundle, the version of the rule, the
-two photos as identifiers, the amount and the confirmed message to the customer. The
+complaint came on day 140. The record existed. It contained the case, the bundle, the version of the
+rule, the two photos as identifiers, the amount and the confirmed message to the customer. The
 message said: "We are refunding half of the price, as the packaging is missing." The customer
 remembered another conversation, with another retailer. The matter was closed within a day. The
 lawyer of the retailer asked whether the other systems could also do that. Two of nine could.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Recording the result without the basis. The record says: "Application placed in group C." It does
-not
-say on which version of the criteria this was based, and the criteria were changed in June. The
+not say on which version of the criteria this was based, and the criteria were changed in June. The
 decision can no longer be explained, only repeated with other rules. Each record names the versions
 of the rules and sources used.
 :::
@@ -459,8 +439,7 @@ the person who has to build. It does not replace legal advice.
 ### 22.4.1 Who Has Which Role
 
 **Definition.** The regulatory role states whether an enterprise is the provider or the deployer of
-a
-system in the sense of the AI Act.
+a system in the sense of the AI Act.
 
 **Purpose.** It decides who has to build and prove, and who has to use correctly and supervise.
 
@@ -468,16 +447,14 @@ system in the sense of the AI Act.
 name or uses it itself. The deployer uses it under its own responsibility. A deployer becomes a
 provider if it puts its name on a high-risk system or changes it substantially. The same applies if
 a new purpose makes a system high-risk. The architect notices such changes first. A connection of
-the
-recommendation to a personnel decision, for example, is a few lines of code. After the amendments of
-2026, the duties for the uses listed in Annex III apply from 2 December 2027. For products under
-Annex I, it is 2 August 2028.
+the recommendation to a personnel decision, for example, is a few lines of code. After the
+amendments of 2026, the duties for the uses listed in Annex III apply from 2 December 2027. For
+products under Annex I, it is 2 August 2028.
 
 **Why it is needed.** The classification is made by the legal department at the beginning. The
-change
-that overturns it takes place two years later in a sprint. "We also show the forecast to the staff
-planners" was such a change at the retailer. A rule in the pipeline helps: a new recipient of the
-result is a change that somebody must look at.
+change that overturns it takes place two years later in a sprint. "We also show the forecast to the
+staff planners" was such a change at the retailer. A rule in the pipeline helps: a new recipient of
+the result is a change that somebody must look at.
 
 ### 22.4.2 From Article to Design
 
@@ -487,11 +464,10 @@ place in the design and a proof.
 **Purpose.** It turns legal language into tasks with an acceptance criterion.
 
 **What it includes.** The table for Articles 9 to 15. For each line, one or more building blocks
-from
-the earlier chapters. The proof should arise from operation and not be written separately. Where
-harmonized standards exist, they are the simplest path. At the end of 2026, EN 18286 on quality
-management is available and covers Article 17. Others are still being prepared. The most demanding
-requirement is usually data and not technology. It is therefore examined first.
+from the earlier chapters. The proof should arise from operation and not be written separately.
+Where harmonized standards exist, they are the simplest path. At the end of 2026, EN 18286 on
+quality management is available and covers Article 17. Others are still being prepared. The most
+demanding requirement is usually data and not technology. It is therefore examined first.
 
 | Requirement | Design property | Evidence |
 | :--- | :--- | :--- |
@@ -516,15 +492,13 @@ stop the system in time.
 
 **What it includes.** The person sees the reasons and limits and not only a result. They have time,
 knowledge and authority. A deviation takes no more effort than agreement. The system points out
-cases
-in which it is uncertain. There is a way to stop everything, and it has been tried. The provider
-designs these possibilities, and the deployer appoints and trains the people. The effectiveness is
-measured with planted errors. If people almost never deviate, this is a finding and not proof of
-quality. Chapter 13 describes the construction.
+cases in which it is uncertain. There is a way to stop everything, and it has been tried. The
+provider designs these possibilities, and the deployer appoints and trains the people. The
+effectiveness is measured with planted errors. If people almost never deviate, this is a finding and
+not proof of quality. Chapter 13 describes the construction.
 
 **Why it is needed.** In the specification, it says "human in the loop", and there is a button in
-the
-interface. Between the two lies the question of whether a person at 16:30, after 140 cases, will
+the interface. Between the two lies the question of whether a person at 16:30, after 140 cases, will
 press it. The law demands effectiveness. Whoever only builds the button fulfils the wording and is
 surprised by the examination.
 
@@ -544,8 +518,8 @@ answer. The limits are chosen generously and tested strictly.
 
 **Why it is needed.** Without a plan, there are two bad ways. The system is frozen because each
 change could be substantial, and it ages. Or it is changed as usual, and the assessment refers to a
-system from last year. The plan of changes is one or two pages. It is one of the most valuable
-parts of the file and is often missing.
+system from last year. The plan of changes is one or two pages. It is one of the most valuable parts
+of the file and is often missing.
 
 ### 22.4.5 Building Blocks for Suppliers and Customers
 
@@ -555,16 +529,14 @@ deployer and suppliers so that each can fulfil its duties.
 **Purpose.** They close the chain of evidence across company boundaries.
 
 **What it includes.** From suppliers of models: information on capabilities and limits, versions,
-end
-dates. From suppliers of tools: contracts, incidents. To deployers: instructions for use, access to
-the logs, description of supervision, requirements for input data, a contact for incidents. From
+end dates. From suppliers of tools: contracts, incidents. To deployers: instructions for use, access
+to the logs, description of supervision, requirements for input data, a contact for incidents. From
 deployers back: serious incidents and unexpected behaviour. Technically, this means an export of the
 logs, a page for each version and a reporting path. In contracts, it is one page as an annex. For
 systems that are not high-risk, a small form of it is also worthwhile.
 
 **Why it is needed.** The deployer has to keep the logs for at least six months. The logs are at the
-provider, who deletes them after 30 days. Both have read the law. Neither has spoken to the
-other.
+provider, who deletes them after 30 days. Both have read the law. Neither has spoken to the other.
 The chain breaks at the interfaces, and the interfaces are the architect's work.
 
 **Example.** The retailer passes on its store assistant to 62 franchise stores. In one of them, the
@@ -577,9 +549,9 @@ the store and the topic and no longer the person. The owner was disappointed. He
 employees directly what they found difficult, and he received a list within ten minutes.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Classifying low by means of wording. The system does not "assess" applicants, it "sorts
-documents". The effect on people is the same, and an authority will look at the effect. If the
-classification depends on a verb, treat the system as high-risk and save yourself the argument.
+Classifying low by means of wording. The system does not "assess" applicants, it "sorts documents".
+The effect on people is the same, and an authority will look at the effect. If the classification
+depends on a verb, treat the system as high-risk and save yourself the argument.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -602,8 +574,7 @@ from both sides.
 ### 22.5.1 The Evidence File
 
 **Definition.** An evidence file is the ordered collection of claims about a system together with
-the
-proof for each claim, for a certain version.
+the proof for each claim, for a certain version.
 
 **Purpose.** It lets a third person form their own judgement.
 
@@ -616,9 +587,8 @@ Section 22.1. It is created for a version with a command and not compiled by han
 
 **Why it is needed.** A folder with 300 documents is not proof but a search task. Whoever examines
 it will find something, and usually not what matters. A file that begins with claims leads the
-reader.
-It also shows the enterprise where it claims something for which there is no proof. This is better
-noticed internally.
+reader. It also shows the enterprise where it claims something for which there is no proof. This is
+better noticed internally.
 
 ### 22.5.2 Different Readers
 
@@ -630,10 +600,9 @@ and the rights of the recipient.
 **What it includes.** Auditors: procedures, samples, access to records. Authorities: exactly the
 requested information, with explanations, within the period. Business customers: system card, key
 figures, answers to a questionnaire. Works council: purpose, data on employees, evaluations.
-Affected
-persons: a clear explanation of the decision that concerns them. Trade secrets and security details
-are marked and handed over separately. What has been handed over to whom is recorded, with the
-version. Two recipients never receive contradictory statements.
+Affected persons: a clear explanation of the decision that concerns them. Trade secrets and security
+details are marked and handed over separately. What has been handed over to whom is recorded, with
+the version. Two recipients never receive contradictory statements.
 
 **Why it is needed.** A customer asks how the assistant is protected against manipulation. A
 well-meaning employee sends the threat model with all the 41 threats and the open points. The
@@ -651,8 +620,7 @@ answered, checked and sent within its period.
 which period, which purpose? Collection by the owner of the system. A check by a second person
 against the running system and not only against the documents. Legal examination. One voice to the
 outside. A copy of everything that was sent. If something is found that is wrong, it is corrected
-and
-said. Prepared answers for the ten most frequent questions. An exercise once a year, with a real
+and said. Prepared answers for the ten most frequent questions. An exercise once a year, with a real
 question and a stopwatch.
 
 **Why it is needed.** The letter arrives on 20 July at the general address, and the clock starts on
@@ -676,8 +644,7 @@ reviews.
 
 **Why it is needed.** The builders know the questions to which the system responds well. They have
 asked them a hundred times. A stranger asks something silly in the first five minutes, and the
-system
-does something silly. This is no reproach. Nobody can surprise themselves.
+system does something silly. This is no reproach. Nobody can surprise themselves.
 
 ### 22.5.5 The Cost of Evidence
 
@@ -687,29 +654,25 @@ to its risk.
 **Purpose.** It keeps evidence proportionate and thus credible.
 
 **What it includes.** Measurement in days per release and year. Levels by risk: for harmless
-systems,
-the generated page and the card are sufficient. For important ones, the file is added, and for
-high-risk ones, everything in this chapter. Regular removal of evidence that nobody has read. Two
-questions: who has used this in the last twelve months? What would happen without it? A target
-value,
-for example at most 5% of the effort of a team. The first system carries the costs of the tools, and
-the tenth hardly notices them.
+systems, the generated page and the card are sufficient. For important ones, the file is added, and
+for high-risk ones, everything in this chapter. Regular removal of evidence that nobody has read.
+Two questions: who has used this in the last twelve months? What would happen without it? A target
+value, for example at most 5% of the effort of a team. The first system carries the costs of the
+tools, and the tenth hardly notices them.
 
 **Why it is needed.** If each small assistant needs 40 pages, two things happen. The small
-assistants
-are no longer registered, and the 40 pages are copied from one another. Both destroy the value of
-evidence where it is needed. Restraint with the harmless is part of strictness with the dangerous.
+assistants are no longer registered, and the 40 pages are copied from one another. Both destroy the
+value of evidence where it is needed. Restraint with the harmless is part of strictness with the
+dangerous.
 
 **Example.** For an exercise, the chief architect asked the owner of the copilot one question by
 email, as if she were an authority. "Which sources did the system use on 12 March for a question
 about gift cards?" she wrote. "And who had approved them?" The answer took four days and was wrong.
-It named the
-current
-sources. In the second exercise, half a year later, the bundle page was available, and the answer
-took 25 minutes. It was correct, apart from the name of the approver, who had left the company in
-the
-meantime. The field now contains the role as well as the person. The exercise takes place every
-quarter. The owners call it the fire drill, and they have begun to compare their times.
+It named the current sources. In the second exercise, half a year later, the bundle page was
+available, and the answer took 25 minutes. It was correct, apart from the name of the approver, who
+had left the company in the meantime. The field now contains the role as well as the person. The
+exercise takes place every quarter. The owners call it the fire drill, and they have begun to
+compare their times.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The file that shines. It contains no weakness, no open point and no failed test. Experienced
@@ -730,12 +693,11 @@ Choose how much is disclosed on request.
 ## 22.6 Worked Example — The Evidence File of the Assistant {#sec-evidence-file-assistant}
 
 **Context and constraints.** After the incident with wrong return periods (Chapter 20), a customer
-had
-complained to the consumer authority of her country. In July, it wrote to the retailer. It wanted to
-know how the assistant worked, how its statements were checked, which version had answered on 14 May
-and who had released it. The period was 15 working days. The assistant was not a high-risk system.
-The retailer nevertheless had an evidence file for it, with 84 pages. It had been praised by an
-external consultant.
+had complained to the consumer authority of her country. In July, it wrote to the retailer. It
+wanted to know how the assistant worked, how its statements were checked, which version had answered
+on 14 May and who had released it. The period was 15 working days. The assistant was not a high-risk
+system. The retailer nevertheless had an evidence file for it, with 84 pages. It had been praised by
+an external consultant.
 
 **Alternatives considered.** The team discussed how to answer.
 
@@ -756,9 +718,8 @@ stated that the file "describes the assistant in its current form".
 other request had been answered as fast.
 
 **Failure scenario.** Three weeks later, the authority replied with a friendly question. According
-to
-the file, the assistant had two tools and could not trigger any refunds. The customer's screenshot
-showed a refund that the assistant had confirmed. Which of the two was true?
+to the file, the assistant had two tools and could not trigger any refunds. The customer's
+screenshot showed a refund that the assistant had confirmed. Which of the two was true?
 
 The team compared the file with the system, sentence by sentence, for the first time. It contained
 46 statements that could be checked. Of these, 17 were no longer true. The model had been replaced
@@ -769,11 +730,9 @@ months before.
 
 Nobody had wanted to deceive. The file had been created for the first release, by a consultant
 together with the team. It bore a date on page 2. For each new version, a task "update file" had
-been
-created. Four of these tasks were open. The legal department had checked whether the sentences were
-permissible and not whether they were true. The question of who had compared the file with the
-system
-was answered by a silence in the meeting.
+been created. Four of these tasks were open. The legal department had checked whether the sentences
+were permissible and not whether they were true. The question of who had compared the file with the
+system was answered by a silence in the meeting.
 
 And the actual question had not been answered at all. Which version had answered on 14 May? To
 reconstruct this, two people needed 31 days of work, because the bundle number had only been

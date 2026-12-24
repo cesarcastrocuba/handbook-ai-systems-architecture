@@ -1,0 +1,151 @@
+# Conclusions {.unnumbered}
+
+AI systems architecture is the discipline of building something reliable around a component that is
+not. The model estimates, writes and proposes. Everything that makes this useful lies around it: a
+goal, sources, context, tools, limits, checks, records and people. The twenty-three chapters of this
+handbook describe these parts one after the other. This section draws the principles together, shows
+how the chapters build on one another and suggests how to begin.
+
+## Cross-Cutting Principles
+
+::: {.rc2-list-group}
+1. **Design the system and not the model.** The model will be replaced several times. Sources,
+   cases, contracts and limits stay (Chapters 1 and 23).
+2. **Say what an error costs before asking how often it happens.** Thresholds follow from
+   consequences, for each group and not on average (Chapter 2).
+3. **Begin with the simplest candidate.** A rule, a search or last week's value is included in every
+   comparison. Each further stage must earn its price (Chapter 3).
+4. **Trust your own cases.** Rankings and demonstrations choose candidates. Real cases decide, in
+   the languages and on the bad days of real users (Chapters 4 and 14).
+5. **A fact has a home.** Knowledge lives in sources with an owner. Prompts describe behaviour, and
+   memory holds references (Chapters 5, 6 and 12).
+6. **Read what the model reads.** If an expert could not answer with this context, no model will
+   (Chapters 6 and 7).
+7. **Enforce outside the model.** What must never happen is prevented by identity, rights and code.
+   A sentence in a prompt is a request (Chapters 8, 15 and 16).
+8. **Unknown is not failed.** After a timeout, nobody knows what happened. Identifiers and a query
+   of the status make repetition harmless (Chapters 8 and 19).
+9. **Measure the decision and not the prediction.** A better forecast that changes no order is an
+   exercise (Chapter 9).
+10. **Limit the sum.** Limits per action are bypassed by dividing. Count per case, customer, day and
+    system (Chapters 10, 15 and 18).
+11. **Divide only where a measurement demands it.** Each handover between agents loses something.
+    One agent with good tools is hard to beat (Chapter 11).
+12. **Count the minutes of the person.** Supervision without time, information and authority is
+    decoration (Chapter 13).
+13. **Test the test.** Judges prefer long answers, filters block the wrong people, and gates grow
+    old. Every instrument needs its own check (Chapters 14 and 15).
+14. **Look at the weakest group and the largest case.** Averages hide a small country and the one
+    conversation that costs 410 euros (Chapters 2, 18 and 23).
+15. **Release a bundle, and know the way back.** Only what was tested together may run together
+    (Chapter 20).
+16. **Count what did not happen.** Traces show events. Missing passages, lost tasks and silent
+    checks have to be looked for (Chapters 19 and 21).
+17. **Let evidence arise from work.** Machines write the facts, people write the reasons, and both
+    expire (Chapter 22).
+:::
+
+## How the Chapters Fit Together
+
+- **Foundations and Framing (Chapters 1–4).** The foundations supply a language and a picture. The
+  requirements turn a wish into thresholds. Pattern and model are then chosen by comparison. A
+  project that is stopped here has cost weeks and not years.
+- **Knowledge, Data and Integration (Chapters 5–9).** Data receive roles and owners. Retrieval finds
+  them, context selects them, and tools reach the systems that hold the truth. The chapter on
+  prediction recalls that much of the value of AI is still produced by models that never write a
+  sentence.
+- **Agentic Solutions (Chapters 10–13).** Freedom is granted in small portions. An agent receives a
+  loop, limits and an end. Several agents need reasons, and memory needs a purpose. The last chapter
+  of the part belongs to the people who work beside the agent.
+- **Quality Attributes (Chapters 14–19).** Evaluation makes quality visible, and the other five
+  chapters depend on it. Safety and security set the outer limits. Performance, cost and reliability
+  decide whether anybody will use the system for longer than a month.
+- **Delivery and Operation (Chapters 20–23).** Releases bring changes under control. Observation
+  explains, evidence proves, and evolution replaces one part after another. The loop then returns to
+  the requirements, with better cases.
+
+## The Reference Scenario as One Story
+
+The store assistant began as the prototype of an enthusiastic developer. It answered 71% of 60 cases
+correctly. Then it received owners, thresholds, tables with headings, a budget for its context and a
+smaller model. It learned that a third of its users write in other languages. It lost its memory
+after four minutes, since the next question often comes from another person. At the end, it answered
+9,000 questions a day in 180 stores. People there began to believe it about the things it could do,
+because it said what it could not.
+
+The returns agent received a limit of 20 euros and divided 57 euros into three parts. It received
+approvals, and eleven employees learned to give them in four seconds. It received a filter, and the
+filter blocked 63 customers who wanted to report a dangerous kettle. A slip of paper in a photograph
+gave it instructions. During an outage, the replacement of its model promised 640 labels that nobody
+sent. With each of these events, a protection moved out of the model and into the place where the
+effect occurs. It now decides on returns for seven cents a case, and hardly anybody talks about it.
+
+The customer assistant gave wrong opening hours on Christmas Eve, very quickly. It went round in
+circles for 39 runs. A new version of it looked nine points better than the old one, because it had
+damaged the old one. Its file described a system that no longer existed. When its model was replaced
+without any change on average, customers in two small countries noticed.
+
+The forecast learned that empty shelves mean low demand. It was put right by a store manager who
+missed the rye bread.
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+In almost all of these failures, every component did exactly what it had been built to do. The error
+lay in an assumption between two of them, and nobody had written it down. Writing down such
+assumptions, and testing them, is the work of the architect.
+:::
+
+Appendix A assembles the cases with the canonical facts.
+
+## Putting the Handbook to Work
+
+The following sequence is a practical beginning for a first or a next system. Each step has a result
+of its own.
+
+1. **Collect 50 real cases.** Include the unpleasant ones. Write the right answer beside each, with
+   the person who does the work today (Chapters 2 and 14).
+2. **Try the simplest solution first.** A rule, a search, a form. Measure it with the 50 cases
+   (Chapter 3).
+3. **Name an owner for each source and each effect.** Do not continue with an empty field (Chapters
+   1, 5 and 8).
+4. **Read 20 complete contexts.** Repair sources and search before the prompt, and the prompt before
+   the model (Chapters 6 and 7).
+5. **Place limits where the effect occurs.** Call each tool directly and try to exceed them
+   (Chapters 8, 15 and 16).
+6. **Release to a small, fixed group.** With one version number, a trace, a stop switch and a
+   practised way back (Chapters 19 and 20).
+7. **Read cases every week.** Turn each error into a case and the most frequent cause into work
+   (Chapters 21 and 23).
+8. **Write two pages.** What the system does, how good it is, and what it does not do well (Chapter
+   22).
+
+After three months, a team that has followed these steps has a system that is smaller than planned
+and better known than most. Appendix B offers schemas for the artifacts and Appendix D the
+checklists. Appendix E collects the patterns, and Appendix F the decisions that will come up on the
+way.
+
+## Looking Ahead
+
+Three developments will probably shape the next years. Models will complete longer tasks, and the
+examination of results will become scarcer than their production. Whoever can check cheaply will be
+able to delegate much. Systems will consist of many small models and a few large ones, so that the
+boundaries between steps will matter more and not less. And systems will meet other systems that
+write as politely as people and are never tired. Limits, identity and the origin of a message will
+then be ordinary parts of every interface.
+
+Forecasts in this field age badly, and this one will as well. The principles of this book were
+chosen with that in mind. None of them depends on the ability of a certain model. Some will become
+easier to fulfil. An architect who has good cases, owned sources and limits outside the model can
+greet each new generation with curiosity and not with concern.
+
+## A Closing Note on the Trilogy
+
+This handbook is the second of three. The *Enterprise AI Governance Handbook* decides where AI
+belongs and on what it stands. This one designs a single system from use case to operation. The *AI
+Software Engineering Handbook* describes how software is built with models and with coding agents.
+All three use the same retailer. A limit in this book can be followed upwards to the decision of a
+board and downwards to a test in the code.
+
+Good architecture is hardly visible to those who use a system. They ask a question in a cold room
+with gloves on, and the answer is right. When it is not, somebody notices, and it is right the next
+time. Behind this lie sources, cases, limits and a few people who read. That is what this book has
+tried to describe.
