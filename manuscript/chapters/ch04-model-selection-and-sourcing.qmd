@@ -685,8 +685,8 @@ comparison thus measured the models and not the search.
 | :--- | ---: | ---: | ---: | ---: |
 | Large model (previous) | 95% | 98% | 2.9 s | 7.0 cents |
 | Medium model | 94% | 97% | 1.4 s | 1.6 cents |
-| Small model | 89% | 91% | 0.7 s | 0.3 cents |
-| Small model, medium for food safety | 91% | 97% | 0.9 s | 0.5 cents |
+| Small model | 91% | 91% | 0.7 s | 0.3 cents |
+| Small model, medium for food safety | 93% | 97% | 0.9 s | 0.5 cents |
 
 **Outcome.** The fourth option was chosen. A small classifier recognizes the topic. Questions about
 food safety go to the medium model, and all others to the small one. A specialized reranker sorts
