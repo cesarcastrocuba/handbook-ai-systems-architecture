@@ -23,6 +23,7 @@ chapters:
   - chapters/ch20-deployment-and-release-architecture.qmd
   - chapters/ch21-observability-and-production-evaluation.qmd
   - chapters/ch22-system-governance-and-evidence.qmd
+  - chapters/ch23-evolving-ai-systems.qmd
 back: []
 appendices: []
 references: []

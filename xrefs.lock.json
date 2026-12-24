@@ -144,10 +144,20 @@
       "title": "16.2 Environments, Data and Pipelines",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_2"
     },
+    "SA:18.1": {
+      "number": "18.1",
+      "title": "18.1 Modernization and Migration",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_1"
+    },
     "SA:18.2": {
       "number": "18.2",
       "title": "18.2 Architecture Economics and Sourcing",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_2"
+    },
+    "SA:18.3": {
+      "number": "18.3",
+      "title": "18.3 Sustainable Evolution and Roadmaps",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_3"
     },
     "SA:19.1": {
       "number": "19.1",

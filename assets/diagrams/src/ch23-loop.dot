@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ b [label="Observe: cases,\nreports, costs"]; w [class="focal", label="Choose: count\ncauses in 100\nfailures"]; a [label="Change one thing\nwith an expected\nnumber"]; p [label="Check: cases,\nthen operation"]; l [label="Lesson, new\ncases"]; g [label="Good enough:\ncare only"];
+ b -> w -> a -> p; p -> l; p -> g [label="little gained"]; l -> b [style=dashed, constraint=false];
+}

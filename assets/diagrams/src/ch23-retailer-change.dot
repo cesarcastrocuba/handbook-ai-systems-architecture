@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ n [label="New model"]; s [label="Each segment:\n40 cases or more"]; l [class="focal", label="List of all\nlost cases"]; o [label="Owner of the\nsegment decides"]; a [label="Accept with\na reason"]; r [label="Adapt or keep\nanother model for\nthis segment"]; e [label="Old model kept\nuntil the end\ndate"];
+ n -> s; s -> l; l -> o; o -> a [label="yes"]; o -> r [label="no"]; a -> e; r -> e;
+}

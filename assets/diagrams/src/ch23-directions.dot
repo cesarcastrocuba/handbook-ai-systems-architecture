@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="Models"]; f [label="Frameworks"]; p [label="Protocols"]; g [class="focal", label="Boundary: gateway,\nadapters, bundle"]; s [label="Sources with\nowners"]; c [label="Evaluation\ncases"]; t [label="Tool contracts,\nlimits"]; j [label="People who\ncan judge"];
+ m -> g [label="months"]; f -> g [label="1 to 2 years"]; p -> g [label="years"]; g -> s; g -> c; g -> t; g -> j;
+}
