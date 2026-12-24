@@ -16,18 +16,15 @@ how the chapters build on one another and suggests how to begin.
 3. **Begin with the simplest candidate.** A rule, a search or last week's value is included in every
    comparison. Each further stage must earn its price (Chapter 3).
 4. **Trust your own cases.** Rankings and demonstrations choose candidates. Real cases decide, in
-   the
-   languages and on the bad days of real users (Chapters 4 and 14).
+   the languages and on the bad days of real users (Chapters 4 and 14).
 5. **A fact has a home.** Knowledge lives in sources with an owner. Prompts describe behaviour, and
    memory holds references (Chapters 5, 6 and 12).
 6. **Read what the model reads.** If an expert could not answer with this context, no model will
    (Chapters 6 and 7).
 7. **Enforce outside the model.** What must never happen is prevented by identity, rights and code.
-   A
-   sentence in a prompt is a request (Chapters 8, 15 and 16).
+   A sentence in a prompt is a request (Chapters 8, 15 and 16).
 8. **Unknown is not failed.** After a timeout, nobody knows what happened. Identifiers and a query
-   of
-   the status make repetition harmless (Chapters 8 and 19).
+   of the status make repetition harmless (Chapters 8 and 19).
 9. **Measure the decision and not the prediction.** A better forecast that changes no order is an
    exercise (Chapter 9).
 10. **Limit the sum.** Limits per action are bypassed by dividing. Count per case, customer, day and
@@ -38,8 +35,8 @@ how the chapters build on one another and suggests how to begin.
     decoration (Chapter 13).
 13. **Test the test.** Judges prefer long answers, filters block the wrong people, and gates grow
     old. Every instrument needs its own check (Chapters 14 and 15).
-14. **Look at the weakest group and the largest case.** Averages hide the language of a small
-    country and the one conversation that costs 410 euros (Chapters 2, 18 and 23).
+14. **Look at the weakest group and the largest case.** Averages hide a small country and the one
+    conversation that costs 410 euros (Chapters 2, 18 and 23).
 15. **Release a bundle, and know the way back.** Only what was tested together may run together
     (Chapter 20).
 16. **Count what did not happen.** Traces show events. Missing passages, lost tasks and silent
@@ -80,15 +77,13 @@ The returns agent received a limit of 20 euros and divided 57 euros into three p
 approvals, and eleven employees learned to give them in four seconds. It received a filter, and the
 filter blocked 63 customers who wanted to report a dangerous kettle. A slip of paper in a photograph
 gave it instructions. During an outage, the replacement of its model promised 640 labels that nobody
-sent. With each of these events, a protection moved out of the model and into the
-place where the effect occurs. It now decides on returns for seven cents a case, and hardly anybody
-talks about it.
+sent. With each of these events, a protection moved out of the model and into the place where the
+effect occurs. It now decides on returns for seven cents a case, and hardly anybody talks about it.
 
 The customer assistant gave wrong opening hours on Christmas Eve, very quickly. It went round in
-circles for 39 runs. A new version of it looked nine points
-better than the old one, because it had damaged the old one. Its file described a system that no
-longer existed. When its model was replaced without any change on average, customers in two small
-countries noticed.
+circles for 39 runs. A new version of it looked nine points better than the old one, because it had
+damaged the old one. Its file described a system that no longer existed. When its model was replaced
+without any change on average, customers in two small countries noticed.
 
 The forecast learned that empty shelves mean low demand. It was put right by a store manager who
 missed the rye bread.
@@ -115,8 +110,7 @@ of its own.
 4. **Read 20 complete contexts.** Repair sources and search before the prompt, and the prompt before
    the model (Chapters 6 and 7).
 5. **Place limits where the effect occurs.** Call each tool directly and try to exceed them
-   (Chapters
-   8, 15 and 16).
+   (Chapters 8, 15 and 16).
 6. **Release to a small, fixed group.** With one version number, a trace, a stop switch and a
    practised way back (Chapters 19 and 20).
 7. **Read cases every week.** Turn each error into a case and the most frequent cause into work
@@ -140,7 +134,8 @@ then be ordinary parts of every interface.
 
 Forecasts in this field age badly, and this one will as well. The principles of this book were
 chosen with that in mind. None of them depends on the ability of a certain model. Some will become
-easier to fulfil. An architect who has good cases, owned sources and limits outside the model can greet each new generation with curiosity and not with concern.
+easier to fulfil. An architect who has good cases, owned sources and limits outside the model can
+greet each new generation with curiosity and not with concern.
 
 ## A Closing Note on the Trilogy
 

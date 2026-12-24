@@ -222,12 +222,11 @@ earlier one. It is exact if the text must match, and semantic if a similar meani
 **Purpose.** It answers frequent questions in milliseconds and without cost.
 
 **What it includes.** The key. It contains everything that determines the answer: question, person
-or
-role, store, country, language, date, version of the sources. The lifetime, which follows the most
-volatile source. Clearing when a source changes. For semantic caches, a proof of how often a similar
-question really has the same answer. Luis Schroeder and others showed for semantic caches that right
-and wrong hits overlap strongly in their similarity. No single threshold separates them. Personal
-answers do not belong in a common cache.
+or role, store, country, language, date, version of the sources. The lifetime, which follows the
+most volatile source. Clearing when a source changes. For semantic caches, a proof of how often a
+similar question really has the same answer. Luis Schroeder and others showed for semantic caches
+that right and wrong hits overlap strongly in their similarity. No single threshold separates them.
+Personal answers do not belong in a common cache.
 
 | Kind | Hit rate | Risk |
 | :--- | :--- | :--- |
@@ -238,9 +237,9 @@ answers do not belong in a common cache.
 
 **Why it is needed.** "Can I return opened headphones?" and "Can I return unopened headphones?"
 differ in two letters. In any vector space, they are neighbours. The answers are opposites. A wrong
-hit
-does not look like an error. It is a well-formulated, checked and supported answer, to a different
-question. No quality check of the model will ever find it, because the model was not asked.
+hit does not look like an error. It is a well-formulated, checked and supported answer, to a
+different question. No quality check of the model will ever find it, because the model was not
+asked.
 
 ### 17.2.4 Working in Advance and at the Same Time
 
@@ -326,9 +325,8 @@ small models of today reach the level of yesterday's large ones.
 
 **Why it is needed.** The largest model is chosen at the beginning, so that the first demonstration
 succeeds. This is sensible. Later, nobody dares to change it. Yet small models have been recognizing
-a topic from a list of 12 for years, in a tenth of the time. The largest
-model there is not more careful. It is only more expensive and occasionally writes an essay in place
-of a word.
+a topic from a list of 12 for years, in a tenth of the time. The largest model there is not more
+careful. It is only more expensive and occasionally writes an essay in place of a word.
 
 ### 17.3.2 Deciding Before the Call
 
@@ -417,9 +415,9 @@ is the insurance premium for the savings.
 showed 11 topics. For seven, a small model was as good. For two, a template without any model was
 sufficient, such as "Where is my parcel?". Two remained with the large one. The router consisted of
 a small classifier with 11 answers and a rule: if the topic is unclear, the large model. The median
-time fell from 3.4 to 1.6 seconds, and costs by 58%. In the control sample, the small path was
-worse in 4% of the cases of one topic, vouchers. The team moved the topic back. The savings then
-amounted to 51%, and nobody regretted the difference.
+time fell from 3.4 to 1.6 seconds, and costs by 58%. In the control sample, the small path was worse
+in 4% of the cases of one topic, vouchers. The team moved the topic back. The savings then amounted
+to 51%, and nobody regretted the difference.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A clever router before a simple measure. The team trains a selection between four models for weeks,
@@ -672,8 +670,7 @@ and model.
 **Why it is needed.** A pilot on one machine under a desk works wonderfully. Operation means that it
 works on Sunday at four in the morning. An update has just run, a module is defective, and the only
 expert is on a mountain. This ability takes a year to build. It should exist before the first
-important
-application depends on it, and not as a result of its failure.
+important application depends on it, and not as a result of its failure.
 
 **Example.** The retailer examined its own operation of a model for product texts. The invoice of
 the provider was 5,200 euros a month. Two rented machines would have cost 5,800, plus half a
@@ -685,8 +682,8 @@ calculation will be repeated.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Comparing the price of a machine with the price per token. The machine costs money even when nobody
-asks. Calculate with the measured load of a normal week, add the people and the reserve, and
-compare then. If the result is close, choose the solution that can be left again more easily.
+asks. Calculate with the measured load of a normal week, add the people and the reserve, and compare
+then. If the result is close, choose the solution that can be left again more easily.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -748,8 +745,8 @@ turkey that had been ordered and paid for. They stood in front of a dark window 
 
 Customer service received 214 complaints on that day. The employee on duty tested the assistant at
 three o'clock and asked about his own store. The answer was right, as nobody had asked before him
-with similar words. He reported "cannot be reproduced". Only in the evening did a developer read
-the trace of one complaint. There was no model call in it at all.
+with similar words. He reported "cannot be reproduced". Only in the evening did a developer read the
+trace of one complaint. There was no model call in it at all.
 
 The review between the holidays examined 1,200 hits by hand. Of these, 5.8% were wrong. Stores had
 been confused most often. After them came "with receipt" and "without receipt", then article numbers
@@ -763,15 +760,13 @@ returns, delivery costs and eight other topics receive prepared answers from the
 with the store as a field. For the remaining questions, there is an exact cache. Its key contains
 topic, store, country, language, customer status, version of the sources and date. If one field is
 unknown, nothing is stored. Answers to signed-in customers are never stored. The evaluation suite
-now
-calls the complete system from the outside, as a customer does, and contains 80 pairs of similar
+now calls the complete system from the outside, as a customer does, and contains 80 pairs of similar
 questions with different answers.
 
-The new solution answers 27% of the questions without a model, compared with 34% before. In a
-sample of 1,000, none was wrong. The time to the first word remained at 1.9 seconds. The family
-received the turkey on the evening of 24 December. The regional manager had driven it to them
-personally. She has been reading the measure "wrong hits" every month since then, before the
-measure "speed".
+The new solution answers 27% of the questions without a model, compared with 34% before. In a sample
+of 1,000, none was wrong. The time to the first word remained at 1.9 seconds. The family received
+the turkey on the evening of 24 December. The regional manager had driven it to them personally. She
+has been reading the measure "wrong hits" every month since then, before the measure "speed".
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Performance, Latency and Capacity"}
 - [ ] There is a target for the first reaction and one for the complete result.
@@ -819,8 +814,7 @@ measure "speed".
 - Schroeder, L. G. et al. "vCache: Verified Semantic Prompt Caching". arXiv 2502.03771, 2025.
 - Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
 - Kwon, W. et al. "Efficient Memory Management for Large Language Model Serving with
-  PagedAttention".
-  *SOSP*, 2023.
+  PagedAttention". *SOSP*, 2023.
 - Leviathan, Y., Kalman, M. and Matias, Y. "Fast Inference from Transformers via Speculative
   Decoding". *ICML*, 2023.
 - AWS. *Well-Architected Framework: Generative AI Lens*. 2025.

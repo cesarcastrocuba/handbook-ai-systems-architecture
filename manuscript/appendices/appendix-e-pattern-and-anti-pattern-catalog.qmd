@@ -1,18 +1,14 @@
 # Appendix E — Pattern and Anti-Pattern Catalog
 
 This catalogue collects the patterns and anti-patterns that the chapters describe. A pattern is a
-solution
-to a recurring problem that has worked in a known context, with known consequences. An anti-pattern
-looks
-reasonable at the beginning and leads to the same trouble again and again. The entries are short on
-purpose.
-The cited section gives the reasons, the conditions and an example.
+solution to a recurring problem that has worked in a known context, with known consequences. An
+anti-pattern looks reasonable at the beginning and leads to the same trouble again and again. The
+entries are short on purpose. The cited section gives the reasons, the conditions and an example.
 
 **Using the catalogue.** Start from the problem and not from the name. Each pattern has a price,
-often in time or in
-an additional component, and the section states it. Use the anti-patterns as questions in a review:
-"Are we
-doing this?" Almost every system does several of them, including those that work well.
+often in time or in an additional component, and the section states it. Use the anti-patterns as
+questions in a review: "Are we doing this?" Almost every system does several of them, including
+those that work well.
 
 ## E.1 Patterns for Framing and Choice
 
@@ -261,26 +257,21 @@ doing this?" Almost every system does several of them, including those that work
 ## E.11 Using the Catalogue in Practice
 
 **Choose by failure.** Take the last ten failures of the system and look for the pattern that would
-have prevented each.
-Usually, two or three patterns appear several times. These are the ones to introduce. The rest can
-wait.
+have prevented each. Usually, two or three patterns appear several times. These are the ones to
+introduce. The rest can wait.
 
 **Look for the place.** Many patterns of this catalogue say the same thing in different words: a
-condition is moved
-from the text of an instruction to a place where it is enforced. If a pattern seems not to work,
-check whether
-it was implemented as a sentence.
+condition is moved from the text of an instruction to a place where it is enforced. If a pattern
+seems not to work, check whether it was implemented as a sentence.
 
 **Mind the combinations.** Several failures of the reference scenario arose between two good
-patterns. A canary release and a central name for the index
-were both reasonable (Section 20.6). A cache and personal answers were too (Section 17.6). Ask for
-each new pattern which assumption of an
+patterns. A canary release and a central name for the index were both reasonable (Section 20.6). A
+cache and personal answers were too (Section 17.6). Ask for each new pattern which assumption of an
 existing one it breaks.
 
 **Record the price.** Each protection costs time, money or comfort. Write down what it costs and how
-one would notice that it is no longer
-needed. A pattern that compensates for a weakness of present models should disappear with that
-weakness (Section 3.5.5).
+one would notice that it is no longer needed. A pattern that compensates for a weakness of present
+models should disappear with that weakness (Section 3.5.5).
 
 **Extend it.** A team that keeps its own list with its own examples will use it. A list from a book
 is only the beginning.

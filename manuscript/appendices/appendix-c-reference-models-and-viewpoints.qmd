@@ -57,8 +57,7 @@ Three rules apply to the connections between them:
 
 ::: {.rc2-list-group}
 1. **Each output of a model passes a contract before another part uses it.** The contract checks
-   form,
-   permitted values and evidence (Section 1.2.3).
+   form, permitted values and evidence (Section 1.2.3).
 2. **Each effect passes a limit that no model can change.** The place is the system that owns the
    effect (Section 15.3).
 3. **Each content carries its origin.** Whoever cannot say where a text comes from treats it as
@@ -167,8 +166,7 @@ up.
 ## C.9 Viewpoints
 
 A viewpoint answers the questions of a certain reader. One diagram per viewpoint is enough. A
-diagram
-for everybody explains nothing to anybody.
+diagram for everybody explains nothing to anybody.
 
 | Viewpoint | Readers and their question | Shows | Section |
 | :--- | :--- | :--- | :--- |

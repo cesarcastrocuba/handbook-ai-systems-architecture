@@ -5,8 +5,8 @@ profile: standard
 
 # 21. Observability and Production Evaluation {#sec-observability-production}
 
-"Why did it say that?" is the most frequent question in the operation of AI systems. An ordinary
-log answers it with "request received, response sent, 1.8 seconds". This is as useful as the time of
+"Why did it say that?" is the most frequent question in the operation of AI systems. An ordinary log
+answers it with "request received, response sent, 1.8 seconds". This is as useful as the time of
 death without a diagnosis. Observability means being able to ask questions of a running system that
 nobody thought of beforehand, and to receive an answer without changing the program. This chapter
 describes the trace of a request through all the steps and the common language for it. It shows how
@@ -31,8 +31,7 @@ trace but also what should have been there.
 ## 21.1 Traces for AI Systems {#sec-ai-traces}
 
 The trace is the memory of a system about its own work. This section states what it has to contain
-so
-that it explains and does not only prove that something happened.
+so that it explains and does not only prove that something happened.
 
 ![Figure 21.1 — One trace with nested steps, from the question to the effect](../../assets/diagrams/rendered/ch21-trace.png){#fig-21-1 width="100%"}
 
@@ -44,18 +43,17 @@ with their order, duration and results.
 **Purpose.** It makes it possible to follow a result back to its cause.
 
 **What it includes.** One identifier for the whole, passed on through all services. A nested step
-for
-each action: search, model call, tool, check, handover. For each step, beginning, duration, status
-and the fields of the next section. For conversations, a second identifier connects the turns, and
-for agents a third one connects the runs of a case. {SA:14.1} describes the construction of
-telemetry in general. In AI systems, the trace is more important than the other two kinds. Metrics
-say that something is wrong, and logs report single events. Only the trace shows the path.
+for each action: search, model call, tool, check, handover. For each step, beginning, duration,
+status and the fields of the next section. For conversations, a second identifier connects the
+turns, and for agents a third one connects the runs of a case. {SA:14.1} describes the construction
+of telemetry in general. In AI systems, the trace is more important than the other two kinds.
+Metrics say that something is wrong, and logs report single events. Only the trace shows the path.
 
 **Why it is needed.** A wrong answer has at least six possible origins. The question may have been
 understood wrongly, the passage not found, the wrong one chosen or the right one ignored. A tool may
 have reported nonsense, or a check changed the text. Without the trace, the search begins with
-opinions. With it, one looks at the steps from the top, and in most cases the fourth click shows
-the point at which right became wrong.
+opinions. With it, one looks at the steps from the top, and in most cases the fourth click shows the
+point at which right became wrong.
 
 ### 21.1.2 Which Fields Explain
 
@@ -79,8 +77,7 @@ not know the case explains a wrong answer from the trace alone within ten minute
 
 **Why it is needed.** Tracing tools record what is easy to record. The result is thousands of lines
 with times and token counts. After the first incident, it becomes clear that the only field needed
-is
-missing. The right-hand column of the table was created in this way, one line per incident. It is
+is missing. The right-hand column of the table was created in this way, one line per incident. It is
 cheaper to adopt it than to repeat the experiences.
 
 ### 21.1.3 Contents and Personal Data
@@ -95,15 +92,13 @@ reference, and the contents are in a store with stricter rights and a shorter pe
 retailer, traces are kept for 90 days (Chapter 16). Access only with a reason that is recorded.
 Deletion on request finds the contents by customer. Secrets and payment data are removed before
 writing. Employees are informed about what is recorded, and works councils are involved where the
-law
-requires it.
+law requires it.
 
 **Why it is needed.** The trace is the place where everything flows together: question, customer
 data, internal documents, results from five systems. For an attacker, it is the most rewarding
 target. For developers, it is the most convenient tool, and everyone wants access. If this tension
-is
-not resolved by design, it is resolved by habit. Then 60 people can read what customers write about
-their illnesses.
+is not resolved by design, it is resolved by habit. Then 60 people can read what customers write
+about their illnesses.
 
 ### 21.1.4 Complete or as a Sample
 
@@ -113,11 +108,10 @@ their illnesses.
 
 **What it includes.** A decision at the end and not at the beginning, as only then is it known
 whether a case was interesting. Kept completely: errors, long runs, refusals, high costs,
-complaints,
-actions with an effect, new versions. Of the rest, a random share, for example 10%. The basic fields
-without contents are kept for all, since totals and evidence depend on them. A calculation of the
-volume: 9,000 questions with 40 kilobytes each are 360 megabytes a day. For text, sampling is
-often unnecessary. For images and speech, it is not.
+complaints, actions with an effect, new versions. Of the rest, a random share, for example 10%. The
+basic fields without contents are kept for all, since totals and evidence depend on them. A
+calculation of the volume: 9,000 questions with 40 kilobytes each are 360 megabytes a day. For text,
+sampling is often unnecessary. For images and speech, it is not.
 
 **Why it is needed.** A fixed share of 5% is a setting copied from web services. The complaint that
 arrives on Thursday has a probability of 95% of not being in it. The team then explains to the
@@ -139,20 +133,18 @@ They may have been written after the decision. A summary view: a run with 30 ste
 line with its turning points. Patterns across many runs: loops, detours, abandoned paths.
 
 **Why it is needed.** A single step of an agent is almost always reasonable. The nonsense lies in
-the
-sequence. It asks for the stock, then for the delivery date, then for the stock again, 14 times. In
-the list of steps, 14 correct calls can be seen. In the summary view, there is a circle. People find
-in seconds what is invisible in a table with 14 rows.
+the sequence. It asks for the stock, then for the delivery date, then for the stock again, 14 times.
+In the list of steps, 14 correct calls can be seen. In the summary view, there is a circle. People
+find in seconds what is invisible in a table with 14 rows.
 
 **Example.** A customer complained that the assistant had promised her delivery on Saturday. The
 trace contained the tool's answer: "delivery window 5 to 7 June". The assistant had written:
 "Saturday, 7 June, at the latest". Everything seemed to be correct, and yet nothing arrived. An
 additional field had been recorded, the raw answer of the carrier's system. It ended with "subject
-to
-confirmation". The tool had cut this part off, because it stood in a field for remarks. The trace
-of the tool alone would have shown a correct answer. The team now records, for all tools, what
-was received and what was passed on. The difference between the two has explained nine incidents
-since then.
+to confirmation". The tool had cut this part off, because it stood in a field for remarks. The trace
+of the tool alone would have shown a correct answer. The team now records, for all tools, what was
+received and what was passed on. The difference between the two has explained nine incidents since
+then.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Tracing as an afterthought. It is added after the first serious incident, by the team that caused
@@ -187,8 +179,7 @@ record.
 
 **What it includes.** Uniform names for model, provider, tokens, tool, agent and error. Uniform
 transfer of the identifier between services. A neutral transport, so that systems do not have to
-know
-where the data ends up. OpenTelemetry has established itself for this in general software. Many
+know where the data ends up. OpenTelemetry has established itself for this in general software. Many
 frameworks and gateways supply data in this form without additional work. An enterprise adds a few
 names of its own: use, bundle, case, class of risk. The list is short, documented and checked during
 registration.
@@ -206,12 +197,11 @@ describes model calls, agents and tools.
 **Purpose.** They are the obvious basis if their maturity is taken into account.
 
 **What it includes.** Described steps for model calls, embeddings, search, memory, tool calls,
-agents
-and the protocols between them. Measures for tokens and duration, and an event for the result of an
-evaluation. In June 2026, the conventions moved into a repository of their own. A first separate
-version, 0.1.0, followed in November 2026, with numerous changes. At the end of 2026, all fields for
-generative AI still have the status "Development". They may therefore still change. Contents are not
-recorded by default, since they often contain personal data.
+agents and the protocols between them. Measures for tokens and duration, and an event for the result
+of an evaluation. In June 2026, the conventions moved into a repository of their own. A first
+separate version, 0.1.0, followed in November 2026, with numerous changes. At the end of 2026, all
+fields for generative AI still have the status "Development". They may therefore still change.
+Contents are not recorded by default, since they often contain personal data.
 
 **Why it is needed.** Two mistakes are frequent. The first waits until everything is stable and
 invents its own names in the meantime. The second adopts everything and has to rewrite all its
@@ -221,8 +211,7 @@ is noted, and a thin layer translates them into the names on which one's own rep
 ### 21.2.3 A Layer of One's Own
 
 **Definition.** A telemetry adapter is the one place at which external field names are translated
-into
-the stable names of the enterprise.
+into the stable names of the enterprise.
 
 **Purpose.** It limits the consequences of changing conventions.
 
@@ -252,23 +241,22 @@ events are supplied late, sometimes weeks later. The store has to be able to dea
 standard conventions provide an event for this purpose.
 
 **Why it is needed.** In many enterprises, quality is in a spreadsheet and the traces are in a tool.
-The spreadsheet says that 8% are bad. The tool shows that everything has run. No one can combine
-the two, as the case number is missing in the spreadsheet. With the connection, the first diagnosis
+The spreadsheet says that 8% are bad. The tool shows that everything has run. No one can combine the
+two, as the case number is missing in the spreadsheet. With the connection, the first diagnosis
 takes minutes: of the 8%, three quarters come from one source.
 
 ### 21.2.5 Tools for Evaluation
 
 **Definition.** An observability platform stores traces and allows searching, comparing and
-assessing
-them.
+assessing them.
 
 **Purpose.** It makes the recorded data usable for people.
 
 **What it includes.** Requirements in order of importance: free search over any field, view of a
 single case, comparison of two versions, assessment by specialists, export. Specialized products for
 AI offer more for the last tasks, and general ones more for operation. Both can be supplied from the
-same data stream. Costs depend on volume and should be calculated with contents. For the location
-of the data, the same rules apply as for the model (Chapter 4). A trial with ten real incidents says
+same data stream. Costs depend on volume and should be calculated with contents. For the location of
+the data, the same rules apply as for the model (Chapter 4). A trial with ten real incidents says
 more than a list of functions. Charity Majors and others have described the criterion: can new
 questions be asked without new code?
 
@@ -279,13 +267,11 @@ new development shorten the search from days to minutes.
 
 **Example.** The retailer had three tools for traces: one in the gateway, one from the agent
 framework and one from the supplier of the copilot. An incident went through all three. A customer
-had
-received two contradictory statements. The three identifiers were different, and the clocks differed
-by up to 40 seconds. Two people compared times for a whole afternoon. After that, one rule was
-introduced: the identifier is created at the entrance and passed on by everyone. The supplier of the
-copilot needed five months until it was able to do so. In the next contract, the rule was a
-condition
-for payment. The supplier after that one needed a week.
+had received two contradictory statements. The three identifiers were different, and the clocks
+differed by up to 40 seconds. Two people compared times for a whole afternoon. After that, one rule
+was introduced: the identifier is created at the entrance and passed on by everyone. The supplier of
+the copilot needed five months until it was able to do so. In the next contract, the rule was a
+condition for payment. The supplier after that one needed a week.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Recording everything and finding nothing. Data worth 4,000 euros a month flows into a tool that two
@@ -318,11 +304,10 @@ quality of today's answers is determined.
 
 **What it includes.** The four sources of the table. The criteria are the same as before the release
 (Chapter 14), so that the values can be compared. The judge examines a sample shortly after the
-case,
-and serious ones immediately. People assess a small part of it and at the same time check the judge.
-The composition of the sample is by chance, with additions for rare topics. The assessment does not
-delay the answer. Its costs are planned: assessing a tenth with a judge usually costs a few percent
-of the operation.
+case, and serious ones immediately. People assess a small part of it and at the same time check the
+judge. The composition of the sample is by chance, with additions for rare topics. The assessment
+does not delay the answer. Its costs are planned: assessing a tenth with a judge usually costs a few
+percent of the operation.
 
 | Source | Strength | Weakness |
 | :--- | :--- | :--- |
@@ -339,17 +324,16 @@ often.
 ### 21.3.2 Signals From Behaviour
 
 **Definition.** Implicit feedback is the reaction of users from which quality can be inferred
-without
-asking them.
+without asking them.
 
 **Purpose.** It exists for every case and not only for the few in which somebody presses a button.
 
 **What it includes.** Repeating the question in other words. Asking for a person. Another contact
 within seven days on the same matter. Copying, changing or discarding a draft. Correcting a proposed
 order. Leaving in the middle. For each signal, a check against assessed cases: does it really show
-poor quality? Some mislead. Leaving can mean that the question was answered. For drafts, the
-share of changed words is one of the best measures. The signals serve for searching and for
-comparisons, and not as a target for people.
+poor quality? Some mislead. Leaving can mean that the question was answered. For drafts, the share
+of changed words is one of the best measures. The signals serve for searching and for comparisons,
+and not as a target for people.
 
 **Why it is needed.** Buttons with thumbs are used by a small minority, and rather by annoyed and
 enthusiastic people. The silent majority also gives an opinion, by its behaviour. If 14% call again
@@ -365,15 +349,14 @@ afterwards.
 **What it includes.** One simple path in the place where the error is seen, with the case number
 attached automatically. A few reasons to choose from and an optional sentence. Special attention to
 specialists in the enterprise: one report from an experienced store manager is worth more than 50
-thumbs. A person who sorts the reports every day. An answer to the reporter: accepted, corrected,
-or why not. Good reports become test cases. The number of reports is not a measure of quality. If it
+thumbs. A person who sorts the reports every day. An answer to the reporter: accepted, corrected, or
+why not. Good reports become test cases. The number of reports is not a measure of quality. If it
 falls, people may have given up.
 
 **Why it is needed.** In the first month, employees report everything. In the third, they report
 nothing any more, since nothing ever came back. The team presents the falling curve as progress. Two
 sentences of reply per report keep the most valuable source open. The retailer publishes a short
-list
-every Friday: "What you reported, and what we did".
+list every Friday: "What you reported, and what we did".
 
 ### 21.3.4 Reading Cases
 
@@ -383,13 +366,11 @@ responsible for the system.
 **Purpose.** It finds errors for which there is no category yet.
 
 **What it includes.** 60 cases a week, an hour, two or three people from different professions. A
-mix
-of random cases, conspicuous ones and one topic of the week. Notes in free words first and
-categories
-afterwards. The categories are counted, and the most frequent one becomes work. Shreya Shankar and
-others showed in 2024 that criteria arise and change only while people assess results. The work
-therefore cannot be delegated completely to a judge. The product owner takes part, at least once a
-month.
+mix of random cases, conspicuous ones and one topic of the week. Notes in free words first and
+categories afterwards. The categories are counted, and the most frequent one becomes work. Shreya
+Shankar and others showed in 2024 that criteria arise and change only while people assess results.
+The work therefore cannot be delegated completely to a judge. The product owner takes part, at least
+once a month.
 
 **Why it is needed.** All dashboards show answers to known questions. That customers call the
 assistant by a name, apologize to it or enter their neighbour's order number was on no dashboard. It
@@ -407,14 +388,13 @@ set.
 reference answer or criterion from a specialist. Classification by topic, language and kind of
 error. Admission within a week. Removal of cases that no longer distinguish anything, so that the
 set does not grow without limit. A figure: how many production errors would have been found by the
-current set? It is estimated once a quarter from the latest incidents. At the retailer it rose
-from a third to four fifths within a year.
+current set? It is estimated once a quarter from the latest incidents. At the retailer it rose from
+a third to four fifths within a year.
 
 **Why it is needed.** Errors are corrected, and the correction is lost with the next change of the
 instruction. Without a test, nobody notices. The set grows with reality and gradually becomes the
 most precise description of what the system is expected to do. After two years, it is worth more
-than
-the instruction, because it survives each change of model.
+than the instruction, because it survives each change of model.
 
 **Example.** In the weekly reading, a store manager noticed a strange case. The assistant had been
 asked: "How long can I keep the roll?" The answer dealt with the shelf life of bread rolls. The
@@ -506,11 +486,9 @@ ones. Assumptions are written down as assumptions.
 | Did the result reach the user unchanged? | No: guardrails, display, cache |
 
 **Why it is needed.** Without an order, everyone begins with their own speciality. The specialist
-for
-instructions changes the instruction, the one for models tests another model, and both find
+for instructions changes the instruction, the one for models tests another model, and both find
 something, because something can always be improved. After three days, there are two improvements
-and
-the same error. The table is dull, and it finds the component in 20 minutes in most cases.
+and the same error. The table is dull, and it finds the component in 20 minutes in most cases.
 
 ### 21.4.4 What Is Missing
 
@@ -522,8 +500,7 @@ the same error. The table is dull, and it finds the component in 20 minutes in m
 assessments per day, runs per night. Comparison of what should be with what is, for example sources
 in the manual against sources in the index. Age of the last success for each regular task. The
 question for each check: when did it last find anything? A guardrail that has not intervened for
-four
-weeks is either unnecessary or broken. A planted case shows which (Chapter 15). The monitoring
+four weeks is either unnecessary or broken. A planted case shows which (Chapter 15). The monitoring
 itself is monitored by a simple signal from outside.
 
 **Why it is needed.** Dashboards show what happens, and silence looks like peace. The evaluation job
@@ -557,8 +534,7 @@ found. The model had ended its answer after a few words, with the reason "conten
 changed filter of the provider reacted to a harmless German word in the greeting. She switched
 German to the second model at 18:58 and wrote to the provider. In the morning, the review had only
 one question. Why had the list contained the provider's maintenance at all? Because of an incident
-in
-March.
+in March.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Looking only at bad cases. Everyone reads the 50 failures and finds that 40 of them contain a long
@@ -605,8 +581,7 @@ whether anyone looks.
 ### 21.5.2 Limiting First
 
 **Definition.** Containment is the immediate action that stops further damage without the cause
-being
-known.
+being known.
 
 **Purpose.** It separates the urgent from the interesting.
 
@@ -624,8 +599,7 @@ person in the room has the sole task of asking whether it is still happening.
 ### 21.5.3 Finding All Those Affected
 
 **Definition.** Impact assessment determines from the traces which people and records were affected
-by
-an incident.
+by an incident.
 
 **Purpose.** It makes complete correction possible.
 
@@ -644,19 +618,16 @@ strongest argument for explanatory fields.
 ### 21.5.4 Asking for Conditions
 
 **Definition.** A blameless review examines which conditions made an incident possible and why it
-was
-discovered at this time and not earlier.
+was discovered at this time and not earlier.
 
 **Purpose.** It produces changes to the system and not to the self-confidence of a person.
 
 **What it includes.** A meeting within a week, with everyone involved. A timeline from the traces
-and
-not from memory. Three questions: why did it happen, why was it not noticed earlier, and why was the
-damage as large as it was? The model "hallucinated" is not an accepted cause. It describes a
+and not from memory. Three questions: why did it happen, why was it not noticed earlier, and why was
+the damage as large as it was? The model "hallucinated" is not an accepted cause. It describes a
 property that was known. The cause is the missing check. At most five measures, with names and
-dates.
-One of them improves discovery. A page that others can read. {SA:14.5} and the book *Detection and
-Incident Response* describe the method in detail.
+dates. One of them improves discovery. A page that others can read. {SA:14.5} and the book
+*Detection and Incident Response* describe the method in detail.
 
 **Why it is needed.** After an incident with a model, there is a convenient culprit who cannot
 object. "The AI made a mistake" ends the conversation. The same incident happens again, in another
@@ -687,15 +658,13 @@ fourth was: "Check all other uses for the same assumption." The assumption was t
 one price. The product owner found this exaggerated but agreed to two days. In the register of uses,
 seven systems used the price service. Five handled bundles correctly. The newsletter texts did not,
 and they were due to go out to 400,000 customers on Thursday. The sixth and seventh cases were
-corrected on Wednesday. Since then, the fourth measure has been a mandatory field in the form. It
-is the one that has prevented most damage, and it appears in no statistics, because nothing
-happened.
+corrected on Wednesday. Since then, the fourth measure has been a mandatory field in the form. It is
+the one that has prevented most damage, and it appears in no statistics, because nothing happened.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The measure "raise awareness". The review ends with training and a reminder to be careful. Neither
 changes the system in which careful people made the mistake. Accept as a measure only what still
-works
-if everybody is tired.
+works if everybody is tired.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -712,8 +681,7 @@ Choose which incidents are examined in depth.
 
 **Context and constraints.** The store assistant answered 9,000 questions a day in 180 stores. It
 had grown to twelve topics with 5,200 passages. Quality was at 94%, traces had been recorded from
-the
-beginning, and the dashboard had nine values. The operations team consisted of four people. On a
+the beginning, and the dashboard had nine values. The operations team consisted of four people. On a
 Monday, two store managers reported strange answers about warranty for electrical devices. The
 answers sounded right and quoted a page. It was the page for another group of devices.
 
@@ -728,61 +696,52 @@ answers sounded right and quoted a page. It was the page for another group of de
 **Outcome.** On Monday, the model was suspected, as the provider had announced a new version. The
 team checked: the version was fixed and unchanged. On Tuesday, the instruction was suspected. It was
 made stricter, and the answers became shorter and remained wrong. On Wednesday, somebody claimed
-that
-the store employees were using the wrong terms. On Thursday, a fifth store reported, and the topic
-was switched off. By then, seven values on the dashboard were green, and two were slightly lower
-than
-usual.
+that the store employees were using the wrong terms. On Thursday, a fifth store reported, and the
+topic was switched off. By then, seven values on the dashboard were green, and two were slightly
+lower than usual.
 
 ![Figure 21.6 — The search after the correction: the first question is whether the passage exists](../../assets/diagrams/rendered/ch21-retailer-cause.png){#fig-21-6 width="100%"}
 
 **Costs and measures.** The search had cost 19 days of work by Friday. The traces were complete. For
 each wrong answer, there were the question, the five passages found, the model and the answer. All
-the
-steps were marked as successful.
+the steps were marked as successful.
 
 **Failure scenario.** On Saturday, a developer looked at one trace for the tenth time and changed
-her
-question. She no longer asked why this passage had been found. She asked where the right one was.
-The
-page on the warranty for washing machines was in the manual, with the correct date. In the index, it
-was missing. She counted. The index contained 3,380 passages. There should have been 5,200.
+her question. She no longer asked why this passage had been found. She asked where the right one
+was. The page on the warranty for washing machines was in the manual, with the correct date. In the
+index, it was missing. She counted. The index contained 3,380 passages. There should have been
+5,200.
 
 The cause was twelve days old. On a Wednesday night, the index had been rebuilt because of a new
 vector model. The provider for the vectors had a limit per hour. After 3,380 passages, it rejected
 further requests. The job had been written so that it skips a passage in the event of an error and
-continues. A single broken document should not stop everything. It skipped 1,820 passages, one
-after the other. At the end, it reported: "Rebuild completed, 0 fatal errors". The new index went
-into operation automatically.
+continues. A single broken document should not stop everything. It skipped 1,820 passages, one after
+the other. At the end, it reported: "Rebuild completed, 0 fatal errors". The new index went into
+operation automatically.
 
 The missing passages were not distributed by chance. The documents were processed in the order of
 their names, and the topics from "warranty" onwards were at the end. The assistant did not refuse to
 answer, because for a question about washing machines, there was still something similar: the page
 about hand tools. The share of refusals had risen from 6 to 8%. This was one of the two values that
 were slightly unusual. The fixed questions had also reported a decline, from 30 of 30 to 27 of 30.
-The
-threshold for an alarm was 26.
+The threshold for an alarm was 26.
 
 In twelve days, about 2,700 answers had been affected, since most of the missing topics were seldom
-asked about. In 31 cases, a customer had been refused a
-free repair or granted one wrongly. All of them were found in the traces and corrected, at a cost of
-5,800 euros. The review noted that the trace had contained everything that had happened. It had not
-contained what had not happened.
+asked about. In 31 cases, a customer had been refused a free repair or granted one wrongly. All of
+them were found in the traces and corrected, at a cost of 5,800 euros. The review noted that the
+trace had contained everything that had happened. It had not contained what had not happened.
 
 The changes were small. The job counts sources and passages before and after, and with a deviation
-of
-more than 1%, the new index is not used. "Skipped" is an error of its own, with a number. Each
-search
-step in the trace states the version of the index and its size. For each page of the manual, a
-question is generated from its heading every night, and the page has to be found. The alarm for the
-fixed questions reacts to two losses. The six questions of triage hang on the wall, and the third
-one is: does the right passage exist in the index?
+of more than 1%, the new index is not used. "Skipped" is an error of its own, with a number. Each
+search step in the trace states the version of the index and its size. For each page of the manual,
+a question is generated from its heading every night, and the page has to be found. The alarm for
+the fixed questions reacts to two losses. The six questions of triage hang on the wall, and the
+third one is: does the right passage exist in the index?
 
 In the following spring, 90 passages disappeared after a change of rights in the manual. The nightly
 check reported it at 04:10. The person on call went back to the previous index at 07:30 and found
-the
-cause at 08:20, before the first store opened. In the morning meeting, the matter took one minute.
-Nobody ordered a dinner this time.
+the cause at 08:20, before the first store opened. In the morning meeting, the matter took one
+minute. Nobody ordered a dinner this time.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Observability and Production Evaluation"}
 - [ ] One identifier connects all the steps of a case across all systems.

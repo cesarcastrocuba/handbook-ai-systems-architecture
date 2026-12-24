@@ -245,9 +245,9 @@ produced for testing.
 
 **What it includes.** Variants of real cases: other languages, spelling errors, another order.
 Combinations from a table of customers, products and situations. Conversations in which a model
-plays the customer, with an aim and a temperament. Attacks and contradictions (Chapter 15).
-A person examines a sample before use and removes nonsense. Synthetic cases are marked, and results
-are reported separately. The model that is being tested should not be the only author of its own
+plays the customer, with an aim and a temperament. Attacks and contradictions (Chapter 15). A person
+examines a sample before use and removes nonsense. Synthetic cases are marked, and results are
+reported separately. The model that is being tested should not be the only author of its own
 examination.
 
 **Why it is needed.** Nobody wants to wait for real cases of allergic shock. Generated ones are
@@ -458,8 +458,7 @@ contribution.
 **Why it is needed.** Reading outputs is considered tedious and is the first thing to be cut. Yet it
 is the most productive hour of the week. After 50 answers, a specialist says: "They are all correct,
 but none of them says what I have to do first." No metric in the world would have found this,
-because
-nobody had known that it was a criterion.
+because nobody had known that it was a criterion.
 
 ### 14.4.2 The Assessment Guide
 
@@ -515,9 +514,8 @@ better, without revealing their origin.
 **What it includes.** Random order and hidden origin. The option "equal". The reason in a few words
 or as a selection. A length that is similar or at least recorded, since longer texts impress people
 as well. A comparison with the present solution, including answers written by employees. A
-sufficient
-number: for a preference of 60 to 40, about 100 comparisons are needed as a minimum. Absolute
-criteria remain necessary beside it, because the better of two answers may still be wrong.
+sufficient number: for a preference of 60 to 40, about 100 comparisons are needed as a minimum.
+Absolute criteria remain necessary beside it, because the better of two answers may still be wrong.
 
 **Why it is needed.** Asked for a mark, people say "four" to almost everything. Asked to choose,
 they are astonishingly certain. This is useful when two versions both fulfil all the limits and only
@@ -613,8 +611,7 @@ repaired error always leaves a case behind.
 
 **Why it is needed.** In a mixed set, a new ability can pay for a lost one. The value remains at
 90%, and everyone is content. The customers for whom something used to work are not. People forgive
-a
-system for something it has never been able to do. They do not forgive it for forgetting. This
+a system for something it has never been able to do. They do not forgive it for forgetting. This
 asymmetry deserves two sets and two thresholds.
 
 ### 14.5.3 Reading a Difference
@@ -629,8 +626,7 @@ whether the relation could be chance. The names of the lost cases, which somebod
 comparison per group. For cases with several runs or several questions about one document, the
 dependence is considered. Otherwise, the result appears more certain than it is. Evan Miller
 described these methods for language models in 2024. Before the first comparison, the same version
-is
-run twice. The difference between both runs is the noise of the instrument.
+is run twice. The difference between both runs is the noise of the instrument.
 
 | 500 cases | Gained | Lost | Judgement |
 | :--- | ---: | ---: | :--- |
@@ -653,9 +649,8 @@ a controlled state that is reset for every run.
 **What it includes.** Copies of the target systems with invented customers and orders. A fixed date,
 because "within 30 days" otherwise changes the result every night. A clean state before each run, so
 that one run does not leave traces for the next. Deliberate disturbances: a slow answer, an error,
-an
-empty result, contradictory data. A simulated customer for conversations. A comparison of the state
-before and after. A proof that the test environment has no access to real systems.
+an empty result, contradictory data. A simulated customer for conversations. A comparison of the
+state before and after. A proof that the test environment has no access to real systems.
 
 **Why it is needed.** Agents without such an environment are tested by hand, with the developer's
 own order from last year. This covers one customer, one product and a system in good health. The
@@ -747,9 +742,9 @@ employee had stopped at the third and put the cakes into the next counter. The a
 correct, complete and supported. The judge had given it a five.
 
 The team searched the records. The median length had risen from 62 to 148 words. The time during
-which an answer remained open had hardly changed. On comparable faults, 31 stores had acted
-wrongly in five weeks. Goods worth 4,100 euros were destroyed afterwards, and nobody had fallen ill.
-An experiment then clarified the cause. For 300 answers, a second version was produced with the same
+which an answer remained open had hardly changed. On comparable faults, 31 stores had acted wrongly
+in five weeks. Goods worth 4,100 euros were destroyed afterwards, and nobody had fallen ill. An
+experiment then clarified the cause. For 300 answers, a second version was produced with the same
 facts and twice the length. The judge preferred the longer one in 78% of the pairs. Store managers
 preferred the shorter one in 81%.
 

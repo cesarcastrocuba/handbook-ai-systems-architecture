@@ -2,10 +2,12 @@
 
 ## Purpose
 
-This handbook is a practitioner reference for the design of one AI system. It begins with the first sentence of a use case and ends on the day on which the system is switched off. It covers the decisions that lie around the
-model: which pattern is sufficient, which knowledge the model sees, which tools it may use and who
-checks what it does. It is written to be consulted while drawing a design, preparing a review or
-searching for the cause of a wrong answer. It does not need to be read from cover to cover.
+This handbook is a practitioner reference for the design of one AI system. It begins with the first
+sentence of a use case and ends on the day on which the system is switched off. It covers the
+decisions that lie around the model: which pattern is sufficient, which knowledge the model sees,
+which tools it may use and who checks what it does. It is written to be consulted while drawing a
+design, preparing a review or searching for the cause of a wrong answer. It does not need to be read
+from cover to cover.
 
 A first version of an AI system is astonishingly easy to build. A prompt, a few documents and an
 afternoon are enough for a demonstration that convinces a management meeting. The distance between
@@ -37,11 +39,12 @@ Predictive machine learning, alone and together with generative models. Agents, 
 memory and interaction with people. Evaluation, guardrails, security and privacy by design.
 Performance, cost and reliability. Release, observability, evidence, model changes and retirement.
 
-**Out of scope.** The funding of a use and the governance of all uses together, which the *Enterprise AI Governance Handbook* covers. The writing of the software,
-its prompts and its tests in detail, and the work with coding agents, which the *AI Software
-Engineering Handbook* covers. The protection of an enterprise as a whole ({SEC:20}) and the response
-to security incidents that involve AI ({DIR:21}). The training of large models from the beginning,
-the mathematics of machine learning, product-specific configuration, and legal advice.
+**Out of scope.** The funding of a use and the governance of all uses together, which the
+*Enterprise AI Governance Handbook* covers. The writing of the software, its prompts and its tests
+in detail, and the work with coding agents, which the *AI Software Engineering Handbook* covers. The
+protection of an enterprise as a whole ({SEC:20}) and the response to security incidents that
+involve AI ({DIR:21}). The training of large models from the beginning, the mathematics of machine
+learning, product-specific configuration, and legal advice.
 
 ## AI Systems Architecture and the Three Trilogies
 
@@ -64,17 +67,17 @@ applies to requirements, data, interfaces, testing and operation alike.
 
 : The three books of the AI trilogy
 
-The books meet at seams. The first book supplies the approved use, its tier and the shared
-platform. This book returns evidence, costs and incidents. The third book receives contracts, cases
-and limits, and turns them into code. Where a topic belongs to another book, this one states what
-the design needs from it and names the book that continues. A cross-reference never replaces an
+The books meet at seams. The first book supplies the approved use, its tier and the shared platform.
+This book returns evidence, costs and incidents. The third book receives contracts, cases and
+limits, and turns them into code. Where a topic belongs to another book, this one states what the
+design needs from it and names the book that continues. A cross-reference never replaces an
 explanation.
 
 ## Audience and Prerequisites
 
-The primary readers are solutions architects and those who carry the responsibility for an AI
-system under another title. Product owners use the book to set goals and thresholds. Data and
-machine learning engineers use it to see their part in the whole. Security, privacy and operations
+The primary readers are solutions architects and those who carry the responsibility for an AI system
+under another title. Product owners use the book to set goals and thresholds. Data and machine
+learning engineers use it to see their part in the whole. Security, privacy and operations
 specialists find the chapters in which their work meets the design.
 
 | Profile | What they use the handbook for | Start with |

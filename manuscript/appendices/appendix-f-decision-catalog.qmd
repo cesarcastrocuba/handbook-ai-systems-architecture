@@ -1,18 +1,24 @@
 # Appendix F — Decision Catalog
 
-This catalogue lists the recurring decisions on AI systems from the Decision & Trade-off callouts of each
-chapter, with the options that the chapter compares. It is a starting point for a decision record. Find the
-decision and read the options and their consequences in the cited section. Then record the choice with its context,
-its evidence and the event that would reopen it (Appendix B.3).
+This catalogue lists the recurring decisions on AI systems from the Decision & Trade-off callouts of
+each chapter, with the options that the chapter compares. It is a starting point for a decision
+record. Find the decision and read the options and their consequences in the cited section. Then
+record the choice with its context, its evidence and the event that would reopen it (Appendix B.3).
 
-**Using the catalogue.** Go through the chapters that concern your system before the first design is finished. Mark the decisions that you have already taken without noticing. These are the interesting ones. A default setting of a framework
-is a decision as well, taken by somebody who did not know your case. For each marked line, ask whether your own cases
-support the choice. If no evidence exists, the smallest experiment is often a matter of hours.
+**Using the catalogue.** Go through the chapters that concern your system before the first design is
+finished. Mark the decisions that you have already taken without noticing. These are the interesting
+ones. A default setting of a framework is a decision as well, taken by somebody who did not know
+your case. For each marked line, ask whether your own cases support the choice. If no evidence
+exists, the smallest experiment is often a matter of hours.
 
-**Which decisions are hard to reverse.** Most choices in this catalogue can be changed within days. The condition is that interfaces, cases and sources are kept apart from models and products. A few cannot. They concern what is stored about people and which effects a system may cause. They also concern who holds the state of running tasks and what users have been told. Spend the time of the review on these.
+**Which decisions are hard to reverse.** Most choices in this catalogue can be changed within days.
+The condition is that interfaces, cases and sources are kept apart from models and products. A few
+cannot. They concern what is stored about people and which effects a system may cause. They also
+concern who holds the state of running tasks and what users have been told. Spend the time of the
+review on these.
 
-**Which decisions expire.** A comparison of models or prices is valid for months, and a decision on limits or ownership for years. Write the expiry into the record
-(Sections 1.5.3 and 4.2.5).
+**Which decisions expire.** A comparison of models or prices is valid for months, and a decision on
+limits or ownership for years. Write the expiry into the record (Sections 1.5.3 and 4.2.5).
 
 ## F.1 Chapter 1: AI Systems Architecture Foundations
 

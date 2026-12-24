@@ -23,8 +23,7 @@ how the role works. The rest of the handbook describes the knowledge that it app
 4. **Connections.** Design tools with a small cut, clear effects and identity through all layers
    (Chapter 8). Place predictions where they change a decision (Chapter 9).
 5. **Authority.** Define what the system may do alone, with which limits and with which people
-   beside
-   it (Chapters 10 to 13).
+   beside it (Chapters 10 to 13).
 6. **Proof of quality.** Own the evaluation concept and the quality gates, and see that people
    continue to read cases (Chapters 14 and 21).
 7. **Protection.** Lead the threat model and the analysis of harm. Place controls outside the model
@@ -93,11 +92,12 @@ Influence depends on being present at the right moments. There are not many of t
 - **After the feasibility test.** Pattern, model and the decision to continue or stop (Chapters 2 to
   4).
 - **First diagram.** Channels, effects, sources and owners on one wall (Chapters 1, 5 and 16).
-- **Before the first real user.** Gates, limits, stop switch, record and way back (Chapters 14 to
-  16 and 20).
+- **Before the first real user.** Gates, limits, stop switch, record and way back (Chapters 14 to 16
+  and 20).
 - **Every two weeks in operation.** Reading cases, one improvement, one look at cost (Chapters 18,
   21 and 23).
-- **At every new effect.** A new tool, a new group of users or more authority needs a design decision (Chapters 10, 13 and 22).
+- **At every new effect.** A new tool, a new group of users or more authority needs a design
+  decision (Chapters 10, 13 and 22).
 - **At every end date.** A model, a contract or the system itself (Chapter 23).
 
 A typical week holds a design discussion, an hour with failed cases and a conversation with a
@@ -133,8 +133,7 @@ People come to the role on different paths. Each one brings a strength and a gap
 
 The first system should be small and real. An internal assistant with one topic, one owner and 50
 cases teaches more than a course. The second should have a tool with an effect. After the first
-model
-change and the first incident, the profession has been learned. From there, the way leads to
+model change and the first incident, the profession has been learned. From there, the way leads to
 enterprise AI architecture, to the platform or to the leadership of a product.
 
 ## Anti-Patterns
@@ -150,8 +149,8 @@ enterprise AI architecture, to the platform or to the leadership of a product.
   counts the minutes.
 - **The perfectionist.** Improves from 94 to 95% while three departments wait for their first
   version.
-- **The absent architect.** Has not read a real conversation since the release and hears of
-  failures in the review.
+- **The absent architect.** Has not read a real conversation since the release and hears of failures
+  in the review.
 
 The role is successful when the system does something useful on an ordinary day and something
 harmless on a bad one. Users then speak about their work and not about AI. This is the result for

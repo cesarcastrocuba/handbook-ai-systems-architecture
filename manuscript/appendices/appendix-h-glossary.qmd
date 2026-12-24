@@ -1,16 +1,13 @@
 # Appendix H — Glossary of Terms and Acronyms
 
 Terms are listed alphabetically, followed by the acronyms. The last column points to the section
-that defines or
-discusses each term. General terms of solution architecture, such as availability or integration
-style, are explained in
-the *Solutions Architecture Handbook*. Terms of enterprise practice, such as risk tier, mandate or
-value hypothesis, belong
-to the *Enterprise AI Governance Handbook*.
+that defines or discusses each term. General terms of solution architecture, such as availability or
+integration style, are explained in the *Solutions Architecture Handbook*. Terms of enterprise
+practice, such as risk tier, mandate or value hypothesis, belong to the *Enterprise AI Governance
+Handbook*.
 
 The definitions describe how this book uses a term. Suppliers often use the same words differently,
-above all for
-agents, memory and guardrails. Ask for the meaning before you compare products.
+above all for agents, memory and guardrails. Ask for the meaning before you compare products.
 
 ## H.1 Terms
 

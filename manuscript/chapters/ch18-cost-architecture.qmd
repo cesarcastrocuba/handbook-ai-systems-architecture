@@ -113,15 +113,13 @@ consumption. In most systems that support people, it is ten to a hundred times a
 
 **Why it is needed.** A wrong result costs 4 euros and occurs in 5% of the cases. Each case then
 bears 20 cents of failure cost. The model call costs 1.5 cents. A better model at triple the price
-that
-lowers the errors to 4% then saves money. This calculation has four lines. Without it, the invoice
-is optimized, since the invoice arrives every month, and the failures do not send one.
+that lowers the errors to 4% then saves money. This calculation has four lines. Without it, the
+invoice is optimized, since the invoice arrives every month, and the failures do not send one.
 
 ### 18.1.5 Falling Prices, Rising Use
 
 **Definition.** Price dynamics describe how unit prices, consumption per task and the number of
-tasks
-change over time.
+tasks change over time.
 
 **Purpose.** They protect against conclusions that are only valid today.
 
@@ -296,8 +294,8 @@ Choose the unit for the regular report.
 
 ## 18.3 Design Levers for Cost {#sec-design-levers-cost}
 
-Cost is a property of the design. This section arranges the levers in the order in which they
-should be tried.
+Cost is a property of the design. This section arranges the levers in the order in which they should
+be tried.
 
 ![Figure 18.3 — First avoid, then shorten, then buy more cheaply](../../assets/diagrams/rendered/ch18-levers.png){#fig-18-3 width="100%"}
 
@@ -326,8 +324,7 @@ calls with half the length cost a quarter. The levers that also save time are de
 **Why it is needed.** "Let us take the cheaper model" is the first proposal in nearly every
 discussion, as it consists of changing one line. It is the fourth in the list. It touches quality,
 whereas the three before it do not. A design without superfluous calls and with a clean context
-often
-costs so little that the change of model is no longer worthwhile.
+often costs so little that the change of model is no longer worthwhile.
 
 ### 18.3.2 Avoiding Calls
 
@@ -343,10 +340,9 @@ at the source: if 8% of customers ask about the delivery date, it belongs on the
 cheapest conversation is the one that was not necessary, and customers see it in the same way.
 
 **Why it is needed.** Once a model is available, it is used for everything, including the question
-of
-whether today is a Sunday. Each of these calls is cheap, and together they form the largest item. A
-good exercise is to print the trace of one conversation and to ask at each call: "What would happen
-if it were missing?" In a third of the cases, the answer is "nothing".
+of whether today is a Sunday. Each of these calls is cheap, and together they form the largest item.
+A good exercise is to print the trace of one conversation and to ask at each call: "What would
+happen if it were missing?" In a third of the cases, the answer is "nothing".
 
 ### 18.3.3 Shorter Is Cheaper
 
@@ -389,8 +385,7 @@ negotiated for the consumption that remains, and it is then easier to keep.
 ### 18.3.5 When Spending More Is Cheaper
 
 **Definition.** Quality investment is additional consumption that lowers the total cost through
-fewer
-errors or handovers.
+fewer errors or handovers.
 
 **Purpose.** It corrects the view that saving always means less.
 
@@ -483,8 +478,7 @@ news."
 
 **What it includes.** The levels in the table. Each repeats itself in a different way, so a limit at
 one level does not replace that at another. The limit is enforced by the frame or the gateway and
-not
-by a request to the model. For each limit, a reaction: deliver the interim result, hand over,
+not by a request to the model. For each limit, a reaction: deliver the interim result, hand over,
 simplify, reject. The user learns what has happened. The values follow from the distribution: normal
 maximum times a small factor. Test environments have their own, much lower ones.
 
@@ -583,8 +577,7 @@ step. Twice as many steps cost more than three times as much. Countermeasures: s
 tools, a stable beginning in the cache, summarizing after a section, division into independent parts
 with their own small contexts. The cache lowers the price of repetition and does not change the
 shape of the curve. The most effective measure is fewer steps, for example by a tool that does in
-one
-call what used to need five (Chapter 8).
+one call what used to need five (Chapter 8).
 
 | Steps | Tokens read in total | Relative to five steps |
 | ---: | ---: | ---: |
@@ -608,15 +601,13 @@ subagents and repetitions.
 **What it includes.** A normal value and a maximum, derived from the benefit: a task that saves 3
 euros must not cost 5. A counter that belongs to the case and not to the process, so that a restart
 does not reset it. The passing on of a share to subagents. An indication to the agent of what
-remains
-of its budget, so that it can finish sensibly. At the maximum, an orderly end with an interim
-result.
-Different budgets by kind of task. The person who assigns the task may increase it.
+remains of its budget, so that it can finish sensibly. At the maximum, an orderly end with an
+interim result. Different budgets by kind of task. The person who assigns the task may increase it.
 
 **Why it is needed.** People ask after two hours whether the matter is still worth the effort. An
 agent does not ask. It has been given a goal and has patience without limits. The budget replaces
-the feeling for proportion that it lacks. The place of the counter is decisive here. If it stands
-in the process, every new start is a new purse.
+the feeling for proportion that it lacks. The place of the counter is decisive here. If it stands in
+the process, every new start is a new purse.
 
 ### 18.5.3 Recognizing Lack of Progress
 
@@ -639,8 +630,7 @@ notice this at the third entry. No other fifteen lines in an agent system pay fo
 ### 18.5.4 More Expensive Is Not Better
 
 **Definition.** The cost-quality frontier contains the designs that no other design surpasses in
-both
-cost and quality.
+both cost and quality.
 
 **Purpose.** It excludes alternatives that are more expensive and no better.
 

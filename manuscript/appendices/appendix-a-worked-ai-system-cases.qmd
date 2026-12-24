@@ -20,8 +20,8 @@ selected 12 uses, set up a board and built a shared platform. This book begins w
 approved. The platform offers a gateway to several models, an evaluation service, identity and
 records. Each system has a business owner and a tier.
 
-**The systems.** Four systems appear in most chapters, and several smaller ones appear once.
-The customer assistant is called the order assistant in the chapters in which its work on orders
+**The systems.** Four systems appear in most chapters, and several smaller ones appear once. The
+customer assistant is called the order assistant in the chapters in which its work on orders
 matters.
 
 | System | Pattern | Main question of design | Chapters |
@@ -52,8 +52,7 @@ became 610 records, and 59 of 60 cases were then correct (Section 6.6). A strict
 
 **The model.** A small model answers most questions, and a medium one answers those on food safety
 and those in other languages. The comparison had first been made in one language only. In the
-stores,
-36% of the questions are asked in another of 23 languages (Section 4.6).
+stores, 36% of the questions are asked in another of 23 languages (Section 4.6).
 
 **The evaluation.** The suite grew to 620 cases in nine languages. It runs in 35 minutes. A judge
 that preferred long answers led the team in the wrong direction for seven weeks. Four yes-or-no
@@ -124,8 +123,8 @@ Prepared answers for eleven topics and an exact cache with a complete key replac
 17.6).
 
 **Cost.** A conversation cost 14 cents and then 7.2. The limit applied to each run and not to the
-case. In one month, 500 conversations consumed 11,600 euros, since a carrier's status never
-changed. A budget per case and a rule for repeated results ended the loops (Section 18.6).
+case. In one month, 500 conversations consumed 11,600 euros, since a carrier's status never changed.
+A budget per case and a rule for repeated results ended the loops (Section 18.6).
 
 **Release.** Version 5 was distributed by request, and its new index was used by the old version as
 well. The new version looked nine points better. In truth, the old one had been damaged, and 460

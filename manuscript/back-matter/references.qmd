@@ -1,14 +1,11 @@
 # References {.unnumbered}
 
 Sources are grouped by topic, in the order of the parts of the handbook. They are the works
-recommended in the
-Further Reading sections of the chapters. A source that serves several chapters is listed once,
-under the part
-in which it is first used. Laws, standards and frameworks are cited in the version that was current
-in December
+recommended in the Further Reading sections of the chapters. A source that serves several chapters
+is listed once, under the part in which it is first used. Laws, standards and frameworks are cited
+in the version that was current in December
 2026. A source marked as a draft, an early access edition or a working paper may have changed since.
-      Online
-documentation is cited without a date when it is updated continuously.
+      Online documentation is cited without a date when it is updated continuously.
 
 ## Foundations, Requirements and Models
 
