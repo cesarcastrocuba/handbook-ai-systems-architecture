@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ h [label="Growing history"]; c [class="focal", label="Compact early,\nfixed form"]; w [label="Small working\ncontext"]; n [label="Notes: plan,\nfindings, decisions"]; s [label="Subtask in its\nown context"]; r [label="Complete record\nin storage"];
+ h -> c; c -> w; w -> n; w -> s [label="order"]; s -> w [style=dashed, label="short result"]; h -> r;
+}

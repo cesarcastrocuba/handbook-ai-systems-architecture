@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Instruction\nand tools"]; b [label="Examples"]; c [label="Passages,\nbest at the edges"]; d [label="State and\nhistory"]; e [class="focal", label="Question"]; k [label="Same for all calls:\nread from cache"];
+ a -> b; b -> c; c -> d; d -> e; k -> a [style=dashed]; k -> b [style=dashed];
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Employee A,\n13:35"]; b [label="Employee B,\n14:10"]; g [class="focal", label="History expires after\n4 minutes or a\nchange of topic"]; f [label="Fixed part,\n1,600 tokens, cached"]; v [label="Passages, state,\nhistory: 3,900"]; m [label="Answer, 500"];
+ a -> g; b -> g; g -> v; f -> m; v -> m;
+}

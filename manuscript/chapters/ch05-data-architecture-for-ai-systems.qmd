@@ -749,7 +749,7 @@ data?"
 - Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
   2026.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
-  Platforms*. O'Reilly Media, 2024.
+  Platforms*. O'Reilly Media, 2023.
 - Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
   2020.
 - ISO/IEC 5259 series, *Artificial intelligence — Data quality for analytics and machine learning
