@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Question,\ncompleted"]; w [label="Search by words"]; s [label="Search by meaning"]; f [label="Merge by rank"]; r [class="focal", label="Reranker reads\n30 to 100"]; m [label="Best 3 to 8\nfor the model"]; n [label="Nothing found"];
+ q -> w; q -> s; w -> f; s -> f; f -> r; r -> m; r -> n [style=dashed, label="below limit"];
+}

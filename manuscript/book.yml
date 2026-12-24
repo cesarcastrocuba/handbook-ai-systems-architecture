@@ -6,6 +6,7 @@ chapters:
   - chapters/ch03-solution-patterns-and-selection.qmd
   - chapters/ch04-model-selection-and-sourcing.qmd
   - chapters/ch05-data-architecture-for-ai-systems.qmd
+  - chapters/ch06-retrieval-and-knowledge-architecture.qmd
 back: []
 appendices: []
 references: []
