@@ -6,7 +6,7 @@
 | Subtitle | From Use Case to Operation |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.1.0 | December 2026 | Reference cards: the Introduction opens the book with a card of its parts and chapters, and every chapter has a card after "When to Use This Chapter" (one of nine shapes chosen from what the chapter holds), each quoting the chapter word for word and followed by its boxes as text; in Word the card is drawn with native shapes and text boxes laid out as in the PDF (toolkit 0.48.0) |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
 
 : Version history
