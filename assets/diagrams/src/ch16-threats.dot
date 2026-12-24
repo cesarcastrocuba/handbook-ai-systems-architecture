@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="List all\nchannels"]; w [class="focal", label="Who can\nwrite here?"]; a [label="What could the\nmodel do in the\nworst case?"]; e [label="Where can\ndata leave?"]; m [label="Remove rights,\nseparate, close"]; k [label="Cross-check with\ncatalogues"]; t [label="Test with\nattacks"];
+ c -> w; w -> a; a -> e; e -> m; m -> k; k -> t; t -> c [style=dashed, constraint=false, label="new channel"];
+}

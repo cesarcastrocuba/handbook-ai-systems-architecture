@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="Message and\nfile names"]; f [label="Photo"]; r [label="Reader without\ntools"]; b [label="Photo model\nwithout tools"]; s [label="Carrier scan"]; k [class="focal", label="Consistency: one\nsource outside the\ncustomer's influence"]; a [label="Returns agent"]; p [label="Person, or\ngoods come back"];
+ t -> r; f -> b; r -> k [label="fields"]; b -> k [label="four fields"]; s -> k; k -> a [label="yes"]; k -> p [label="no"]; b -> p [label="text in picture"];
+}
