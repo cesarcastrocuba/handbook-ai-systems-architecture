@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ f [label="Fixed questions,\nevery hour"]; u [label="Sample and\ncurves of use"]; q [class="focal", label="Which of the two\nchanged?"]; s [label="System: model,\nindex, tool"]; w [label="World: questions,\nknowledge,\nbehaviour"]; p [label="Previous version\nor report"]; t [label="New sources,\ncases, training"];
+ f -> q; u -> q; q -> s [label="fixed questions"]; q -> w [label="only use"]; s -> p; w -> t;
+}

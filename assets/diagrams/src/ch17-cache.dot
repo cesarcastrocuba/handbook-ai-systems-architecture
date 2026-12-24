@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Question"]; f [label="Fields: topic, store,\nlanguage, status,\ndate, source version"]; k [class="focal", label="Are all fields\nknown and equal?"]; a [label="Stored answer"]; m [label="Model call"]; p [label="Personal?\nNever store"]; s [label="Sample of hits\nis checked"];
+ q -> f; f -> k; k -> a [label="yes"]; k -> m [label="no"]; m -> p; a -> s;
+}

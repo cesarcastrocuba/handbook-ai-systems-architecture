@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ i [label="Interruption"]; s [class="focal", label="Stored state:\nsteps, results,\nidentifiers"]; k [label="Last action\nconfirmed?", shape=diamond]; n [label="Continue with\nthe next step"]; r [label="Repeat with the\nsame identifier"]; c [label="Undo completed\nsteps"]; w [label="Supervision counts\naccepted and\ncompleted"];
+ i -> s; s -> k; k -> n [label="yes"]; k -> r [label="unknown"]; r -> n; k -> c [label="cannot finish"]; n -> w; c -> w;
+}

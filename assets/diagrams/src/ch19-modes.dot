@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Component\nfails"]; l [label="Loud: error,\ntimeout"]; s [class="focal", label="Silent: wrong,\nlooks normal"]; a [label="Alarm in\nminutes"]; k [label="Check: age, count,\nplausibility"]; d [label="Discovery after\ndays or weeks"]; r [label="Alternative or\nsimpler mode"];
+ c -> l; c -> s; l -> a; a -> r; s -> k [label="made loud"]; k -> a; s -> d [label="otherwise"];
+}

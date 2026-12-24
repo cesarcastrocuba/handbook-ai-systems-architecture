@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="Task with\nbudget"]; s [class="focal", label="Next step reads\nthe whole history"]; g [label="Goal verified?", shape=diamond]; n [label="Something\nnew?", shape=diamond]; e [label="Result"]; w [label="Store and wait\nfor an event"]; l [label="Limit: interim\nresult, person"];
+ t -> s; s -> g; g -> e [label="yes"]; g -> n [label="no"]; n -> s [label="yes", constraint=false]; n -> w [label="no, waiting"]; n -> l [label="no, stuck"];
+}

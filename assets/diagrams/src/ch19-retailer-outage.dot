@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ h [label="History in a\nneutral format"]; g [label="Gateway switches\nin 40 seconds"]; a [label="Adapter for\nmodel 1"]; b [label="Adapter for\nmodel 2, 3%\nevery day"]; f [class="focal", label="Frame: every tool\ncall executed\nor reported"]; o [label="Orders system\nconfirms"]; t [label="Message created\nfrom confirmed\nstate"];
+ h -> g; g -> a; g -> b; a -> f; b -> f; f -> o; o -> t;
+}

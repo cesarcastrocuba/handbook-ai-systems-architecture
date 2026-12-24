@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ p [label="Price per\ntoken"]; t [label="Tokens read\nand written"]; c [label="Calls per task"]; h [label="Hidden calls:\nretries, tests,\nevaluation"]; k [label="Consumption"]; e [label="Errors and\nhandovers"]; w [label="Work of people"]; u [class="focal", label="Cost of a\nsolved case"];
+ p -> k; t -> k; c -> k; h -> k; k -> u; e -> w; w -> u;
+}

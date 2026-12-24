@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Customer\nquestion"]; s [label="Session\n150 ms"]; k [class="focal", label="Topic and fields:\nstore, date,\nstatus"]; p [label="Prepared answer\nfrom systems\nof record"]; x [label="Exact cache"]; f [label="Search\n450 ms"]; m [label="Model\n800 ms"]; c [label="First sentence\nchecked, 250 ms"];
+ q -> s; s -> k; s -> f [label="same time"]; k -> p [label="11 topics"]; k -> x [label="all fields\nknown"]; k -> m; f -> m; m -> c;
+}

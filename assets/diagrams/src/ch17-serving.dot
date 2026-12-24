@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Good reason:\ndata, place,\nvolume, version"]; m [label="Model with\nlicence and\nevaluation"]; e [label="Serving engine"]; h [label="Machines sized\nfor the peak"]; o [label="People, monitoring,\nupdates, reserve"]; u [class="focal", label="Measured use\nover a week"]; d [label="Own operation or\nprovider"];
+ r -> m; r -> e; r -> h; r -> o; m -> u; e -> u; h -> u; o -> u; u -> d;
+}

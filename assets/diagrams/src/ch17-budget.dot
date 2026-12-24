@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="Target: first word\nin 2 seconds,\n95% of cases"]; s [label="Session"]; q [label="Search"]; k [label="Classification\nand rules"]; r [class="focal", label="Model reads\nuntil the\nfirst word"]; c [label="Check of the\nfirst sentence"]; w [label="Person reads"]; e [label="Rest of the\nanswer"];
+ t -> s; s -> q; s -> k [label="same time"]; q -> r; k -> r; r -> c; c -> w; r -> e; e -> w;
+}

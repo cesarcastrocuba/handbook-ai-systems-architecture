@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ m [label="First model"]; d [class="focal", label="Own measurement:\nerrors, time,\nformat"]; r [label="One repetition,\nthen a break"]; b [label="Second model in\nanother region,\n3% every day"]; n [label="Without a model:\nsearch, forms,\npeople"]; z [label="Gradual return"];
+ m -> d; d -> r; r -> b [label="continues"]; b -> n [label="fails too"]; b -> z; n -> z; z -> m [style=dashed, constraint=false];
+}

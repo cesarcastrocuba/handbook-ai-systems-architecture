@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Request"]; r [class="focal", label="Router: topic,\nrisk, difficulty"]; t [label="Template or\nprepared answer"]; s [label="Small model"]; l [label="Large model"]; c [label="Check\npassed?", shape=diamond]; a [label="Answer"]; v [label="1% processed\nby both paths"];
+ q -> r; r -> t [label="known"]; r -> s [label="routine"]; r -> l [label="hard, risky,\nunclear"]; s -> c; c -> a [label="yes"]; c -> l [label="no", constraint=false]; t -> a; l -> a; a -> v;
+}

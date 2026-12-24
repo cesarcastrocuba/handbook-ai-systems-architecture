@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="All requests"]; a [label="Answered in time:\nmeasured on all"]; u [label="Useful:\nmeasured on\na sample"]; b [label="Budget for\nfailures"]; q [class="focal", label="Budget for\nwrong results"]; o [label="Budget left:\nnew functions,\nexperiments"]; x [label="Budget used up:\nonly reliability"];
+ r -> a; r -> u; a -> b; u -> q; b -> o; q -> o; b -> x; q -> x;
+}
