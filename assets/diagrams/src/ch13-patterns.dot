@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [class="focal", label="Task: how often,\nhow clear,\nhow serious?"]; c [label="Conversation:\nopen questions"]; s [label="Suggestion\nin place"]; f [label="Prepared form"]; q [label="Queue of cases"]; b [label="Work in the\nbackground"]; u [label="Correct, undo,\nreport"];
+ t -> c; t -> s; t -> f; t -> q; t -> b; c -> u; s -> u; f -> u; q -> u; b -> u;
+}

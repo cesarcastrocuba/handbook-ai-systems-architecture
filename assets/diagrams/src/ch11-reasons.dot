@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ o [label="One agent,\nmeasured"]; p [label="Parallel parts"]; r [label="Separate rights"]; w [label="Separate owners"]; c [label="Smaller context"]; d [class="focal", label="Divide"]; k [label="Price: tokens,\ntransitions,\ncoordination"];
+ o -> p; o -> r; o -> w; o -> c; p -> d; r -> d; w -> d; c -> d [style=dashed, label="last"]; d -> k;
+}

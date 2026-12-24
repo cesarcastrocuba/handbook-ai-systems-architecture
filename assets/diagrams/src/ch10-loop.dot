@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ g [label="Goal and state"]; m [label="Model proposes\nnext step"]; f [class="focal", label="Frame checks: right,\nbudget, approval"]; t [label="Tool acts"]; o [label="Observation\nstored"]; e [label="End: done, given up,\nstopped, handed over"];
+ g -> m; m -> f; f -> t; t -> o; o -> g [style=dashed, constraint=false, label="next round"]; f -> e;
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ t [label="Task"]; p [label="Plan as data"]; c [class="focal", label="Check: tools, order,\nbudget, approval"]; s [label="Section with\nresult"]; v [label="Result verified"]; e [label="Effects at\nthe end"];
+ t -> p; p -> c; c -> s; s -> v; v -> e; v -> p [style=dashed, constraint=false, label="new plan, new approval"];
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Household\naccount"]; q [label="Assistant asks\nbefore writing"]; f [label="Six fields,\neasy to change"]; a [class="focal", label="Allergies: protected\nsetting, confirmed"]; s [label="Substitutes"]; p [label="Page with all\nentries"]; k [label="Open cases,\n30 days"];
+ c -> q; q -> f; q -> k; c -> a; f -> s [label="ranks"]; a -> s [label="filters"]; f -> p; a -> p;
+}

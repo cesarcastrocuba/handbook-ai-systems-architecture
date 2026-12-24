@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Return request"]; w [label="Workflow for\nfrequent cases"]; a [label="Agent: six reading\nand two acting tools"]; l [class="focal", label="Payment service:\n20 euros per case,\ncustomer, 30 days"]; r [label="Refund or label"]; p [label="Employee with\nsummary"];
+ c -> w; w -> r [label="82%"]; w -> a [label="18%"]; a -> l; l -> r [label="below"]; l -> p [label="above"];
+}

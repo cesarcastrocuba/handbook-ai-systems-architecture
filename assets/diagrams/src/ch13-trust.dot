@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ r [label="Result with\nsource and doubts"]; p [label="Person checks\nand decides"]; m [class="focal", label="Compare behaviour\nwith true quality"]; o [label="Followed a\nwrong result"]; u [label="Ignored a\nright result"]; d [label="Change the\npresentation"];
+ r -> p; p -> m; m -> o [label="too much"]; m -> u [label="too little"]; o -> d; u -> d; d -> r [style=dashed, constraint=false];
+}

@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="Planned action"]; c [class="focal", label="Consequence,\nreversibility,\nnumber"]; b [label="Approval before"]; d [label="Delay with\nobjection"]; s [label="Sample\nafterwards"]; l [label="Alarm on\nmeasures"]; e [label="Planted errors:\nare they found?"];
+ a -> c; c -> b [label="few, serious"]; c -> d [label="medium"]; c -> s [label="many, small"]; c -> l [label="statistical"]; b -> e; d -> e; s -> e; l -> e;
+}

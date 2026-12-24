@@ -10,6 +10,10 @@ chapters:
   - chapters/ch07-context-architecture.qmd
   - chapters/ch08-integration-and-tool-architecture.qmd
   - chapters/ch09-predictive-ml-solutions.qmd
+  - chapters/ch10-agent-architecture-patterns.qmd
+  - chapters/ch11-multi-agent-systems-and-protocols.qmd
+  - chapters/ch12-memory-and-state-architecture.qmd
+  - chapters/ch13-human-ai-interaction-design.qmd
 back: []
 appendices: []
 references: []

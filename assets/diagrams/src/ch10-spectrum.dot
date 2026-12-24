@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="One call"]; w [label="Workflow:\ncode decides"]; e [class="focal", label="Workflow with\none free step"]; a [label="Agent:\nmodel decides"]; p [label="Predictable,\neasy to test"]; f [label="Flexible,\nvariable cost"];
+ p -> c [style=dashed, dir=none]; c -> w; w -> e; e -> a; a -> f [style=dashed, dir=none];
+}

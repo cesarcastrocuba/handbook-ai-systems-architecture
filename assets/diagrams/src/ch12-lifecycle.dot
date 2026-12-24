@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Statement by\nthe user"]; g [class="focal", label="Gate: permitted,\nconfirmed?"]; e [label="Entry with source\nand date"]; r [label="Recall a few,\nvisibly"]; c [label="Correct: replace"]; d [label="Forget: time,\npurpose, request"]; n [label="Not stored"];
+ s -> g; g -> e [label="yes"]; g -> n [label="no", style=dashed]; e -> r; r -> c; c -> e [style=dashed, constraint=false]; r -> d;
+}

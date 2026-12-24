@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="System works\non the case"]; t [label="Wish, topic, limit,\ndoubt, no progress"]; k [class="focal", label="Package from state:\nmatter, done,\npromised, open"]; p [label="Person accepts\nand decides"]; f [label="Decision\nin fields"]; c [label="System completes\nand informs"];
+ s -> t; t -> k; k -> p; p -> f; f -> c;
+}
