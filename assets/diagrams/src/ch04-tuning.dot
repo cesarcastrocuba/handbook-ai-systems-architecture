@@ -1,0 +1,5 @@
+digraph G { rankdir=TB;
+ {rank=same; o e t} {rank=same; r s v}
+ o [label="Operation with\nlarge model"]; e [class="focal", label="Examples confirmed\nby people"]; t [label="Train a\nsmall model"]; v [label="Compare on\nseparate cases"]; s [label="Small model for\nclear cases"]; r [label="Sample still seen\nby large model"];
+ o -> e -> t; t -> v; v -> s [constraint=false]; s -> r [constraint=false]; r -> o; r -> s -> v [style=invis];
+}

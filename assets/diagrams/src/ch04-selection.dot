@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ h [label="Model catalogue"]; e [label="Exclude: region,\nterms, licence"]; b [label="Benchmarks as\npreselection"]; c [label="Own cases,\nper group"]; s [class="focal", label="Smallest\nsufficient model"]; r [label="Record: horizon,\ntriggers, second model"];
+ h -> e; e -> b; b -> c; c -> s; s -> r; r -> h [style=dashed, constraint=false];
+}

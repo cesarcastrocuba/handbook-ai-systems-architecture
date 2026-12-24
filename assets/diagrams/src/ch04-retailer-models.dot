@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Question"]; c [label="Classifier:\ntopic, language"]; r [label="Reranker\nsorts passages"]; d [class="focal", label="Food safety or\nother language?", shape=diamond]; m [label="Medium model"]; s [label="Small model"]; a [label="Answer\nwith rule"]; j [label="Large model judges\nevery night"];
+ q -> c -> r -> d; d -> m [label="yes"]; d -> s [label="no"]; m -> a; s -> a; a -> j [style=dashed];
+}
