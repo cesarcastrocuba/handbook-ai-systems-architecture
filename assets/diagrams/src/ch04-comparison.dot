@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [class="focal", label="Comparison set\nall groups of users"]; a [label="Model A,\nadapted instruction"]; b [label="Model B,\nadapted instruction"]; j [label="Blind assessment"]; p [label="Differences in pairs\nand per group"]; d [label="Decision record"]; n [label="Next candidate"];
+ s -> a; s -> b; a -> j; b -> j; j -> p; p -> d; n -> s [style=dashed];
+}

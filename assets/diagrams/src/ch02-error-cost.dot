@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ r [label="Result with\ncalibrated certainty"]; t [class="focal", label="Threshold from\nerror costs", shape=diamond];
+ a [label="Automatic"]; p [label="Person reviews"]; x [label="Without the system"];
+ l [label="Unacceptable errors:\nlimit outside the model"]; o [label="Operating data\nadjust the threshold"];
+ r -> t; t -> a [label="high"]; t -> p [label="medium"]; t -> x [label="low"]; l -> a [style=dashed]; a -> o; p -> o; o -> t [style=dashed, constraint=false];
+}

@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ g [class="focal", label="Goal, users,\nerror costs"];
+ b [label="Behaviour"]; q [label="Quality scenarios"]; l [label="Limits"]; d [label="Data and evidence"];
+ b1 [label="Evaluation cases"]; q1 [label="Load, change and\nfailure tests"]; l1 [label="Attempts to\nbreak the limit"]; d1 [label="Sample read by people,\ncheck of records"];
+ g -> b; g -> q; g -> l; g -> d; b -> b1; q -> q1; l -> l1; d -> d1;
+}

@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ c [label="Cases confirmed\nby the business"]; r [label="Rule signed\nbefore the test"]; t [label="Run on cases that\ndevelopers never saw"];
+ d [class="focal", label="Every group above\nits threshold?", shape=diamond];
+ y [label="Release"]; s [label="Smaller scope\nwithout weak group"]; n [label="Improve or stop"];
+ c -> r; r -> t; t -> d; d -> y [label="yes"]; d -> s [label="one group no"]; d -> n [label="several no"];
+}

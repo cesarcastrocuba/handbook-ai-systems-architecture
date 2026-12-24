@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ m [class="focal", label="Generates text\ntoken by token"];
+ a [label="Long outputs\ntake longer"]; b [label="No source for\nits knowledge"]; c [label="Examples have\na strong effect"]; d [label="No signal for\nnot knowing"];
+ a1 [label="Stream, limit length"]; b1 [label="Supply sources"]; c1 [label="Choose examples\nwith care"]; d1 [label="Allow and test\nrefusal"];
+ m -> a -> a1; m -> b -> b1; m -> c -> c1; m -> d -> d1;
+}
