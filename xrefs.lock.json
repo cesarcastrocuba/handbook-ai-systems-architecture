@@ -1,0 +1,47 @@
+{
+  "books": {
+    "SA": {
+      "edition": "6.6.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.6.0/book-source.zip",
+      "source_sha256": "3c6114fd0f281afc02179fc0d4fcd6256cb0b597923fe2bfbf630dd60e46b57c",
+      "tag": "v6.6.0"
+    },
+    "SEC": {
+      "edition": "1.6.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "a69dce00b7f5824feeac033a76da1e2a7ab1434d8db1aad570af019accbeb85e",
+      "tag": "v1.6.1"
+    },
+    "SW": {
+      "edition": "1.4.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.4.1/book-source.zip",
+      "source_sha256": "15e556d9d57afc0c54389d9d73d73aaefe49eaf0e52f6d05bb89658793118da9",
+      "tag": "v1.4.1"
+    }
+  },
+  "companions": [],
+  "schema_version": "1.1",
+  "targets": {
+    "SA:19.1": {
+      "number": "19.1",
+      "title": "19.1 AI Architecture Fundamentals",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_1"
+    },
+    "SEC:20.1": {
+      "number": "20.1",
+      "title": "20.1 The AI Threat Landscape",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-threat-landscape"
+    },
+    "SW:25.1": {
+      "number": "25.1",
+      "title": "25.1 Model-Backed Components",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-model-backed-components"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+digraph G { rankdir=LR;
+ r [label="One request"]; 
+ s [label="Sampling\nin the model"]; c [label="Different context\nretrieved"]; v [label="Changed version\nof any part"];
+ d [class="focal", label="A distribution\nof answers"];
+ e [label="Contract check"]; a [label="Accepted"]; f [label="Retry, fallback\nor person"];
+ r -> s; r -> c; r -> v; s -> d; c -> d; v -> d; d -> e; e -> a [label="pass"]; e -> f [label="fail"];
+}

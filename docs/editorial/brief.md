@@ -2,7 +2,7 @@
 
 | Field | Value |
 | --- | --- |
-| Status | **Proposed** — Gate 1 |
+| Status | **Approved** — Gate 1, 2026-12-23 |
 | Version | 0.1 |
 | Date | 2026-12-23 |
 | Repository | `handbook-ai-systems-architecture` |
@@ -144,3 +144,4 @@ public abstract, never paraphrased as if they had been read. Quotations and figu
 | --- | --- | --- |
 | 2026-12-23 | Titles of the three AI books; the enterprise, solution and software level is a label, not part of a title | Owner's answer on the decision card in the project thread |
 | 2026-12-23 | Public repositories, created by the owner; writing starts | Owner's messages in the project thread |
+| 2026-12-23 | The brief and outline are approved; every chapter pull request of the three AI books merges once its checks are green. Releases and the catalog need a separate decision | Owner's answer on the decision card in the project thread |

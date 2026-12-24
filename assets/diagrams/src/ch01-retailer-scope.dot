@@ -1,0 +1,5 @@
+digraph G { rankdir=LR;
+ subgraph cluster_n { label="People in the design"; s [label="Store employee\nwith a handheld"]; m [label="Rule owners\nand manuals"]; g [label="Regional office\nfor open questions"]; }
+ subgraph cluster_i { label="Software"; q [label="Question in\nany language"]; o [class="focal", label="Find rule,\nwrite answer"]; p [label="Product database\nfor allergens"]; l [label="Weekly list of\nmissing rules"]; r [label="Answer with rule in\nthe official language"]; }
+ s -> q; q -> o; q -> p; m -> o; o -> r; p -> r; o -> l [style=dashed]; g -> l [style=dashed];
+}

@@ -17,6 +17,7 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+technics = "technics"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]

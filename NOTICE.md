@@ -33,9 +33,3 @@ The toolkit renders the editions with the bundled Inter and JetBrains Mono fonts
 the SIL Open Font License 1.1. The PDF embeds them as subsets and the Word edition embeds them whole. The font license does not
 extend to the document that uses them. If a book distributes the font files themselves, it must
 include the license files shipped with the toolkit.
-
-## Original example figure
-
-manuscript/images/section-structure.svg is original Handbook Hub artwork distributed as template
-content under CC BY-SA 4.0. It is generated from the shared design tokens; no third-party diagram
-was imported. Adapt it with the same attribution as the example prose, or replace it with your own.
