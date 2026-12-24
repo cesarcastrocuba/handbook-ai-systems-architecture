@@ -210,9 +210,9 @@ content in response to an instruction.
 enterprise.
 
 **What it includes.** Understanding free text, writing, translating, summarizing, extracting,
-planning, code. No own training data are needed, only cases for evaluation. A first version exists
-after a day. Costs per case are higher than for the other two families, and the response takes
-seconds. The behaviour is hard to explain and can change with a new version. Weaknesses are exact
+planning, code. No training data are needed, only cases for evaluation. A first version exists after
+a day. Costs per case are higher than for the other two families, and the response takes seconds.
+The behaviour is hard to explain and can change with a new version. Weaknesses are exact
 calculation, completeness for long inputs and reliable knowledge about recent or internal facts.
 
 **Why it is needed.** They made affordable what formerly required a project with 20,000 labelled
@@ -330,17 +330,17 @@ Whether this is so can be found out in an hour with ten cases.
 
 ### 3.3.3 Changing the Model
 
-**Definition.** Tuning changes the parameters of a model with own examples, so that it takes on a
-certain behaviour permanently.
+**Definition.** Tuning changes the parameters of a model with the enterprise's own examples, so that
+it takes on a certain behaviour permanently.
 
 **Purpose.** It solves problems of form, style, format and specialized tasks that instructions do
 not solve reliably.
 
-**What it includes.** Hundreds to thousands of good examples. An own test set. Repetition with each
-new version of the base model. Operation of an own variant, with cost and dependence. Suitable
-goals: a stable format, special terminology, a smaller model that imitates a larger one. Unsuitable
-goals: facts, since they become outdated and cannot be cited or deleted reliably. Chapter 4
-describes methods and effort.
+**What it includes.** Hundreds to thousands of good examples. A separate test set. Repetition with
+each new version of the base model. Operation of a separate variant, with cost and dependence.
+Suitable goals: a stable format, special terminology, a smaller model that imitates a larger one.
+Unsuitable goals: facts, since they become outdated and cannot be cited or deleted reliably. Chapter
+4 describes methods and effort.
 
 **Why it is needed.** "We train it with our documents" is one of the most frequent proposals and
 rests on a misunderstanding. Tuning teaches how something is said and hardly what is true today. A
@@ -385,9 +385,9 @@ because the distribution changes.
 | Question has several meanings | Task | Ask back, limit the scope |
 | Experts disagree | Rule | Clarify in the business |
 
-**Why it is needed.** Teams tend to apply the remedy that they were already planning to use. In
-every second case, the diagnosis shows something else. The last two lines in particular are not
-technical problems at all. No model can apply a rule that does not exist.
+**Why it is needed.** Teams tend to apply the remedy that they were already planning to use. Often,
+the diagnosis shows something else. The last two lines in particular are not technical problems at
+all. No model can apply a rule that does not exist.
 
 **Example.** The service copilot reached 81% and was supposed to receive a tuned model for 60,000
 euros. A developer and an experienced employee read 60 failed drafts in one afternoon. In 27 cases,
@@ -607,9 +607,9 @@ second can be added. No preparations beyond that: no agent framework for later, 
 memories that nobody needs.
 
 **Why it is needed.** "We will need it anyway" is the most expensive sentence of early architecture.
-Half of what is prepared is never used, and the other half is needed differently. A few clean
-interfaces cost two days and leave every option open. A prepared agent platform costs three months
-and closes several of them.
+Much of what is prepared is never used, and the rest is needed differently. A few clean interfaces
+cost two days and leave every option open. A prepared agent platform costs three months and closes
+several of them.
 
 ### 3.5.5 Going Down Again
 
@@ -646,7 +646,7 @@ Decide at which stage a team begins.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| At the bottom | New task, few experiences | Complete baseline; the first results look modest |
+| At the bottom | New task, little experience | Complete baseline; the first results look modest |
 | At a stage proven for this pattern | Similar system in operation | Saves time; measure the lower stage once as a check |
 | At the top, to explore the limit | Feasibility is doubtful | Shows what is possible; must be followed by the way down |
 :::
@@ -683,7 +683,8 @@ each.
 **Costs and measures.** Building all three took 11 weeks. Operation cost about 61,000 euros a year,
 compared with 280,000 for the platform alone. All three shared the protective parts: contract check,
 traces, evaluation and hand-over. After three months, 71% of the delivery notes passed without a
-person. Call summaries saved 90 seconds per call, and customers accepted 80% of the substitutes.
+person. Call summaries saved 90 seconds per call. Customers accepted 80% of the substitutes, after
+an early error in the price feature had been removed (Section 5.2).
 
 **Failure scenario.** The delivery notes had first gone into operation in the second variant, since
 it was available sooner. One call received the scanned note and the order and returned the
@@ -715,7 +716,8 @@ models do. It lay in an interface that had passed on too much.
 - [ ] Each additional step repairs a measurable group of failures.
 - [ ] Loops have an external criterion and a limit.
 - [ ] Values passed between steps carry their origin and open points.
-- [ ] A step that reads or checks does not know the expected result.
+- [ ] A step that reads does not know the expected result; only the step that compares knows both
+  sides.
 - [ ] The decision record names the event that would justify a more complex pattern.
 :::
 

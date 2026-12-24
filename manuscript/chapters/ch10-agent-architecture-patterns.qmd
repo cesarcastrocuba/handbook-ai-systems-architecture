@@ -11,10 +11,11 @@ developer knows the goal, the tools and the limits, and learns the paths from th
 attraction: tasks become possible whose sequence nobody can write down in advance. It is also the
 difficulty, because every freedom has to be bounded, observed and paid for. The abilities are
 growing quickly. The research organization METR measures how long the tasks are that agents complete
-with a success rate of 50%. Its publication of November 2026 estimates that this length doubles
-about every four months. A success rate of 50% is, however, not a service level. This chapter covers
-workflows and agents, the control loop, planning, autonomy and the question of when no agent is
-needed. The closing case is a returns agent that keeps to every limit and still circumvents one.
+with a success rate of 50%. Length means the time that human experts need. Its publication of
+November 2026 estimates that it doubles about every 3.6 months, with a wide margin of uncertainty. A
+success rate of 50% is, however, not a service level. This chapter covers workflows and agents, the
+control loop, planning, autonomy and the question of when no agent is needed. The closing case is a
+returns agent that keeps to every limit and still circumvents one.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A task requires several steps whose order depends on intermediate results.
@@ -170,10 +171,11 @@ an observation of the result.
 **Purpose.** It lets the agent align each step with what it has just learned.
 
 **What it includes.** Assemble the context, call the model, check the proposed step, execute, add
-the result, start again. Shunyu Yao and others showed in 2023, under the name ReAct, that
-alternating between reasoning and acting is better than either alone. Observations correct
-assumptions. The loop is run by code and not by the model. After each step, the state is stored. A
-step is one decision; several reading actions may run in parallel.
+the result, start again. Shunyu Yao and others described in 2023, under the name ReAct, how to
+alternate between reasoning and acting. In their tests, this was better than acting alone, and it
+reduced invented facts, though it did not win every comparison. Observations correct assumptions.
+The loop is run by code and not by the model. After each step, the state is stored. A step is one
+decision; several reading actions may run in parallel.
 
 **Why it is needed.** A plan made without looking at the world fails at the first locked door. A
 person walking through an unfamiliar building looks around at every corner. The loop gives the model
@@ -237,7 +239,7 @@ steps. Parallel reading instead of a sequence. Caching of the constant beginning
 context is read again at each step. Total budget per day over all tasks. Chapter 18 calculates the
 cost of loops in detail.
 
-**Why it is needed.** The average agent task costs 6 cents, and one in a hundred costs 9 euros. The
+**Why it is needed.** The typical agent task costs 6 cents, and one in a hundred costs 9 euros. The
 invoice consists largely of the hundredth. An agent that has lost its way works on diligently, and
 each step is more expensive than the previous one because the context grows. A maximum is the
 simplest measure, and it is often missing.
@@ -322,9 +324,10 @@ with 98% reliability per step, 20 steps succeed in 67% of cases, and 50 steps in
 subtasks interrupt this multiplication, because an error is noticed and corrected. Decomposition by
 a person where the structure is known, by the model where it is not.
 
-**Why it is needed.** A demonstration with five steps works almost always. The same system with 40
-steps fails almost always, although nothing has become worse. The multiplication explains this. It
-also shows the remedy: not a slightly better model but intermediate results that are checked.
+**Why it is needed.** At 98% per step, a demonstration with five steps succeeds in 90% of cases. The
+same system with 40 steps fails more often than it succeeds, although nothing has become worse. The
+multiplication explains this. It also shows the remedy: not a slightly better model but intermediate
+results that are checked.
 
 ### 10.3.3 Changing the Plan
 
@@ -438,11 +441,11 @@ components that the model cannot influence.
 
 **Purpose.** It ensures that limits also hold when the model errs or is deceived.
 
-**What it includes.** Own identity of the agent with minimal rights. Limits in the tool and in the
-system (Chapter 8). Formulation of the limit according to its purpose: not "20 euros per call" but
-"20 euros per case and customer in 30 days". Totals over all cases. Time and place: only during
-opening hours, only own country. An isolated environment for the execution of code. {SEC:20.3}
-describes guardrails and isolation for agents.
+**What it includes.** A separate identity of the agent with minimal rights. Limits in the tool and
+in the system (Chapter 8). Formulation of the limit according to its purpose: not "20 euros per
+call" but "20 euros per case and 60 euros per customer in 30 days". Totals over all cases. Time and
+place: only during opening hours, only orders from the country in question. An isolated environment
+for the execution of code. {SEC:20.3} describes guardrails and isolation for agents.
 
 **Why it is needed.** The instruction expresses a wish, and the frame enforces a limit. The choice
 of the unit is as important as the enforcement. A limit per call can be complied with by making two
@@ -456,11 +459,11 @@ action with an identity.
 
 **Purpose.** It keeps responsibility from dissolving in the chain of steps.
 
-**What it includes.** An owner by name in the business. An own identity for each agent, not a shared
-technical account. In every action, recording of both: which agent, on whose behalf? A mandate that
-fits on one page: purpose, actions with levels, limits, prohibited things, contact. Entry in the
-register. An end date, after which the mandate must be renewed. {SEC:9.5} covers identities for
-agents, and the mandate is a subject of the *Enterprise AI Governance Handbook*.
+**What it includes.** An owner by name in the business. A separate identity for each agent, not a
+shared technical account. In every action, recording of both: which agent, on whose behalf? A
+mandate that fits on one page: purpose, actions with levels, limits, prohibited things, contact.
+Entry in the register. An end date, after which the mandate must be renewed. {SEC:9.5} covers
+identities for agents, and the mandate is a subject of the *Enterprise AI Governance Handbook*.
 
 **Why it is needed.** "That was the agent" is not an answer that a customer, an auditor or a court
 accepts. An agent cannot be responsible, for it has nothing to lose. The mandate resembles the power
@@ -604,10 +607,10 @@ their effect.
 **Purpose.** Positive examples help in the search for worthwhile uses.
 
 **What it includes.** Research across many sources with citations. Clarification of discrepancies
-between systems. Software development with tests, the subject of *AI Software Engineering*.
-Preparation of cases for a decision. Checking large quantities against rules. Common properties:
-much reading, little writing; a clear benchmark; a person who receives the result. The path to
-effects leads through preparation and approval.
+between systems. Software development with tests, the subject of the *AI Software Engineering
+Handbook*. Preparation of cases for a decision. Checking large quantities against rules. Common
+properties: much reading, little writing; a clear benchmark; a person who receives the result. The
+path to effects leads through preparation and approval.
 
 **Why it is needed.** After so many warnings, one could think that agents are to be avoided. The
 opposite is true. In the right tasks, they achieve what no other technology can. Software

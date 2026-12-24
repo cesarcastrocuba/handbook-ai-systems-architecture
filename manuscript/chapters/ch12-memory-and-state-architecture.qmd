@@ -507,8 +507,8 @@ one comparison, an assistant with memory solved cases two points worse than with
 harmless: old preferences outweighed the present request. Without the comparison, nobody would have
 looked for the reason.
 
-**Example.** The office assistant had stored 2.1 million text entries for 6,000 employees when its
-memory was switched off. The project group reviewed 500 at random, with the consent of those
+**Example.** The office assistant had stored 420,000 text entries for 1,200 office employees when
+its memory was switched off. The project group reviewed 500 at random, with the consent of those
 concerned. Of these, 38% were outdated, 21% trivial and 9% sensitive. Eleven per cent had been
 useful at least once. The new version stores only what users confirm. The number of entries per
 person fell from 350 to 14. In a survey, satisfaction with the assistant rose. The comment mentioned
@@ -679,16 +679,18 @@ everything.
 | Case state plus six fields with consent | Most of the rest | Chosen |
 
 **Outcome.** The state of open cases is kept for 30 days after completion. Six fields may be
-remembered: language, form of address, contact channel, delivery time, substitute wanted or not, and
-preferred brands or types of product. The assistant asks before it writes the first time. A page in
-the account shows all fields with their origin.
+remembered. The contact channel comes from the first list. Language, form of address, delivery time
+and "substitute wanted or not" were proposed later by the service centre, and preferred brands or
+types of product by the team for substitutes. Each passed the check of Section 12.1.2. The assistant
+asks before it writes the first time. A page in the account shows all fields with their origin.
 
 ![Figure 12.6 — Six fields, a question before writing and one place to see them all](../../assets/diagrams/rendered/ch12-retailer-memory.png){#fig-12-6 width="100%"}
 
 **Costs and measures.** Introduction took ten weeks. After three months, 410,000 customers had
-consented. Repeated questions in open cases fell from 31% to 6%. The acceptance of substitutes rose
-from 78% to 82% for customers with a memory. The page with the fields is visited by 3% of customers
-a month, and one in five of these changes something.
+consented. The share of conversations in which customers had to repeat something fell from 31% to
+6%. About 20 of these 25 points came from the better access to existing systems (Section 12.1). The
+acceptance of substitutes rose from 77% to 82% for customers with a memory. The page with the fields
+is visited by 3% of customers a month, and one in five of these changes something.
 
 **Failure scenario.** In the fourth month, a mother wrote a long and very calm letter. Her daughter
 has coeliac disease and must not eat gluten. For years, the family had bought gluten-free bread. The
@@ -702,9 +704,10 @@ her son had ordered pizza and rolls for a party with friends, from the same acco
 had asked: "You used to prefer gluten-free products. Is this still right?" The son, in a hurry, had
 answered: "No, normal ones." The field had been changed, properly and with a confirmation. When the
 bread was sold out, the substitute search knew nothing of any restriction. The rule from Chapter 9,
-no substitute with an additional allergen, had been in effect as well. It compared with the original
-product and found that "gluten" was not listed as an additional allergen. The original loaf carried
-the label "gluten-free", and the comparison read only the list of ingredients.
+no substitute with an additional allergen, had been in effect as well. It compared the allergen
+fields of both products. For the original loaf, the field was empty, because the supplier had filled
+in only the label "gluten-free". The program read an empty field as "unknown" and skipped the
+comparison.
 
 The review named three errors, and the most important was none of the technical ones. Something
 vital had been stored as a taste. A preference can be changed by anyone in the household at any
@@ -713,10 +716,10 @@ time. A medical restriction must not. The filter for health data had not reacted
 allergies and intolerances are no longer remembered in conversation. The assistant refers to a
 protected setting in the account, which must be made deliberately and is confirmed when changed. It
 works as a strict filter for substitutes. Labels such as "gluten-free" are compared like
-ingredients. In orders for several people, the assistant asks and changes nothing. A search found
-2,300 accounts with similar entries, and all were contacted. The privacy officer added one question
-to the approval form for each field: "What happens if this is wrong, and who in the house might
-change it?"
+ingredients, and a product without allergen data is never offered as a substitute. In orders for
+several people, the assistant asks and changes nothing. A search found 2,300 accounts with similar
+entries, and all were contacted. The privacy officer added one question to the approval form for
+each field: "What happens if this is wrong, and who in the house might change it?"
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Memory and State Architecture"}
 - [ ] For each remembered item, a decision is named that becomes better because of it.

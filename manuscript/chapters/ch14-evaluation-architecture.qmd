@@ -498,9 +498,9 @@ usable for most purposes. Disagreements are discussed, and the result goes into 
 | 85% of outputs | 90% | 75% | 0.61 |
 | 95% of outputs | 90% | 91% | below 0 |
 
-**Why it is needed.** No machine can agree with people more reliably than people agree with each
-other. If two specialists reach the same verdict in only 70% of the cases, a target of 90% for the
-judge is absurd. The disagreement is not a disturbance of the measurement. It is a finding: the
+**Why it is needed.** Low agreement between people limits what a judge's score can mean. If two
+specialists reach the same verdict in only 70% of the cases, a target of 90% for agreement with one
+of them is absurd. The disagreement is not a disturbance of the measurement. It is a finding: the
 policy is ambiguous, and customers receive different answers depending on who picks up the
 telephone.
 
@@ -514,8 +514,9 @@ better, without revealing their origin.
 **What it includes.** Random order and hidden origin. The option "equal". The reason in a few words
 or as a selection. A length that is similar or at least recorded, since longer texts impress people
 as well. A comparison with the present solution, including answers written by employees. A
-sufficient number: for a preference of 60 to 40, about 100 comparisons are needed as a minimum.
-Absolute criteria remain necessary beside it, because the better of two answers may still be wrong.
+sufficient number: for a preference of 60 to 40, about 200 comparisons are needed. With 100, it is
+recognized only about every second time. Absolute criteria remain necessary beside it, because the
+better of two answers may still be wrong.
 
 **Why it is needed.** Asked for a mark, people say "four" to almost everything. Asked to choose,
 they are astonishingly certain. This is useful when two versions both fulfil all the limits and only
@@ -704,14 +705,15 @@ Choose what happens if a gate shows a narrow result.
 
 **Context and constraints.** The store assistant had grown from a pilot to 9,000 questions a day.
 Its 330 original cases had been assessed by hand, which took two specialists four days per run. With
-a change every week, this was no longer possible. The team was asked to build a suite that gives an
-answer within an hour. The regional offices could contribute one day a week in total.
+two or three changes a week, this was not possible, and most of them went live untested. The team
+was asked to build a suite that gives an answer within an hour. The regional offices could
+contribute one day a week in total.
 
 **Alternatives considered.** Three designs were discussed with the food safety department.
 
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
-| Continue assessment by hand, once a month | Best judgement | Rejected: three of four changes untested |
+| Continue assessment by hand, once a month | Best judgement | Rejected: nine of ten changes untested |
 | Only checks by code | Exact, free | Rejected: covers sources and allergens, not the meaning |
 | Code, model judge and samples by people | Quick and broad | Chosen |
 
@@ -724,7 +726,7 @@ answer was acceptable. Below an average of 3.8, a change was stopped.
 ![Figure 14.6 — The evaluation suite of the store assistant after the correction](../../assets/diagrams/rendered/ch14-retailer-suite.png){#fig-14-6 width="100%"}
 
 **Costs and measures.** The suite took 46 days of work. A run lasted 35 minutes and cost 19 euros.
-In the first three months, it stopped 11 of 38 changes, among them two that would have confused the
+In the first three months, it tested 38 changes and stopped 11. Two of these would have confused the
 returns policies of two countries. The specialists stopped their weekly sample after six weeks. They
 had hardly ever disagreed with the judge, and stock-taking was approaching.
 

@@ -104,8 +104,8 @@ gives a first assignment for common tasks.
 
 **Why it is needed.** A model that can do everything a little invites teams to give it everything.
 It then adds up columns of an invoice, and in one of three hundred cases the sum is wrong. Code
-would have been faster, cheaper and always right. Each task moved from the model to a rule makes the
-system more reliable without any evaluation.
+would have been faster, cheaper and right each time. Each task moved from the model to a tested rule
+makes the system more reliable, and an ordinary test is enough to show it.
 
 ### 1.1.4 Behaviour as a Configuration
 
@@ -161,9 +161,9 @@ Decide how the parts of the system are obtained.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Complete product with own configuration | Common task, little differentiation | Quick start; limits, tests and traces only as far as the product allows |
-| Platform services with own orchestration | Several AI systems in the enterprise | Shared controls; the team designs behaviour and depends on platform dates |
-| Own composition of components | Special requirements for data, speed or quality | Full control; operation and maintenance stay with the team |
+| Complete product with your configuration | Common task, little differentiation | Quick start; limits, tests and traces only as far as the product allows |
+| Platform services with your orchestration | Several AI systems in the enterprise | Shared controls; the team designs behaviour and depends on platform dates |
+| Self-assembled components | Special requirements for data, speed or quality | Full control; operation and maintenance stay with the team |
 :::
 
 ## 1.2 How Probabilistic Components Change Design {#sec-probabilistic-components}
@@ -270,12 +270,12 @@ errors. The number cannot be reduced to zero, so the architecture must have a pl
 systems with the same error rate can differ completely in their effect. In one, customers correct a
 misunderstanding with a tap. In the other, they write letters.
 
-**Example.** The team of the service copilot measured how often employees noticed wrong drafts. They
-caught two of three. The design was then changed in two places. Each draft now shows the two order
-facts on which it is based, directly beside the text. Amounts and dates are inserted by code and
-highlighted. The error rate of the model stayed at 3.1%. The share of wrong drafts that reached
-customers fell from about one in a hundred to one in four hundred. The improvement came entirely
-from the parts around the model.
+**Example.** The service copilot drafts replies for the agents of the contact centre. Its team
+measured how often they noticed wrong drafts. They caught two of three. The design was then changed
+in two places. Each draft now shows the two order facts on which it is based, directly beside the
+text. Amounts and dates are inserted by code and highlighted. The error rate of the model stayed at
+3.1%. The share of wrong drafts that reached customers fell from about one in a hundred to one in
+four hundred. The improvement came entirely from the parts around the model.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Repairing individual answers. A manager reports a strange answer, and a developer adds a sentence to
@@ -310,11 +310,12 @@ shared names.
 **Purpose.** It helps to discover requirements that nobody has expressed.
 
 **What it includes.** ISO/IEC 25059:2023 extends the familiar model of ISO/IEC 25010 for AI. It adds
-functional adaptability, user controllability, transparency, robustness and intervenability, and
-considers sustainability. It also redefines functional correctness, because AI systems do not
-guarantee correct results in all observed circumstances. A successor of the standard was in its
-final stage of approval at the time of writing. For daily use, four groups are enough: task quality,
-safety with security and privacy, runtime behaviour, and control by people.
+functional adaptability, user controllability, transparency, robustness and intervenability to
+product quality. To quality in use, it adds the mitigation of societal and ethical risks. It also
+redefines functional correctness, because AI systems do not guarantee correct results in all
+observed circumstances. A successor of the standard was in its final stage of approval at the time
+of writing. For daily use, four groups are enough: task quality, safety with security and privacy,
+runtime behaviour, and control by people.
 
 **Why it is needed.** Teams usually speak about the accuracy of answers and the cost of tokens.
 Lists such as this one raise the uncomfortable questions early. Can an operator intervene? What
@@ -705,8 +706,8 @@ the scope.
 | Which languages? | Answer in the language of the question | Rule also shown in the official language |
 | What is recorded? | Question, sources, versions, store; no person | Deletion after 30 days |
 
-The leading qualities were chosen in the same workshop: no wrong statement on food safety, a visible
-source for each answer, and a first reaction within three seconds.
+The leading qualities were chosen in the same workshop: no dangerous statement on food safety, a
+visible source for each answer, and a first reaction within three seconds.
 
 ![Figure 1.6 — The boundary of the store assistant includes people](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 

@@ -109,16 +109,16 @@ decision on accepted losses is made by the owner of the business and not by the 
 
 | 500 cases | Change A | Change B |
 | :--- | ---: | ---: |
-| Both good | 455 | 420 |
-| Won | 10 | 45 |
-| Lost | 10 | 45 |
-| Both bad | 25 | 0 |
+| Both good | 455 | 435 |
+| Won | 10 | 30 |
+| Lost | 10 | 30 |
+| Both bad | 25 | 5 |
 | Good before and after | 93% | 93% |
 
 **Why it is needed.** Both changes have "no difference in quality". In change A, users notice
-nothing. In change B, nearly one in ten receives an answer that is worse than yesterday, and just as
-many a better one. Those who win do not write. Those who lose call. The average is the correct
-answer to a question nobody has asked.
+nothing. In change B, about one in seventeen receives an answer that is worse than yesterday, and
+just as many a better one. Those who win do not write. Those who lose call. The average is the
+correct answer to a question nobody has asked.
 
 ### 23.1.5 Introducing and Cleaning Up
 
@@ -448,8 +448,8 @@ switched off.
 does the same thing. A risk can no longer be accepted, or a rule prohibits the use. The model ends,
 and a replacement is not worthwhile. The owner has left, and nobody takes over. The criteria are in
 the business case from the beginning. Each system is examined against them once a year, with the
-question reversed: would we introduce it today? The book *Enterprise AI Governance* deals with the
-decision in the portfolio. Here, the subject is its execution.
+question reversed: would we introduce it today? The *Enterprise AI Governance Handbook* deals with
+the decision in the portfolio. Here, the subject is its execution.
 
 **Why it is needed.** Nobody receives praise for switching something off. The system costs only 900
 euros a month, and perhaps somebody still needs it. With this sentence, 40 systems survive.
@@ -640,7 +640,7 @@ through a programmed connection.
 **What it includes.** Uses: old applications, supplier portals, tests. Properties: slower, more
 expensive and more easily disturbed than a proper connection. A changed button is an outage. The
 safety problem is greater, since the screen shows everything, including foreign texts with
-instructions. Conditions: an own account with few rights, a separate environment, a list of
+instructions. Conditions: a separate account with few rights, a separate environment, a list of
 permitted pages, recording, approval for effects. The order of choice remains: interface for
 programs first, then the screen. A date is noted at which the provisional solution is examined.
 
@@ -695,7 +695,7 @@ Choose how to deal with a new ability of the models.
 **Context and constraints.** The provider had announced the end of the model that the customer
 assistant used, with 90 days' notice. The assistant had 45,000 conversations a month in nine
 countries. The requirement was simple: customers should not notice anything. The team had an
-evaluation with 620 cases, a pipeline and experience from two earlier changes. It planned 20 days.
+evaluation with 1,100 cases, a pipeline and experience from two earlier changes. It planned 20 days.
 
 **Alternatives considered.** Three successors were examined.
 

@@ -188,13 +188,13 @@ Whoever understands this property does not use it for everything.
 **Definition.** The choice of the embedding model determines languages, passage length, cost and
 quality of the search by meaning.
 
-**Purpose.** It selects a model with own questions rather than by a ranking.
+**Purpose.** It selects a model with the enterprise's own questions rather than by a ranking.
 
 **What it includes.** Public comparisons as a first filter. BEIR compared search methods on 18 data
 sets from different fields and showed that results from one field transfer poorly to another. Then a
-test with 200 own pairs of question and passage. Criteria: languages, including a question in one
-language and a passage in another; maximum length; size of the vector; location; price; possibility
-of own operation. Two or three candidates are enough.
+test with 200 pairs of question and passage from your own users. Criteria: languages, including a
+question in one language and a passage in another; maximum length; size of the vector; location;
+price; possibility of self-hosting. Two or three candidates are enough.
 
 **Why it is needed.** The first place in a ranking was achieved with English encyclopedia articles.
 The retailer searches in Portuguese instructions for ovens. In its own test, a model from the middle
@@ -233,9 +233,9 @@ occurs once per passage and again at each change of model. The cost of the searc
 usually negligible beside the model that answers.
 
 **Why it is needed.** Teams fear the size of the index and save on the wrong point. For 3,300
-passages, the vectors need about 13 megabytes, less than a photograph. For 50 million product texts,
-the calculation looks different, and compression decides about the platform. The calculation fits on
-a slip of paper and should be done before the choice of product.
+passages, the vectors need about 13 megabytes, no more than a few photographs. For 50 million
+product texts, the calculation looks different, and compression decides about the platform. The
+calculation fits on a slip of paper and should be done before the choice of product.
 
 ### 6.2.5 Several Indexes or One
 
@@ -258,7 +258,7 @@ good reason.
 **Example.** The team compared three embedding models with 220 questions from stores. Of these, 40
 were in a language other than that of the passages. The strongest model of the public ranking
 reached 81% among the first five for questions in the same language and 52% for the others. A
-multilingual model reached 80% and 76%. The third was cheaper and reached 74% and 70%. The
+multilingual model reached 80% and 75%. The third was cheaper and reached 74% and 70%. The
 multilingual one was chosen. The test also revealed 17 questions that no model answered, all with
 article numbers or names of devices. They became the starting point for combined search.
 
@@ -275,7 +275,7 @@ Decide how the search by meaning is operated.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Embedding from the provider, index in the database | Normal confidentiality, moderate volume | Little operation; dependence on the life of the model |
-| Own embedding model | Confidential texts, very large volume | Independent and cheap per text; own operation |
+| Self-hosted embedding model | Confidential texts, very large volume | Independent and cheap per text; must be operated |
 | No search by meaning | Codes, fixed terms, small collection | Simple and explainable; fails with free wording |
 :::
 
@@ -301,8 +301,8 @@ not beat outside their own field.
 
 **Why it is needed.** "Error E47" is a question that an employee asks with a queue in front of the
 oven. Search by meaning returns general advice on errors. Search by words returns the line with E47.
-Because embeddings are newer, word search is often left out entirely, although it answers a third of
-the questions in technical manuals best.
+Because embeddings are newer, word search is often left out entirely, although it often answers
+questions with codes and part names best.
 
 ### 6.3.2 Combining the Results
 
@@ -514,7 +514,8 @@ leaves the calculation to them. The value of the system often lies exactly at th
 and record.
 
 **Example.** A manufacturer recalled a spice mixture. The quality department asked the assistant
-which own products were affected. It named four, with sources. A check in the recipe database found
+which of its own products were affected. It named four, with sources. A check in the recipe database
+found
 19. The assistant had found the four product descriptions that mentioned the name of the mixture.
     The team then built a prepared query: from the ingredient through recipes and batches to the
     stores. It took six days, since all relationships already existed in two databases. Questions
@@ -659,14 +660,14 @@ Decide where permissions are checked.
 
 ## 6.6 Worked Example — Retrieval for Store Procedures {#sec-retrieval-store-procedures}
 
-**Context and constraints.** The second chapter ended with a pilot in which food safety reached only
-65% correct answers. The retailer had postponed this topic until its answers reached 97%, with none
-dangerous. The knowledge consisted of 118 pages on food safety. They contained 46 tables with
-temperatures, holding times and storage periods. Employees ask with a handheld device, often in a
-cold room, and need the answer within three seconds. The owner of food safety was ready to change
-documents, but had only one day a week.
+**Context and constraints.** The second chapter ended with a test run in which food safety reached
+only 65% correct answers. The pilot had begun with the other three topics. Food safety was to follow
+when its answers reached 97%, with none dangerous. The knowledge consisted of 118 pages on food
+safety. They contained 46 tables with temperatures, holding times and storage periods. Employees ask
+with a handheld device, often in a cold room, and need the answer within three seconds. The owner of
+food safety was ready to change documents, but had only one day a week.
 
-**Alternatives considered.** Three ways were examined with the 60 food safety cases.
+**Alternatives considered.** Three ways were examined with the 116 food safety cases.
 
 | Option | Correct | Reason for the decision |
 | :--- | :--- | :--- |
@@ -683,23 +684,25 @@ shows the value from the record. Rules in prose remained passages along headings
 
 **Costs and measures.** Conversion took nine days of work, including four for the expert, who
 checked every record. The share with the right passage among the first five rose from 68% to 99% for
-food safety. Of 60 cases, 59 were correct, and the one wrong answer was a refusal. The topic went
-live eight weeks after the postponement. The complete search for all four topics now costs less than
+food safety. Of 116 cases, 114 were correct, and the two others were refusals. With this number, the
+uncertainty is still a few points, so the weekly sample continues to include food safety. The topic
+went live eight weeks after the others. The complete search for all four topics now costs less than
 0.1 cents per question.
 
 **Failure scenario.** The cause of the 65% had been the subject of three theories. The provider
 suspected the model, the developers the instruction, and the business the documents. The team
 printed the passages for ten failed cases and laid them on a table. The seventh sheet showed a
-column of numbers: "4, 7, 2, 4, −18". It was the lower half of a table. The heading with "fresh
+column of numbers: "4, 7, 2, 2, −18". It was the lower half of a table. The heading with "fresh
 poultry, dairy, minced meat, fish, frozen" had remained in the previous passage. The model had seen
 five temperatures without knowing to which goods they belonged. It had assigned them, plausibly and
 wrongly.
 
-The same error existed in 31 of the 46 tables. It had been there since the first day. It had not
-been noticed because the check of the ingestion counted documents, passages and characters. All
-counts were right. No measure asked whether a passage could be understood on its own. For minced
-meat, the assistant had given seven degrees instead of two in one test. In a cold room, this would
-have been a danger to health.
+The same error existed in 31 of the 46 tables. The first sample of passages had shown cut tables,
+and tables had been kept whole since then. Long ones were still divided, and their second halves had
+no heading. Nobody had noticed, because the routine check counted only documents, passages and
+characters. All counts were right. No measure asked whether a passage could be understood on its
+own. For minced meat, the assistant had given seven degrees instead of two in one test. In a cold
+room, this would have been a danger to health.
 
 The repair of the tables has been described. More important was a new step in the pipeline. For
 every new document, 20 passages are selected at random, and a model answers one question for each:
@@ -713,7 +716,7 @@ minutes, we would have seen the error in the text."
 - [ ] Extracted text was compared with the original for every document type.
 - [ ] Every passage can be understood alone, and tables keep their headings.
 - [ ] Country, validity and language are filters and not hopes.
-- [ ] The embedding model was chosen with own questions in all relevant languages.
+- [ ] The embedding model was chosen with real questions from users in all relevant languages.
 - [ ] Search by words and by meaning are combined, and a reranker selects the best.
 - [ ] Search is measured separately from the answer, by group of questions.
 - [ ] Questions about quantity and completeness go to a database.

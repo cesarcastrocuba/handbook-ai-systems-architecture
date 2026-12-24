@@ -86,8 +86,9 @@ instructions. Chapter 16 treats this pattern as a defence against injection.
 
 **Why it is needed.** This reason applies even if the division achieves no better quality. A single
 agent that reads e-mails from strangers and can make payments is dangerous, however clever it is.
-Two agents with a narrow hatch between them are not. Here, the cost of coordination buys security,
-and that is a comparison that the enterprise knows from other areas.
+Two agents with a narrow hatch between them are much less so. A deceived reader can then pass on a
+wrong value but not a command. Here, the cost of coordination buys security, and that is a
+comparison that the enterprise knows from other areas.
 
 ### 11.1.4 Separate Ownership
 
@@ -361,7 +362,7 @@ accepted, and on what basis.
 like any foreign content, and not instructions. An agent cannot pass on more rights than it has
 itself. The identity of the original user is carried along. An agent must not carry out requests
 that this user may not make. For partners: examination, contract, limits, list of approved agents.
-Checks of results against own data. {SEC:20.3} covers the security of agent protocols.
+Checks of results against internal data. {SEC:20.3} covers the security of agent protocols.
 
 **Why it is needed.** In a group of agents, the weakest decides. If the one that reads e-mails is
 deceived, it sends its colleagues a friendly, false request. They trust it, for it belongs to the
@@ -370,17 +371,17 @@ identity of the sender does not prove the content.
 
 ### 11.3.5 Agents of Other Enterprises
 
-**Definition.** Cross-organization agent cooperation lets an own agent work with that of a customer,
-supplier or platform.
+**Definition.** Cross-organization agent cooperation lets the enterprise's agent work with that of a
+customer, supplier or platform.
 
 **Purpose.** It automates coordination across the boundaries of the enterprise, with controlled
 obligations.
 
-**What it includes.** A clear limit on what the own agent may promise. Prices, quantities and dates
-only within a mandate, with confirmation above it. A record of the exchange that both sides can
-prove. Disclosure that a machine is acting. Treatment of disputes: which text applies? A path to a
-person. Protection of confidential data in the messages. A gradual start, with information first and
-obligations later.
+**What it includes.** A clear limit on what the enterprise's agent may promise. Prices, quantities
+and dates only within a mandate, with confirmation above it. A record of the exchange that both
+sides can prove. Disclosure that a machine is acting. Treatment of disputes: which text applies? A
+path to a person. Protection of confidential data in the messages. A gradual start, with information
+first and obligations later.
 
 **Why it is needed.** A supplier's agent asks at 03:12 whether a delivery may be postponed until
 Thursday. The retailer's agent agrees, politely and quickly. On Wednesday, there is a promotion. Who
@@ -389,8 +390,8 @@ whose name the system acts. The mandate must therefore be clear before the first
 
 **Example.** The retailer connected its supplier agent with those of two large suppliers through
 A2A. In the first phase, only questions about status were permitted. In the third week, one
-supplier's agent asked for sales figures "for better planning". The own agent refused, since the
-field was not in its mandate, and reported the question. The purchasing department found it
+supplier's agent asked for sales figures "for better planning". The retailer's agent refused, since
+the field was not in its mandate, and reported the question. The purchasing department found it
 reasonable and agreed on the exchange of weekly figures in the contract. In the second phase, dates
 could be postponed by one day. The retailer's system checks each postponement against the promotion
 calendar before it is confirmed.
@@ -486,9 +487,9 @@ is what the business pays for. Limits on load for the common tools: eight agents
 often.
 
 **Why it is needed.** An agent may start helpers, and the helpers may do so as well. With a
-branching of five and a depth of four, this makes 625 agents. This happened in a test environment on
-a Sunday, and it cost 2,300 euros before the monthly limit took effect. Each individual agent had
-remained within its budget.
+branching of five and a depth of four, this makes 625 agents on the lowest level and 780 in total.
+This happened in a test environment on a Sunday, and it cost 2,300 euros before the monthly limit
+took effect. Each individual agent had remained within its budget.
 
 ### 11.4.5 Tracing Across Agents
 
@@ -548,7 +549,7 @@ inter-agent misalignment and task verification.
 *Cooperation*: information is withheld, a query is not asked, an agent ignores the contribution of
 another or leaves its task. *Verification*: too early an end, missing or superficial checks. Cemri
 and others derived 14 such patterns from traces, with high agreement among the assessors. Use:
-classify own failed cases weekly by these three groups and work on the largest.
+classify your failed cases weekly by these three groups and work on the largest.
 
 **Why it is needed.** The usual reaction to a failure is a better model. The study shows that many
 of the patterns would also occur with a perfect model. A team of excellent people can fail in the
@@ -626,7 +627,7 @@ a compact set of measures.
 | Level | Measure |
 | :--- | :--- |
 | Overall | Share solved, cost per solved case, against one agent |
-| Agent | Quality for own task |
+| Agent | Quality for its task |
 | Transition | Share of statements with evidence |
 | Robustness | Share of planted errors that were noticed |
 
@@ -639,7 +640,8 @@ any further.
 exchanged sizes, invented certificates. The chain of four agents noticed nine. An additional
 "quality agent" at the end raised this to 14. The team then gave each agent access to the original
 data sheet and demanded a quotation for each value. Now 43 errors were noticed. The quality agent
-was switched off. Its 14 had all been contained in the 43, and it had cost a quarter of the budget.
+was switched off. The five errors that it had added were all contained in the 43, and it had cost a
+quarter of the budget.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A further agent as a solution. The group makes errors, so it receives a supervisor. The supervisor

@@ -51,7 +51,7 @@ the state of December 2026, which includes:
 - The OWASP Top 10 for LLM Applications, edition 2026, and the Top 10 for Agentic Applications for
   2026.
 - Regulation (EU) 2024/1689, the AI Act, as amended by Regulation (EU) 2026/1744.
-- ISO/IEC 24970 on logging in AI systems, still in the final stage of approval.
+- ISO/IEC 24970 on logging in AI systems, approved and under publication.
 
 Appendix G lists every standard, framework and regulation with the chapters that use it.
 

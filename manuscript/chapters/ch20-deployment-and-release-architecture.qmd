@@ -126,7 +126,7 @@ and a date of expiry.
 
 **Purpose.** It allows speed without letting provisional work slip into production.
 
-**What it includes.** An own space with a budget, permitted models and no connection to critical
+**What it includes.** A separate space with a budget, permitted models and no connection to critical
 systems. A question that is to be answered, and the measure for it. A duration of a few weeks. At
 the end, a decision: stop, extend once or develop properly. "Properly" means that the version passes
 the usual path from the beginning. What is not decided is switched off automatically. A page on what
@@ -142,8 +142,8 @@ topic, the hire of tools. The results were excellent: 95%. In production, they w
 comparison of the configurations showed no difference. The difference lay in the questions. In the
 rehearsal, six store managers had asked, who had written the rules for hiring themselves. They used
 the right terms. In the stores, people asked: "Customer has the drill back one day late, what now?"
-the question went. The team now collects 60 questions for each new topic from people who do not know
-the rules. The recruiting is done by the trainees. They enjoy it, and nobody asks more honestly.
+The team now collects 60 questions for each new topic from people who do not know the rules. The
+recruiting is done by the trainees. They enjoy it, and nobody asks more honestly.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The test key in production and the production key in the test. Both begin as a shortcut on a
@@ -279,8 +279,8 @@ Three days later, the copilot no longer returned the case number in calls about 
 format check failed for 4% of calls, and the process continued without the number. The search took
 two days, as the repository contained the old text. The improved sentence had pushed an example out
 of the space reserved for it. Since then, the console has been for reading only. The specialist has
-a form that creates a proposal with a preview of the 620 cases. He has made 31 improvements in this
-way, more than any developer.
+a form that creates a proposal with a preview of the 410 cases of the copilot. He has made 31
+improvements in this way, more than any developer.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Version numbers for some of the parts. The code is versioned to perfection, and the bundle refers to
@@ -364,8 +364,8 @@ click in the pipeline and is recorded there. {SA:15.4} discusses the general pri
 
 **Why it is needed.** A committee that approves every change to an instruction reads the first five
 attentively. From then on, it approves. The approval becomes a delay with a signature. If only four
-decisions a month remain, people will read them. The rest is examined better by 620 cases than by
-seven people on a Thursday.
+decisions a month remain, people will read them. The rest is examined better by several hundred
+cases than by seven people on a Thursday.
 
 ### 20.3.4 Building the Index as a Release
 
@@ -401,9 +401,10 @@ prevented. Contracts with tool teams: announcement, a transition period, contrac
 external change receives a bundle number like any other.
 
 **Why it is needed.** Hyungjin Lukas Kim examined 3,933 changes in public projects that concerned
-retired models. About 82% were made only after the model had been switched off. The median was 39
-days later. In 94% of the changes, the name of the model was written directly in the code. The end
-dates had been published. They had simply not reached any place at which somebody was planning work.
+retired models. By Kim's weighted estimate, about 82% were made only after the model had been
+switched off. The median was 39 days later. In 94% of the changes, source code had to be edited,
+since the name of the model was written there. The end dates had been published. They had simply not
+reached any place at which somebody was planning work.
 
 **Example.** The pipeline for the copilot had nine stations and took 26 hours, most of them waiting
 for a person. The team measured for a month where changes were stopped. Of 44, the format check
@@ -453,7 +454,8 @@ the originals, and the users have been informed about the purpose. Costs are dou
 **Why it is needed.** The reference cases were collected last spring. The questions of today concern
 a recall that did not exist then. In the shadow, the new version meets them, and its error remains
 without consequences. In most teams, the first shadow run finds something unexpected about costs and
-not about quality. The new version needs twice as many steps for questions in capital letters.
+not about quality. In one case, the new version needed twice as many steps for questions in capital
+letters.
 
 ### 20.4.2 A Fixed Group
 
@@ -487,16 +489,16 @@ is the usual certainty: a real decline is discovered in 80% of cases, and a fals
 Serious errors need no statistics, and a single one is enough to stop. A whole week is the minimum
 if the days differ. Time and costs are recognized faster than quality.
 
-| Decline to be recognized | Conversations needed | Duration at 75 a day |
+| Decline to be recognized | Conversations needed in each group | Duration at 75 a day |
 | :--- | ---: | ---: |
-| 10 points (90 to 80%) | about 90 | 2 days |
-| 5 points (90 to 85%) | about 320 | 5 days |
-| 2 points (90 to 88%) | about 1,900 | 25 days |
+| 10 points (90 to 80%) | about 200 | 3 days |
+| 5 points (90 to 85%) | about 690 | 10 days |
+| 2 points (90 to 88%) | about 3,840 | 52 days |
 
 **Why it is needed.** After one afternoon, 20 conversations have been assessed, and 19 are good. The
 new version is released for everyone. With a real quality of 80%, there would still have been a
 chance of 7% for such a result. Teams that release weekly will meet it sooner or later. Whoever
-cannot wait 25 days for two points should not claim to have checked them.
+cannot wait 52 days for two points should not claim to have checked them.
 
 ### 20.4.4 Comparing Correctly
 

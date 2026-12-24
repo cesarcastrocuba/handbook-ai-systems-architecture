@@ -47,9 +47,9 @@ can have an effect, including those who never use it.
 data, such as the neighbour who accepted a parcel. Groups that are affected more severely: children,
 people with illnesses, people with little command of the language. The enterprise itself. For each
 group, the question of whether it can notice an error and defend itself. Where an impact assessment
-exists, as described in *Enterprise AI Governance*, its table of affected parties is the starting
-point. Otherwise, half a day with three people from different departments is enough for a first
-list.
+exists, as described in the *Enterprise AI Governance Handbook*, its table of affected parties is
+the starting point. Otherwise, half a day with three people from different departments is enough for
+a first list.
 
 **Why it is needed.** Project teams think of the user, because the user pays or complains. The
 person harmed is often somebody else. A generated product text without a warning does not harm its
@@ -269,8 +269,9 @@ every request.
 **What it includes.** Time per check, and which of them can run at the same time as the model. Costs
 per request, which can exceed those of the answer if several large models examine it. A further
 service that may fail. Different profiles: an internal search needs fewer checks than an assistant
-for customers. Common checks are provided by the platform, with their own release process. The book
-*Enterprise AI Governance* describes a central filter that disturbed several applications at once.
+for customers. Common checks are provided by the platform, with their own release process. The
+*Enterprise AI Governance Handbook* describes a central filter that disturbed several applications
+at once.
 
 **Why it is needed.** Each incident gives rise to a new check, and none is ever removed. After two
 years, seven models read every question about opening hours, and the answer takes six seconds. Users
@@ -345,7 +346,7 @@ circumvent is a signal of its own (Chapter 10).
 | :--- | :--- | :--- |
 | Action | Single large error | 20 euros without approval |
 | Case | Division into small parts | One refund per order line |
-| Customer and period | Repeated exploitation | 60 euros in 30 days |
+| Customer and period | Repeated exploitation | 60 euros in 30 days without review; 200 euros for delayed refunds |
 | System and hour | Error in series, attack | 500 refunds, then stop |
 
 **Why it is needed.** A single wrong refund is a mistake of 20 euros. The same mistake runs through
@@ -513,7 +514,8 @@ Named persons who may use them at any hour, without approval. A place outside th
 An effect within a known time, measured and not estimated, including on tasks that are already
 running. The withdrawal of access rights as a second path, in case the program does not obey. What
 happens to customers and open cases. An exercise at least twice a year, in operation. For high-risk
-systems, Article 14 of the AI Act requires that people can interrupt the system.
+systems, Article 14 of the AI Act will require, from December 2027 at the earliest, that people can
+interrupt the system.
 
 **Why it is needed.** "We can switch it off at any time" is said in many meetings. The first
 exercise shows the reality. The switch needs a deployment, the person with the right is on holiday,
@@ -720,7 +722,7 @@ the agent rose by one point, since blocked conversations were not counted.
 
 **Failure scenario.** In the seventh week, a doctor from an emergency practice wrote a letter by
 post to the management. She had treated two patients with burns from the same kettle within ten
-days. The lid of this kettle, an own brand of the retailer, came loose when pouring. One of the
+days. The lid of this kettle, a private label of the retailer, came loose when pouring. One of the
 patients had said that the company's assistant had "hung up" on him. The product safety department
 knew nothing of any accident.
 

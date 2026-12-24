@@ -476,7 +476,7 @@ searches, and in serious cases a third one informs. The time of the first occurr
 valuable fact. It is compared with the list of all changes, including nightly jobs and external
 ones. Assumptions are written down as assumptions.
 
-| Question | If yes, look at |
+| Question | Answer and where to look |
 | :--- | :--- |
 | Is it one case or many? | Many: scope and switch first |
 | Did anything change just before the beginning? | The change, including index, tools and provider |
@@ -569,9 +569,10 @@ cause damage or almost cause it.
 **What it includes.** Classes by effect, as in the rest of the enterprise, with examples from AI.
 Wrong statements on which many people relied. Disadvantage for a group. Disclosure of foreign data.
 Actions without a mandate. Near misses are included, since they cost nothing. Certain incidents have
-to be reported by law. For high-risk systems, periods of between 2 and 15 days apply, according to
-severity. The book *Enterprise AI Governance* deals with these duties. The procedure is the same as
-for other incidents (compare {SA:14.3}), and only the questions differ.
+to be reported by law. For high-risk systems, the AI Act provides for periods of between 2 and 15
+days, according to severity. The *Enterprise AI Governance Handbook* deals with these duties and
+their dates. The procedure is the same as for other incidents (compare {SA:14.3}), and only the
+questions differ.
 
 **Why it is needed.** "The system was available the whole time, so this was not an incident",
 somebody said. By then, 1,140 customers had received wrong information. If the definition only knows
@@ -712,24 +713,25 @@ was. The page on the warranty for washing machines was in the manual, with the c
 index, it was missing. She counted. The index contained 3,380 passages. There should have been
 5,200.
 
-The cause was twelve days old. On a Wednesday night, the index had been rebuilt because of a new
-vector model. The provider for the vectors had a limit per hour. After 3,380 passages, it rejected
-further requests. The job had been written so that it skips a passage in the event of an error and
-continues. A single broken document should not stop everything. It skipped 1,820 passages, one after
-the other. At the end, it reported: "Rebuild completed, 0 fatal errors". The new index went into
-operation automatically.
+The cause had been twelve days old when the first report came in. On a Wednesday night, the index
+had been rebuilt because of a new vector model. The provider for the vectors had a limit per hour.
+After 3,380 passages, it rejected further requests. The job had been written so that it skips a
+passage in the event of an error and continues. A single broken document should not stop everything.
+It skipped 1,820 passages, one after the other. At the end, it reported: "Rebuild completed, 0 fatal
+errors". The new index went into operation automatically.
 
-The missing passages were not distributed by chance. The documents were processed in the order of
-their names, and the topics from "warranty" onwards were at the end. The assistant did not refuse to
-answer, because for a question about washing machines, there was still something similar: the page
-about hand tools. The share of refusals had risen from 6 to 8%. This was one of the two values that
-were slightly unusual. The fixed questions had also reported a decline, from 30 of 30 to 27 of 30.
-The threshold for an alarm was 26.
+The missing passages were not distributed by chance. The documents were processed in the order in
+which the topics had been added. "Warranty" and the other new topics came last. The assistant did
+not refuse to answer, because for a question about washing machines, there was still something
+similar: the page about hand tools. The share of refusals had risen from 6 to 8%. This was one of
+the two values that were slightly unusual. The fixed questions had also reported a decline, from 30
+of 30 to 27 of 30. The threshold for an alarm was 26.
 
-In twelve days, about 2,700 answers had been affected, since most of the missing topics were seldom
-asked about. In 31 cases, a customer had been refused a free repair or granted one wrongly. All of
-them were found in the traces and corrected, at a cost of 5,800 euros. The review noted that the
-trace had contained everything that had happened. It had not contained what had not happened.
+In the seventeen days until the repair, about 2,700 answers had been affected, since most of the
+missing topics were seldom asked about. In 31 cases, a customer had been refused a free repair or
+granted one wrongly. All of them were found in the traces and corrected, at a cost of 5,800 euros.
+The review noted that the trace had contained everything that had happened. It had not contained
+what had not happened.
 
 The changes were small. The job counts sources and passages before and after, and with a deviation
 of more than 1%, the new index is not used. "Skipped" is an error of its own, with a number. Each
@@ -778,8 +780,8 @@ minute. Nobody ordered a dinner this time.
 
 ## 21.8 Further Reading
 
-- Beyer, B. et al. *Site Reliability Engineering*. O'Reilly, 2016.
-- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
+- Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
 - OpenTelemetry. *Semantic Conventions for Generative AI*. Version 0.1.0 (Development status),
   November 2026.
 - Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs

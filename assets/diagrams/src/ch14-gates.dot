@@ -1,4 +1,4 @@
 digraph G { rankdir=LR;
  c [label="Change to\ninstruction, model,\nindex or code"]; q [label="Quick gate:\ncode checks,\n30 to 50 cases"]; d [label="Daily gate:\nfull working set"]; r [class="focal", label="Release gate:\nclosed set, repeats,\nattacks"]; o [label="Operation:\nsample, signals,\nlimits"]; b [label="Previous version"];
- c -> q [label="minutes"]; q -> d [label="hours"]; d -> r; r -> o; o -> b [label="limit crossed"]; o -> c [label="new cases", style=dashed, constraint=false];
+ c -> q [label="minutes"]; q -> d [label="under an hour"]; d -> r [label="hours"]; r -> o; o -> b [label="limit crossed"]; o -> c [label="new cases", style=dashed, constraint=false];
 }

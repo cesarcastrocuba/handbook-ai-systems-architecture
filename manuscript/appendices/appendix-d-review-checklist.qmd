@@ -63,7 +63,7 @@ in Appendix D of the *Enterprise AI Governance Handbook*. A team should answer e
 | :--- | :--- | :--- |
 | Two to four candidates were compared, the simplest included | Selection table | 3.5.3 |
 | Each stage or component has a measured contribution | Run without it | 3.3.5, 3.5.5 |
-| The model was chosen on own cases in all relevant languages | Comparison with segments | 4.3 |
+| The model was chosen on real cases in all relevant languages | Comparison with segments | 4.3 |
 | A smaller model was tried for each step | Results per step | 4.2.4 |
 | Hosting was decided by comparing cost, protection and staff | Decision record | 4.4 |
 | Tuning, if any, has an owner for the next version | Plan for renewal | 4.5.5 |

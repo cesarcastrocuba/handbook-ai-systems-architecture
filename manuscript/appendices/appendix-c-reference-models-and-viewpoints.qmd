@@ -39,8 +39,8 @@ Five relations are missing in most systems and explain many of the failures in A
 
 ## C.2 The Reference Architecture
 
-Six groups of parts appear in nearly every AI system (Section 1.1.2). Controls cut across all of
-them.
+Five kinds of parts appear in nearly every AI system, and controls cut across all of them (Section
+1.1.2).
 
 | Group | Contents | Main design question | Chapters |
 | :--- | :--- | :--- | :--- |
@@ -128,7 +128,7 @@ A failure of one layer must not be sufficient for harm (Sections 15.1.5 and 16.2
 | Purpose | Should the system do this at all? | No answers on allergens from text |
 | Separation | Can whoever reads foreign content also act? | Photo model without tools |
 | Rights | Whose authority is used, and for how long? | Rights of the customer, for one case |
-| Limits | How much can happen at most? | 60 euros in 30 days; 500 refunds an hour |
+| Limits | How much can happen at most? | 60 euros in 30 days without review; 500 refunds an hour |
 | Checks | Is this input, output or action permitted? | Sum check in the payment service |
 | Supervision | Who sees unusual cases in time? | Approval above 150 euros |
 | Recovery | How is it noticed, stopped and undone? | Stop switch, record of each action |

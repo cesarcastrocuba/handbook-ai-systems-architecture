@@ -128,9 +128,9 @@ from one common set of facts.
 
 **What it includes.** A collection of statements with identifiers, sources and dates. Views on it
 for the AI Act, data protection, information security, customers and works council. A table that
-shows which statement fulfils which requirement. The book *Enterprise AI Governance* describes the
-common controls behind it. The view adds an order and wording but no facts. If a fact changes, all
-the views become new. {SA:4.9} describes the general principle of evidence that is ready at any
+shows which statement fulfils which requirement. The *Enterprise AI Governance Handbook* describes
+the common controls behind it. The view adds an order and wording but no facts. If a fact changes,
+all the views become new. {SA:4.9} describes the general principle of evidence that is ready at any
 time.
 
 **Why it is needed.** The data protection assessment says that conversations are stored for 30 days.
@@ -264,8 +264,8 @@ used.
 **What it includes.** Questions with a consequence. Which statement can be verified by us? For which
 languages and groups are there numbers? What do they compare with? Since when has the version
 existed? What is missing in comparison with our template? Missing statements are requested, and the
-answer is recorded. Three to five statements are checked with own tests. The result is a note of
-half a page: suitable for, not suitable for, to be checked before use. A new version of the card
+answer is recorded. Three to five statements are checked with separate tests. The result is a note
+of half a page: suitable for, not suitable for, to be checked before use. A new version of the card
 triggers a new look.
 
 **Why it is needed.** "98% accuracy" is on the first page. The footnote says: "on our internal test
@@ -341,8 +341,9 @@ during the entire life of the system.
 situations of risk to be recognized, operation to be monitored and the system to be observed after
 its introduction. In practice, five groups: use of the system, decisions with inputs, interventions
 by people, changes of version, faults and stops. A common standard for this, ISO/IEC 24970 on
-logging in AI systems, was in the final stage of approval at the end of 2026. The model in it is
-useful for other systems as well. For agents, each action with an effect is added, with its mandate.
+logging in AI systems, had been approved and was under publication at the end of 2026. The model in
+it is useful for other systems as well. For agents, each action with an effect is added, with its
+mandate.
 
 **Why it is needed.** Recording is often equated with "log everything". Then there are terabytes,
 and the most important event is missing: that the recruiter did not follow the recommendation, and
@@ -383,8 +384,9 @@ honest gap is less harmful than a closed one.
 
 **Why it is needed.** Before an audit, 31 missing notes on supervision were added at the retailer,
 in good faith and with the correct content. They bore the date of the event and not the date of the
-entry. The book *Enterprise AI Governance* tells how it was disclosed. The architecture could have
-prevented it. A system that sets the time itself cannot be backdated, not even with good intentions.
+entry. The *Enterprise AI Governance Handbook* tells how it was disclosed. The architecture could
+have prevented it. A system that sets the time itself cannot be backdated, not even with good
+intentions.
 
 ### 22.3.5 Records of Human Decisions
 
@@ -581,9 +583,9 @@ the proof for each claim, for a certain version.
 **What it includes.** On the first page, the claims: what the system does, how good it is, how it is
 supervised. Behind each claim, the reasoning and a reference to the proof, such as an evaluation run
 or a record. Open points and known weaknesses, stated by the enterprise itself. A table that shows
-what applies to which version. The book *Enterprise AI Governance* describes the assurance case with
-claim, argument and evidence as the logical form. The file is a view of the common collection from
-Section 22.1. It is created for a version with a command and not compiled by hand.
+what applies to which version. The *Enterprise AI Governance Handbook* describes the assurance case
+with claim, argument and evidence as the logical form. The file is a view of the common collection
+from Section 22.1. It is created for a version with a command and not compiled by hand.
 
 **Why it is needed.** A folder with 300 documents is not proof but a search task. Whoever examines
 it will find something, and usually not what matters. A file that begins with claims leads the
@@ -723,10 +725,10 @@ screenshot showed a refund that the assistant had confirmed. Which of the two wa
 
 The team compared the file with the system, sentence by sentence, for the first time. It contained
 46 statements that could be checked. Of these, 17 were no longer true. The model had been replaced
-twice. There were six tools and no longer two. The number of test cases was 620. The weekly meeting
-had been abolished in winter and replaced by a daily sample, which was better but was described
-nowhere. The file corresponded to version 3 of the assistant, which had been switched off fourteen
-months before.
+twice. There were seven tools and no longer two. The number of test cases was 1,100. The weekly
+meeting had been abolished in winter and replaced by a daily sample, which was better but was
+described nowhere. The file corresponded to version 3 of the assistant, which had been switched off
+fourteen months before.
 
 Nobody had wanted to deceive. The file had been created for the first release, by a consultant
 together with the team. It bore a date on page 2. For each new version, a task "update file" had
@@ -792,13 +794,14 @@ done that, since her own authority was just introducing an assistant.
   Articles 9 to 19, 25, 26, 43 and 53 and Annexes IV and XII.
 - EN 18286:2026. *Artificial Intelligence: Quality Management System for EU AI Act Regulatory
   Purposes*.
-- ISO/IEC 24970. *Artificial Intelligence: AI System Logging*. In the final stage of approval,
+- ISO/IEC 24970. *Artificial Intelligence: AI System Logging*. Approved, under publication in
   December 2026.
 - Mitchell, M. et al. "Model Cards for Model Reporting". *FAT\* '19*, 2019.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
 - NIST. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence
   Profile*. NIST AI 600-1, 2024.
-- NIST. *SI RMF 2.0*. SP 2400-101, initial public draft, December 2026.
+- NIST. *Super Intelligence Risk Management Framework (SI RMF) 2.0*. SP 2400-101, initial public
+  draft, December 2026. Planned successor of the AI Risk Management Framework.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
 - OWASP Foundation. *CycloneDX: Machine Learning Bill of Materials*.
