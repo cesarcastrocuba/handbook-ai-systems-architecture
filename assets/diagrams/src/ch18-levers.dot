@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [class="focal", label="Avoid calls"]; s [label="Shorten context\nand output"]; p [label="Stable prefix\nin the cache"]; m [label="Smaller model\nper step"]; b [label="Delayed\nprocessing"]; r [label="Reserved\ncapacity"]; e [label="Evaluation set\nafter each step"];
+ a -> s -> p -> m -> b -> r; s -> e [style=dashed]; m -> e [style=dashed];
+}

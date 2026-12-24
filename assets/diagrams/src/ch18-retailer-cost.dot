@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ q [label="Conversation"]; s [label="Fixed path:\n7.2 cents"]; a [label="Agent for\ndifficult cases,\n60 cents a run"]; b [class="focal", label="Budget of the case:\n1.50 euros over\nall runs"]; w [label="Same result three\ntimes: store, wake\nby event"]; p [label="Person"]; r [label="Report: cost per\nsolved case,\nshare of top 1%"];
+ q -> s; q -> a; a -> b; a -> w; w -> a [constraint=false]; b -> p [label="used up"]; s -> r; b -> r;
+}

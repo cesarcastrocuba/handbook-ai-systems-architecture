@@ -8,6 +8,14 @@
       "source_sha256": "f48a258ff640ff1b84357e8625cdfb212074f6f8846403e5ef671fd157809ed9",
       "tag": "v1.6.1"
     },
+    "EA": {
+      "edition": "1.4.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
+      "slug": "enterprise-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.4.1/book-source.zip",
+      "source_sha256": "19cf913929154bf551f7edef9fc7d936f84eb80ed83092cdf3f65c6387a2cbf8",
+      "tag": "v1.4.1"
+    },
     "SA": {
       "edition": "6.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
@@ -40,6 +48,11 @@
       "number": "21",
       "title": "21. Detection and Response in the Age of AI",
       "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-detection-response-ai"
+    },
+    "EA:17.4": {
+      "number": "17.4",
+      "title": "17.4 Total Cost of Ownership at Enterprise Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch17-investment-portfolio-and-value-management.html#sec-total-cost-ownership"
     },
     "SA:1.1": {
       "number": "1.1",
@@ -85,6 +98,11 @@
       "number": "16.2",
       "title": "16.2 Environments, Data and Pipelines",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_2"
+    },
+    "SA:18.2": {
+      "number": "18.2",
+      "title": "18.2 Architecture Economics and Sourcing",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch18-architecture-evolution-and-economics.html#sec_18_2"
     },
     "SA:19.1": {
       "number": "19.1",

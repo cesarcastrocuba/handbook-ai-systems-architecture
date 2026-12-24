@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ c [label="Call:\n800 tokens"]; r [label="Run: 20 steps,\n60 cents"]; k [class="focal", label="Case: 1.50 euros\nacross all runs"]; u [label="User and day:\n5 euros"]; a [label="Application and\nday: 1.5 × normal"]; x [label="Interim result,\nhandover or\nsimpler mode"];
+ c -> r -> k -> u -> a; k -> x [label="reached"]; a -> x [label="reached"];
+}

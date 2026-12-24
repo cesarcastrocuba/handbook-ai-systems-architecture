@@ -18,6 +18,7 @@ chapters:
   - chapters/ch15-safety-and-guardrail-architecture.qmd
   - chapters/ch16-security-and-privacy-by-design.qmd
   - chapters/ch17-performance-latency-and-capacity.qmd
+  - chapters/ch18-cost-architecture.qmd
 back: []
 appendices: []
 references: []

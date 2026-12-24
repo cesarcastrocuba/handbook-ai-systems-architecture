@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [label="100 cases"]; c [label="Consumption\nof all 100"]; s [label="Solved"]; h [label="Handed over:\nminutes of people"]; f [label="Solved wrongly:\nfailure cost"]; u [class="focal", label="Sum divided by\nsolved cases"]; v [label="Value of one\nmore point"]; d [label="Spend more\nor less"];
+ a -> c; a -> s; a -> h; a -> f; c -> u; s -> u; h -> u; f -> u; u -> v; v -> d;
+}
