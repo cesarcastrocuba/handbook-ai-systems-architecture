@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ i [label="Request or\nexternal content"]; c [label="Input: size, topic,\npersonal data"]; m [label="Model"]; o [label="Output: source,\nlinks, promises"]; u [label="User or\nnext system"]; f [class="focal", label="Finding: repair,\nreplace, restrict,\npass on, block"]; h [label="Person"];
+ i -> c; c -> m; m -> o; o -> u; c -> f [label="found"]; o -> f [label="found"]; f -> h [label="serious"];
+}

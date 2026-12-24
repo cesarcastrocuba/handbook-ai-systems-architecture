@@ -15,6 +15,7 @@ chapters:
   - chapters/ch12-memory-and-state-architecture.qmd
   - chapters/ch13-human-ai-interaction-design.qmd
   - chapters/ch14-evaluation-architecture.qmd
+  - chapters/ch15-safety-and-guardrail-architecture.qmd
 back: []
 appendices: []
 references: []
