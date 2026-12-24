@@ -1,0 +1,71 @@
+# Document Control {.unnumbered .unlisted}
+
+| Field | Value |
+| :--- | :--- |
+| Title | AI Systems Architecture Handbook |
+| Subtitle | From Use Case to Operation |
+| Author | Franz César Castro Cuba |
+| Approver and maintainer | Franz César Castro Cuba |
+| Version | 0.1.0 |
+| Status | Draft |
+| Date | December 2026 |
+| Language | English |
+| License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
+| Scope | The AI Systems Architect Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Companion works | The architecture trilogy, the security trilogy and the sibling AI books, *Enterprise AI Governance Handbook* and *AI Software Engineering Handbook*; all are cross-referenced rather than repeated |
+| Review cycle | At least every six months, and whenever a referenced law, standard or framework publishes a new version |
+
+: Document control
+
+#### Version History
+
+| Version | Date | Summary of changes |
+| :--- | :--- | :--- |
+| 0.1.0 | December 2026 | Draft of the first edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario |
+
+: Version history
+
+#### Maintenance and Contributions
+
+The handbook follows a single-maintainer model: the maintainer is the author and final approver of
+all changes. Substantive changes, including the maintainer's own, also require an independent review
+record before approval. The reviewer must not be the author.
+
+- **Minor corrections**, such as typographical errors, broken references and formatting, are
+  integrated directly.
+- **Substantive changes** are published as proposals open for comments and are reviewed
+  independently before approval.
+- **Contributions** from architects and practitioners are welcome as proposals with a short
+  rationale and supporting sources. They are accepted under the same CC BY-SA 4.0 license.
+
+Each release is recorded in the version history. A minor version adds or corrects content without
+changing the structure. A major version changes the structure or the reference scenario.
+
+Statements that depend on a law, standard or framework name it, so that they can be rechecked when
+it changes. Models, protocols and conventions for AI systems change within months. The text reflects
+the state of December 2026, which includes:
+
+- The Model Context Protocol, version 2026-07-28, and the Agent2Agent Protocol, version 1.0.
+- The OpenTelemetry semantic conventions for generative AI, version 0.1.0, with the status
+  "Development".
+- The OWASP Top 10 for LLM Applications, edition 2026, and the Top 10 for Agentic Applications for
+  2026.
+- Regulation (EU) 2024/1689, the AI Act, as amended by Regulation (EU) 2026/1744.
+- ISO/IEC 24970 on logging in AI systems, still in the final stage of approval.
+
+Appendix G lists every standard, framework and regulation with the chapters that use it.
+
+#### License and Usage Notice
+
+© 2026 Franz César Castro Cuba. This work is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). It may be shared and adapted,
+including commercially, provided that appropriate credit is given and adaptations are distributed
+under the same license. License text: creativecommons.org/licenses/by-sa/4.0. Code samples and build
+scripts in the repository are licensed under the MIT License.
+
+This handbook is a professional reference. It is not legal, regulatory, audit or contractual advice.
+Numeric targets and examples are illustrative and describe a fictitious company. Standards,
+frameworks, bodies of knowledge and product names cited are the property of their respective owners
+and appear only as labelled examples. ISO and IEC standards are the property of their publishers.
+TOGAF is a registered trademark of The Open Group. OWASP is a registered trademark of the OWASP
+Foundation. MITRE ATLAS is a trademark of The MITRE Corporation.

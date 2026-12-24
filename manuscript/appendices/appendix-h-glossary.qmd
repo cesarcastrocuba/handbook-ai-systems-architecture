@@ -1,0 +1,185 @@
+# Appendix H — Glossary of Terms and Acronyms
+
+Terms are listed alphabetically, followed by the acronyms. The last column points to the section
+that defines or
+discusses each term. General terms of solution architecture, such as availability or integration
+style, are explained in
+the *Solutions Architecture Handbook*. Terms of enterprise practice, such as risk tier, mandate or
+value hypothesis, belong
+to the *Enterprise AI Governance Handbook*.
+
+The definitions describe how this book uses a term. Suppliers often use the same words differently,
+above all for
+agents, memory and guardrails. Ask for the meaning before you compare products.
+
+## H.1 Terms
+
+| Term | Meaning | See |
+| :--- | :--- | :--- |
+| Acceptance rate | The minimum share of acceptable results, stated together with the size of the sample. | 2.4.2 |
+| Action guardrail | A rule outside the model that evaluates each intended action before the system concerned carries it out. | 15.3.1 |
+| Action provenance | The unbroken record of who triggered an action, by which agent, on what basis and under which right. | 16.3.5 |
+| Agent | A model with a goal, tools, a state, a control loop and limits, which chooses its own steps. | 10.1.3 |
+| Agent budget | The limits on steps, tokens, time and cost for a task and for a period. | 10.2.4 |
+| AI bill of materials | A machine-readable list of all models, data sets, tools and libraries of a system with version and origin. | 22.2.4 |
+| AI incident | An event in which the results, actions or absence of a system cause damage or almost cause it. | 21.5.1 |
+| AI system | A system that infers from its input how to produce outputs such as predictions, content, recommendations or decisions. | 1.1.1 |
+| AI technical debt | The future additional effort that arises from hidden dependencies, provisional solutions and missing care in AI systems. | 23.2.1 |
+| Answer cache | A store that returns an earlier answer if a request is regarded as equal, by text (exact) or by meaning (semantic). | 17.2.3 |
+| Appropriate reliance | Behaviour in which people follow a system when it is right and do not follow it when it is wrong. | 13.2.1 |
+| Approval fatigue | The decline in attention when people have to confirm many similar requests that are almost always correct. | 13.3.3 |
+| Approximate search | A method that finds most of the nearest vectors very quickly without comparing all of them. | 6.2.3 |
+| Authoritative source | The system or document whose statement counts if several sources contradict each other. | 5.1.2 |
+| Autonomy level | A statement, for one action, of what the system does itself and what remains with people. | 10.4.1 |
+| Base rate | The share of dangerous cases among all cases, which determines how many alarms are justified. | 15.2.4 |
+| Baseline | The present process or a simple method, with measured results, against which a system is compared. | 2.1.3, 9.1.2 |
+| Bounded authority | Rights, amounts and quantities that are enforced by components which the model cannot influence. | 10.4.2 |
+| Canary cases | A small set of known questions that is run at short intervals against the live system. | 19.3.3 |
+| Canary release | A release that gives the new version to a small, fixed group of users before all the others. | 20.4.2 |
+| Capability set | Evaluation cases that the system does not yet solve reliably. | 14.5.2 |
+| Cascade | An arrangement in which a small model answers first and a larger one only if the result does not suffice. | 17.3.3 |
+| Case | An input with its conditions and the properties that an acceptable output must have. | 2.4.1 |
+| Chunking | The division of a document into passages that are embedded, found and shown to the model individually. | 6.1.2 |
+| Compaction | The replacement of older parts of a history with a summary with which the work continues. | 7.4.2 |
+| Compensation | Opposite actions that reverse the completed steps of a process when a later step fails. | 8.5.5, 19.5.4 |
+| Context | The complete input of a model for one call, measured in tokens. | 7.1.1 |
+| Context budget | A maximum length and a rule for overflow for each part of the context. | 7.1.3 |
+| Context degradation | The decline in quality that occurs as the amount of input grows, long before the window is full. | 7.1.2 |
+| Context leakage | The transfer of information from one person, case or tenant into the context of another. | 7.5.4 |
+| Context window | The maximum amount of tokens that a model can take into account in one call, including input and output. | 4.1.2 |
+| Contextual enrichment | Information added to a passage that would be missing when it stands alone. | 6.1.3 |
+| Contract at the edge of the model | The form and properties that an output must have before the system may use it. | 1.2.3 |
+| Control loop | The alternation of a decision of the model, an action by a tool and an observation of the result. | 10.2.1 |
+| Correlated failure | The simultaneous loss of several parts because they depend on the same thing. | 19.1.4 |
+| Cost of a solved case | All costs that arise for a case, divided by the share of successful cases. | 18.2.2 |
+| Cumulative limit | A limit on the sum of actions over time, persons and cases, and not only on the single action. | 15.3.2 |
+| Data contract | An agreement between a source owner and an AI team on content, quality, timing, changes and permitted use. | 5.1.3 |
+| Data minimization for prompts | The principle that only data needed for the present step reach the model. | 16.4.1 |
+| Degradation level | A prepared mode with less autonomy or scope into which a system can switch. | 15.4.2 |
+| Delegated access | A limited part of the rights of a principal, given to an agent for a certain task. | 16.3.2 |
+| Derived data | Features, embeddings, summaries and caches that were created from original data. | 5.3.5 |
+| Deterministic part | A component that gives the same result for the same input by following a rule. | 1.1.3 |
+| Distillation | Solving a task with a strong model first and training a small one with its verified results. | 4.5.4 |
+| Drift | The gradual or sudden change of conditions through which a system becomes worse without having been changed. | 19.3.1 |
+| Durable execution | Processing that stores the state of a task after each step, so that it can continue elsewhere. | 19.5.1 |
+| Egress control | Limits on the paths by which data can leave the system. | 16.2.5 |
+| Embedding | A vector that represents the meaning of a text, so that similar texts lie close together. | 6.2.1 |
+| Error amplification | The growth of an error as it passes through several agents that each trust the previous one. | 11.5.2 |
+| Error budget | The amount of failure or wrong results that a service level permits within a period. | 19.4.3 |
+| Error cost | The expected damage of a kind of error, including the effort of correcting it. | 2.2.4 |
+| Evaluation | The planned proof, with cases, of how well a system does its task and where it does not. | 14.1 |
+| Evaluation plan | The document that states for each risk which evidence is produced, how, how often and by whom. | 14.1.5 |
+| Evidence file | The ordered collection of claims about a system together with the proof for each claim, for a certain version. | 22.5.1 |
+| Exclusion criterion | A condition that a model must meet regardless of its quality. | 4.2.1 |
+| Failover exercise | The deliberate loss of a dependency in order to test the switch, the alternative and the return. | 19.2.5 |
+| Feature | A prepared value that describes a property of an object for a model, such as sales of the last seven days. | 5.3.1 |
+| Feature store | A service that supplies features for training with historical values and for operation with current ones. | 5.3.2 |
+| Feedback loop | A situation in which a system influences the data from which it later learns or by which it is judged. | 5.5.4, 23.2.2 |
+| Freshness | The time between a change in the source and its effect in the answers. | 6.5.2 |
+| Grounded answer | An answer that rests on supplied passages or data and cites them. | 3.3.2, 6.5.3 |
+| Guardrail | A check on inputs, outputs or actions that limits the consequences of errors of a model. | 15.2, 15.3 |
+| Handover package | Everything that a receiving person needs in order to continue a case without asking again. | 13.4.2 |
+| Hard limit | A requirement whose violation is unacceptable in every single case, regardless of average quality. | 2.3.3 |
+| Harm catalogue | A list of the kinds of damage that a system can cause, with examples from its own field. | 15.1.2 |
+| Hidden consumption | Calls that are not triggered directly by a user request, or that lead to no useful result. | 18.1.3 |
+| Hybrid search | Search by several methods in parallel, with their lists of hits merged into one. | 6.3.2 |
+| Idempotency | The property that carrying out an operation several times has the same effect as carrying it out once. | 8.5.2 |
+| Identity propagation | Passing on who is acting, through application, gateway and tool to the system. | 8.3.3 |
+| Index version | A build of the search collection with fixed sources, method of division, vector model and time. | 20.2.4 |
+| Information flow control | The recording of where each value comes from, and a rule on which actions may use it. | 16.2.4 |
+| Instruction | The versioned text that describes task, limits, behaviour and form of the answer for a component. | 7.2.1 |
+| Judge calibration | The measurement of how well an automated judge agrees with careful people and where it errs. | 14.3.5 |
+| Knowledge graph | A store of objects and their named relationships, such as product, ingredient, supplier and recipe. | 6.4.3 |
+| Latency budget | The permitted total time, distributed among the steps with an owner for each share. | 17.1.3 |
+| Layered safety | Several controls arranged so that the failure of one does not lead to the harm. | 15.1.5 |
+| Lineage | The record of the sources and steps from which a data set, an index, a model or an answer arose. | 5.4.3 |
+| Memory | All information that is stored outside the model and is available to it in later calls. | 12.1.1 |
+| Memory poisoning | The deliberate insertion of false or harmful content into the memory of a system so that it takes effect later. | 12.5.3 |
+| Model card | A description of a model on a few pages: intended use, training, results by group, limits and risks. | 22.2.1 |
+| Model fallback | A different model that takes over the tasks of the first and has been tested for exactly this purpose. | 19.2.3 |
+| Model judge | A language model that assesses the outputs of another system according to a written criterion. | 14.3.4 |
+| Model-free mode | The core of a service, provided with search, rules, forms and people when no model is available. | 19.2.4 |
+| Non-goal | A task, a user or a situation that the system deliberately does not serve. | 2.1.4 |
+| Offline and online evaluation | Tests of a version with collected cases before use, and assessment with real cases during use. | 14.1.2 |
+| Oversight point | A place in the sequence at which a person can influence the result with information, time and authority. | 13.3.1 |
+| Paired comparison | The evaluation of two versions on the same cases, in which only differing results are counted. | 14.5.3, 23.1.4 |
+| Pattern | A named structure of parts that solves a recurring task, with its conditions, weaknesses and checks. | 3.1.1 |
+| Plausible error | An incorrect output that in form and tone cannot be distinguished from a correct one. | 1.2.4 |
+| Prefix caching | Reuse of the processed beginning of an input, so that it does not have to be read again. | 17.2.2 |
+| Probabilistic forecast | A forecast that gives a range or several quantiles instead of one value. | 9.1.4 |
+| Probabilistic part | A component whose result is likely to be suitable, based on learned patterns. | 1.1.3 |
+| Prompt | The input of a model for one call; in this book mostly divided into instruction and other context. | 7.1, 7.2 |
+| Prompt injection | The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect). | 16.2.1 |
+| Prompt migration | The revision of instructions, examples and limits for a new model. | 23.1.3 |
+| Quality gate | A point in the delivery process at which a change only continues if defined evaluation results are present. | 14.5.1, 20.3.2 |
+| Quality scenario | A requirement stated as source, stimulus, conditions, part concerned, reaction and measure. | 2.3.2 |
+| Quota | A limit set by a provider for requests and tokens per unit of time. | 17.4.2 |
+| Reasoning model | A model that generates intermediate steps before it answers and was trained to use them. | 4.1.3 |
+| Record | An unalterable entry about an event, kept for proof, with a fixed period and a fixed purpose. | 22.3.1 |
+| Red teaming | A time-limited search by people for ways to bring a system to harmful behaviour. | 15.5.2 |
+| Regression set | Evaluation cases that the system must never lose again. | 14.5.2 |
+| Release bundle | The fixed combination of all parts that were evaluated together and that go into production together under one number. | 20.2.2 |
+| Reranker | A model that reads question and passage together and orders the candidates by how well they answer. | 6.3.3 |
+| Retention schedule | The table that states for each kind of stored content how long it is kept and what triggers its deletion. | 16.5.2, 22.3.3 |
+| Retrieval | The search for passages or data that a model needs for a request. | 3.3.2, 6 |
+| Return path | The way in which a system continues after a person has decided or completed a step. | 13.4.4 |
+| Rollback | The replacement of the current release bundle by the previous one, with all of its parts. | 20.5.1 |
+| Routing | The assignment of each input to one of several paths or models. | 3.4.2, 17.3.2 |
+| Safe state | The condition in which a system causes no harm, even if it no longer fulfils its task. | 15.4.1 |
+| Segment | A group of cases with common properties, such as a topic, a language or a country, that has its own result. | 2.4.3, 23.1.4 |
+| Service level | The share of requests that receive a usable result within the agreed time. | 19.4.1 |
+| Shadow operation | Processing of real requests by a new version without anyone seeing its results. | 20.4.1 |
+| Smallest sufficient model | The cheapest and fastest model that meets all requirements with a margin. | 4.2.4 |
+| Source | A system or document that supplies knowledge or data, with an owner and permitted uses. | 5.1.1 |
+| Staircase | An ordered sequence of patterns of increasing complexity, from which the lowest sufficient stage is chosen. | 3.5.1 |
+| State machine | The permitted states of a case and the transitions between them, defined independently of the model. | 12.2.3 |
+| Step-up confirmation | A renewed, independent proof from the person before a critical action. | 16.3.4 |
+| Stop switch | A means outside a system to end its activity or a part of it immediately. | 15.4.4 |
+| Structured memory | Lasting information in named fields with permitted values. | 12.3.1 |
+| Substantial modification | A change after introduction that was not planned in advance and affects compliance or the intended purpose. | 22.4.4 |
+| Synthetic case | An input or a situation that a model or a program has produced for testing. | 14.2.4 |
+| System boundary | The line between what the team designs and answers for and what it takes as given. | 1.1.5 |
+| System card | A description of a complete AI system in its use, in plain language, on one or two pages. | 1.5.4, 22.2.2 |
+| Tail latency | The response time of the slowest cases, usually given as the value that 95% or 99% of requests do not exceed. | 17.1.4 |
+| Task budget | An amount for a whole assignment of an agent, across all runs, subagents and repetitions. | 18.5.2 |
+| Task quality | The degree to which outputs fulfil the actual task for the intended users under real conditions. | 1.3.2 |
+| Telemetry adapter | The one place at which external field names are translated into the stable names of the enterprise. | 21.2.3 |
+| Termination condition | A rule that ends the work of an agent because it has finished, cannot go on or must not. | 10.2.2 |
+| Threshold | The value from which a result is used, shown to a person, rejected or assigned to a class. | 2.2.5, 9.3.2 |
+| Token | The unit of text that a model reads and writes and for which a provider charges. | 4.1.2 |
+| Tool | A named function with parameters that a model can propose to call. | 8.1.1 |
+| Tool double | A replacement for a real tool that behaves like it and has no effect outside the test. | 20.1.4 |
+| Tool gateway | A component through which all tool calls of AI applications pass. | 8.3.1 |
+| Trace | The connected record of all steps that belong to one request or one case, with their order, duration and results. | 21.1.1 |
+| Tuning | The change of the parameters of a model with own examples. | 3.3.3, 4.5 |
+| Vector store | A store that holds embeddings and finds the ones most similar to a given one. | 5.3.3 |
+| Workflow | A process in which code determines the sequence of steps, some of which use a model. | 10.1.1 |
+
+: Terms used in this handbook
+
+## H.2 Acronyms
+
+| Acronym | Meaning | See |
+| :--- | :--- | :--- |
+| A2A | Agent2Agent Protocol | 11.3.2 |
+| ANN | Approximate nearest neighbour search | 6.2.3 |
+| BM25 | A formula for ranking texts by the terms of a question | 6.3.1 |
+| EDPB | European Data Protection Board | 16.5.4 |
+| ETSI | European Telecommunications Standards Institute | 16.1.4 |
+| FOCUS | FinOps Open Cost and Usage Specification | 18.4.1 |
+| GDPR | General Data Protection Regulation | 12.5.1, 16.5 |
+| HNSW | Hierarchical navigable small world, a graph structure for approximate search | 6.2.3 |
+| IMDA | Infocomm Media Development Authority, Singapore | 13.8 |
+| LLM | Large language model | 4.1.1 |
+| LoRA | Low-rank adaptation, a method of tuning with few additional parameters | 4.5.1 |
+| MAST | Multi-Agent System Failure Taxonomy | 11.5.1 |
+| MCP | Model Context Protocol | 8.2 |
+| ML | Machine learning | 3.2.2 |
+| MLOps | Machine learning operations | 20.8 |
+| NIST | National Institute of Standards and Technology, United States | 15.8 |
+| OWASP | Open Worldwide Application Security Project | 16.1.4 |
+| RAG | Retrieval-augmented generation | 3.3.2, 6 |
+| SPDX | A standard format for lists of software parts | 22.2.4 |
+| WCAG | Web Content Accessibility Guidelines | 13.5.3 |
+
+: Acronyms used in this handbook

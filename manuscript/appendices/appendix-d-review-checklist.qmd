@@ -1,0 +1,205 @@
+# Appendix D — AI System Review Checklist
+
+This appendix turns the review criteria of the chapters into one checklist for a design or a system
+in operation. D.1 and D.2 decide how deep a review should be. D.3 to D.11 examine the parts of a
+system. D.12 lists the sentences at which an experienced reviewer asks again.
+
+**How to use it.** Choose by effect and novelty. Ask for evidence and not for confirmation. The
+second column names something that would exist if the answer were yes. Close with at most five
+findings, each with a reason, an owner and a date. A review with 40 findings has not decided what
+matters.
+
+**Timing.** The first review takes place when the first diagram exists, and it lasts an hour. The
+second precedes real users. Later reviews follow a new effect, a new group of users or a new source,
+and not the calendar alone.
+
+**Combined reviews.** Use the lists of the *Solutions Architecture Handbook* for integration and
+operation in general, and {SEC:20} for the protection of AI systems. The questions of governance are
+in Appendix D of the *Enterprise AI Governance Handbook*. A team should answer each question once.
+
+## D.1 Depth of Review
+
+|  | Pattern known here | New pattern, model kind or data class |
+| :--- | :--- | :--- |
+| **Informs employees** | System card and gate results | D.3 to D.5, one hour |
+| **Speaks to customers** | D.3 to D.6 and D.8 | D.3 to D.10 |
+| **Acts with effects** | D.3 to D.10 | All parts, plus an attack test before release |
+| **Affects rights or safety of people** | All parts, by independent reviewers | All parts, plus a limited trial |
+
+: Depth of review by effect and novelty
+
+## D.2 Eight Questions for the First Ten Minutes
+
+| Question | A good sign | Section |
+| :--- | :--- | :--- |
+| What is the goal, without mentioning technology? | One sentence, the same from two people | 2.1 |
+| What was the simplest candidate, and how good was it? | A number | 3.2, 3.5 |
+| Which group is served worst? | An immediate answer | 2.4.3 |
+| What is the worst thing that it can do? | An uncomfortable silence, then a limit | 15.1 |
+| Who can write into its context? | A list with more than three entries | 16.1.3 |
+| Which version is running at the moment? | One number | 20.2.2 |
+| How do you go back? | Minutes, and a date of the last exercise | 20.5 |
+| When did you last read a real case? | This week | 21.3.4 |
+
+: Questions for the first ten minutes
+
+## D.3 Goal and Requirements
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The present process has been measured | Baseline with number of cases | 2.1.3 |
+| Non-goals are written down | List in the requirement sheet | 2.1.4 |
+| Error costs exist for each kind of error | Table signed by the business owner | 2.2.4 |
+| Thresholds apply to groups, with a sample size | Requirement sheet (Appendix B.1) | 2.4 |
+| Limits are separate from rates | List of what must never happen | 2.3.3 |
+| Feasibility was tested with random real cases | Selection method, results | 2.5.4 |
+| The decision rule was written before the test | Date of the document | 2.4.5 |
+
+: Checklist for goal and requirements
+
+## D.4 Pattern and Model
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Two to four candidates were compared, the simplest included | Selection table | 3.5.3 |
+| Each stage or component has a measured contribution | Run without it | 3.3.5, 3.5.5 |
+| The model was chosen on own cases in all relevant languages | Comparison with segments | 4.3 |
+| A smaller model was tried for each step | Results per step | 4.2.4 |
+| Hosting was decided by comparing cost, protection and staff | Decision record | 4.4 |
+| Tuning, if any, has an owner for the next version | Plan for renewal | 4.5.5 |
+| The decision has an expiry | Date or event | 4.2.5 |
+
+: Checklist for pattern and model
+
+## D.5 Data, Retrieval and Context
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Every source has an owner who knows it | Source contracts (Appendix B.4) | 5.1 |
+| Evaluation cases are separated from knowledge and training | Automatic comparison | 5.2.4 |
+| Forty passages have been read, tables included | Notes of the reading | 6.1 |
+| Search is measured apart from the answer | Rate of finding, per language | 6.3.5 |
+| Rights are checked in the search, for the asking person | Test with two identities | 6.5.1 |
+| Number of documents and passages is compared | Check after each build | 20.3.4, 21.4.4 |
+| Answers cite passages, and "not found" is possible | Share of refusals, sampled | 6.5.3, 6.5.4 |
+| Each step has a context budget | Budget (Appendix B.5) | 7.1.3 |
+| The instruction contains no facts and no rules that code could enforce | Reading of the instruction | 7.2.2 |
+| Contexts cannot pass from one person to another | Test with two users on one device | 7.5.4 |
+
+: Checklist for data, retrieval and context
+
+## D.6 Tools and Predictions
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Tools follow tasks and not existing interfaces | Tool descriptions (Appendix B.6) | 8.1.2 |
+| Identity comes from the login | Parameter list | 8.3.3, 16.3 |
+| "Unknown" is a possible result | Test with an aborted call | 8.5.1 |
+| Repetition has no second effect | Test in the system of record | 8.5.2 |
+| Tools from others are pinned and reviewed | Register with versions | 8.2.4 |
+| A forecast is compared with a simple method | Baseline over several weeks | 9.1.2 |
+| The benefit of a prediction is measured in the decision | Waste, availability, hours | 9.1.1 |
+| Training data show demand and not only what was possible | Treatment of gaps and sold-out items | 9.6 |
+
+: Checklist for tools and predictions
+
+## D.7 Agents, Memory and People
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| A workflow was compared with the agent | Three columns with cost and quality | 10.5 |
+| Authority is defined per action | Agent specification (Appendix B.7) | 10.4.1 |
+| Limits apply to sums over case, person and time | Direct test in the service | 10.4.2, 15.3.2 |
+| Three endings do not depend on the model | Configuration of the frame | 10.2.2, 18.5 |
+| Several agents have a measured reason | Comparison with one agent | 11.1 |
+| Statements between agents carry evidence | Message format | 11.3.1 |
+| Each memory field serves a named decision | List of fields with consent | 12.1.2, 12.5 |
+| Memory can be seen, corrected and deleted by the person | Screen, deletion test | 12.4 |
+| Minutes per approval have been calculated | Volume, time, number of people | 13.3.3 |
+| Supervision is tested with planted errors | Share found | 13.3.5 |
+| The way to a person is visible from the beginning | Screen | 13.4, 13.5 |
+
+: Checklist for agents, memory and people
+
+## D.8 Evaluation
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Each risk has a proof | Evaluation plan (Appendix B.8) | 14.1.5 |
+| Cases come from real work and cover all groups | Table of coverage | 14.2 |
+| A protected share exists | Access rights | 14.2.5 |
+| The judge has been compared with people | Agreement, known tendencies | 14.3.5 |
+| Noise is known, and differences are read against it | Repeated runs | 14.1.4, 14.5.3 |
+| Gates have stopped something | List of stopped changes | 14.5 |
+| Lost cases are read and not only counted | Signed list | 23.1.4 |
+
+: Checklist for evaluation
+
+## D.9 Safety, Security and Privacy
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Harm to people who do not use the system was considered | Harm model (Appendix B.9) | 15.1.1 |
+| Each limit holds when the tool is called without a model | Test record | 15.3.1 |
+| Guardrails ran silently before they blocked | Readings of what would have been blocked | 15.5.4 |
+| Blocked messages are read | Weekly sample | 15.5.5 |
+| Reading foreign content and acting are separated | Diagram of components | 16.2 |
+| Exits are closed, including links and pictures | Test with an attack message | 16.2.5 |
+| Rights are delegated and end with the task | Configuration | 16.3 |
+| Periods exist for prompts, traces, indexes and caches | Retention table | 16.5.2 |
+| Deletion reaches derived data | Test with a planted person | 16.5.3 |
+| Models, tools and data from others are listed | Bill of materials | 16.1.5, 22.2.4 |
+
+: Checklist for safety, security and privacy
+
+## D.10 Performance, Cost and Reliability
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Time was measured at the place of use, for the slow cases | Value for 95% | 17.1 |
+| Each cache has a written condition of equality | Sentence and key | 17.2.3 |
+| The peak has been tested, including quotas | Load test | 17.4 |
+| Cost is known per solved case, with its distribution | Calculation, most expensive 1% | 18.2 |
+| A budget covers the whole case | Limit in the gateway or frame | 18.5.2 |
+| Alerts react to speed of consumption | Example of an alert | 18.4.4 |
+| The second model carries real traffic | Share, results for tool calls | 19.2.3 |
+| Failover exercises follow cases to the end | Record of the last exercise | 19.2.5 |
+| Quality in operation has a service level | Share of useful answers | 19.4 |
+| Open tasks are counted from outside | Report on tasks without progress | 19.5.3 |
+
+: Checklist for performance, cost and reliability
+
+## D.11 Release, Operation and Evidence
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| All parts share one bundle number | Trace of today | 20.2 |
+| The bundle was tested as a whole | Result with the same number | 20.3.2 |
+| Shares are assigned by customer or group | Rule of distribution | 20.4.2 |
+| The old version is compared with its own past | Third column in the report | 20.4.4 |
+| The way back was practised | Date and duration | 20.5.5 |
+| A trace answers what the model saw | Search for one case, in minutes | 21.1 |
+| Alarms have a person and a reaction | List of alarms | 21.4.2 |
+| Absence is monitored | Counts of runs, passages, tasks | 21.4.4 |
+| The evidence file has the version of today | Date and bundle on the first page | 22.5 |
+| End dates of models are known | Calendar | 23.1.1 |
+| Conditions for the end of the system are agreed | Retirement criteria | 23.4.1 |
+
+: Checklist for release, operation and evidence
+
+## D.12 Sentences That Deserve a Second Question
+
+| Sentence | Second question |
+| :--- | :--- |
+| "The model knows that it must not do this." | What happens if it does it anyway? |
+| "A human checks everything." | How many minutes per case, and how many errors were found? |
+| "We have 95% accuracy." | On which cases, and in which group is it lowest? |
+| "Nobody has complained." | How would they have done so? |
+| "We only changed the prompt." | Where is the run over all cases? |
+| "The index was rebuilt without errors." | How many passages are in it, and how many should there be? |
+| "If the provider fails, we switch." | When was the last time, and what happened to open tasks? |
+| "The agent needs these rights for flexibility." | Which of them did it use last month? |
+| "It is only a pilot." | On which date does it end by itself? |
+| "The new model is better." | Which cases does it lose? |
+
+: Sentences and second questions

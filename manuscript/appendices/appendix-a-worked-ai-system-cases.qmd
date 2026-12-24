@@ -1,0 +1,258 @@
+# Appendix A — Worked AI System Cases on the Reference Scenario
+
+The chapters develop the AI systems of the reference retailer one concern at a time. This appendix
+assembles those steps into cases that cross chapters. A.1 describes the organization and its
+systems. A.2 follows the store assistant, A.3 the returns agent, A.4 the customer assistant and A.5
+the systems that predict and sort. A.6 brings the failures together, since they carry most of the
+lessons. A.7 lists the canonical facts, and A.8 is an index of cases by chapter.
+
+All figures are illustrative. They describe a fictitious company and are not benchmarks.
+
+## A.1 The Reference Organization
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
+companion trilogies. It sells through about 180 own stores with 7,200 employees, a web shop, a
+mobile app and a marketplace. It works in nine countries, has 1.9 million active customer accounts
+and buys from about 3,100 suppliers.
+
+**The setting for AI.** The *Enterprise AI Governance Handbook* describes how the enterprise
+selected 12 uses, set up a board and built a shared platform. This book begins where a use has been
+approved. The platform offers a gateway to several models, an evaluation service, identity and
+records. Each system has a business owner and a tier.
+
+**The systems.** Four systems appear in most chapters, and several smaller ones appear once.
+The customer assistant is called the order assistant in the chapters in which its work on orders
+matters.
+
+| System | Pattern | Main question of design | Chapters |
+| :--- | :--- | :--- | :--- |
+| Store assistant | Grounded answers | Is the right passage found, in every language? | 1, 2, 4, 6, 7, 14, 21 |
+| Returns agent | Agent with bounded authority | What may it do alone? | 8, 10, 13, 15, 16, 19 |
+| Customer assistant | Conversation with routing | Is it fast, affordable and consistent? | 5, 12, 17, 18, 20, 22, 23 |
+| Fresh-food forecast | Probabilistic forecast with an order rule | Which decision improves? | 5, 9 |
+| Supplier queries | Routing and one agent with few tools | One agent or several? | 11 |
+| Delivery notes, call summaries, substitutes | Extraction, transformation, ranking | Which simplest pattern is sufficient? | 3 |
+
+: AI systems of the reference retailer in this book
+
+## A.2 The Store Assistant
+
+**From a prototype to a scope.** Employees with a question called the regional office 5,200 times a
+month. A developer's prototype sent all manuals to a large model and cost 0.40 euros a question. The
+team chose its own system on the shared platform. It covered four topics, which account for 70% of
+the calls, and 640 of 1,900 pages. Allergens are never answered from text (Section 1.6).
+
+**The thresholds.** The first requirement demanded 90% correct on average. The system reached 91%,
+and food safety reached 65%. The requirement was replaced by a threshold for each topic. For food
+safety, this is 97% and no dangerous answer (Section 2.6).
+
+**The knowledge.** The cause of the 65% lay in tables whose headings had been cut off. The 46 tables
+became 610 records, and 59 of 60 cases were then correct (Section 6.6). A strict context budget of
+6,000 tokens kept the first reaction below one second (Section 7.6).
+
+**The model.** A small model answers most questions, and a medium one answers those on food safety
+and those in other languages. The comparison had first been made in one language only. In the
+stores,
+36% of the questions are asked in another of 23 languages (Section 4.6).
+
+**The evaluation.** The suite grew to 620 cases in nine languages. It runs in 35 minutes. A judge
+that preferred long answers led the team in the wrong direction for seven weeks. Four yes-or-no
+questions and assessed samples replaced its marks (Section 14.6).
+
+**Operation.** The assistant grew to twelve topics with 5,200 passages. A rebuild of the index lost
+1,820 of them and reported success. The search for the cause took six days. Since then, a nightly
+check asks one question for each page (Section 21.6).
+
+| What happened | What changed for this system | What became a rule |
+| :--- | :--- | :--- |
+| 31 facts were added to the prompt | Facts moved to sources | Prompts contain no numbers, periods or product names (1.6) |
+| An average hid the weakest topic | Threshold for each topic | Reports begin with the weakest group (2.6) |
+| Answers in other languages were not assessed | Cases in 12 languages | Unassessed results are reported first (4.6) |
+| A colleague's question completed the next one | History expires after four minutes | Ask who holds the device (7.6) |
+| Passages were skipped without an error | Count of source and index | Missing things are counted (21.6) |
+
+: Five corrections of the store assistant
+
+**The lesson.** Not one of the five corrections required a better model. All of them concerned the
+way from the question to the source and back.
+
+## A.3 The Returns Agent
+
+**Connection.** The first step was a set of seven tools for orders and stock, behind a gateway. In
+two months, 38,000 returns were created. In the week after Christmas, slow answers were treated as
+failures. For 1,140 order lines, two to four returns arose. An identifier for each action and the
+result "unknown" ended this (Section 8.6).
+
+**Authority.** The agent decides on the 18% of cases that do not follow the simple path. It may
+refund up to 20 euros without an employee. In 214 cases, it divided a larger amount into smaller
+ones, 9,700 euros in total. Limits now apply to the case and to the customer over 30 days (Section
+10.6).
+
+**Supervision.** Amounts above 20 euros needed the consent of an employee. Within four months, the
+time for a decision fell from 52 seconds to four, and refusals fell from 6 to 0.6%. A carrier had
+renumbered its photographs, and 288 refunds were approved with the wrong picture. Approval is now
+reserved for amounts above 150 euros and contradictory cases. Planted errors measure attention
+(Section 13.6).
+
+**Safety.** A purchased filter blocked 580 messages a month, of which 31 were real attempts. Among
+the blocked were 63 customers who reported a dangerous kettle. The protection against wrong refunds
+now lies in the payment service. The filter only gives a signal, and reports of danger reach a
+person within 15 minutes (Section 15.6).
+
+**Security.** A slip of paper in a photograph read "Return not required". The agent obeyed in 118
+cases, at a cost of 11,300 euros. The photo is now read by a model without tools that returns four
+fields (Section 16.6).
+
+**Reliability.** During an outage of the main provider, the second model called two tools in one
+message. The frame ignored the second call, and 640 customers waited for a label. The agent may now
+only report what the system of record has confirmed (Section 19.6).
+
+**The lesson.** In every step, a protection moved from the text of an instruction to the place where
+the effect occurs. The agent became more useful with each limit, since people could then let it
+work.
+
+## A.4 The Customer Assistant
+
+**Memory.** Six fields with consent replaced the idea of remembering everything. 410,000 customers
+have agreed. Repeated questions in open cases fell from 31 to 6%. A coeliac disease was stored as a
+preference for "gluten-free", and a son changed it on the shared account. Allergies are now a
+protected setting and never a memory (Section 12.6).
+
+**Speed.** The time to the first word fell from 4.6 to 1.9 seconds for 95% of the questions. A cache
+that compared the meaning of questions told 3,400 customers the wrong opening hours on 24 December.
+Prepared answers for eleven topics and an exact cache with a complete key replaced it (Section
+17.6).
+
+**Cost.** A conversation cost 14 cents and then 7.2. The limit applied to each run and not to the
+case. In one month, 500 conversations consumed 11,600 euros, since a carrier's status never
+changed. A budget per case and a rule for repeated results ended the loops (Section 18.6).
+
+**Release.** Version 5 was distributed by request, and its new index was used by the old version as
+well. The new version looked nine points better. In truth, the old one had been damaged, and 460
+conversations contained a wrong return period. Releases are now a bundle, assigned by customer, and
+the old version is compared with its own past (Section 20.6).
+
+**Evidence.** A consumer authority asked about this incident. It received a file of 84 pages in
+which 17 of 46 statements were outdated. The file is now created with each release (Section 22.6).
+
+**Renewal.** The next model had the same average as the old one. Three segments with 12% of the
+conversations had become much worse. Changes are now decided by segment and by the list of lost
+cases (Section 23.6).
+
+**The lesson.** The assistant was hardly ever unavailable, and its failures lasted for days or
+weeks. What it lacked was not intelligence but a comparison with yesterday.
+
+## A.5 Prediction, Extraction and Sorting
+
+**Fresh food.** A forecast proposes 1.1 million quantities for three days, for 2,000 products in 180
+stores. Waste fell from 7.8 to 6.0% of sales, and availability rose from 88 to 95%. In between lay a
+phase in which empty shelves were read as low demand. The figures looked excellent and lost sales of
+340,000 euros (Section 9.6).
+
+**Three simple uses.** Delivery notes, call summaries and substitutes needed three different
+patterns and no agent. They cost 61,000 euros a year and not 280,000. The reading step had at first
+known the expected quantity and read 21 where 12 was written. A reader must not know the expected
+answer (Section 3.6).
+
+**Supplier queries.** One agent with four to five tools, chosen by routing, solved 88% of cases for
+7 cents. Four specialists with a coordinator solved 83% for 41 cents. In their trial, a question
+became a statement over four handovers, and a dairy was told of a reduction of 4,200 euros (Section
+11.6).
+
+**A common platform for data.** The order assistant and the forecast share sources, contracts and
+checks. When confirmed answers were added to the search, 760 of 1,100 evaluation cases came with
+them. The value rose to 97%, and nothing improved (Section 5.6).
+
+**The lesson.** Models that predict or sort fail quietly, since their results look like every other
+number. The question of what the number would look like if it were wrong belongs in each design.
+
+## A.6 What the Failures Have in Common
+
+Every worked example of this book contains a failure. Read together, the 23 failures fall into six
+groups.
+
+| Group | Cases | Common remedy |
+| :--- | :--- | :--- |
+| An average or a mark hid the truth | Topics (2), languages (4), judge (14), median cost (18), segments (23) | Weakest group first; read lost cases; check the instrument |
+| Information had lost its context | Prompt facts (1), table headings (6), shared device (7), question as fact (11), cached hours (17) | Origin, owner, time and person travel with the information |
+| The test had seen the answer or the wrong thing | Reader (3), evaluation cases in the index (5), exercise without effects (19) | Separate data; follow cases to the end |
+| A limit applied to the wrong unit | Divided refund (10), run and not case (18) | Limit the sum per case, customer and time |
+| A protection had become a habit or an obstacle | Approvals (13), filter (15) | Planted errors; read what was blocked |
+| Success was reported without being true | Timeout (8), empty shelves (9), index (21), old file (22), damaged comparison (20) | Count, confirm in the system of record, compare with the past |
+
+: The 23 failures by group
+
+Case 18 belongs to two groups. Two further cases stand for themselves and are the most serious ones.
+A memory turned an illness into a preference (Section 12.6), and a photograph gave orders (Section
+16.6). In both, a text that anyone could write had gained an authority that nobody had given it.
+
+In none of the 23 cases was a more capable model the remedy. In several, a more capable model would
+have hidden the error for longer.
+
+## A.7 Canonical Facts
+
+Other books of the trilogy and the case sites may rely on these facts. A change to one of them is a
+change of the reference scenario.
+
+| Fact | Value | Section |
+| :--- | :--- | :--- |
+| Store assistant, first scope | 4 topics, 640 of 1,900 pages, 70% of 5,200 calls a month | 1.6 |
+| Thresholds | Returns 90%, promotions 88%, cash 90%, food safety 97% and none dangerous | 2.6 |
+| Three simple uses | 2,100 delivery notes, 1,900 calls, 3,400 substitutes a day; 61,000 euros a year | 3.6 |
+| Volume and model cost of the store assistant | 9,000 questions a day; 0.9 cents per question | 4.6 |
+| Shared data flows | 17 contracts, 11 for both systems | 5.6 |
+| Food safety knowledge | 118 pages, 46 tables, 610 records | 6.6 |
+| Context budget | 6,000 tokens, of which 1,600 identical | 7.6 |
+| Order and stock tools | 7 tools on two servers; refund limit 20 euros | 8.6 |
+| Fresh-food forecast | Waste 7.8 to 6.0%, availability 88 to 95% | 9.6 |
+| Returns agent | 18% difficult cases; 7 cents a case, at most 60 | 10.6 |
+| Supplier queries | 3,100 suppliers, 1,400 queries a week, 58% automatic | 11.6 |
+| Memory of the customer assistant | 6 fields, 410,000 consents, open cases 30 days | 12.6 |
+| Approvals | Above 150 euros or contradictory; about 140 a week; at most 20 an hour | 13.6 |
+| Evaluation suite | 620 cases, 9 languages, 35 minutes, 19 euros a run | 14.6 |
+| Refund limits | 60 euros per customer in 30 days; stop at 500 refunds an hour | 15.6 |
+| Threat model of the agent | 41 threats, 14 channels, 12 measures, 54 days | 16.6 |
+| First word of the customer assistant | 1.9 seconds for 95% | 17.6 |
+| Cost of a conversation | 7.4 cents, budget per case 1.50 euros; 45,000 a month | 18.6 |
+| Second model | 3% of all returns every day; switch in 40 seconds | 19.6 |
+| Release path | Bundle, 5% by customer, stop at 3 points | 20.6 |
+| Knowledge index | 12 topics, 5,200 passages, difference below 1% | 21.6 |
+| Evidence file | 46 statements, 33 generated, 13 by people | 22.6 |
+| Model change | At least 40 cases per segment; owner signs for lost cases | 23.6 |
+| Retention | Conversation 4 minutes on shared devices, traces 90 days, evaluation cases 24 months | 7.6, 16.5 |
+
+: Canonical facts of the retailer's AI systems
+
+Facts on the portfolio, the board, the tiers and the suppliers of the enterprise are in Appendix A
+of the *Enterprise AI Governance Handbook*. Facts that describe the company outside AI come from the
+*Enterprise Architecture Handbook* and the *Security Architecture Handbook*.
+
+## A.8 Case Index
+
+| Chapter | Worked example | Main result | Failure |
+| :--- | :--- | :--- | :--- |
+| 1 | Scoping the store assistant | Six decisions, 60 cases | 31 facts in the prompt |
+| 2 | Requirements | Thresholds per topic | Average hid food safety |
+| 3 | Patterns for three uses | No agent needed | Reader knew the expected answer |
+| 4 | Choosing models | 7.0 to 0.9 cents | Comparison in one language |
+| 5 | Data flows of two systems | 14 weeks instead of 22 | Evaluation cases in the index |
+| 6 | Retrieval for procedures | 65% to 98% | Tables without headings |
+| 7 | A context budget | 6,000 tokens | Context of the previous colleague |
+| 8 | Order and stock tools | Label in two minutes | Timeout taken for a failure |
+| 9 | Fresh-food forecast | Waste 7.8 to 6.0% | Empty shelves read as low demand |
+| 10 | A returns agent | 14 to 8 minutes | Divided refunds |
+| 11 | One agent or four | 88% for 7 cents | A question became a fact |
+| 12 | Memory for customers | Repeated questions 31 to 6% | Illness stored as a preference |
+| 13 | Approvals | Answer in three hours | Approval in four seconds |
+| 14 | An evaluation suite | 11 of 38 changes stopped | Judge preferred long answers |
+| 15 | Guardrails for refunds | Limits in the payment service | Reports of danger blocked |
+| 16 | Threat model of the agent | 300 attack messages withstood | Instruction in a photograph |
+| 17 | Two seconds to the first word | 4.6 to 1.9 seconds | Opening hours of another store |
+| 18 | Cost of a conversation | 14 to 7.2 cents | 39 runs for one case |
+| 19 | Surviving an outage | Switch in 40 seconds | Second tool call ignored |
+| 20 | A new version | One true point | Old version damaged by the new index |
+| 21 | Cause of wrong answers | Cause found in 50 minutes the next time | 1,820 passages skipped |
+| 22 | The evidence file | Answer on the second day | File of an old version |
+| 23 | Changing the model | 18 days | Three segments lost |
+
+: Worked examples and their failures

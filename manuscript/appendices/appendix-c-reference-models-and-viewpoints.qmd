@@ -1,0 +1,201 @@
+# Appendix C — Reference Models and Viewpoints
+
+This appendix collects the models that the chapters use and the viewpoints through which an AI
+system is shown to its readers. They are starting points to adapt. A model that is adopted without
+one change has probably not been compared with the system at hand. Each entry names the section that
+explains it.
+
+## C.1 A Metamodel for an AI System
+
+A system can be explained and changed when a few elements have identifiers and clear relations. The
+metamodel holds the minimum.
+
+| Element | Description | Key relations |
+| :--- | :--- | :--- |
+| System | A solution with a purpose, an owner and a boundary | Has bundles, users and thresholds |
+| Bundle | The combination of parts that was tested together | Contains versions of all parts |
+| Step | A unit of work, with or without a model | Uses a context; hands a result to a next step |
+| Model | A trained artefact in an exact version | Runs at a provider in a region; has an end date |
+| Instruction | Versioned text that describes behaviour | Belongs to a step; is tested by cases |
+| Source | Data with an owner, authority and permitted use | Is indexed as passages; has an age |
+| Passage or record | The smallest unit that is found | Comes from a source; carries rights |
+| Tool | A function with an effect or an answer | Acts on a system of record; has limits |
+| Limit | A condition that is enforced outside the model | Applies to action, case, person and period |
+| Case | A concrete task with the properties of a good result | Belongs to a segment; tests a bundle |
+| Trace | The connected record of what happened | Names bundle, sources, tools and identity |
+| Finding | A confirmed observation about quality or harm | Becomes a case; changes a part |
+
+: Metamodel for an AI system
+
+Five relations are missing in most systems and explain many of the failures in Appendix A:
+
+- **Passage comes from source, with a count on both sides.** Without it, 1,820 missing passages
+  remain unnoticed (Section 21.6).
+- **Bundle contains index.** Without it, two versions share a moving part (Section 20.6).
+- **Statement has evidence.** Without it, a question becomes a fact on its way through four agents
+  (Section 11.6).
+- **Limit applies to case.** Without it, 57 euros become three small amounts (Section 10.6).
+- **Case belongs to segment.** Without it, an equal average hides three losses (Section 23.6).
+
+## C.2 The Reference Architecture
+
+Six groups of parts appear in nearly every AI system (Section 1.1.2). Controls cut across all of
+them.
+
+| Group | Contents | Main design question | Chapters |
+| :--- | :--- | :--- | :--- |
+| Interaction | Channels, forms, conversation, display of sources | What does the user see, and what can they correct? | 13, 17 |
+| Orchestration | Steps, routing, state, control loop, budgets | Who decides on the next step? | 3, 10, 11, 12 |
+| Knowledge | Sources, pipelines, indexes, features | Is the right information found in time? | 5, 6, 7 |
+| Models | Language, embedding, ranking and predictive models | Which is the smallest sufficient one? | 4, 9, 17 |
+| Tools | Tool servers, gateway, register, systems of record | What can be changed, by whom? | 8, 16 |
+| Controls | Identity, limits, guardrails, evaluation, traces, switches | What holds when the model is wrong? | 14–16, 19–22 |
+
+: Groups of parts in the reference architecture
+
+Three rules apply to the connections between them:
+
+::: {.rc2-list-group}
+1. **Each output of a model passes a contract before another part uses it.** The contract checks
+   form,
+   permitted values and evidence (Section 1.2.3).
+2. **Each effect passes a limit that no model can change.** The place is the system that owns the
+   effect (Section 15.3).
+3. **Each content carries its origin.** Whoever cannot say where a text comes from treats it as
+   foreign (Section 16.2.4).
+:::
+
+## C.3 The Staircase of Patterns
+
+The lowest sufficient stage is chosen, and each stage is measured with the same cases (Section
+3.5.1). The third column names what must be shown before the next stage is entered.
+
+| Stage | Pattern | Evidence before going further | Chapters |
+| :--- | :--- | :--- | :--- |
+| 0 | No generative AI: rule, search, form, classical model | Failed cases show variety that rules and examples cannot cover | 3, 9 |
+| 1 | One model call with a good instruction | Failed cases lack internal or current knowledge | 4, 7 |
+| 2 | One call with retrieval or a tool | Failed cases contain several different sub-tasks | 6, 8 |
+| 3 | Fixed workflow with routing and checks | The path cannot be foreseen in a relevant share | 3, 10 |
+| 4 | Agent within limits | A measured limit of context, rights or ownership | 10, 13 |
+| 5 | Several agents | None; look for the way back down | 11 |
+
+: Staircase of solution patterns
+
+Tuning is not a stage of its own. It is a remedy for behaviour at any stage with a model, when
+instructions and examples no longer help (Sections 3.3.3 and 4.5).
+
+## C.4 Diagnosis of a Wrong Answer
+
+The order follows the path of a request. The first "no" shows where to work (Sections 3.3.5, 6.3.5
+and 7.5).
+
+| Question | If no, the cause lies in | Look at |
+| :--- | :--- | :--- |
+| Did the right information exist in a source? | Source or its owner | 5.1, 6.5.5 |
+| Was it complete in the index, in the right form? | Ingestion | 6.1, 21.6 |
+| Was it among the results of the search? | Search, language, rights | 6.2, 6.3, 6.5.1 |
+| Was it in the context, visible and not contradicted? | Selection, order, conflict | 7.3, 7.5 |
+| Were the answers of tools correct and fresh? | Tools, systems, time of data | 8.1.4, 8.4.3 |
+| Did the model use what it had? | Instruction, examples, model | 7.2, 4.3 |
+| Did the checks let the right things through? | Contracts, guardrails | 1.2.3, 15.2 |
+| Did the user understand the result? | Interaction | 13.2 |
+| Was the expected result right? | The case itself | 14.2.3 |
+
+: Diagnosis of a wrong answer along the path of a request
+
+## C.5 Levels of Authority
+
+Authority is given to an action and never to an agent as a whole (Section 10.4.1).
+
+| Level | The system | The person | Condition for this level |
+| :--- | :--- | :--- | :--- |
+| 1 Informs | Shows facts | Decides and acts | Facts are correct and have a source |
+| 2 Recommends | Proposes with a reason | Decides and acts | People can recognize a bad proposal |
+| 3 Acts after approval | Prepares everything | Approves each case | Enough minutes per case; planted errors are found |
+| 4 Acts within limits | Decides below a limit | Handles the rest, checks samples | Limits hold outside the model, also for sums |
+| 5 Acts alone | Decides everything of this kind | Observes measures, intervenes | Effects are small or reversible; a stop switch exists |
+
+: Levels of authority per action
+
+An announced action with a period for objection lies between the levels 3 and 4. It suits amounts
+that are too large for silence and too frequent for individual approval (Section 13.6).
+
+## C.6 Layers of Protection
+
+A failure of one layer must not be sufficient for harm (Sections 15.1.5 and 16.2).
+
+| Layer | Question | Example at the reference retailer |
+| :--- | :--- | :--- |
+| Purpose | Should the system do this at all? | No answers on allergens from text |
+| Separation | Can whoever reads foreign content also act? | Photo model without tools |
+| Rights | Whose authority is used, and for how long? | Rights of the customer, for one case |
+| Limits | How much can happen at most? | 60 euros in 30 days; 500 refunds an hour |
+| Checks | Is this input, output or action permitted? | Sum check in the payment service |
+| Supervision | Who sees unusual cases in time? | Approval above 150 euros |
+| Recovery | How is it noticed, stopped and undone? | Stop switch, record of each action |
+
+: Layers of protection
+
+## C.7 Budgets of a System
+
+Four budgets make qualities negotiable. Each has an owner and a rule for the case that it is used
+up.
+
+| Budget | Unit | Distributed over | When it is used up |
+| :--- | :--- | :--- | :--- |
+| Context (7.1.3) | Tokens per call | Instruction, sources, state, history | Shorten according to the rule |
+| Latency (17.1.3) | Milliseconds until the first word and the result | Steps | Skip optional steps, show progress |
+| Cost (18.4, 18.5.2) | Money per case and month | Steps, runs, teams | Hand over the case; examine the cause |
+| Error (19.4.3) | Bad results per period | Causes and changes | Stop changes, repair first |
+
+: Four budgets of an AI system
+
+## C.8 Lifecycle and Gates
+
+| Stage | Result | Gate question |
+| :--- | :--- | :--- |
+| Framing | Goal, thresholds, non-goals | Would we also want this without AI? |
+| Exploring | Feasibility on real cases, simplest candidate | Is the critical part solvable? |
+| Building | System with evaluation, limits, traces | Are all groups above their thresholds? |
+| Releasing | Bundle in steps, with a way back | Is the old version unchanged beside it? |
+| Operating | Samples, incidents, cost | Is it still as good as at the release? |
+| Changing | New model, source or function | Which cases are lost, and who signs? |
+| Retiring | Work handed over, data deleted or kept | Who will miss it on Monday? |
+
+: Stages and gate questions
+
+## C.9 Viewpoints
+
+A viewpoint answers the questions of a certain reader. One diagram per viewpoint is enough. A
+diagram
+for everybody explains nothing to anybody.
+
+| Viewpoint | Readers and their question | Shows | Section |
+| :--- | :--- | :--- | :--- |
+| Context | Business owner: what belongs to it? | Users, systems, sources, boundary | 1.5.1 |
+| Path of a request | Developers, support: what happens when? | Steps, data, errors | 1.5.2 |
+| Knowledge flow | Source owners: where do my data go? | Source, pipeline, index, answer | 5.2, 6.1 |
+| Authority | Risk, audit: what may it do alone? | Actions, levels, limits, people | 10.4 |
+| Channels and effects | Security: who can write, what can happen? | Channels, boundaries, exits | 16.1.3 |
+| Failure | Operations: what stops working together? | Dependencies, regions, fallbacks | 19.1 |
+| Versions | Release, audit: what ran on that day? | Bundle, steps, history | 20.2 |
+| Cost | Finance, product: what does a case cost? | Unit cost by step, distribution | 18.2 |
+
+: Viewpoints for an AI system
+
+## C.10 Handing Over to the Other Books
+
+| This book decides | The *Enterprise AI Governance Handbook* supplies | The *AI Software Engineering Handbook* continues with |
+| :--- | :--- | :--- |
+| Goal and thresholds | Approved use, value case, tier | Tests derived from cases |
+| Pattern and model | Model catalogue, platform, second provider | Clients, structured outputs, abstraction |
+| Context and tools | Knowledge owners, standards for interfaces | Prompt code, tool implementation |
+| Authority and limits | Mandate, register of agents | Enforcement in code, permission checks |
+| Evaluation concept | Evaluation service, evidence requirements | Suites in the pipeline, judges as code |
+| Release and observation | Incident classes, board report | Delivery pipelines, instrumentation |
+
+: Seams between the books of the AI trilogy
+
+The security view is deepened in {SEC:20}, delivery in {SSD:10} and the response to incidents in
+{DIR:21}. General solution architecture is described in the *Solutions Architecture Handbook*, with
+{SA:19} as the bridge to this book.
