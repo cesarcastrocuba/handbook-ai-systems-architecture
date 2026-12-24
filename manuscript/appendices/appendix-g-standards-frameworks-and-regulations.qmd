@@ -113,7 +113,7 @@ the subject of the *Enterprise AI Governance Handbook*. The legal function decid
 | ISO/IEC 42001 | ISO/IEC, 2023 | Management system of the enterprise for AI | 22 |
 | ISO/IEC 42005 | ISO/IEC, 2025 | Impact assessment of AI systems | 15, 22 |
 | ISO/IEC 23894 | ISO/IEC, 2023 | Guidance on risk management for AI | 15 |
-| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | "SI" for super intelligence, the term now used by US agencies; planned successor of the AI Risk Management Framework; draft | 22 |
+| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | "SI" for super intelligence, as NIST uses the term; planned successor of the AI Risk Management Framework; draft | 22 |
 
 : References on records, evidence and management
 

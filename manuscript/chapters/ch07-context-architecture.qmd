@@ -142,9 +142,9 @@ was two points higher than before. The cost per question fell by 64%. The first 
 0.9 seconds instead of 2.2.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Raw tool output in the context. An interface returns 400 fields, and all of them go to the model
-because this is easy. The three that matter drown, and the history carries the rest through every
-later step. Let the tool return only the fields that the task needs.
+A budget that only grows. Each team adds a paragraph, an example or a source, and nobody removes
+anything. After a year, no one can say which part still helps. Give each part a maximum, and remove
+one part as a test before a new one is added.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -680,7 +680,8 @@ rejects contexts that exceed a limit.
 **Costs and measures.** The first 1,600 tokens are identical for all stores and come from the cache
 in 94% of calls. The first word appears after 0.9 seconds on average and after 1.7 seconds for 95%
 of the questions. Quality with 240 cases was two points higher than with the generous version. The
-operating cost at full extension was estimated at 29,000 euros a year, less than half of the budget.
+operating cost at full extension was estimated at about 30,000 euros a year, less than half of the
+budget.
 
 **Failure scenario.** Six weeks after the extension, a store manager in the north reported an odd
 answer. An employee had asked at 14:10: "How long may I keep it out?" The question concerned cream

@@ -713,7 +713,7 @@ contribute one day a week in total.
 
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
-| Continue assessment by hand, once a month | Best judgement | Rejected: three of four changes untested |
+| Continue assessment by hand, once a month | Best judgement | Rejected: nine of ten changes untested |
 | Only checks by code | Exact, free | Rejected: covers sources and allergens, not the meaning |
 | Code, model judge and samples by people | Quick and broad | Chosen |
 

@@ -526,8 +526,8 @@ for it.
 are significant and teams can influence them. A free allowance for experiments, so that trying out
 does not begin with an application. Central payment for what serves everybody, such as evaluation
 and safety. No surcharge on safe paths, since otherwise teams look for others. The business bears
-the cost of its use and receives the benefit too. The rules of the platform are found in *Enterprise
-AI Governance*.
+the cost of its use and receives the benefit too. The rules of the platform are found in the
+*Enterprise AI Governance Handbook*.
 
 **Why it is needed.** If everything is free, the largest model is used for everything. If every
 experiment costs money, nobody experiments, and the ideas move to private accounts. Both have been

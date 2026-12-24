@@ -269,9 +269,9 @@ every request.
 **What it includes.** Time per check, and which of them can run at the same time as the model. Costs
 per request, which can exceed those of the answer if several large models examine it. A further
 service that may fail. Different profiles: an internal search needs fewer checks than an assistant
-for customers. Common checks are provided by the platform, with their own release process. The book
-The *Enterprise AI Governance Handbook* describes a central filter that disturbed several
-applications at once.
+for customers. Common checks are provided by the platform, with their own release process. The
+*Enterprise AI Governance Handbook* describes a central filter that disturbed several applications
+at once.
 
 **Why it is needed.** Each incident gives rise to a new check, and none is ever removed. After two
 years, seven models read every question about opening hours, and the answer takes six seconds. Users

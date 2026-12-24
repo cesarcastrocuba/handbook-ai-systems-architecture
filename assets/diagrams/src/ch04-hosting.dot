@@ -1,6 +1,6 @@
 digraph G { rankdir=LR;
  i [class="focal", label="One interface\nfor the system"];
- h [label="Provider or\ncloud platform"]; o [label="Own\nenvironment"]; e [label="Device or\nstore server"];
+ h [label="Provider or\ncloud platform"]; o [label="Self-hosted"]; e [label="Device or\nstore server"];
  h1 [label="Pays by use,\ndepends on calendar"]; o1 [label="Pays for capacity,\ncontrols versions"]; e1 [label="Works offline,\nfleet to update"];
  i -> h -> h1; i -> o -> o1; i -> e -> e1;
 }

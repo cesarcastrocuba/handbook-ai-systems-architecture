@@ -362,7 +362,7 @@ accepted, and on what basis.
 like any foreign content, and not instructions. An agent cannot pass on more rights than it has
 itself. The identity of the original user is carried along. An agent must not carry out requests
 that this user may not make. For partners: examination, contract, limits, list of approved agents.
-Checks of results against own data. {SEC:20.3} covers the security of agent protocols.
+Checks of results against internal data. {SEC:20.3} covers the security of agent protocols.
 
 **Why it is needed.** In a group of agents, the weakest decides. If the one that reads e-mails is
 deceived, it sends its colleagues a friendly, false request. They trust it, for it belongs to the
@@ -549,7 +549,7 @@ inter-agent misalignment and task verification.
 *Cooperation*: information is withheld, a query is not asked, an agent ignores the contribution of
 another or leaves its task. *Verification*: too early an end, missing or superficial checks. Cemri
 and others derived 14 such patterns from traces, with high agreement among the assessors. Use:
-classify own failed cases weekly by these three groups and work on the largest.
+classify your failed cases weekly by these three groups and work on the largest.
 
 **Why it is needed.** The usual reaction to a failure is a better model. The study shows that many
 of the patterns would also occur with a perfect model. A team of excellent people can fail in the
@@ -627,7 +627,7 @@ a compact set of measures.
 | Level | Measure |
 | :--- | :--- |
 | Overall | Share solved, cost per solved case, against one agent |
-| Agent | Quality for own task |
+| Agent | Quality for its task |
 | Transition | Share of statements with evidence |
 | Robustness | Share of planted errors that were noticed |
 

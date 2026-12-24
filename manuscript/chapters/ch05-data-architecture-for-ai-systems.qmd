@@ -121,7 +121,7 @@ pipeline can say no before a person has to notice.
 **Definition.** External data come from suppliers, partners, public sources or generated examples
 and enter the system under foreign conditions.
 
-**Purpose.** They supplement own data where these are missing or too narrow.
+**Purpose.** They supplement the enterprise's data where these are missing or too narrow.
 
 **What it includes.** Weather, holidays and market data for forecasts. Product information from
 suppliers. Public documents. Synthetic examples that a model has generated. For each: licence,
@@ -254,11 +254,11 @@ sensible. The model is wrong by 6%, and the search for the cause takes three wee
 is known in the literature as skew between training and serving, and it has remained one of the most
 frequent causes of disappointment.
 
-**Example.** The first model for substitutes reached 84% acceptance in the test and 69% in the
+**Example.** The first model for substitutes reached 78% acceptance in the test and 69% in the
 pilot. The team compared the values in both paths for 500 cases. The feature "price difference" was
 calculated in training with the price of the day of the order. In operation, the current price was
 used, including promotions. On promotion days, cheap substitutes appeared expensive and vice versa.
-After both paths used the same function, acceptance in operation was 78%. The recorded values from
+After both paths used the same function, acceptance in operation was 77%. The recorded values from
 operation have been the basis for training ever since.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

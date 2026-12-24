@@ -491,7 +491,7 @@ if the days differ. Time and costs are recognized faster than quality.
 
 | Decline to be recognized | Conversations needed in each group | Duration at 75 a day |
 | :--- | ---: | ---: |
-| 10 points (90 to 80%) | about 90 | 2 days |
+| 10 points (90 to 80%) | about 200 | 3 days |
 | 5 points (90 to 85%) | about 690 | 10 days |
 | 2 points (90 to 88%) | about 3,840 | 52 days |
 

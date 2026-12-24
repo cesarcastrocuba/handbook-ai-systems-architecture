@@ -669,14 +669,17 @@ Decide whether a model is adapted.
 ## 4.6 Worked Example — Choosing Models for the Assistant {#sec-choosing-models-assistant}
 
 **Context and constraints.** The store assistant had met its requirements in the laboratory with a
-large model. At full extension, 9,000 questions a day were expected, about 50 per store, since most
-had never been asked by telephone. This would have cost about 230,000 euros a year. The budget for
-operation was 60,000. The first reaction had to appear within three seconds. Only models from the
-catalogue of the platform were permitted, processed within the European Union. Three steps needed a
-model: understanding the question, sorting the passages and writing the answer.
+large model. At full extension, 9,000 questions a day were expected, about 50 per store. This is far
+more than the calls, since most questions had never been asked by telephone. With the large model,
+they would have cost about 230,000 euros a year. The budget for operation was 60,000. The first
+reaction had to appear within three seconds. Only models from the catalogue of the platform were
+permitted, processed within the European Union. Three steps needed a model: understanding the
+question, sorting the passages and writing the answer.
 
 **Alternatives considered.** Of nine models in the catalogue, five passed the exclusion criteria.
-The team compared them with 330 cases, 116 of them on food safety.
+The team compared them with 330 cases, 116 of them on food safety. For these, the right table rows
+were inserted by hand, since the search did not yet deliver them completely (Chapter 6). The
+comparison thus measured the models and not the search.
 
 | Option for writing the answer | Correct | Food safety | First words | Cost per question |
 | :--- | ---: | ---: | ---: | ---: |

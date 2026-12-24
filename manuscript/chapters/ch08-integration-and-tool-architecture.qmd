@@ -202,7 +202,7 @@ laborious. Anyone who follows an instruction from 2025 today builds exactly that
 develops so quickly calls for two habits. The version is recorded in the register of servers, and a
 library absorbs the changes instead of your own code.
 
-### 8.2.3 Own Servers
+### 8.2.3 In-House Servers
 
 **Definition.** An in-house MCP server offers the capabilities of an internal system to the AI
 applications of the enterprise.
@@ -223,7 +223,7 @@ the server once and not in each assistant.
 ### 8.2.4 Servers from Others
 
 **Definition.** Third-party servers are MCP servers from suppliers or from the public that are
-connected to own applications.
+connected to the enterprise's applications.
 
 **Purpose.** They provide functions quickly and bring foreign code and foreign texts into the
 system.

@@ -192,9 +192,9 @@ quality of the search by meaning.
 
 **What it includes.** Public comparisons as a first filter. BEIR compared search methods on 18 data
 sets from different fields and showed that results from one field transfer poorly to another. Then a
-test with 200 own pairs of question and passage. Criteria: languages, including a question in one
-language and a passage in another; maximum length; size of the vector; location; price; possibility
-of self-hosting. Two or three candidates are enough.
+test with 200 pairs of question and passage from your own users. Criteria: languages, including a
+question in one language and a passage in another; maximum length; size of the vector; location;
+price; possibility of self-hosting. Two or three candidates are enough.
 
 **Why it is needed.** The first place in a ranking was achieved with English encyclopedia articles.
 The retailer searches in Portuguese instructions for ovens. In its own test, a model from the middle
@@ -514,7 +514,8 @@ leaves the calculation to them. The value of the system often lies exactly at th
 and record.
 
 **Example.** A manufacturer recalled a spice mixture. The quality department asked the assistant
-which own products were affected. It named four, with sources. A check in the recipe database found
+which of its own products were affected. It named four, with sources. A check in the recipe database
+found
 19. The assistant had found the four product descriptions that mentioned the name of the mixture.
     The team then built a prepared query: from the ingredient through recipes and batches to the
     stores. It took six days, since all relationships already existed in two databases. Questions

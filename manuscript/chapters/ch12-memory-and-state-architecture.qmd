@@ -680,17 +680,17 @@ everything.
 
 **Outcome.** The state of open cases is kept for 30 days after completion. Six fields may be
 remembered. The contact channel comes from the first list. Language, form of address, delivery time
-and "substitute wanted or not" were proposed later by the service centre, and preferred brands by
-the team for substitutes. Each passed the check of Section 12.1.2. The assistant asks before it
-writes the first time. A page in the account shows all fields with their origin.
+and "substitute wanted or not" were proposed later by the service centre, and preferred brands or
+types of product by the team for substitutes. Each passed the check of Section 12.1.2. The assistant
+asks before it writes the first time. A page in the account shows all fields with their origin.
 
 ![Figure 12.6 — Six fields, a question before writing and one place to see them all](../../assets/diagrams/rendered/ch12-retailer-memory.png){#fig-12-6 width="100%"}
 
 **Costs and measures.** Introduction took ten weeks. After three months, 410,000 customers had
 consented. The share of conversations in which customers had to repeat something fell from 31% to
-6%. About two thirds of the improvement came from the better access to existing systems (Section
-12.1). The acceptance of substitutes rose from 77% to 82% for customers with a memory. The page with
-the fields is visited by 3% of customers a month, and one in five of these changes something.
+6%. About 20 of these 25 points came from the better access to existing systems (Section 12.1). The
+acceptance of substitutes rose from 77% to 82% for customers with a memory. The page with the fields
+is visited by 3% of customers a month, and one in five of these changes something.
 
 **Failure scenario.** In the fourth month, a mother wrote a long and very calm letter. Her daughter
 has coeliac disease and must not eat gluten. For years, the family had bought gluten-free bread. The

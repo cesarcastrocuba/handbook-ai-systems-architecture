@@ -74,7 +74,7 @@ A decision on an AI system ages faster than others (Section 1.5.3).
 | :--- | :--- | :--- |
 | Question | One question, with its context | Can be answered in one sentence |
 | Options | Two to four, including the simplest | One has no AI or no agent |
-| Evidence | Results on own cases, with range and cost | Links to a run that can be repeated |
+| Evidence | Results on your own cases, with range and cost | Links to a run that can be repeated |
 | Decision and reasons | The choice and what counted most | Explains the loser as well |
 | Consequences | What becomes harder or must be watched | Includes a cost |
 | Expiry | Date or event that reopens the question | An event that somebody will notice |

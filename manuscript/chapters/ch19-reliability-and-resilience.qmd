@@ -123,10 +123,10 @@ move to the others within minutes. On 3 September 2026, three large providers ha
 to three and a half hours that overlapped. Whether they were connected remained disputed. A drawing
 with all the layers side by side reveals common boxes.
 
-**Why it is needed.** "We have two providers" is a statement about contracts. The book *Enterprise
-AI Governance* describes how the retailer's first and second providers were in the same cloud region
-and disappeared together. A third way is therefore always considered: one without any model. It
-shares nothing with the others, and for this reason alone it is valuable.
+**Why it is needed.** "We have two providers" is a statement about contracts. The *Enterprise AI
+Governance Handbook* describes how the retailer's first and second providers were in the same cloud
+region and disappeared together. A third way is therefore always considered: one without any model.
+It shares nothing with the others, and for this reason alone it is valuable.
 
 ### 19.1.5 Analysing Failures in Advance
 
@@ -743,11 +743,11 @@ thanks to the team in the evening. On Thursday, the telephones in customer servi
 more often than usual. The callers all had the same question. Where was the label for their return?
 
 The trace provided the explanation. For a return, two tools are needed: one creates the return, and
-the other sends the label. The first model calls them one after the other. The second model calls
-both in a single message, which its interface permits and which even saves time. The frame of the
-agent had been written for the first model. It executed the first call and ignored the second,
+the other sends the label. The first model calls them one after the other. The second model often
+calls both in a single message, which its interface permits and which even saves time. The frame of
+the agent had been written for the first model. It executed the first call and ignored the second,
 without an error. The model received one result, assumed that both had been completed, and wrote:
-"Your label is on its way to you by email." This happened 140 times.
+"Your label is on its way to you by email." This happened 140 times, in about three of ten returns.
 
 There was a second group. When the switch took place, 312 conversations were in progress. Their
 history was stored in the session of the first provider. The second model began without knowledge.

@@ -444,8 +444,8 @@ components that the model cannot influence.
 **What it includes.** A separate identity of the agent with minimal rights. Limits in the tool and
 in the system (Chapter 8). Formulation of the limit according to its purpose: not "20 euros per
 call" but "20 euros per case and 60 euros per customer in 30 days". Totals over all cases. Time and
-place: only during opening hours, only the agent's country. An isolated environment for the
-execution of code. {SEC:20.3} describes guardrails and isolation for agents.
+place: only during opening hours, only orders from the country in question. An isolated environment
+for the execution of code. {SEC:20.3} describes guardrails and isolation for agents.
 
 **Why it is needed.** The instruction expresses a wish, and the frame enforces a limit. The choice
 of the unit is as important as the enforcement. A limit per call can be complied with by making two
@@ -607,10 +607,10 @@ their effect.
 **Purpose.** Positive examples help in the search for worthwhile uses.
 
 **What it includes.** Research across many sources with citations. Clarification of discrepancies
-between systems. Software development with tests, the subject of *AI Software Engineering*.
-Preparation of cases for a decision. Checking large quantities against rules. Common properties:
-much reading, little writing; a clear benchmark; a person who receives the result. The path to
-effects leads through preparation and approval.
+between systems. Software development with tests, the subject of the *AI Software Engineering
+Handbook*. Preparation of cases for a decision. Checking large quantities against rules. Common
+properties: much reading, little writing; a clear benchmark; a person who receives the result. The
+path to effects leads through preparation and approval.
 
 **Why it is needed.** After so many warnings, one could think that agents are to be avoided. The
 opposite is true. In the right tasks, they achieve what no other technology can. Software

@@ -260,12 +260,12 @@ often not the case. People overrule correct proposals and accept wrong ones, and
 worse than the system alone. Only the table reveals this. The two fields that nobody reports, too
 much and too little reliance, are the interesting ones.
 
-**Example.** The planners of fresh goods at head office could overrule the proposed quantities.
-Their changes were less successful than those of the store managers in Chapter 9, who knew local
-events. They did so in 18% of the cases. The team examined 1,000 of these changes. In 41%, the
-change improved the result, mostly before local festivals and in bad weather. In 59%, it made the
-result worse. The changes were not forbidden. Instead, the screen now asks for one of five reasons
-and shows what the planner's last ten changes with this reason had achieved. After three months,
+**Example.** The planners of fresh goods at head office could overrule the proposed quantities, and
+they did so in 18% of the cases. Their changes were less successful than those of the store managers
+in Chapter 9, who knew local events. The team examined 1,000 of these changes. In 41%, the change
+improved the result, mostly before local festivals and in bad weather. In 59%, it made the result
+worse. The changes were not forbidden. Instead, the screen now asks for one of five reasons and
+shows what the planner's last ten changes with this reason had achieved. After three months,
 planners changed only 9% of the quantities. Of these changes, 68% were improvements. Nobody had been
 told to trust the system more. They had been shown when they knew better.
 
@@ -304,9 +304,9 @@ result with information, time and authority.
 cases, recognizability of an error. An approval only makes sense if the person can recognize the
 error with the available information. Otherwise, a rule or a second system is needed at this point.
 For high-risk systems, Article 14 of the AI Act requires oversight by people who understand the
-limits of the system. This applies from 2 December 2027 at the earliest. They must be able to
-disregard its output and to stop it. The article names the tendency to rely automatically on the
-output explicitly.
+limits of the system. They must be able to disregard its output and to stop it. This applies from 2
+December 2027 at the earliest. The article names the tendency to rely automatically on the output
+explicitly.
 
 | Form | How it works | Suited for |
 | :--- | :--- | :--- |

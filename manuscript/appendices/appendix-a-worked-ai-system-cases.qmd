@@ -20,8 +20,8 @@ selected 12 uses, set up a board and built a shared platform. This book begins w
 approved. The platform offers a gateway to several models, an evaluation service, identity and
 records. Each system has a business owner and a tier.
 
-**The systems.** Four systems appear in most chapters, and several smaller ones appear once. The
-customer assistant is called the order assistant in the chapters in which its work on orders
+**The systems.** Four systems appear in most chapters, and several smaller ones appear in examples.
+The customer assistant is called the order assistant in the chapters in which its work on orders
 matters.
 
 | System | Pattern | Main question of design | Chapters |
@@ -32,7 +32,7 @@ matters.
 | Fresh-food forecast | Probabilistic forecast with an order rule | Which decision improves? | 5, 9 |
 | Supplier queries | Routing and one agent with few tools | One agent or several? | 11 |
 | Delivery notes, call summaries, substitutes | Extraction, transformation, ranking | Which simplest pattern is sufficient? | 3 | 
-| Service copilot, invoice reader | Drafts for agents, extraction | Who notices an error? | 1, 2, 5, 20 |
+| Service copilot, invoice reader | Drafts for agents, extraction | Who notices an error? | 1–3, 5, 7, 19–23 |
 
 : AI systems of the reference retailer in this book
 
@@ -115,10 +115,10 @@ work.
 ## A.4 The Customer Assistant
 
 **Memory.** Six fields with consent replaced the idea of remembering everything. 410,000 customers
-have agreed. Conversations with repeated questions fell from 31 to 6%, two thirds of this through
-better access to existing systems. A coeliac disease was stored as a preference for "gluten-free",
-and a son changed it on the shared account. Allergies are now a protected setting and never a memory
-(Section 12.6).
+have agreed. Conversations with repeated questions fell from 31 to 6%, about 20 of these 25 points
+through better access to existing systems. A coeliac disease was stored as a preference for
+"gluten-free", and a son changed it on the shared account. Allergies are now a protected setting and
+never a memory (Section 12.6).
 
 **Speed.** The time to the first word fell from 4.6 to 1.9 seconds for 95% of the questions. A cache
 that compared the meaning of questions told 3,400 customers the wrong opening hours on 24 December.
