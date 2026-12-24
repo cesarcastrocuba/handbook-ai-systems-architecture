@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="620 cases,\n4 topics,\n9 languages"]; a [label="Answers of the\nnew version"]; k [label="Code: source,\nallergens, language,\nat most 80 words"]; j [class="focal", label="Judge: four\nyes-or-no questions"]; h [label="Specialists: 60\nrandom answers\na week"]; r [label="Report: cases lost,\nweakest topic,\ncalls to offices"]; g [label="Release or\nback"];
+ s -> a; a -> k; a -> j; h -> j [label="200 assessed,\n50 pairs"]; k -> r; j -> r; r -> g;
+}

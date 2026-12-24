@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ o [label="Sample from\noperation"]; f [label="Failures and\ncomplaints"]; x [label="Experts"]; v [label="Generated\nvariants"]; a [label="Expectation as\nproperties,\ntwo experts"]; d [class="focal", label="Reference set\nwith version,\nowner, expiry"]; w [label="Working set"]; k [label="Closed set"]; q [label="Quarterly\ncomparison\nwith use"];
+ o -> a; f -> a; x -> a; v -> a; a -> d; d -> w; d -> k; d -> q; q -> o [style=dashed, constraint=false];
+}

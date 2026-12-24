@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ k [label="Criterion as a\nyes-or-no question"]; r [label="Can a rule\ndecide?", shape=diamond]; c [label="Check by code"]; l [label="Must language be\nunderstood at\nlarge scale?", shape=diamond]; j [class="focal", label="Model judge,\ncalibrated"]; p [label="People"]; o [label="Report per\ncriterion and group"];
+ k -> r; r -> c [label="yes"]; r -> l [label="no"]; l -> j [label="yes"]; l -> p [label="no"]; p -> j [label="calibrate", style=dashed, constraint=false]; c -> o; j -> o; p -> o;
+}
