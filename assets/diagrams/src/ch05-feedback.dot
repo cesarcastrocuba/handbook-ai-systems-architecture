@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ s [label="Signals: corrections,\nrepeats, outcomes"]; w [label="Weekly selection"]; e [class="focal", label="Expert examines\ncase and cause"]; r [label="Repair source\nor rule"]; v [label="Evaluation case"]; t [label="Training example"]; n [label="Nothing: rule is\nright but unpopular"];
+ s -> w; w -> e; e -> r; e -> v; e -> t; e -> n;
+}

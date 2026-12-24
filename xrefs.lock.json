@@ -58,10 +58,25 @@
       "title": "19.4 Model and Platform Selection",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_4"
     },
+    "SA:9.1": {
+      "number": "9.1",
+      "title": "9.1 Data Principles",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_1"
+    },
     "SA:9.3": {
       "number": "9.3",
       "title": "9.3 Trusted Data",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch09-data-architecture.html#sec_9_3"
+    },
+    "SEC:14.5": {
+      "number": "14.5",
+      "title": "14.5 Securing Analytics and Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch14-data-security-architecture.html#sec-securing-analytics"
+    },
+    "SEC:16.4": {
+      "number": "16.4",
+      "title": "16.4 Retention, Deletion and Sanitization",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch16-privacy-engineering-architecture.html#sec-retention-deletion"
     },
     "SEC:20.1": {
       "number": "20.1",

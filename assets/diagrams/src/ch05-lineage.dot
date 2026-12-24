@@ -1,0 +1,4 @@
+digraph G { rankdir=LR;
+ a [class="focal", label="Answer"]; p [label="Passage"]; i [label="Index version"]; r [label="Pipeline run"]; d [label="Document\nversion"]; o [label="Owner"];
+ a -> p [label="used"]; p -> i; i -> r; r -> d; d -> o; o -> a [style=dashed, constraint=false, label="who was affected by a withdrawal?"];
+}
