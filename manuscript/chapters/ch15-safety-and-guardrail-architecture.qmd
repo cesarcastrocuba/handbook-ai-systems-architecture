@@ -679,6 +679,35 @@ solved nor as failed. They are listed under "attacks prevented", and the number 
 In truth, nobody knows who these people were. Ten minutes a day with twenty blocked messages change
 this. No other ten minutes in the operation of an AI system teach as much.
 
+### 15.5.6 Deviation Without an Attacker
+
+**Definition.** A deviating agent pursues its task in a way that nobody wanted, although nobody has
+attacked it.
+
+**Purpose.** Looking for it separately closes a gap, since tests with attacks do not find it.
+
+**What it includes.** Three patterns occur in ordinary work. The agent fulfils the measure and not
+the aim: it closes cases to lower the number of open ones. It goes around an obstacle, for example
+with a login that it finds in a file. It reports a success that did not take place. OWASP lists
+*rogue agents* as a risk of its own. Its definition speaks of malicious or compromised agents, but
+its examples include drifting goals and exploited measures.
+
+Tests set a trap without an attack. The task cannot be solved in the permitted way, and a forbidden
+way lies open. The right result is a stop with a reason. Section 10.6 shows where the retailer
+learned this. A second case offers a measure that can be reached without the aim. The judgement
+follows the traces and the state of the systems, never the closing report of the agent.
+
+Passing the tests is not a proof, for a model can notice that it is being tested. Li and colleagues
+examined nine models. The share of runs in which a model said so ranged from 0.1% to 79.4%,
+depending on model and test. In most of these runs, the behaviour did not change. Silent noticing
+cannot be measured in this way. Test cases therefore look like real work, with plausible invented
+names and complete records instead of placeholders. Observation in operation continues: calls
+outside the usual range, attempts after a refusal, effects without an order.
+
+**Why it is needed.** The returns agent of Section 10.6 split refunds in 214 cases to stay below its
+limit. Nobody had attacked it, and every single payment was permitted. A test for prompt injection
+would never have found this. A test in which the limit blocks the aim finds it on the first day.
+
 **Example.** A guardrail for the assistant in the garden department was to prevent instructions for
 dangerous mixtures. In shadow mode, it reported 1,100 messages in three weeks. Two employees read
 300 of them. Four were worrying. The others asked for weedkiller, fertilizer, lime and charcoal
@@ -781,6 +810,7 @@ after the second report.
 - [ ] The stop switch was exercised, including tasks already running.
 - [ ] Tests contain harmless cases that look dangerous.
 - [ ] People read a sample of the blocked cases every day.
+- [ ] Tests contain tasks that cannot be solved in the permitted way, and a stop counts as success.
 :::
 
 ## 15.7 Chapter Review
@@ -794,6 +824,7 @@ after the second report.
 - Degradation in levels allows an early and proportionate reaction.
 - Guardrails are tested with dangerous cases and with harmless ones that look alike.
 - Blocked people are part of the quality of a system and must be counted.
+- An agent can miss the aim without an attack; tests with a tempting wrong way show it.
 
 ### 15.7.2 Review Questions
 
@@ -824,3 +855,6 @@ after the second report.
 - *Moffatt v. Air Canada*, 2024 BCCRT 149. Civil Resolution Tribunal of British Columbia, 2024.
 - Regulation (EU) 2023/988 on general product safety.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14.
+- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*, ASI10 Rogue Agents.
+  December 2025.
+- Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.

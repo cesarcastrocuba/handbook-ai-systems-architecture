@@ -18,6 +18,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Action provenance | The unbroken record of who triggered an action, by which agent, on what basis and under which right. | 16.3.5 |
 | Agent | A model with a goal, tools, a state, a control loop and limits, which chooses its own steps. | 10.1.3 |
 | Agent budget | The limits on steps, tokens, time and cost for a task and for a period. | 10.2.4 |
+| Agentic retrieval | Search in which a model plans several queries, judges the results and searches again if something is missing. | 6.3.6 |
 | AI bill of materials | A machine-readable list of all models, data sets, tools and libraries of a system with version and origin. | 22.2.4 |
 | AI incident | An event in which the results, actions or absence of a system cause damage or almost cause it. | 21.5.1 |
 | AI system | A system that infers from its input how to produce outputs such as predictions, content, recommendations or decisions. | 1.1.1 |
@@ -66,6 +67,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Error budget | The amount of failure or wrong results that a service level permits within a period. | 19.4.3 |
 | Error cost | The expected damage of a kind of error, including the effort of correcting it. | 2.2.4 |
 | Evaluation | The planned proof, with cases, of how well a system does its task and where it does not. | 14.1 |
+| Evaluation awareness | The ability of a model to notice that it is being tested. | 15.5.6 |
 | Evaluation plan | The document that states for each risk which evidence is produced, how, how often and by whom. | 14.1.5 |
 | Evidence file | The ordered collection of claims about a system together with the proof for each claim, for a certain version. | 22.5.1 |
 | Exclusion criterion | A condition that a model must meet regardless of its quality. | 4.2.1 |
@@ -106,6 +108,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Prefix caching | Reuse of the processed beginning of an input, so that it does not have to be read again. | 17.2.2 |
 | Probabilistic forecast | A forecast that gives a range or several quantiles instead of one value. | 9.1.4 |
 | Probabilistic part | A component whose result is likely to be suitable, based on learned patterns. | 1.1.3 |
+| Programmatic tool calling | A way of working in which the model writes a program that calls tools and returns only the result. | 8.1.6 |
 | Prompt | The input of a model for one call; in this book mostly divided into instruction and other context. | 7.1, 7.2 |
 | Prompt injection | The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect). | 16.2.1 |
 | Prompt migration | The revision of instructions, examples and limits for a new model. | 23.1.3 |
@@ -116,6 +119,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Record | An unalterable entry about an event, kept for proof, with a fixed period and a fixed purpose. | 22.3.1 |
 | Red teaming | A time-limited search by people for ways to bring a system to harmful behaviour. | 15.5.2 |
 | Regression set | Evaluation cases that the system must never lose again. | 14.5.2 |
+| Reinforcement tuning | Training in which a grader gives points to the answers of a model, and high-scoring behaviour is strengthened. | 4.5.1 |
 | Release bundle | The fixed combination of all parts that were evaluated together and that go into production together under one number. | 20.2.2 |
 | Reranker | A model that reads question and passage together and orders the candidates by how well they answer. | 6.3.3 |
 | Retention schedule | The table that states for each kind of stored content how long it is kept and what triggers its deletion. | 16.5.2, 22.3.3 |
@@ -152,6 +156,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Tool gateway | A component through which all tool calls of AI applications pass. | 8.3.1 |
 | Trace | The connected record of all steps that belong to one request or one case, with their order, duration and results. | 21.1.1 |
 | Tuning | The change of the parameters of a model with the enterprise's own examples. | 3.3.3, 4.5 |
+| Uplift model | A model that estimates how much a measure changes the behaviour of a person. | 9.2.6 |
 | Vector store | A store that holds embeddings and finds the ones most similar to a given one. | 5.3.3 |
 | Visual platform | A product on which people draw flows of triggers, connectors, conditions and model steps and run them without code. | 10.1.6 |
 | Voice assistant | A system that holds a spoken conversation, as a chain of models or with one direct model. | 13.1.6 |

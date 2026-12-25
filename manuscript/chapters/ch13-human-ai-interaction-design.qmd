@@ -175,6 +175,33 @@ need a legal basis and a period for deletion.
 **Why it is needed.** In writing, a pause of three seconds is quick. On the telephone, the customer
 says "Hello?", and the assistant takes this for the answer.
 
+### 13.1.7 Controls Inside the Conversation
+
+**Definition.** An embedded interface shows a small form, table or picture within the conversation,
+and people can operate it there.
+
+**Purpose.** It takes over where sentences are a poor means of choosing, comparing or confirming.
+
+**What it includes.** Suitable cases: choosing a date, comparing three products, confirming an
+address, following a delivery on a map. Everything that needs one word stays text. The control and
+the conversation share one state. If a person changes the date in the form, the assistant knows it
+in the next sentence.
+
+The control comes either from the application itself or from a connected tool server. The extension
+*MCP Apps* describes the second way. The server delivers a small page, and the host shows it in a
+closed frame without access to the rest. Each tool call goes through the host, which decides which
+tools the page may use. The host also limits the outside addresses from which the page may load
+content. Support differs between hosts, so every control needs a text version.
+
+Four rules apply. The person can see who offers the control. Buttons say what they do, with the
+amount. Whatever has an effect is confirmed and checked by the system, as with any other call
+(Section 13.3.2). The control works with a keyboard and a screen reader (Section 13.5.3).
+
+**Why it is needed.** "The 14th, no, the Thursday after that, if possible in the morning" is a
+sentence for a calendar. Three rounds of questions produce a date, and it is the wrong week. A page
+from a stranger inside a trusted conversation, however, inherits this trust. This is why the frame
+is closed and the sender visible.
+
 **Example.** The first version of the store assistant was a chat window. Employees typed 11 words on
 average, with one thumb, standing. After six weeks, the team evaluated the questions. Four topics
 accounted for 70% of them. For these, it built four large buttons, each followed by scanning a
@@ -799,6 +826,7 @@ forgotten that deciding takes time.
 - [ ] People learn at the first contact that they are dealing with an AI.
 - [ ] People with disabilities tested the system, and another way exists.
 - [ ] Voice assistants are measured at the ear, repeat amounts and give way to a person at once.
+- [ ] Controls in the conversation show their sender, have a text version and work without a mouse.
 :::
 
 ## 13.7 Chapter Review
@@ -852,3 +880,4 @@ forgotten that deciding takes time.
   Phone Negotiation". arXiv 2611.19118, 2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
+- Model Context Protocol. "MCP Apps". Extension documentation, 2026.

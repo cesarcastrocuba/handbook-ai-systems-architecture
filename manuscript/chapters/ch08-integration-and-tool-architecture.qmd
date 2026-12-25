@@ -138,6 +138,40 @@ it, since its description resembles that of another tool. This error lies betwee
 neither the developers of the interface nor those of the assistant look. Thirty cases reveal it in
 ten minutes.
 
+### 8.1.6 Tools Called from a Program
+
+**Definition.** With programmatic tool calling, the model writes a short program that calls several
+tools and returns only the result.
+
+**Purpose.** It saves tokens and time when many calls or large results are needed for a small
+answer.
+
+**What it includes.** In the usual way, each result travels through the model, even if it only sums
+up numbers. In a program, a loop asks 40 stores for their stock, and three lines come back. The
+program runs in an isolated environment with limits for time, memory and network. The *AI Software
+Engineering Handbook* describes it in {AIE:8.3}.
+
+| Situation | Choice |
+| :--- | :--- |
+| Many similar calls, or large results of which little is needed | Program |
+| Each step depends on a judgement about the last one | Single calls |
+| One call with a small result | Single call |
+| Actions that need approval | Single call, with the approval in the tool |
+
+The saving depends on the task and must be measured. One provider reports 38% fewer input tokens in
+a test with 75 tools, with the same accuracy. For traffic with 10 to 49 tools, it names 20 to 40%.
+These are its own figures.
+
+Three rules keep the control. Each call from the program passes the same gateway, with the same
+rights and effect limits as a direct one (Section 8.3.4). A setting that asks the model to call a
+tool only from a program is guidance and not a barrier. Results from outside are data and are never
+executed. The program and its calls are recorded, since otherwise only the last line can be seen.
+
+**Why it is needed.** An assistant compares the prices of 300 articles and reads 300 results. It
+pays for every line, and it miscalculates in line 212. A program adds up line 212 as reliably as
+line 1. If its logic is wrong, however, it is wrong 300 times. A test with ten articles shows this
+first.
+
 **Example.** The first version of the order assistant had 23 tools, generated from the interface
 description of the order system. The right tool was chosen in 71% of cases, and an answer took 4.1
 calls on average. The team examined 100 conversations and found six tasks. It built six tools for
@@ -269,6 +303,34 @@ sufficient. Later conversion is easy if the tool has a clear scope. The table sh
 **Why it is needed.** A standard tempts people to use it everywhere. For a function that rounds a
 price, it means a network connection, a login and a deployment. The question "Who else needs this?"
 is enough for the decision. If the answer is "perhaps, some day", the function stays where it is.
+
+### 8.2.6 Functions for Agents of Others
+
+**Definition.** A public agent interface offers selected functions to agents that belong to
+customers or other enterprises.
+
+**Purpose.** It lets such agents do what is allowed, without guessing from pictures of a page.
+
+**What it includes.** An agent of a customer can already read the shop like a person. It misreads
+buttons, and the shop cannot tell what it intends. Two ways offer it functions. A public tool server
+is one. The other is a page that describes its own functions to the agent in the browser. WebMCP, a
+proposal by a community group at the W3C, takes this way. In December 2026, it is a draft and not a
+standard. A trial is reasonable, and a dependency is not.
+
+The rules are the same on both ways. The first functions only read: search, availability, opening
+hours. Whatever changes something needs the login of the customer and a confirmation on a page of
+the enterprise. The functions call the same services as the website and never a shortcut. Limits per
+signed-in customer, per address and in total protect the systems. Section 8.4.2 explains how they
+are calculated. Descriptions contain no internal information, since competitors read them too.
+Prices and conditions are the same as for people.
+
+The interface believes nothing that the caller says about itself. A name in a request is a claim and
+not an identity. The *Enterprise AI Governance Handbook* covers purchases by such agents in
+{AIG:19.4}. Section 11.3 treats messages between agents of different enterprises.
+
+**Why it is needed.** The agents come whether they are invited or not. Without an interface, they
+fill in the form with a wrong date, and customer service talks to a person who has never seen the
+form. With one, the shop at least decides what can be done.
 
 **Example.** The retailer decided on the protocol for four areas: orders, products and stock,
 customers, and supplier documents. Each area built its server with two people in three to six weeks.
@@ -788,6 +850,8 @@ must not be written only for a reader."
 - [ ] Failure and slowness of each tool have been tested.
 - [ ] Agents that operate a screen have an isolated environment, an account of their own and an end
   date.
+- [ ] Programs that call tools pass the same gateway, rights and limits as single calls.
+- [ ] Functions for agents of others begin with reading, and a change needs login and confirmation.
 :::
 
 ## 8.7 Chapter Review
@@ -827,3 +891,7 @@ must not be written only for a reader."
 - Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
 - Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
   2506.14866, 2025.
+- Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
+- Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
+  Engineering, 4 November 2025.
+- Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.

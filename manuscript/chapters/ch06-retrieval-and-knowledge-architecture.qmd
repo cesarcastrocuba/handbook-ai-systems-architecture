@@ -355,7 +355,7 @@ more suitable passages.
 Division of a double question into two searches. Translation into the language of the documents.
 Additional wordings. Recognition of filters: "yesterday", "in our store". A small model does this in
 a few hundred milliseconds. The original question remains the basis of the answer. In more demanding
-cases, the model decides itself whether to search again (Chapter 10).
+cases, the model decides itself whether to search again (Section 6.3.6).
 
 **Why it is needed.** In a conversation, the second question is rarely complete. "And without a
 receipt?" contains no word that leads to the returns of electronic goods. Without completion, the
@@ -387,6 +387,34 @@ must be checked against people (Chapter 14).
 table divides failures into four groups, and each has a different repair. In the retailer's grounded
 assistants, about 70% of the wrong answers came from the lower half. Teams that only looked at the
 final answer had worked on the instruction for weeks.
+
+### 6.3.6 Searching in Rounds
+
+**Definition.** Agentic retrieval lets a model plan several searches, judge the results and search
+again if something is missing.
+
+**Purpose.** It answers questions for which one search cannot be enough.
+
+**What it includes.** The model divides the question into parts and chooses a source for each:
+documents, a table, a current value from a system. Independent parts are searched at the same time.
+After each round, a small model judges whether the passages suffice, and it names the gap. The next
+search looks for the gap and does not repeat the question.
+
+Three limits end the search: enough was found, the number of rounds is reached, or the budget for
+time and tokens is used up. The guidance of one cloud provider names two to three rounds for most
+tasks. If the limit comes first, the answer says what is missing (Section 6.5.4). The permissions of
+Section 6.5.1 apply in every round and for every source.
+
+A simple question takes the direct way. A rule or a small model sorts the questions beforehand. Both
+ways are measured on the same cases: passages found, rounds, time and cost per answer. The second
+round is kept only if it finds something new. If it rarely finds anything new, the first search
+needs work and not a third round.
+
+**Why it is needed.** "May I return the mattress that I bought in Lyon at my store in Turin?" This
+question needs the rule for mattresses, the rule for France and the rule for returns abroad. The
+first round finds the rules for mattresses and for France. The check notices that nothing covers a
+return in another country, and a second round looks for exactly this. Without it, the model fills
+the gap with great confidence. The answer takes two seconds longer.
 
 **Example.** The store team measured the individual steps with 240 cases. Search by meaning alone
 brought the right passage among the first five in 80% of cases. Search by words alone reached 69%.
@@ -729,6 +757,7 @@ minutes, we would have seen the error in the text."
 - [ ] Permissions take effect in the search with the identity of the user.
 - [ ] Freshness has a target per source, and deletions are checked.
 - [ ] Citations are verified, and the system may say that it found nothing.
+- [ ] Search in rounds has limits for rounds, time and cost, and it says what is missing.
 :::
 
 ## 6.7 Chapter Review
@@ -742,6 +771,7 @@ minutes, we would have seen the error in the text."
 - Similarity cannot count, and it does not guarantee completeness.
 - Permissions belong in the search and not in the instruction.
 - After the release, quality depends mainly on the owners of the content.
+- Hard questions need several searches, and a limit for the number of rounds.
 
 ### 6.7.2 Review Questions
 
@@ -771,3 +801,6 @@ minutes, we would have seen the error in the text."
   Demonstrations*, 2024.
 - Alammar, J. and Grootendorst, M. *Hands-On Large Language Models*. O'Reilly Media, 2024.
 - Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
+- Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05.
+  2026.
+- Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.

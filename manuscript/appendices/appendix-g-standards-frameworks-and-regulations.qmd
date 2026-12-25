@@ -19,6 +19,8 @@ the current edition before you rely on a field name, a clause or a date.
 | ISO/IEC 22989 | ISO/IEC, 2022 | Concepts and terms of AI | 1 |
 | ISO/IEC 23053 | ISO/IEC, 2022 | Framework for systems with machine learning | 1, 9 |
 | ISO/IEC 5338 | ISO/IEC, 2023 | Life cycle processes of AI systems | 1, 20 |
+| ISO/IEC 21031 | ISO/IEC, 2024 | Carbon intensity of software per unit | 18 |
+| ISO/IEC TR 20226 | ISO/IEC, 2025 | Environmental aspects of AI systems | 18 |
 | ISO/IEC 25059 | ISO/IEC, 2023 | Quality model for AI systems | 1, 2, 14 |
 | ISO/IEC 25010 | ISO/IEC, 2023 | General quality model for software and systems | 1, 2 |
 | ISO/IEC/IEEE 42010 | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 1 |
