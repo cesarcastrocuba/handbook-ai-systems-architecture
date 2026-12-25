@@ -409,8 +409,8 @@ function for loading.
 
 Three forms are easily confused. *Retrieval* supplies facts: the period for returning a mattress. A
 *skill* supplies the way: how a damaged delivery is handled, step by step. A *tool* carries out the
-step. Limits belong in none of the three. "Never refund more than 50 euros" is enforced by the tool,
-because a loaded text can be ignored.
+step. Limits belong neither in facts nor in procedures. "Never refund more than 20 euros" is
+enforced by the tool or the system behind it, because a loaded text can be ignored.
 
 In a product, procedures are part of the configuration (Section 1.1.4). Each has an owner in the
 business, a version and its own test cases. Two rates are measured: was the right procedure loaded,

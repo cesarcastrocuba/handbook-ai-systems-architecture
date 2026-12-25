@@ -152,22 +152,25 @@ second one answers, and a third one speaks. In a *direct* design, one model hear
 | Tone and interruptions | Are partly lost | Are heard better |
 | Changing one part | Simple | Only as a whole |
 
-If amounts, rights or obligations are concerned, the chain is the safer beginning, because the text
-can be examined before it is spoken.
+If rights or obligations are concerned, the chain has one advantage: its answer can be examined
+before it is spoken. This does not protect against a misheard amount. For amounts, both designs need
+repetition, confirmation and a check against the system. Your own recordings decide between them.
 
-Time is the hardest requirement. In a study of ten languages, people answered questions after about
-0.2 seconds on average. Machines are far from this. Popoca Moran and colleagues measured three
+Time is the hardest requirement. In a study of ten languages, people answered yes/no questions after
+about 0.2 seconds on average. Machines are far from this. Popoca Moran and colleagues measured three
 systems in 2026, in Spanish and with a simulated caller. The median time to an answer was between
-2.4 and 3.1 seconds, and a call to a tool added about one second. The manufacturers' own figures
-were lower than what the listener experienced. Time is therefore measured at the ear, as in Section
-17.1. A short sentence such as "I am looking that up" bridges a tool call honestly.
+2.4 and 3.1 seconds, and a call to a tool added about one second. All three missed the target of
+under one second in Section 17.1.1. The manufacturers' own figures were lower than what the listener
+experienced. Time is therefore measured at the ear, as in Section 17.1. A short sentence such as "I
+am looking that up" bridges a tool call honestly.
 
 Understanding needs tests of its own: names, numbers, dialects, noise. In the same study, the error
-rate on amounts was about 13% for the two chains and 3% for the direct model. Amounts, dates and
-order numbers are therefore repeated and confirmed. "Aha" is not consent. Binding steps need a clear
-yes to a question that names the step, or a confirmation by message. The caller hears at the
-beginning that a machine is speaking (Section 13.5.1), and "a person, please" works at any time.
-Recordings need a legal basis and a period for deletion.
+rate on amounts was about 13% for the two chains and 3% for the direct model. The recordings came
+from one speaker, so the figures show a direction and not a general rate. Amounts, dates and order
+numbers are therefore repeated and confirmed. "Aha" is not consent. Binding steps need a clear yes
+to a question that names the step, or a confirmation by message. The caller hears at the beginning
+that a machine is speaking (Section 13.5.1), and "a person, please" works at any time. Recordings
+need a legal basis and a period for deletion.
 
 **Why it is needed.** In writing, a pause of three seconds is quick. On the telephone, the customer
 says "Hello?", and the assistant takes this for the answer.

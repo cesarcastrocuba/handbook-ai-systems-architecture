@@ -280,17 +280,17 @@ hand over complete tasks (Section 11.3.2).
 | :--- | :--- | :--- |
 | First result | Days | Weeks |
 | State of the process | In the product | In your own system |
-| Trace of a task | Complete inside, absent outside | Complete if all parts pass on the identifier |
+| Trace of a task | Complete inside, absent outside | Continuous if all parts pass on the identifier; steps inside a foreign agent stay hidden |
 | Rights | Of the platform | To be translated for each provider |
 | Change of an agent | Within the offer | By adapter and evaluation |
-| Failure | Everything stands still | One part is missing; the rest needs a rule |
+| Failure | If the product fails, everything stands still | If an agent fails, one part is missing; if your layer fails, everything stands still |
 
-A few decisions keep the way open. The state of a business process never lies only in an agent
-product. It lies in a process engine or a record of its own (Section 11.4.1). Assignments and
-results have a schema. Each agent stands behind an adapter with a time limit, a budget and a
-substitute. The common identifier is demanded in the contract. OpenTelemetry is working on common
-names for the steps of agents. At the end of 2026, they were not yet stable, so your own layer
-translates them.
+Your own layer needs the same availability and on-call service as the process that it directs. A few
+decisions keep the way open. The state of a business process never lies only in an agent product. It
+lies in a process engine or a record of its own (Section 11.4.1). Assignments and results have a
+schema. Each agent stands behind an adapter with a time limit, a budget and a substitute. The common
+identifier is demanded in the contract. OpenTelemetry is working on common names for the steps of
+agents. At the end of 2026, they were not yet stable, so your own layer translates them.
 
 Several orchestrators in one process are a warning sign. If two products each believe that they are
 directing, both repeat a failed step. One place decides on order, repetition and end.

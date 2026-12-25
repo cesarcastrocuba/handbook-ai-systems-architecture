@@ -169,9 +169,9 @@ showed the error.
 
 The platform itself is a target, since it holds the keys to everything it connects. In 2026, a US
 authority listed a vulnerability in a widely used platform as exploited (CVE-2025-68613). Under
-certain conditions, whoever could edit a flow could run code on the server. Prompt updates and few
-editors are the minimum. The editing interface cannot be reached from the internet, and a gateway
-stands in front of the triggers.
+certain conditions, whoever could edit a flow could run code on the server. Quick security updates
+and few editors are the minimum. The editing interface cannot be reached from the internet, and a
+gateway stands in front of the triggers.
 
 **Why it is needed.** A drawing with six boxes looks harmless, and it can read the mailbox, change
 orders and write to customers. In an experiment by security researchers with invented data, a
@@ -190,9 +190,10 @@ maintained interfaces, has few branches and does little damage when it stops. Fi
 move. The flow changes money or rights, and the platform cannot enforce limits outside the model
 (Section 10.4.2). Until the move, such a step runs only with approval. The same logic exists in
 several flows. Nobody can test a change before it takes effect. The drawing no longer fits on a
-screen. The price per run grows faster than the benefit. One sign is a reason to examine the flow,
-and two are a reason to move it. The *Enterprise AI Governance Handbook* describes in {AIG:19.2} who
-may build and operate such flows.
+screen. The price per run grows faster than the benefit. The first sign is enough on its own: the
+critical step is moved. Of the other four, one is a reason to examine the flow, and two are a reason
+to move it. The *Enterprise AI Governance Handbook* describes in {AIG:19.2} who may build and
+operate such flows.
 
 The move is prepared from the beginning. The rules, the prompts, the test cases and the descriptions
 of the interfaces are kept outside the platform. Business rules lie in the services that own them,
@@ -202,9 +203,9 @@ the platform keeps the trigger and the notification.
 
 **Why it is needed.** Practitioners report both sides. Luo and colleagues evaluated 301
 contributions in online forums in 2021, before agents. Faster development is the benefit named most
-often. The complaints begin with learning effort and price, followed by missing room for adaptation
-and dependence on the provider. Whoever decides only at the beginning decides without knowing the
-flow. Whoever never decides again has built a core system out of arrows.
+often. The complaints begin with learning effort and price, followed by missing room for adaptation.
+Dependence on the provider was named rarely. Whoever decides only at the beginning decides without
+knowing the flow. Whoever never decides again has built a core system out of arrows.
 
 **Example.** For the clarification of invoice discrepancies, a supplier proposed an agent with 19
 tools. The architect drew the process with two accountants. Eleven of thirteen steps were always the
