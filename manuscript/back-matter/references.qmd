@@ -11,6 +11,8 @@ in the version that was current in December
 
 - Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and
   Generation*. O'Reilly Media, 2024.
+- Amazon Web Services. "Customize a model with reinforcement fine-tuning in Amazon Bedrock".
+  Documentation, 2026.
 - Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
 - Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley,
@@ -55,13 +57,18 @@ in the version that was current in December
 
 - Agent Skills. *Specification*. agentskills.io, consulted December 2026.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
+- Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05.
+  2026.
 - Ansari, A. F. et al. "Chronos: Learning the Language of Time Series". *Transactions on Machine
   Learning Research*, 2024.
 - Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.
 - Anthropic. "Introducing Advanced Tool Use on the Claude Developer Platform". 2025.
 - Anthropic. "Introducing Contextual Retrieval". 2024.
+- Anthropic. "Programmatic tool calling". Claude Platform documentation, 2026.
 - Anthropic. "Writing Effective Tools for Agents — with Agents". 2025.
+- Athey, S., Keleher, N. and Spiess, J. "Machine Learning Who to Nudge: Causal vs Predictive
+  Targeting in a Field Experiment on Student Financial Aid Renewal". arXiv 2310.08672, 2024.
 - Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.
 - Cormack, G., Clarke, C. and Büttcher, S. "Reciprocal Rank Fusion Outperforms Condorcet and
   Individual Rank Learning Methods". *ACM SIGIR Conference*, 2009.
@@ -79,6 +86,8 @@ in the version that was current in December
 - Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.
 - ISO/IEC 5259 series, *Artificial intelligence — Data quality for analytics and machine learning
   (ML)*, 2024–2025.
+- Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
+  Engineering, 4 November 2025.
 - Karpukhin, V. et al. "Dense Passage Retrieval for Open-Domain Question Answering". *Conference on
   Empirical Methods in Natural Language Processing*, 2020.
 - Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
@@ -96,6 +105,7 @@ in the version that was current in December
 - Malkov, Y. and Yashunin, D. "Efficient and Robust Approximate Nearest Neighbor Search Using
   Hierarchical Navigable Small World Graphs". *IEEE Transactions on Pattern Analysis and Machine
   Intelligence*, 42(4), 2020.
+- Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
 - Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
 - Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
   2018.
@@ -109,6 +119,7 @@ in the version that was current in December
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
   Platforms*. O'Reilly Media, 2023.
 - W3C. *Trace Context*. W3C Recommendation, 2021.
+- Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
 
 ## Agents, Memory and People
 
@@ -145,6 +156,7 @@ in the version that was current in December
   arXiv 2509.23735, 2026.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
+- Model Context Protocol. "MCP Apps". Extension documentation, 2026.
 - National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
   2025.
 - OpenAI. "Voice agents". API documentation, consulted December 2026.
@@ -204,6 +216,7 @@ in the version that was current in December
 - FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*, version 1.5. December 2026.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
 - Google Cloud. *The Unit Economics of Agentic AI*. 2026.
+- Green Software Foundation. *SCI for AI Specification*. 2026.
 - Greshake, K. et al. "Not What You've Signed Up For: Compromising Real-World LLM-Integrated
   Applications with Indirect Prompt Injection". *AISec*, 2023.
 - Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
@@ -221,6 +234,7 @@ in the version that was current in December
 - Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press, 2011.
 - Leviathan, Y., Kalman, M. and Matias, Y. "Fast Inference from Transformers via Speculative
   Decoding". *ICML*, 2023.
+- Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.
 - Meta. "Agents Rule of Two: A Practical Approach to AI Agent Security". October 2025.
 - Miller, E. "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations".
   arXiv 2411.00640, 2024.
@@ -289,6 +303,9 @@ These works are listed in Appendix G and complete the sources of the chapters.
 - IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.
 - ISO 9241-210:2019. *Ergonomics of human-system interaction — Part 210 — Human-centred design for
   interactive systems*.
+- ISO/IEC 21031:2024. *Information technology — Software Carbon Intensity (SCI) specification*.
+- ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental
+  sustainability aspects of AI systems*.
 - ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
   concepts and terminology*.
 - ISO/IEC 23053:2022. *Framework for Artificial Intelligence (AI) Systems Using Machine Learning

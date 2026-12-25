@@ -576,6 +576,15 @@ model learn from the outputs of a large one. Providers offer several of these me
 The *AI Software Engineering Handbook* describes in {AIE:6.4.5} when work on prompts is exhausted
 and other levers, tuning among them, are needed.
 
+*Reinforcement tuning* needs no model answers. The model tries several answers to each question, a
+grader gives points, and training strengthens what scores well. The grader is a program or a second
+model. This suits tasks whose result can be checked, such as a calculation or a query that must run.
+The guidance of one cloud provider starts with 100 to 200 examples. If the model scores nothing at
+the beginning, it recommends tuning with sample answers first. If it already scores above 95%, the
+method may be unnecessary. The risk lies in the grader. The model learns exactly what earns points,
+including gaps in the rule. People therefore read answers with a high score, before the training and
+at each interim version.
+
 **Why it is needed.** The additions of efficient methods are small files. One base model can carry
 20 of them for 20 tasks and load the right one for each request. This has changed the economics: an
 adaptation costs tens or hundreds of euros for computing and not tens of thousands. The large items
@@ -792,3 +801,5 @@ they were.
   Neural Information Processing Systems 36*, 2023.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
   Essentials*. Addison-Wesley, 2025.
+- Amazon Web Services. "Customize a model with reinforcement fine-tuning in Amazon Bedrock".
+  Documentation, 2026.

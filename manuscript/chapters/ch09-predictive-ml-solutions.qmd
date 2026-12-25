@@ -255,6 +255,38 @@ a frequent result, for the old data contain only what the old ranking showed. Th
 only honest judge. It is also a good means of ending discussions between experienced people, who are
 wrong surprisingly often.
 
+### 9.2.6 Effect Instead of Probability
+
+**Definition.** An uplift model estimates how much a measure changes the behaviour of a person, and
+not how probable the behaviour is.
+
+**Purpose.** It directs a limited measure, such as a reminder or a call, to those with whom it
+achieves something.
+
+**What it includes.** A usual model answers "Who will buy?". The decision needs "Who will buy
+because of the reminder?". There are four groups. Some buy only with it, some buy anyway, some never
+buy, and some are put off. Only the first is worth the money.
+
+The estimate needs data from an experiment in which chance decided who received the measure (Section
+9.2.5). Past campaigns are a poor substitute, since somebody chose the recipients for a reason. The
+model is judged by comparing groups: did people with a high estimated effect react more strongly
+than others? For a single person, the true effect can never be observed. Large numbers are needed,
+because effects are smaller than behaviour.
+
+A probability can still be a useful stand-in, but nobody knows beforehand in which direction. Athey
+and colleagues examined reminders for student aid and evaluated 25,167 students of one year.
+Targeting half of them by estimated effect achieved about 68% of the possible gain. Targeting those
+least likely to act achieved less than a third. A simple model, based on the predicted probability
+and corrected with data from the experiment, reached about 75%.
+
+The limits of Section 9.2.4 remain. A voucher only for selected people is close to a price per
+person, which the retailer has excluded. Reminders and services are the safer use. A measure that
+works best on people in debt is not permitted because it works.
+
+**Why it is needed.** The call goes to the 10,000 customers with the highest probability of buying.
+9,000 of them would have bought anyway. The report shows an excellent rate, and the enterprise has
+paid for 9,000 calls that changed nothing.
+
 **Example.** For the substitutes in online orders, a rule-based list had existed: same category,
 similar price. The new system selected 200 candidates by similarity and purchases and ordered them
 by probability of acceptance. In an experiment with 60,000 orders, acceptance rose from 61% to 78%.
@@ -721,6 +753,7 @@ for it: "Our best figures were our worst weeks."
 - [ ] Error rates were compared between groups of people, stores or products.
 - [ ] The way of calculating matches the time available for a reaction.
 - [ ] Generated explanations are checked against the calculated contributions.
+- [ ] Measures for selected people are based on a measured effect, and a random group checks it.
 :::
 
 ## 9.7 Chapter Review
@@ -734,6 +767,7 @@ for it: "Our best figures were our worst weeks."
 - For rare cases, most alarms are false, even with an accurate model.
 - Batch processing is sufficient more often than is claimed.
 - Predictive models calculate, and generative ones understand and explain.
+- A measure is aimed at those whom it changes, and not at those who act anyway.
 
 ### 9.7.2 Review Questions
 
@@ -759,3 +793,5 @@ for it: "Our best figures were our worst weeks."
   2020.
 - Lundberg, S. and Lee, S.-I. "A Unified Approach to Interpreting Model Predictions". *Advances in
   Neural Information Processing Systems 30*, 2017.
+- Athey, S., Keleher, N. and Spiess, J. "Machine Learning Who to Nudge: Causal vs Predictive
+  Targeting in a Field Experiment on Student Financial Aid Renewal". arXiv 2310.08672, 2024.

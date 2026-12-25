@@ -409,6 +409,33 @@ second search for 0.4 cents that avoids a handover in one of 40 cases saves 7 ce
 rises, and the enterprise saves money. This sentence should be in the report, before somebody else
 notices the invoice.
 
+### 18.3.6 Energy and Emissions
+
+**Definition.** The energy footprint of an AI system is the electricity and the emissions that it
+causes per unit of work.
+
+**Purpose.** It makes a second kind of consumption visible, which the invoice shows only indirectly.
+
+**What it includes.** The standard ISO/IEC 21031 gives the method: emissions are related to one
+unit, such as a resolved case, and not to the system as a whole. The *SCI for AI* specification of
+the Green Software Foundation extends it to AI, from the preparation of data to operation. The
+technical report ISO/IEC TR 20226 lists the aspects to look at, with equipment, water and waste
+among them.
+
+The levers of this section work here as well: fewer calls, shorter context, a smaller model. Two are
+added. Work that nobody is waiting for runs at an hour and in a region with cleaner electricity, if
+the data may go there. Your own hardware saves energy only if it is well used.
+
+The figures are uncertain. A provider of models often publishes no value per request, or one with
+limits of its own. The calculation then states an assumption and a range. It serves to compare two
+designs of the same system and not to rank providers. Whoever publishes a value names method,
+boundary and date.
+
+**Why it is needed.** The price per token falls, so the cost per case can look better while the
+energy per case rises. The invoice does not show this. For the sustainability report, somebody then
+needs a figure within three days, and one is invented. A value per case, measured once a quarter
+with the same method, takes an hour.
+
 **Example.** The assistant for product questions cost 5.1 cents per conversation. The team worked
 through the list. It removed two checks that had found nothing in three months. It limited tool
 results to 12 of 90 fields. The order of the context was changed, and 78% of the read tokens then
@@ -781,6 +808,7 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 - [ ] Lack of progress ends or stores a task without a model.
 - [ ] The report shows the share of the most expensive 1%.
 - [ ] Every recurring agent task has an owner and an expiry date.
+- [ ] Energy and emissions are stated per unit of work, with method, boundary and uncertainty.
 :::
 
 ## 18.7 Chapter Review
@@ -794,6 +822,7 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 - Limits are needed at each level at which something can repeat itself.
 - The cost of an agent grows faster than the number of its steps.
 - Averages and medians conceal the few cases that ruin the budget.
+- Energy is counted per case, with a stated method and an honest range.
 
 ### 18.7.2 Review Questions
 
@@ -818,3 +847,7 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 - Kapoor, S. et al. "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent
   Evaluation". *ICLR*, 2026.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
+- ISO/IEC 21031:2024. *Information technology — Software Carbon Intensity (SCI) specification*.
+- ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental
+  sustainability aspects of AI systems*.
+- Green Software Foundation. *SCI for AI Specification*. 2026.
