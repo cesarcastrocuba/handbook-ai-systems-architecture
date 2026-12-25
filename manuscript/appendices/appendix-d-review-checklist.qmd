@@ -108,6 +108,7 @@ in {AIG:D} of the *Enterprise AI Governance Handbook*. A team should answer each
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
 | A workflow was compared with the agent | Three columns with cost and quality | 10.5 |
+| Flows on visual platforms have an identity, versions and tests | One flow, from change to way back | 10.1.6 |
 | Authority is defined per action | Agent specification (Appendix B.7) | 10.4.1 |
 | Limits apply to sums over case, person and time | Direct test in the service | 10.4.2, 15.3.2 |
 | Three endings do not depend on the model | Configuration of the frame | 10.2.2, 18.5 |

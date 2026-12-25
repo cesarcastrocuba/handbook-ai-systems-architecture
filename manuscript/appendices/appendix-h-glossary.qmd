@@ -39,6 +39,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Chunking | The division of a document into passages that are embedded, found and shown to the model individually. | 6.1.2 |
 | Compaction | The replacement of older parts of a history with a summary with which the work continues. | 7.4.2 |
 | Compensation | Opposite actions that reverse the completed steps of a process when a later step fails. | 8.5.5, 19.5.4 |
+| Connector | A ready-made part of a platform that reads from or writes to another system. | 10.1.6 |
 | Context | The complete input of a model for one call, measured in tokens. | 7.1.1 |
 | Context budget | A maximum length and a rule for overflow for each part of the context. | 7.1.3 |
 | Context degradation | The decline in quality that occurs as the amount of input grows, long before the window is full. | 7.1.2 |
@@ -150,6 +151,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Trace | The connected record of all steps that belong to one request or one case, with their order, duration and results. | 21.1.1 |
 | Tuning | The change of the parameters of a model with the enterprise's own examples. | 3.3.3, 4.5 |
 | Vector store | A store that holds embeddings and finds the ones most similar to a given one. | 5.3.3 |
+| Visual platform | A product on which people draw flows of triggers, connectors, conditions and model steps and run them without code. | 10.1.6 |
 | Workflow | A process in which code determines the sequence of steps, some of which use a model. | 10.1.1 |
 
 : Terms used in this handbook

@@ -135,8 +135,14 @@ in the version that was current in December
 - Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
 - Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
   Factors*, 46(1), 2004.
+- Luo, Y. et al. "Characteristics and Challenges of Low-Code Development: The Practitioners'
+  Perspective". *ESEM*, 2021.
+- Ma, X. et al. "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows".
+  arXiv 2509.23735, 2026.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
+- National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
+  2025.
 - OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. December 2025.
 - Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human
   Factors*, 39(2), 1997.
@@ -147,6 +153,8 @@ in the version that was current in December
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744.
+- Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on
+  N8n Ecosystem". arXiv 2606.29116, 2026.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
 - Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
 - Wu, D. et al. "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory".
@@ -155,6 +163,8 @@ in the version that was current in December
   2308.08155, 2023.
 - Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
   Conference on Learning Representations*, 2023.
+- Zetland, G. and Katz, K. "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection
+  Leaked Credit Cards and Booked a $0 Trip". Tenable, 11 December 2025.
 
 ## Quality, Safety, Security, Performance, Cost and Reliability
 

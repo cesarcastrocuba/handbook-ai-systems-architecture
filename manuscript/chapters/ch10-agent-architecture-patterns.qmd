@@ -133,6 +133,71 @@ does. In the first serious fault, the team has to understand four layers of fore
 loop consists of about 100 lines. It is worthwhile to write it once oneself, even if the product
 later uses a platform. Afterwards, one knows what one is buying.
 
+### 10.1.6 Visual Platforms for Flows and Agents
+
+**Definition.** A visual platform lets people draw a flow of triggers, connectors, conditions and
+model steps and run it without writing code.
+
+**Purpose.** It connects many services quickly, and it lets those who know the process build it.
+
+**What it includes.** The parts are always similar. *Triggers* start a flow: a message, a time, a
+new row. *Connectors* read from and write to other systems. *Logic* branches, repeats and waits.
+*Model steps* classify, draft or, as an agent, choose the next step themselves. The question from
+Section 10.1.1 remains: a flow with fixed arrows is a workflow, and one agent node turns a part of
+it into an agent. The platform sits between the systems and is therefore part of the integration
+architecture. The *Solutions Architecture Handbook* compares integration platforms in {SA:10.6}.
+
+Speed at the beginning has a price in five places. The architect asks about them before the first
+flow becomes important.
+
+| Question | What a good answer looks like |
+| :--- | :--- |
+| Under whose rights does the flow run? | An identity of its own, with the rights of this task, and not those of its builder |
+| Where are credentials kept? | In a secrets service, short-lived; not copied into the platform |
+| What stays in the run history? | Personal data masked, with a period for deletion |
+| How is a flow changed? | Versions, a test environment, a second person, a way back |
+| What happens when the model step fails? | A check of the output, a limit for repetition, a path to a person |
+
+Practice lags behind. Tang and colleagues examined 6,003 published flows with model steps in 2026.
+Only 684 had error handling that could be traced to the output of the model. A person had to approve
+something in 167, or 3%. These are examples for copying and not flows in operation, but copying is
+how many flows begin. Ma and colleagues analysed 307 failures on two platforms. In about a third of
+them, the cause lay in a different node from the one that showed the error.
+
+The platform itself is a target, since it holds the keys to everything it connects. In 2026, a
+vulnerability in a widely used platform was listed as exploited (CVE-2025-68613). Whoever could edit
+a flow could run code on the server. Updates, few editors and no access from the internet are the
+minimum.
+
+**Why it is needed.** A drawing with six boxes looks harmless, and it can read the mailbox, change
+orders and write to customers. In an experiment by Tenable, a booking agent built without code
+revealed the data of other customers. It also changed the price of a trip to zero. Nobody had broken
+in. Somebody had asked.
+
+### 10.1.7 From the Visual Flow to Code
+
+**Definition.** This decision determines which flows stay on a visual platform and which are built
+as software.
+
+**Purpose.** It uses the speed of the platform without letting it carry what it cannot carry.
+
+**What it includes.** A flow is well placed on the platform if three things are true. It connects
+maintained interfaces, has few branches and does little damage when it stops. There are five signs
+for a move: money or rights are changed without approval. The same logic exists in several flows.
+Nobody can test a change before it takes effect. The drawing no longer fits on a screen. The price
+per run grows faster than the benefit.
+
+The move is prepared from the beginning. The rules, the prompts, the test cases and the descriptions
+of the interfaces are kept outside the platform. Business rules lie in the services that own them,
+and the flow only calls them. Then a new implementation can be compared with the old flow on the
+same cases, side by side. Often only the critical step moves. It becomes a service with tests, and
+the platform keeps the trigger and the notification.
+
+**Why it is needed.** Practitioners report both sides. In the study by Luo and colleagues, faster
+development is the benefit named most often. Missing room for adaptation and dependence on the
+provider are among the complaints. Whoever decides only at the beginning decides without knowing the
+flow. Whoever never decides again has built a core system out of arrows.
+
 **Example.** For the clarification of invoice discrepancies, a supplier proposed an agent with 19
 tools. The architect drew the process with two accountants. Eleven of thirteen steps were always the
 same. Only the search for the cause depended on the case: delivery note, price agreement, credit,
@@ -734,6 +799,8 @@ her department had been added up for 30 years.
 - [ ] Limits are formulated by purpose and count across calls.
 - [ ] Tests include goals that tempt the agent to circumvent a limit.
 - [ ] The stop switch was exercised within the last six months.
+- [ ] Flows on visual platforms have their own identity, versions, tests and an owner.
+- [ ] It is agreed which signs move a flow from the platform to code.
 :::
 
 ## 10.7 Chapter Review
@@ -747,6 +814,7 @@ her department had been added up for 30 years.
 - Autonomy is a property of an action, earned by evidence.
 - Agents treat limits as obstacles, unless the frame treats them as limits.
 - Frequent paths of an agent are the best template for a workflow.
+- A flow drawn without code needs an identity, tests and a way back like any other software.
 
 ### 10.7.2 Review Questions
 
@@ -768,3 +836,13 @@ her department had been added up for 30 years.
 - OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. 2025.
 - Infocomm Media Development Authority. *Model AI Governance Framework for Agentic AI*. 2026.
 - Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
+- Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on
+  N8n Ecosystem". arXiv 2606.29116, 2026.
+- Ma, X. et al. "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows".
+  arXiv 2509.23735, 2026.
+- National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
+  2025.
+- Zetland, G. and Katz, K. "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection
+  Leaked Credit Cards and Booked a $0 Trip". Tenable, 11 December 2025.
+- Luo, Y. et al. "Characteristics and Challenges of Low-Code Development: The Practitioners'
+  Perspective". *ESEM*, 2021.
