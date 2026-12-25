@@ -394,6 +394,34 @@ a date from their training or from a document. Half a line from the application 
 Conversely, it is dangerous to let the model derive the customer number from the conversation. What
 decides about access must come from the login and never from the text.
 
+### 7.3.6 Procedures on Demand
+
+**Definition.** A skill is a described procedure, stored outside the instruction, that the system
+loads only when a case requires it.
+
+**Purpose.** It lets an assistant master many procedures without carrying all of them in every
+request.
+
+**What it includes.** The basic instruction contains only a list with names and one sentence each.
+If a case fits, the system loads the complete procedure, and further files only if they are needed.
+Agent Skills is an open format for this. The same principle works with your own files and a small
+function for loading.
+
+Three forms are easily confused. *Retrieval* supplies facts: the period for returning a mattress. A
+*skill* supplies the way: how a damaged delivery is handled, step by step. A *tool* carries out the
+step. Limits belong neither in facts nor in procedures. "Never refund more than 20 euros" is
+enforced by the tool or the system behind it, because a loaded text can be ignored.
+
+In a product, procedures are part of the configuration (Section 1.1.4). Each has an owner in the
+business, a version and its own test cases. Two rates are measured: was the right procedure loaded,
+and was it followed? If the first is weak, the sentence of description is improved before the
+procedure. Customers and suppliers can never add procedures. If the case is known before the call,
+code selects the procedure, and the model does not have to.
+
+**Why it is needed.** Without this stage, the instruction grows with each special case. After a
+year, it contains 30 procedures, 29 of which are irrelevant at any moment. The model reads them all,
+and sometimes it chooses the wrong one.
+
 **Example.** The order assistant answered 6% of the questions on deliveries wrongly, although the
 data in the systems were right. The team looked at 50 contexts. In 21 cases, status codes had been
 misinterpreted. In 14, the time zone was missing, and a delivery "until 22:00" had been reported as
@@ -722,6 +750,7 @@ much history the assistant may keep. It had not said whose.
 - [ ] Compaction has a fixed form and preserves numbers and decisions literally.
 - [ ] A change of person, topic or case ends the history.
 - [ ] Every wrong answer is first checked against its context.
+- [ ] Procedures loaded on demand have an owner, a version and test cases for choice and result.
 :::
 
 ## 7.7 Chapter Review
@@ -735,6 +764,7 @@ much history the assistant may keep. It had not said whose.
 - Long tasks need compaction, notes and separate contexts.
 - Conflict, distraction, contamination and leakage are defects of the context and not of the model.
 - An expert must be able to solve the case with the same context.
+- Facts are retrieved, procedures are loaded on demand, and limits are enforced by tools.
 
 ### 7.7.2 Review Questions
 
@@ -756,3 +786,4 @@ much history the assistant may keep. It had not said whose.
   *Conference on Language Modeling*, 2024.
 - Packer, C. et al. "MemGPT: Towards LLMs as Operating Systems". arXiv 2310.08560, 2023.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+- Agent Skills. *Specification*. agentskills.io, consulted December 2026.

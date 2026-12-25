@@ -39,6 +39,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Chunking | The division of a document into passages that are embedded, found and shown to the model individually. | 6.1.2 |
 | Compaction | The replacement of older parts of a history with a summary with which the work continues. | 7.4.2 |
 | Compensation | Opposite actions that reverse the completed steps of a process when a later step fails. | 8.5.5, 19.5.4 |
+| Connector | A ready-made part of a platform that reads from or writes to another system. | 10.1.6 |
 | Context | The complete input of a model for one call, measured in tokens. | 7.1.1 |
 | Context budget | A maximum length and a rule for overflow for each part of the context. | 7.1.3 |
 | Context degradation | The decline in quality that occurs as the amount of input grows, long before the window is full. | 7.1.2 |
@@ -123,9 +124,11 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Rollback | The replacement of the current release bundle by the previous one, with all of its parts. | 20.5.1 |
 | Routing | The assignment of each input to one of several paths or models. | 3.4.2, 17.3.2 |
 | Safe state | The condition in which a system causes no harm, even if it no longer fulfils its task. | 15.4.1 |
+| Screen-operating agent | An agent that reads a user interface and acts through mouse, keyboard or browser. | 8.4.6 |
 | Segment | A group of cases with common properties, such as a topic, a language or a country, that has its own result. | 2.4.3, 23.1.4 |
 | Service level | The share of requests that receive a usable result within the agreed time. | 19.4.1 |
 | Shadow operation | Processing of real requests by a new version without anyone seeing its results. | 20.4.1 |
+| Skill | A described procedure stored outside the instruction and loaded only when a case requires it. | 7.3.6 |
 | Smallest sufficient model | The cheapest and fastest model that meets all requirements with a margin. | 4.2.4 |
 | Source | A system or document that supplies knowledge or data, with an owner and permitted uses. | 5.1.1 |
 | Staircase | An ordered sequence of patterns of increasing complexity, from which the lowest sufficient stage is chosen. | 3.5.1 |
@@ -150,6 +153,8 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Trace | The connected record of all steps that belong to one request or one case, with their order, duration and results. | 21.1.1 |
 | Tuning | The change of the parameters of a model with the enterprise's own examples. | 3.3.3, 4.5 |
 | Vector store | A store that holds embeddings and finds the ones most similar to a given one. | 5.3.3 |
+| Visual platform | A product on which people draw flows of triggers, connectors, conditions and model steps and run them without code. | 10.1.6 |
+| Voice assistant | A system that holds a spoken conversation, as a chain of models or with one direct model. | 13.1.6 |
 | Workflow | A process in which code determines the sequence of steps, some of which use a model. | 10.1.1 |
 
 : Terms used in this handbook

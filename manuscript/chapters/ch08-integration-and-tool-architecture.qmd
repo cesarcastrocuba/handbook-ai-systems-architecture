@@ -445,7 +445,7 @@ provides, instead of its database or screens.
 published copy or view if the load is too high. For writing, always the service with its checks. No
 direct access to tables. Where no interface exists: a small layer, as with other legacy systems.
 {SA:10.6} covers their connection. The operation of screens by a model is a last resort, slow and
-fragile, for systems without any alternative.
+fragile, for systems without any alternative (Section 8.4.6).
 
 **Why it is needed.** Direct access to the database saves three weeks. It bypasses the check that a
 cancelled order cannot be returned, for this rule lives in the service. The model does not know it,
@@ -522,6 +522,41 @@ actions, the second step may be omitted.
 having done it. This happens rarely and destroys trust completely. If the message of success is only
 possible with a number from the system, code can check it. The user sees the number as well and can
 refer to it.
+
+### 8.4.6 Operating a Screen
+
+**Definition.** An agent that operates a screen reads the user interface of an application and acts
+through mouse, keyboard or browser, as a person would.
+
+**Purpose.** It reaches systems that offer no usable interface for programs.
+
+**What it includes.** This is the last choice in an order. First comes an official interface, then a
+file or an event, then a fixed script for the user interface. The agent is considered only if the
+screens change so much that a script breaks. It is slower than an interface, since each step needs
+an image and a call of the model. It can also hit the wrong field. Providers recommend it for tasks
+where speed is not critical, such as collecting information or testing.
+
+What the agent sees is foreign content. A web page, an e-mail or an image can contain instructions
+to it. In the OS-Harm benchmark of 2025, one of the models examined followed simple planted
+instructions in about 20% of cases. Newer models may do better, and none is immune. Protection
+therefore lies in the environment:
+
+| Measure | Effect |
+| :--- | :--- |
+| Separate machine or container for each task | An error stays inside |
+| Account of its own with few rights | No access through a person's login |
+| List of permitted addresses | Data can leave only to these addresses |
+| Confirmation outside the page | Purchases, payments and consent stay with people |
+| Check of the result in the target system | A click is not yet a booking |
+
+Recordings of the screen help in the analysis, and they contain personal data. They receive the same
+protection as logs (Section 16.4). The terms of use of other people's websites are examined
+beforehand.
+
+**Why it is needed.** The supplier portal has no interface, and its pages change every few weeks.
+Somebody copies 200 lines from it every morning. An agent can take this over, if code compares
+number and total of the lines. It also hides the missing interface so well that nobody asks for it
+any more. An end date in the decision record keeps the question alive.
 
 **Example.** Before the assistant for returns was connected, the owner of the order system
 calculated the load. At the peak, 400 conversations an hour with 1.4 calls were expected, in
@@ -751,6 +786,8 @@ must not be written only for a reader."
 - [ ] Every writing operation recognizes a repetition.
 - [ ] A timeout is treated as an unknown result.
 - [ ] Failure and slowness of each tool have been tested.
+- [ ] Agents that operate a screen have an isolated environment, an account of their own and an end
+  date.
 :::
 
 ## 8.7 Chapter Review
@@ -764,6 +801,8 @@ must not be written only for a reader."
 - Identity, limits and logs belong in a common gateway, business rules in the system.
 - Without data, a model answers anyway, unless its absence is made explicit.
 - Repetition cannot be prevented, but it can be made harmless.
+- An agent that operates a screen is the last choice, in an isolated environment and with an end
+  date.
 
 ### 8.7.2 Review Questions
 
@@ -785,3 +824,6 @@ must not be written only for a reader."
 - Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
   2018.
 - W3C. *Trace Context*. W3C Recommendation, 2021.
+- Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
+- Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
+  2506.14866, 2025.
