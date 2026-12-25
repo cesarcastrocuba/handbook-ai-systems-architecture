@@ -35,6 +35,9 @@ connection, a gateway for control and the existing interfaces for the truth.
 A tool is an interface whose documentation is read at runtime. This section shows how it is designed
 so that a model uses it correctly.
 
+At software level, the *AI Software Engineering Handbook* covers designing tools for models in
+{AIE:7.3}.
+
 ![Figure 8.1 — The model proposes, the application checks and executes](../../assets/diagrams/rendered/ch08-tool-call.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 How a Tool Call Works
@@ -162,6 +165,9 @@ Choose how the model obtains its tools.
 
 If each application connects each system in its own way, many connections arise. This section
 describes the standard that has established itself for this purpose, and its limits.
+
+At software level, the *AI Software Engineering Handbook* covers the structure, identity and
+operation of an MCP server in {AIE:7.4}.
 
 ![Figure 8.2 — One protocol between many applications and many systems](../../assets/diagrams/rendered/ch08-mcp.png){#fig-8-2 width="100%"}
 
@@ -292,6 +298,9 @@ Decide how a system is offered to AI applications.
 As soon as several assistants use several servers, somebody needs an overview. This section
 describes the central place for access, rules and knowledge about tools.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the model gateway, the model
+catalogue and routing as a platform service in {AIG:16.2}.
+
 ![Figure 8.3 — A gateway knows who is calling, what is allowed and what happened](../../assets/diagrams/rendered/ch08-gateway.png){#fig-8-3 width="100%"}
 
 ### 8.3.1 The Tool Gateway
@@ -303,9 +312,9 @@ describes the central place for access, rules and knowledge about tools.
 **What it includes.** Login of the application and forwarding of the user's identity. Permitted
 tools per application. Limits for number, value and time. Logging with parameters and result, in a
 form without unnecessary personal data. Switching off a tool for everyone within a minute. Masking
-of fields. It resembles the model gateway, which the *Enterprise AI Governance Handbook* describes,
-and is often the same platform, but it answers a different question. Business rules do not belong
-here but in the system.
+of fields. It resembles the model gateway, which the *Enterprise AI Governance Handbook* describes
+in {AIG:16.2}, and is often the same platform, but it answers a different question. Business rules
+do not belong here but in the system.
 
 **Why it is needed.** On a Thursday, the product team notices that a tool returns wrong prices.
 Which assistants use it, and how can it be switched off? Without a gateway, this means seven
@@ -323,7 +332,8 @@ users.
 effect, confidentiality, version of the protocol and the last examination. Which assistants use it.
 Status: test, approved, deprecated. Connection to the enterprise's inventory of AI uses.
 Applications read the permitted tools from here, so that the register does not become outdated. The
-*Enterprise AI Governance Handbook* describes the governance of agents that is built on it.
+*Enterprise AI Governance Handbook* describes the governance of agents that is built on it in
+{AIG:19.2}.
 
 **Why it is needed.** Without a register, the same connection is built three times, and the worst
 version survives. More important is the reverse question. If the order server is changed, who is
@@ -418,6 +428,9 @@ Determine where a rule for tools is enforced.
 
 The most important data lie in systems that are older than the AI application and more important.
 This section shows how they are used without endangering them.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the integration of AI with the
+enterprise landscape in {AIG:15.3}.
 
 ![Figure 8.4 — Protection for the system, reliability for the assistant](../../assets/diagrams/rendered/ch08-records.png){#fig-8-4 width="100%"}
 
@@ -539,6 +552,9 @@ Choose how current data reach the assistant.
 
 Not everything happens within a conversation. This section treats actions that take time, are
 repeated or fail halfway.
+
+At software level, the *AI Software Engineering Handbook* covers idempotency keys, limited
+repetition and compensation in code in {AIE:8.4}.
 
 ![Figure 8.5 — A repeated request finds the first result](../../assets/diagrams/rendered/ch08-idempotency.png){#fig-8-5 width="100%"}
 

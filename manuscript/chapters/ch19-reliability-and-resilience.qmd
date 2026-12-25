@@ -177,6 +177,10 @@ Choose what happens when a helpful part fails.
 The model usually belongs to somebody else. This section describes how a system recognizes its loss
 and continues to work.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the criticality of a use and the
+levels of fallback in {AIG:7.5}. At software level, the *AI Software Engineering Handbook* covers
+circuit breakers and fallback in the component in {AIE:9.3.3}.
+
 ![Figure 19.2 — Three ways to continue, of which one needs no model](../../assets/diagrams/rendered/ch19-fallback.png){#fig-19-2 width="100%"}
 
 ### 19.2.1 Recognizing the Failure

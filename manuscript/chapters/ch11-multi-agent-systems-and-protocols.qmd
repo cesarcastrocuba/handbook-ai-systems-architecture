@@ -161,6 +161,9 @@ Decide whether a task is divided among several agents.
 
 Whoever divides has to decide who talks to whom. This section compares the usual arrangements.
 
+At software level, the *AI Software Engineering Handbook* covers specialized agent roles in
+development workflows in {AIE:20.2}.
+
 ![Figure 11.2 — Four arrangements, one of them recommended as the beginning](../../assets/diagrams/rendered/ch11-topologies.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Orchestrator and Workers
@@ -287,6 +290,9 @@ Choose who coordinates.
 
 When agents of different origin cooperate, they need a common language. This section describes
 messages, protocols and the trust between the parties.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the interoperability standards
+for agents in {AIG:19.4}.
 
 ![Figure 11.3 — An agent as a service with a card, tasks and results](../../assets/diagrams/rendered/ch11-a2a.png){#fig-11-3 width="100%"}
 
@@ -536,6 +542,9 @@ Choose how agents share knowledge about a task.
 Groups fail differently from individuals. This section names the typical ways and their
 countermeasures.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the supervision of a population
+of agents in {AIG:19.5}.
+
 ![Figure 11.5 — Three origins of failure and one common remedy](../../assets/diagrams/rendered/ch11-failures.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 Design, Cooperation, Verification
@@ -589,9 +598,9 @@ far, or a person. Loops through the outside world, such as two agents that react
 prices, need a view of effects.
 
 **Why it is needed.** The *Enterprise AI Governance Handbook* describes a price agent and an order
-agent that drove each other. Each was right on its own, and the shelves were full. Such loops do not
-appear in any trace of a single agent. They become visible only when somebody looks at the common
-effect and asks who else acts on the same quantity.
+agent that drove each other ({AIG:19.6}). Each was right on its own, and the shelves were full. Such
+loops do not appear in any trace of a single agent. They become visible only when somebody looks at
+the common effect and asks who else acts on the same quantity.
 
 ### 11.5.4 Diffused Responsibility
 

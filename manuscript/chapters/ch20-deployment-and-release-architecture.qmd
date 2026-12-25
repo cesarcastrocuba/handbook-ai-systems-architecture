@@ -166,6 +166,9 @@ Choose how close the evaluation environment is to production.
 What produced this answer? The question can only be answered if everything that influences an answer
 has a version. This section states what belongs to it.
 
+At software level, the *AI Software Engineering Handbook* covers prompts under version control and
+the release bundle in the repository in {AIE:6.1}.
+
 ![Figure 20.2 — One release number stands for all parts that were tested together](../../assets/diagrams/rendered/ch20-bundle.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 Everything That Changes the Answer
@@ -302,6 +305,9 @@ Choose where instructions are kept.
 
 The path from the proposal to production should be the same for everyone, and it should be shorter
 than any detour. This section describes its stations.
+
+At software level, the *AI Software Engineering Handbook* covers the gate and its rule in continuous
+integration in {AIE:10.4.2}.
 
 ![Figure 20.3 — The gates become more expensive, and fewer changes reach them](../../assets/diagrams/rendered/ch20-pipeline.png){#fig-20-3 width="100%"}
 

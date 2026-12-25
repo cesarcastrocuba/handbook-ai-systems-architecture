@@ -292,6 +292,9 @@ If a generative model does not yet solve the task, there are several ways to hel
 effort, in risk and above all in the problem that they solve. This section assigns the remedies to
 the causes.
 
+At software level, the *AI Software Engineering Handbook* covers prompt optimization and the point
+where it ends in {AIE:6.4}.
+
 ![Figure 3.3 — The cause of a failure determines the remedy](../../assets/diagrams/rendered/ch03-remedies.png){#fig-3-3 width="100%"}
 
 ### 3.3.1 Better Instructions
@@ -532,6 +535,9 @@ Decide who determines the order of the steps.
 Simple solutions rarely win discussions, because complex ones sound more competent. A procedure
 helps. This section describes how a team climbs from the simplest candidate upwards, and how it
 knows when to stop.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the reasons to decline a use
+when AI is not the answer in {AIG:5.4}.
 
 ![Figure 3.5 — Each stage must earn its place with measured benefit](../../assets/diagrams/rendered/ch03-staircase.png){#fig-3-5 width="100%"}
 

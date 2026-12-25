@@ -304,6 +304,9 @@ Choose how the reference set is built.
 Measures translate cases into numbers. This section begins with the simplest ones, since they are
 the most reliable, and ends with the judge that needs a test itself.
 
+At software level, the *AI Software Engineering Handbook* covers evaluations written as tests in
+{AIE:10.3}.
+
 ![Figure 14.3 — The cheapest reliable instrument comes first](../../assets/diagrams/rendered/ch14-metrics.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Checks by Code
@@ -569,6 +572,10 @@ Choose who assesses.
 
 An evaluation that does not influence any decision is a hobby. This section connects results with
 the path of a change into operation.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers stage gates from experiment to
+scale in {AIG:6.3}. At software level, the *AI Software Engineering Handbook* covers the evaluation
+gate in continuous integration in {AIE:10.4}.
 
 ![Figure 14.5 — A change passes gates of increasing cost](../../assets/diagrams/rendered/ch14-gates.png){#fig-14-5 width="100%"}
 

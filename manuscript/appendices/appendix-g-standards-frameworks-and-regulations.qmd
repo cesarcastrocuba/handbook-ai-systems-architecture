@@ -87,7 +87,8 @@ and effects have been examined (Section 16.1.4).
 ## G.6 Laws
 
 The table lists what a design must provide. Which duties apply to an enterprise, and from when, is
-the subject of the *Enterprise AI Governance Handbook*. The legal function decides.
+the subject of {AIG:11.1} and {AIG:11.2} in the *Enterprise AI Governance Handbook*. The legal
+function decides.
 
 | Law | Edition and state | Consequence for a design | See |
 | :--- | :--- | :--- | :--- |

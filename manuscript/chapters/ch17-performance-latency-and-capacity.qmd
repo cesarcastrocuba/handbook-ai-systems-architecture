@@ -174,6 +174,9 @@ Choose what is promised to the user.
 Three old means against waiting work with models as well, though each has a trap. This section
 explains the means and the traps.
 
+At software level, the *AI Software Engineering Handbook* covers latency and streaming tactics in
+code in {AIE:9.1}.
+
 ![Figure 17.2 — A stored answer is used only if everything that determines it is the same](../../assets/diagrams/rendered/ch17-cache.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Showing Words as They Come

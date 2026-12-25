@@ -35,6 +35,9 @@ People who hear "AI system" usually think of the model. For the architect, the m
 purchased part with unusual properties. This section draws the system around it, names its parts and
 decides where its boundary lies.
 
+At software level, the *AI Software Engineering Handbook* covers software with models and software
+written by agents in {AIE:1.1}.
+
 ![Figure 1.1 — The parts of an AI system and the people who use it](../../assets/diagrams/rendered/ch01-parts.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 The System Around the Model
@@ -50,7 +53,8 @@ responsible.
 that the model did not learn. Interfaces to other systems. Checks, limits and records. The work of
 people who supervise, correct and maintain. A model is a file with parameters or a service of a
 provider. It becomes a system through its use for a purpose. The legal definition in the AI Act
-follows the same idea, and the *Enterprise AI Governance Handbook* explains its consequences.
+follows the same idea, and the *Enterprise AI Governance Handbook* explains its consequences in
+{AIG:1.2}.
 {SA:19.1} introduces the vocabulary at the level of a solution.
 
 **Why it is needed.** Teams spend weeks on the choice of a model and an hour on what happens when it
@@ -171,6 +175,9 @@ Decide how the parts of the system are obtained.
 Architects have always worked with unreliable parts, such as networks, disks and people. A model is
 unreliable in a new way. It rarely fails visibly, and its errors look like correct results. This
 section describes what follows for the design.
+
+At software level, the *AI Software Engineering Handbook* covers sources of variation and designing
+code for it in {AIE:2.2}.
 
 ![Figure 1.2 — Three causes of variation lead to a distribution of answers](../../assets/diagrams/rendered/ch01-variation.png){#fig-1-2 width="100%"}
 
@@ -425,6 +432,10 @@ A software system is changed when its owners decide to change it. An AI system a
 world, the data or the provider changes. The lifecycle therefore has no quiet phase at the end. This
 section describes the stages and what connects them.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the enterprise lifecycle from
+idea to funded use and retirement in {AIG:1.5}. It also covers experiments with stop criteria agreed
+before the start in {AIG:5.5}.
+
 ![Figure 1.4 — Evaluation cases connect all stages of the lifecycle](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-4 width="100%"}
 
 ### 1.4.1 The Stages
@@ -465,7 +476,7 @@ can be solved.
 Real cases, including difficult ones. The simplest possible technique, often a script. Criteria for
 success and for stopping, written down beforehand. The result is a report on evidence and not a
 product. Code from the exploration may be thrown away. The *Enterprise AI Governance Handbook*
-describes how such tests are financed and decided.
+describes how such tests are financed and decided in {AIG:5.5}.
 
 **Why it is needed.** Uncertainty about feasibility cannot be removed by planning. A team that
 promises quality before the first test promises something that it does not know. On the other hand,
@@ -552,6 +563,10 @@ Choose along which dimension the first version is limited.
 A design that exists only in the heads of its developers cannot be reviewed, handed over or
 defended. AI systems need the familiar views and a few additional ones. This section proposes a set
 that stays small enough to remain current.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the layers and building blocks
+of the enterprise reference architecture in {AIG:15.1}. It also covers architecture reviews of AI
+systems and the questions that matter in {AIG:20.2}.
 
 ![Figure 1.5 — Six views, decisions with evidence and one card for everyone](../../assets/diagrams/rendered/ch01-views.png){#fig-1-5 width="100%"}
 
@@ -680,9 +695,9 @@ Decide how much is documented.
 Their operating rules fill 1,900 pages in four systems. Employees with a question call the regional
 office 5,200 times a month, with a median wait of eleven minutes. The portfolio had funded an
 assistant that answers such questions on the six shared handheld devices of a store. The
-introduction to the stores is told in the *Enterprise AI Governance Handbook*. This book follows the
-design. The team consisted of five people and had twelve weeks until the pilot. No personal log of
-employees was permitted, and answers had to be available in many languages.
+introduction to the stores is told in {AIG:8.6} of the *Enterprise AI Governance Handbook*. This
+book follows the design. The team consisted of five people and had twelve weeks until the pilot. No
+personal log of employees was permitted, and answers had to be available in many languages.
 
 **Alternatives considered.** The prototype of an enthusiastic developer already existed. It sent all
 manuals to a large model and answered remarkably well. The team compared three system boundaries.

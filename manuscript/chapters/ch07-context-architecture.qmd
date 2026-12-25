@@ -162,6 +162,9 @@ Decide how generously the context is filled.
 The fixed part of the context describes the desired behaviour. This section treats it as part of the
 software, with structure, versions and owners.
 
+At software level, the *AI Software Engineering Handbook* covers the structure and modularity of
+prompts as code in {AIE:6.2}.
+
 ![Figure 7.2 — Instructions are built from parts with different owners](../../assets/diagrams/rendered/ch07-instructions.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 A Good Instruction
@@ -289,6 +292,9 @@ Choose how desired behaviour is conveyed.
 
 The variable part decides whether the model can answer this question. This section describes when
 information is loaded, in which order it stands and how it is marked.
+
+At software level, the *AI Software Engineering Handbook* covers assembling context in code with a
+typed builder in {AIE:6.3}.
 
 ![Figure 7.3 — Stable parts first, the question last](../../assets/diagrams/rendered/ch07-order.png){#fig-7-3 width="100%"}
 

@@ -33,6 +33,10 @@ trace but also what should have been there.
 The trace is the memory of a system about its own work. This section states what it has to contain
 so that it explains and does not only prove that something happened.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers a shared evaluation service and
+observation in operation in {AIG:16.3}. At software level, the *AI Software Engineering Handbook*
+covers what each call records and traces across steps in code in {AIE:9.5}.
+
 ![Figure 21.1 — One trace with nested steps, from the question to the effect](../../assets/diagrams/rendered/ch21-trace.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 What a Trace Is
@@ -294,6 +298,9 @@ Choose the basis for telemetry.
 The evaluation before the release examines yesterday's questions. This section describes how the
 quality of today's answers is determined.
 
+At software level, the *AI Software Engineering Handbook* covers turning an error into a test case
+in code in {AIE:9.5.4}.
+
 ![Figure 21.3 — Four sources of judgement about running operation](../../assets/diagrams/rendered/ch21-online.png){#fig-21-3 width="100%"}
 
 ### 21.3.1 Assessing Real Cases
@@ -424,6 +431,9 @@ Choose how much of the operation is assessed.
 
 Data becomes useful when somebody reacts. This section describes who sees what, when somebody is
 woken, and how the search begins.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers risk and control indicators for
+the board in {AIG:22.3}.
 
 ![Figure 21.4 — Six questions lead from the symptom to the component](../../assets/diagrams/rendered/ch21-triage.png){#fig-21-4 width="100%"}
 
@@ -557,6 +567,9 @@ Choose who is on call for the quality of an AI system.
 An incident costs money in any case. This section describes how the enterprise gets something for
 it.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers AI incidents and their reporting
+to authorities in {AIG:21.5}.
+
 ![Figure 21.5 — From the report to the change that prevents the next incident](../../assets/diagrams/rendered/ch21-learning.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 What Counts as an Incident
@@ -571,8 +584,8 @@ Wrong statements on which many people relied. Disadvantage for a group. Disclosu
 Actions without a mandate. Near misses are included, since they cost nothing. Certain incidents have
 to be reported by law. For high-risk systems, the AI Act provides for periods of between 2 and 15
 days, according to severity. The *Enterprise AI Governance Handbook* deals with these duties and
-their dates. The procedure is the same as for other incidents (compare {SA:14.3}), and only the
-questions differ.
+their dates in {AIG:21.5.3}. The procedure is the same as for other incidents (compare {SA:14.3}),
+and only the questions differ.
 
 **Why it is needed.** "The system was available the whole time, so this was not an incident",
 somebody said. By then, 1,140 customers had received wrong information. If the definition only knows
