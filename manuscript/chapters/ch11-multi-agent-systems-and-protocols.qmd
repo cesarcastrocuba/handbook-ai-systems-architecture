@@ -263,6 +263,41 @@ is needed.
 that a loop could do. "Do this for each of these 340" is not a question of intelligence. If a model
 does the counting, it gets to 212 (Chapter 10). Code gets to 340 every time.
 
+### 11.2.6 One Product or Several
+
+**Definition.** The place of orchestration determines whether agents are directed within one product
+or by a layer above several products.
+
+**Purpose.** It decides how much convenience the enterprise accepts in return for dependence.
+
+**What it includes.** Within one product, agents share state, rights, tracing and a console. This
+works at once, and it ends at the boundary of the product. A layer of your own calls the agents of
+several providers through protocols or interfaces. It knows the process, and each agent knows only
+its task. A third form is a contract between equals: each product directs its own agents, and they
+hand over complete tasks (Section 11.3.2).
+
+| Question | Within one product | Own layer above several |
+| :--- | :--- | :--- |
+| First result | Days | Weeks |
+| State of the process | In the product | In your own system |
+| Trace of a task | Complete inside, absent outside | Complete if all parts pass on the identifier |
+| Rights | Of the platform | To be translated for each provider |
+| Change of an agent | Within the offer | By adapter and evaluation |
+| Failure | Everything stands still | One part is missing; the rest needs a rule |
+
+A few decisions keep the way open. The state of a business process never lies only in an agent
+product. It lies in a process engine or a record of its own (Section 11.4.1). Assignments and
+results have a schema. Each agent stands behind an adapter with a time limit, a budget and a
+substitute. The common identifier is demanded in the contract. OpenTelemetry is working on common
+names for the steps of agents. At the end of 2026, they were not yet stable, so your own layer
+translates them.
+
+Several orchestrators in one process are a warning sign. If two products each believe that they are
+directing, both repeat a failed step. One place decides on order, repetition and end.
+
+**Why it is needed.** Each provider shows a drawing with its own product in the middle and the
+others around it. The drawings are all correct, and they cannot all be built at the same time.
+
 **Example.** For the weekly report on 60 competitors, the team first used an orchestrator. In three
 of ten runs, it forgot between two and seven competitors. In others, it started two workers for the
 same one. The list then moved to code, which starts 60 workers and accepts a result only in the
@@ -734,6 +769,7 @@ After the third one, people usually begin to laugh. After the fourth, they stop.
 - [ ] Budget, depth and number of agents are limited for the whole task.
 - [ ] One place checks the overall result against the original task.
 - [ ] Planted errors were used to test whether the chain notices them.
+- [ ] One place directs each process, and its state lies outside the agent products.
 :::
 
 ## 11.7 Chapter Review
@@ -747,6 +783,7 @@ After the third one, people usually begin to laugh. After the fourth, they stop.
 - Transitions lose restrictions, so evidence must travel with the statement.
 - A common record is better than many conversations.
 - Four voices that have read the same thing are one voice.
+- One place directs a process, and its state must not lie only in the product of a provider.
 
 ### 11.7.2 Review Questions
 
@@ -768,3 +805,5 @@ After the third one, people usually begin to laugh. After the fourth, they stop.
 - Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
 - Conway, M. "How Do Committees Invent?". *Datamation*, 14(4), 1968.
 - Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
+- OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
+  2026.

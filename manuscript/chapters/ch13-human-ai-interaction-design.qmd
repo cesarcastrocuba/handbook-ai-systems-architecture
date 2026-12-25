@@ -135,6 +135,43 @@ for a system that does not exist. The proportion of effort is decisive. If accep
 click and rejection takes a form with a reason, people accept. They do not do this out of
 conviction. They do it at five in the afternoon.
 
+### 13.1.6 Speaking in Real Time
+
+**Definition.** A voice assistant holds a spoken conversation, in which listening, answering and
+interrupting follow the rhythm of people.
+
+**Purpose.** It serves people who cannot or do not wish to type.
+
+**What it includes.** There are two designs. In a *chain*, one model turns speech into text, a
+second one answers, and a third one speaks. In a *direct* design, one model hears and speaks.
+
+| Question | Chain | Direct model |
+| :--- | :--- | :--- |
+| Checks before the answer | Possible on the text | Harder; mostly alongside or afterwards |
+| Record of the conversation | Arises on the way | Must be created separately |
+| Tone and interruptions | Are partly lost | Are heard better |
+| Changing one part | Simple | Only as a whole |
+
+If amounts, rights or obligations are concerned, the chain is the safer beginning, because the text
+can be examined before it is spoken.
+
+Time is the hardest requirement. In a study of ten languages, people answered questions after about
+0.2 seconds on average. Machines are far from this. Popoca Moran and colleagues measured three
+systems in 2026, in Spanish and with a simulated caller. The median time to an answer was between
+2.4 and 3.1 seconds, and a call to a tool added about one second. The manufacturers' own figures
+were lower than what the listener experienced. Time is therefore measured at the ear, as in Section
+17.1. A short sentence such as "I am looking that up" bridges a tool call honestly.
+
+Understanding needs tests of its own: names, numbers, dialects, noise. In the same study, the error
+rate on amounts was about 13% for the two chains and 3% for the direct model. Amounts, dates and
+order numbers are therefore repeated and confirmed. "Aha" is not consent. Binding steps need a clear
+yes to a question that names the step, or a confirmation by message. The caller hears at the
+beginning that a machine is speaking (Section 13.5.1), and "a person, please" works at any time.
+Recordings need a legal basis and a period for deletion.
+
+**Why it is needed.** In writing, a pause of three seconds is quick. On the telephone, the customer
+says "Hello?", and the assistant takes this for the answer.
+
 **Example.** The first version of the store assistant was a chat window. Employees typed 11 words on
 average, with one thumb, standing. After six weeks, the team evaluated the questions. Four topics
 accounted for 70% of them. For these, it built four large buttons, each followed by scanning a
@@ -758,6 +795,7 @@ forgotten that deciding takes time.
 - [ ] Every handover contains a package from stored state, and somebody accepts it.
 - [ ] People learn at the first contact that they are dealing with an AI.
 - [ ] People with disabilities tested the system, and another way exists.
+- [ ] Voice assistants are measured at the ear, repeat amounts and give way to a person at once.
 :::
 
 ## 13.7 Chapter Review
@@ -771,6 +809,8 @@ forgotten that deciding takes time.
 - Consent close to 100% within seconds is a warning and not a success.
 - A handover needs a package, a receiver and a way back.
 - Openness, accessibility and an alternative are requirements for the architecture.
+- In spoken conversation, waiting time and misheard numbers decide, so both are measured and
+  confirmed.
 
 ### 13.7.2 Review Questions
 
@@ -804,3 +844,8 @@ forgotten that deciding takes time.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
 - ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and
   Services*. 2026.
+- OpenAI. "Voice agents". API documentation, consulted December 2026.
+- Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish
+  Phone Negotiation". arXiv 2611.19118, 2026.
+- Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
+  106(26), 2009.

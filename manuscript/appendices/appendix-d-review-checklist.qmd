@@ -108,6 +108,9 @@ in {AIG:D} of the *Enterprise AI Governance Handbook*. A team should answer each
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
 | A workflow was compared with the agent | Three columns with cost and quality | 10.5 |
+| One place directs each process with several agents | Diagram, location of the state, failed-agent test | 11.2.6 |
+| Agents that operate a screen run in isolation, with an end date | Environment, address list, decision record | 8.4.6 |
+| Voice assistants confirm amounts and binding steps | Ten recorded test calls with noise | 13.1.6 |
 | Flows on visual platforms have an identity, versions and tests | One flow, from change to way back | 10.1.6 |
 | Authority is defined per action | Agent specification (Appendix B.7) | 10.4.1 |
 | Limits apply to sums over case, person and time | Direct test in the service | 10.4.2, 15.3.2 |

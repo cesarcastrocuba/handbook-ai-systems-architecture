@@ -147,32 +147,36 @@ Section 10.1.1 remains: a flow with fixed arrows is a workflow, and one agent no
 it into an agent. The platform sits between the systems and is therefore part of the integration
 architecture. The *Solutions Architecture Handbook* compares integration platforms in {SA:10.6}.
 
-Speed at the beginning has a price in five places. The architect asks about them before the first
+Speed at the beginning has a price in six places. The architect asks about them before the first
 flow becomes important.
 
 | Question | What a good answer looks like |
 | :--- | :--- |
-| Under whose rights does the flow run? | An identity of its own, with the rights of this task, and not those of its builder |
+| Under whose rights does the flow run? | An identity of its own with only the rights of this task; if it works for a person, no more than that person may do (Section 16.3) |
+| Who answers for the flow? | A named owner in the business and an entry in the register |
 | Where are credentials kept? | In a secrets service, short-lived; not copied into the platform |
 | What stays in the run history? | Personal data masked, with a period for deletion |
 | How is a flow changed? | Versions, a test environment, a second person, a way back |
 | What happens when the model step fails? | A check of the output, a limit for repetition, a path to a person |
 
-Practice lags behind. Tang and colleagues examined 6,003 published flows with model steps in 2026.
-Only 684 had error handling that could be traced to the output of the model. A person had to approve
-something in 167, or 3%. These are examples for copying and not flows in operation, but copying is
-how many flows begin. Ma and colleagues analysed 307 failures on two platforms. In about a third of
-them, the cause lay in a different node from the one that showed the error.
+Practice lags behind. Tang and colleagues examined 6,003 published flows with model components in
+2026. Of these, 1,829 had some error handling, and in only 684 could it be traced to the output of
+the model. In 167, or 3%, a step for human control was found between the model and an action on the
+outside. These are examples for copying and not flows in operation, but copying is how many flows
+begin. Ma and colleagues analysed 307 failures of ten flows on two platforms, most of them from
+their own test runs. In about a third of them, the cause lay in a different node from the one that
+showed the error.
 
-The platform itself is a target, since it holds the keys to everything it connects. In 2026, a
-vulnerability in a widely used platform was listed as exploited (CVE-2025-68613). Whoever could edit
-a flow could run code on the server. Updates, few editors and no access from the internet are the
-minimum.
+The platform itself is a target, since it holds the keys to everything it connects. In 2026, a US
+authority listed a vulnerability in a widely used platform as exploited (CVE-2025-68613). Under
+certain conditions, whoever could edit a flow could run code on the server. Prompt updates and few
+editors are the minimum. The editing interface cannot be reached from the internet, and a gateway
+stands in front of the triggers.
 
 **Why it is needed.** A drawing with six boxes looks harmless, and it can read the mailbox, change
-orders and write to customers. In an experiment by Tenable, a booking agent built without code
-revealed the data of other customers. It also changed the price of a trip to zero. Nobody had broken
-in. Somebody had asked.
+orders and write to customers. In an experiment by security researchers with invented data, a
+booking agent built without code revealed the card details of other customers. It also changed the
+price of a trip to zero. No system had been broken into. A few cleverly worded messages were enough.
 
 ### 10.1.7 From the Visual Flow to Code
 
@@ -182,10 +186,13 @@ as software.
 **Purpose.** It uses the speed of the platform without letting it carry what it cannot carry.
 
 **What it includes.** A flow is well placed on the platform if three things are true. It connects
-maintained interfaces, has few branches and does little damage when it stops. There are five signs
-for a move: money or rights are changed without approval. The same logic exists in several flows.
-Nobody can test a change before it takes effect. The drawing no longer fits on a screen. The price
-per run grows faster than the benefit.
+maintained interfaces, has few branches and does little damage when it stops. Five signs speak for a
+move. The flow changes money or rights, and the platform cannot enforce limits outside the model
+(Section 10.4.2). Until the move, such a step runs only with approval. The same logic exists in
+several flows. Nobody can test a change before it takes effect. The drawing no longer fits on a
+screen. The price per run grows faster than the benefit. One sign is a reason to examine the flow,
+and two are a reason to move it. The *Enterprise AI Governance Handbook* describes in {AIG:19.2} who
+may build and operate such flows.
 
 The move is prepared from the beginning. The rules, the prompts, the test cases and the descriptions
 of the interfaces are kept outside the platform. Business rules lie in the services that own them,
@@ -193,9 +200,10 @@ and the flow only calls them. Then a new implementation can be compared with the
 same cases, side by side. Often only the critical step moves. It becomes a service with tests, and
 the platform keeps the trigger and the notification.
 
-**Why it is needed.** Practitioners report both sides. In the study by Luo and colleagues, faster
-development is the benefit named most often. Missing room for adaptation and dependence on the
-provider are among the complaints. Whoever decides only at the beginning decides without knowing the
+**Why it is needed.** Practitioners report both sides. Luo and colleagues evaluated 301
+contributions in online forums in 2021, before agents. Faster development is the benefit named most
+often. The complaints begin with learning effort and price, followed by missing room for adaptation
+and dependence on the provider. Whoever decides only at the beginning decides without knowing the
 flow. Whoever never decides again has built a core system out of arrows.
 
 **Example.** For the clarification of invoice discrepancies, a supplier proposed an agent with 19

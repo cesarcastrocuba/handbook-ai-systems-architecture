@@ -53,9 +53,11 @@ in the version that was current in December
 
 ## Data, Retrieval, Context, Tools and Prediction
 
+- Agent Skills. *Specification*. agentskills.io, consulted December 2026.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Ansari, A. F. et al. "Chronos: Learning the Language of Time Series". *Transactions on Machine
   Learning Research*, 2024.
+- Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.
 - Anthropic. "Introducing Advanced Tool Use on the Claude Developer Platform". 2025.
 - Anthropic. "Introducing Contextual Retrieval". 2024.
@@ -83,6 +85,8 @@ in the version that was current in December
   2026.
 - Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments*. Cambridge University
   Press, 2020.
+- Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
+  2506.14866, 2025.
 - Liu, N. F. et al. "Lost in the Middle: How Language Models Use Long Contexts". *Transactions of
   the Association for Computational Linguistics*, 12, 2024.
 - Lundberg, S. and Lee, S.-I. "A Unified Approach to Interpreting Model Predictions". *Advances in
@@ -143,6 +147,9 @@ in the version that was current in December
   Measure". 20 November 2026.
 - National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613.
   2025.
+- OpenAI. "Voice agents". API documentation, consulted December 2026.
+- OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
+  2026.
 - OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. December 2025.
 - Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human
   Factors*, 39(2), 1997.
@@ -150,9 +157,13 @@ in the version that was current in December
   User Interface Software and Technology*, 2023.
 - Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than
   Humans-in-the-Loop*. Data & Society, 2026.
+- Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish
+  Phone Negotiation". arXiv 2611.19118, 2026.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744.
+- Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
+  106(26), 2009.
 - Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on
   N8n Ecosystem". arXiv 2606.29116, 2026.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
