@@ -161,6 +161,9 @@ Choose the degree of freedom.
 At the heart of each agent, there is a loop. This section describes how it works, how it ends and
 how it copes with errors.
 
+At software level, the *AI Software Engineering Handbook* covers the agent loop in code in
+{AIE:8.1}.
+
 ![Figure 10.2 — The model proposes, the frame decides whether to continue](../../assets/diagrams/rendered/ch10-loop.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 Reasoning and Acting
@@ -408,6 +411,10 @@ Decide how far ahead an agent plans.
 
 How much may an agent do alone? This section turns the question into levels, limits and evidence.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the levels of machine authority
+and the criteria for assigning them in {AIG:7.2}. At software level, the *AI Software Engineering
+Handbook* covers least privilege per step and isolated execution in the runtime in {AIE:8.3}.
+
 ![Figure 10.4 — Autonomy rises with evidence and falls with an incident](../../assets/diagrams/rendered/ch10-autonomy.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 Levels per Action
@@ -417,10 +424,10 @@ and what remains with people.
 
 **Purpose.** It replaces the vague question "autonomous or not" with a verifiable setting.
 
-**What it includes.** The five levels used in the *Enterprise AI Governance Handbook*, shown in the
-table. Assignment per action and not per agent: the same agent informs about everything, changes
-appointments within limits and only prepares payments. The level is stored as a configuration in the
-frame. The user sees it. Every change is a decision with an owner.
+**What it includes.** The five levels used in the *Enterprise AI Governance Handbook* ({AIG:7.2.2}),
+shown in the table. Assignment per action and not per agent: the same agent informs about
+everything, changes appointments within limits and only prepares payments. The level is stored as a
+configuration in the frame. The user sees it. Every change is a decision with an owner.
 
 | Level | The system | The person |
 | :--- | :--- | :--- |
@@ -463,7 +470,8 @@ action with an identity.
 shared technical account. In every action, recording of both: which agent, on whose behalf? A
 mandate that fits on one page: purpose, actions with levels, limits, prohibited things, contact.
 Entry in the register. An end date, after which the mandate must be renewed. {SEC:9.5} covers
-identities for agents, and the mandate is a subject of the *Enterprise AI Governance Handbook*.
+identities for agents, and the *Enterprise AI Governance Handbook* covers the mandate in
+{AIG:19.3.1}.
 
 **Why it is needed.** "That was the agent" is not an answer that a customer, an auditor or a court
 accepts. An agent cannot be responsible, for it has nothing to lose. The mandate resembles the power

@@ -16,9 +16,9 @@ mobile app and a marketplace. It works in nine countries, has 1.9 million active
 and buys from about 3,100 suppliers.
 
 **The setting for AI.** The *Enterprise AI Governance Handbook* describes how the enterprise
-selected 12 uses, set up a board and built a shared platform. This book begins where a use has been
-approved. The platform offers a gateway to several models, an evaluation service, identity and
-records. Each system has a business owner and a tier.
+selected 12 uses, set up a board and built a shared platform ({AIG:A}). This book begins where a use
+has been approved. The platform offers a gateway to several models, an evaluation service, identity
+and records. Each system has a business owner and a tier.
 
 **The systems.** Four systems appear in most chapters, and several smaller ones appear in examples.
 The customer assistant is called the order assistant in the chapters in which its work on orders
@@ -225,7 +225,7 @@ change of the reference scenario.
 
 : Canonical facts of the retailer's AI systems
 
-Facts on the portfolio, the board, the tiers and the suppliers of the enterprise are in Appendix A
+Facts on the portfolio, the board, the tiers and the suppliers of the enterprise are in {AIG:A}
 of the *Enterprise AI Governance Handbook*. Facts that describe the company outside AI come from the
 *Enterprise Architecture Handbook* and the *Security Architecture Handbook*.
 

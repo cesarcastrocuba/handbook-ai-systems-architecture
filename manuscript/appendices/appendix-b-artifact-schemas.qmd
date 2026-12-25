@@ -136,7 +136,8 @@ A tool has two readers: the model and the owner of the system behind it (Section
 ## B.7 Agent Specification
 
 The specification says what an agent may decide on its own (Chapter 10). The enterprise mandate,
-described in the *Enterprise AI Governance Handbook*, grants the authority that is used here.
+described in {AIG:19.3.1} of the *Enterprise AI Governance Handbook*, grants the authority that is
+used here.
 
 | Section | What to write | Quality check |
 | :--- | :--- | :--- |

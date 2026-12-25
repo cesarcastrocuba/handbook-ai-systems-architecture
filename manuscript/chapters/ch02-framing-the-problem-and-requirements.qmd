@@ -35,6 +35,9 @@ requirement that cannot be tested on real cases is still a wish.
 The portfolio decides that a use is worth trying. It does not decide what the system is. This
 section turns the intention into a goal that limits the work and connects it with a result.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the one-page description of a
+use and the cost of its errors in {AIG:5.2}.
+
 ![Figure 2.1 — From the business goal down to the measure of a model](../../assets/diagrams/rendered/ch02-goal-chain.png){#fig-2-1 width="100%"}
 
 ### 2.1.1 The Goal Statement
@@ -126,8 +129,8 @@ which part.
 **What it includes.** Three tests. Can the cause of the task be removed? Can a rule, a form or a
 search solve most cases? If AI is needed, which step cannot be done without it? The answer is
 recorded in the design, with the simple alternative as a comparison. The alternative also serves as
-a fallback later. The *Enterprise AI Governance Handbook* asks the same question for the portfolio.
-Here it is asked for each step.
+a fallback later. The *Enterprise AI Governance Handbook* asks the same question for the portfolio
+in {AIG:5.4}. Here it is asked for each step.
 
 **Why it is needed.** By the time a team begins, AI has been promised, and nobody wants to reopen
 the subject. The question remains worthwhile at the level of steps. A use may well need a model for
@@ -289,6 +292,9 @@ Decide which kind of error the system should rather make.
 Requirements for AI systems consist of the same types as for other systems. What changes is their
 form. This section shows how behaviour, qualities, limits and evidence are described, so that a
 design can answer them.
+
+At software level, the *AI Software Engineering Handbook* covers specifications that agents can use
+in {AIE:12.3}.
 
 ![Figure 2.3 — Four types of requirements and where each one is tested](../../assets/diagrams/rendered/ch02-requirements.png){#fig-2-3 width="100%"}
 
@@ -538,6 +544,9 @@ Requirements describe what is wanted. Constraints describe what cannot be chosen
 lies the question of whether the task can be solved at all. This section shows how to answer it
 early and cheaply.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers data, platform, skill and
+control readiness across the enterprise in {AIG:3.3}.
+
 ![Figure 2.5 — Constraints and assumptions are tested before the design is fixed](../../assets/diagrams/rendered/ch02-feasibility.png){#fig-2-5 width="100%"}
 
 ### 2.5.1 Data That Exist and May Be Used
@@ -568,7 +577,7 @@ agreements with employees.
 Permitted regions and providers. Rights to texts and images. Agreements on the monitoring of work.
 Duties of disclosure. The team receives them as a short list of consequences and not as a list of
 laws. The *Enterprise AI Governance Handbook* describes how this list is derived from the facts
-about a use.
+about a use in {AIG:11.6}.
 
 **Why it is needed.** The store assistant was not allowed to record who had asked. This one sentence
 changed the design of the traces, the feedback and the training. In week one, it was a constraint.

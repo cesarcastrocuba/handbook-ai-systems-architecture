@@ -33,6 +33,11 @@ look at the cases that were lost and not at the average.
 No part of an AI system has a shorter life than the model. This section turns its replacement from a
 project into a procedure.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the multi-provider strategy and
+what is portable between providers in {AIG:16.4}. It also covers the calendar of model and platform
+change and the renewal procedure in {AIG:23.3}. At software level, the *AI Software Engineering
+Handbook* covers localizing what depends on the model and the course of a model change in {AIE:9.4}.
+
 ![Figure 23.1 — A replacement begins with the calendar and ends with the removal of old habits](../../assets/diagrams/rendered/ch23-replacement.png){#fig-23-1 width="100%"}
 
 ### 23.1.1 Knowing the End Date
@@ -168,6 +173,10 @@ Choose when a model is replaced.
 
 Debt arises where something was solved quickly today and has to be paid for later. This section
 shows its forms in AI systems, where it often does not lie in the code.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers exceptions, waivers and AI debt
+in {AIG:20.4}. At software level, the *AI Software Engineering Handbook* covers duplication, dead
+code and debt from generated code in {AIE:17.3}.
 
 ![Figure 23.2 — Debt collects around the model, in places without an owner](../../assets/diagrams/rendered/ch23-debt.png){#fig-23-2 width="100%"}
 
@@ -435,6 +444,9 @@ Choose how a system is looked after following the first year.
 Systems are introduced with a celebration and forgotten in silence. This section describes an end
 that frees people, data and money.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers stop signals and the retirement
+of uses in the portfolio in {AIG:6.5}.
+
 ![Figure 23.4 — Retirement is a process with an order, and people come first](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Reasons for the End
@@ -449,7 +461,7 @@ does the same thing. A risk can no longer be accepted, or a rule prohibits the u
 and a replacement is not worthwhile. The owner has left, and nobody takes over. The criteria are in
 the business case from the beginning. Each system is examined against them once a year, with the
 question reversed: would we introduce it today? The *Enterprise AI Governance Handbook* deals with
-the decision in the portfolio. Here, the subject is its execution.
+the decision in the portfolio in {AIG:6.5}. Here, the subject is its execution.
 
 **Why it is needed.** Nobody receives praise for switching something off. The system costs only 900
 euros a month, and perhaps somebody still needs it. With this sentence, 40 systems survive.
@@ -569,6 +581,10 @@ Choose how a system is brought to an end.
 
 The next years will change much of what this book describes. This section selects five directions
 and asks in each case what a design made today should do.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers emerging directions for the
+enterprise and for regulation in {AIG:23.5}. At software level, the *AI Software Engineering
+Handbook* covers emerging directions in engineering with agents in {AIE:23.5}.
 
 ![Figure 23.5 — What changes quickly is encapsulated, and what remains is cultivated](../../assets/diagrams/rendered/ch23-directions.png){#fig-23-5 width="100%"}
 

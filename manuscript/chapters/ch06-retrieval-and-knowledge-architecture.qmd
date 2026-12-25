@@ -35,6 +35,9 @@ search and never in the instruction. Every statement leads back to a valid sourc
 Before a text can be found, it has to be read and divided. This section treats the step in which
 most knowledge is lost without anyone noticing.
 
+At software level, the *AI Software Engineering Handbook* covers documentation that agents can use
+in {AIE:13.2}.
+
 ![Figure 6.1 — From a document to passages that can stand alone](../../assets/diagrams/rendered/ch06-ingestion.png){#fig-6-1 width="100%"}
 
 ### 6.1.1 Reading Documents Correctly
@@ -542,6 +545,9 @@ Choose how the system obtains structured facts.
 
 A search that finds everything is not finished. This section secures that users see only what they
 may see, that it is still valid and that they can check it.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers enterprise knowledge as an asset
+with owners in {AIG:17.3}.
 
 ![Figure 6.5 — Four conditions before a passage reaches the model](../../assets/diagrams/rendered/ch06-permission.png){#fig-6-5 width="100%"}
 

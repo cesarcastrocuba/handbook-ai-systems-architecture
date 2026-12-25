@@ -35,6 +35,9 @@ exits, until the worst case is bearable.
 Most threats to an AI system are old acquaintances. This section concentrates on what is added, and
 on a method for finding it.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the families of AI risk and how
+to write a risk statement in {AIG:13.1}.
+
 ![Figure 16.1 — The threat analysis follows the channels into and out of the model](../../assets/diagrams/rendered/ch16-threats.png){#fig-16-1 width="100%"}
 
 ### 16.1.1 What Is New
@@ -171,6 +174,9 @@ Choose the depth of the threat analysis.
 There is no known method that reliably prevents injection. There are proven methods that take away
 its effect. This section arranges them.
 
+At software level, the *AI Software Engineering Handbook* covers instructions in foreign content and
+other security risks of generated code in {AIE:15.4}.
+
 ![Figure 16.2 — Reading foreign content and acting take place in separate parts](../../assets/diagrams/rendered/ch16-injection.png){#fig-16-2 width="100%"}
 
 ### 16.2.1 Direct and Indirect
@@ -304,6 +310,10 @@ Choose how the effect of injection is contained.
 
 When an agent acts, somebody acts through it. This section clarifies who this is, with which rights
 and for how long.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the identity chain and the trust
+zones of the enterprise in {AIG:15.4}. It also covers the agent registry and one identity per agent
+in {AIG:19.2}.
 
 ![Figure 16.3 — Rights become smaller on the way from the person to the tool](../../assets/diagrams/rendered/ch16-identity.png){#fig-16-3 width="100%"}
 
@@ -560,6 +570,9 @@ Choose how much content is stored in traces.
 
 People have rights to their data, even if these have been cut into passages, vectors and memories.
 This section makes the architecture capable of fulfilling them.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers personal data, legal bases and
+automated decisions in {AIG:11.3}.
 
 ![Figure 16.5 — A deletion request reaches every derived copy](../../assets/diagrams/rendered/ch16-rights.png){#fig-16-5 width="100%"}
 

@@ -34,6 +34,9 @@ purpose, reasons, limits. Each statement has a source and a date on which it exp
 Documentation is useful if a person who was not involved can understand, examine and change the
 system. This section states what it contains and how it stays true.
 
+At software level, the *AI Software Engineering Handbook* covers diagrams and documentation produced
+with agents in {AIE:16.3}.
+
 ![Figure 22.1 — Facts come from the pipeline, and reasons come from people](../../assets/diagrams/rendered/ch22-sources.png){#fig-22-1 width="100%"}
 
 ### 22.1.1 Questions Before Chapters
@@ -129,9 +132,9 @@ from one common set of facts.
 **What it includes.** A collection of statements with identifiers, sources and dates. Views on it
 for the AI Act, data protection, information security, customers and works council. A table that
 shows which statement fulfils which requirement. The *Enterprise AI Governance Handbook* describes
-the common controls behind it. The view adds an order and wording but no facts. If a fact changes,
-all the views become new. {SA:4.9} describes the general principle of evidence that is ready at any
-time.
+the common controls behind it in {AIG:10.5.3}. The view adds an order and wording but no facts. If a
+fact changes, all the views become new. {SA:4.9} describes the general principle of evidence that is
+ready at any time.
 
 **Why it is needed.** The data protection assessment says that conversations are stored for 30 days.
 The questionnaire for the customer says 90, and the technical document says "as long as necessary".
@@ -165,6 +168,9 @@ Choose how documentation is produced.
 
 A card is the short form of the documentation, for people who have to decide on use. This section
 describes the kinds and how they are read.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the minimum record of the AI
+inventory in {AIG:12.1}.
 
 ![Figure 22.2 — The cards of the suppliers flow into the card of the system](../../assets/diagrams/rendered/ch22-cards.png){#fig-22-2 width="100%"}
 
@@ -302,6 +308,9 @@ Choose who gets to see the system card.
 The trace serves operation. The record serves proof. This section explains the difference and how
 both can arise from the same source.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the control groups of ISO/IEC
+42001 and the statement of applicability in {AIG:10.3}.
+
 ![Figure 22.3 — One stream of events becomes a trace, a record and a statistic](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Trace and Record
@@ -384,9 +393,9 @@ honest gap is less harmful than a closed one.
 
 **Why it is needed.** Before an audit, 31 missing notes on supervision were added at the retailer,
 in good faith and with the correct content. They bore the date of the event and not the date of the
-entry. The *Enterprise AI Governance Handbook* tells how it was disclosed. The architecture could
-have prevented it. A system that sets the time itself cannot be backdated, not even with good
-intentions.
+entry. The *Enterprise AI Governance Handbook* tells how it was disclosed in {AIG:21.6}. The
+architecture could have prevented it. A system that sets the time itself cannot be backdated, not
+even with good intentions.
 
 ### 22.3.5 Records of Human Decisions
 
@@ -435,6 +444,9 @@ Choose where records are stored.
 
 If a system counts as high-risk, requirements become design tasks. This section translates them for
 the person who has to build. It does not replace legal advice.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the AI Act, its risk classes and
+its amended timetable in {AIG:11.1}.
 
 ![Figure 22.4 — Each legal requirement becomes a property of the design and a piece of evidence](../../assets/diagrams/rendered/ch22-requirements.png){#fig-22-4 width="100%"}
 
@@ -571,6 +583,10 @@ Choose how to deal with a use at the boundary of high risk.
 Evidence has an effect only when somebody else can use it. This section describes the examination
 from both sides.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers how AI questions enter the
+existing governance processes in {AIG:9.5}. It also covers the assurance case with claim, argument
+and evidence in {AIG:21.1}.
+
 ![Figure 22.5 — From the question to the answer, with a check against the running system](../../assets/diagrams/rendered/ch22-handover.png){#fig-22-5 width="100%"}
 
 ### 22.5.1 The Evidence File
@@ -584,8 +600,9 @@ the proof for each claim, for a certain version.
 supervised. Behind each claim, the reasoning and a reference to the proof, such as an evaluation run
 or a record. Open points and known weaknesses, stated by the enterprise itself. A table that shows
 what applies to which version. The *Enterprise AI Governance Handbook* describes the assurance case
-with claim, argument and evidence as the logical form. The file is a view of the common collection
-from Section 22.1. It is created for a version with a command and not compiled by hand.
+with claim, argument and evidence as the logical form in {AIG:21.1}. The file is a view of the
+common collection from Section 22.1. It is created for a version with a command and not compiled by
+hand.
 
 **Why it is needed.** A folder with 300 documents is not proof but a search task. Whoever examines
 it will find something, and usually not what matters. A file that begins with claims leads the

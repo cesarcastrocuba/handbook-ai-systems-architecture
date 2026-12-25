@@ -46,8 +46,8 @@ deliver useful results in the long term.
 **What it includes.** The groups in the table. The proportions differ: in a system with little use,
 the fixed part dominates, and in a large one, consumption does. Human work is often the largest item
 and stands in a different budget. The *Enterprise AI Governance Handbook* treats the economics of a
-use as a whole. {EA:17.4} describes total cost in general. This chapter concentrates on the part
-that is determined by the architecture.
+use as a whole in {AIG:4.2}. {EA:17.4} describes total cost in general. This chapter concentrates on
+the part that is determined by the architecture.
 
 | Group | Examples | Grows with |
 | :--- | :--- | :--- |
@@ -164,6 +164,9 @@ Choose where the search for savings begins.
 
 A total amount says nothing about whether a system is worthwhile. One case does. This section
 calculates it.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the total cost of a use case,
+including the human share in {AIG:4.2}.
 
 ![Figure 18.2 — The unit is the completed task, and its cost has two sources](../../assets/diagrams/rendered/ch18-unit.png){#fig-18-2 width="100%"}
 
@@ -299,6 +302,9 @@ Choose the unit for the regular report.
 Cost is a property of the design. This section arranges the levers in the order in which they should
 be tried.
 
+At software level, the *AI Software Engineering Handbook* covers cost tactics in the code in
+{AIE:9.2}.
+
 ![Figure 18.3 — First avoid, then shorten, then buy more cheaply](../../assets/diagrams/rendered/ch18-levers.png){#fig-18-3 width="100%"}
 
 ### 18.3.1 The Order of the Levers
@@ -432,6 +438,9 @@ Choose how a system that is too expensive is changed.
 
 A system that can spend money without a limit will do so one day. This section places the brakes.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers FinOps for AI across the
+portfolio in {AIG:4.5}.
+
 ![Figure 18.4 — Each level at which something can repeat itself has its own limit](../../assets/diagrams/rendered/ch18-limits.png){#fig-18-4 width="100%"}
 
 ### 18.4.1 Attributing Cost
@@ -526,8 +535,8 @@ for it.
 are significant and teams can influence them. A free allowance for experiments, so that trying out
 does not begin with an application. Central payment for what serves everybody, such as evaluation
 and safety. No surcharge on safe paths, since otherwise teams look for others. The business bears
-the cost of its use and receives the benefit too. The rules of the platform are found in the
-*Enterprise AI Governance Handbook*.
+the cost of its use and receives the benefit too. The rules of the platform are found in
+{AIG:16.5.2} of the *Enterprise AI Governance Handbook*.
 
 **Why it is needed.** If everything is free, the largest model is used for everything. If every
 experiment costs money, nobody experiments, and the ideas move to private accounts. Both have been

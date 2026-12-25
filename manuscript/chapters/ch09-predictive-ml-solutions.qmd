@@ -374,8 +374,8 @@ treatment or opportunities of a person.
 Comparison of error rates between groups. Reasons that a person understands and can contest. An
 examination by people with time and authority (Chapter 13). Renunciation of features that merely
 stand for others, such as the postcode. Documentation of the threshold and its effects. The
-*Enterprise AI Governance Handbook* covers these duties. For the architect, they mean additional
-data flows, logs and an objection process.
+*Enterprise AI Governance Handbook* covers these duties in {AIG:11.3} and {AIG:14.2}. For the
+architect, they mean additional data flows, logs and an objection process.
 
 **Why it is needed.** "Conspicuous return" sounds technical. For the customer, it means waiting four
 weeks for the money. With the numbers from Section 9.3.3, this would happen to 999 honest people.

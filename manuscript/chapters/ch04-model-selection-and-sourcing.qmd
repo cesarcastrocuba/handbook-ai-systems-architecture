@@ -35,6 +35,9 @@ An architect does not need to know how a model is trained. It is necessary to kn
 follow from its construction. This section explains the terms that appear in every decision about
 models.
 
+At software level, the *AI Software Engineering Handbook* covers tokens, context and sampling from
+the view of the engineer in {AIE:2.1}.
+
 ![Figure 4.1 — Properties of a model that shape the design around it](../../assets/diagrams/rendered/ch04-model-properties.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 How a Language Model Works
@@ -165,6 +168,9 @@ Choose the type of model for a step.
 Models differ in more than quality. This section orders the criteria into those that exclude and
 those that weigh. It also shows how much public comparisons can contribute.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the range of sourcing options
+for models in {AIG:18.1}.
+
 ![Figure 4.2 — Exclusion first, then comparison, then the smallest sufficient model](../../assets/diagrams/rendered/ch04-selection.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Exclusion Criteria
@@ -294,6 +300,9 @@ Decide how the model choice is prepared for the future.
 A comparison is an experiment. It can be done in a week or produce wrong conclusions for months.
 This section describes a procedure that is fair, quick and repeatable.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers due diligence on suppliers and
+models in {AIG:18.2}.
+
 ![Figure 4.3 — A comparison that can be repeated with the next model](../../assets/diagrams/rendered/ch04-comparison.png){#fig-4-3 width="100%"}
 
 ### 4.3.1 The Comparison Set
@@ -417,6 +426,9 @@ Choose who judges the outputs of a comparison.
 The same model can run at a provider, in a rented cloud environment, in the enterprise's data centre
 or on a device. The place changes cost, control and responsibility. This section compares the
 possibilities.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers sourcing by layer and when to
+build, buy, partner or wait in {AIG:2.4}.
 
 ![Figure 4.4 — The place of the model shifts control and responsibility](../../assets/diagrams/rendered/ch04-hosting.png){#fig-4-4 width="100%"}
 
@@ -561,7 +573,8 @@ training with selected examples.
 by Edward Hu and others, in which the base model remains unchanged and small matrices are added.
 *Preference training* teaches the model to prefer one of two answers. *Distillation* lets a small
 model learn from the outputs of a large one. Providers offer several of these methods as a service.
-The technical details belong to the *AI Software Engineering Handbook*.
+The *AI Software Engineering Handbook* describes in {AIE:6.4.5} when work on prompts is exhausted
+and other levers, tuning among them, are needed.
 
 **Why it is needed.** The additions of efficient methods are small files. One base model can carry
 20 of them for 20 tasks and load the right one for each request. This has changed the economics: an
@@ -635,7 +648,7 @@ to change, such as refusals. Storage of data, code and versions for reproduction
 that concern training data. Possibly a new legal role, because substantial changes can make the
 enterprise a provider of a model or system. For general-purpose models, the Commission's guidelines
 set the mark at about one third of the original training compute, which ordinary tuning does not
-reach. The *Enterprise AI Governance Handbook* explains these roles.
+reach. The *Enterprise AI Governance Handbook* explains these roles in {AIG:11.2}.
 
 **Why it is needed.** An instruction can be adapted to a new base model in a day. An adapted model
 must be trained, tested and approved again. A portfolio of 15 adapted models means a renewal nearly

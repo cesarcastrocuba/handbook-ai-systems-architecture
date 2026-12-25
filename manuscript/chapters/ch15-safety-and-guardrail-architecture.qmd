@@ -34,6 +34,9 @@ of a case but the beginning of another path.
 A guardrail without a harm in mind is a habit. This section derives requirements from what can
 happen to whom.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the AI system impact assessment
+and its affected parties in {AIG:13.3}.
+
 ![Figure 15.1 — From the harm to a requirement, a place and a proof](../../assets/diagrams/rendered/ch15-harms.png){#fig-15-1 width="100%"}
 
 ### 15.1.1 Who Can Be Harmed
@@ -47,9 +50,9 @@ can have an effect, including those who never use it.
 data, such as the neighbour who accepted a parcel. Groups that are affected more severely: children,
 people with illnesses, people with little command of the language. The enterprise itself. For each
 group, the question of whether it can notice an error and defend itself. Where an impact assessment
-exists, as described in the *Enterprise AI Governance Handbook*, its table of affected parties is
-the starting point. Otherwise, half a day with three people from different departments is enough for
-a first list.
+exists, as described in {AIG:13.3} of the *Enterprise AI Governance Handbook*, its table of affected
+parties is the starting point. Otherwise, half a day with three people from different departments is
+enough for a first list.
 
 **Why it is needed.** Project teams think of the user, because the user pays or complains. The
 person harmed is often somebody else. A generated product text without a warning does not harm its
@@ -169,6 +172,9 @@ Choose how a harm is prevented.
 Guardrails around the text are the best-known kind. This section shows what they can achieve, and
 why their errors must be calculated beforehand.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the options for treating risk
+and the conditions for accepting it in {AIG:13.5}.
+
 ![Figure 15.2 — Checks around the model, from cheap to expensive](../../assets/diagrams/rendered/ch15-io.png){#fig-15-2 width="100%"}
 
 ### 15.2.1 Checks at the Input
@@ -270,8 +276,8 @@ every request.
 per request, which can exceed those of the answer if several large models examine it. A further
 service that may fail. Different profiles: an internal search needs fewer checks than an assistant
 for customers. Common checks are provided by the platform, with their own release process. The
-*Enterprise AI Governance Handbook* describes a central filter that disturbed several applications
-at once.
+*Enterprise AI Governance Handbook* describes in {AIG:16.6} a central filter that disturbed several
+applications at once.
 
 **Why it is needed.** Each incident gives rise to a new check, and none is ever removed. After two
 years, seven models read every question about opening hours, and the answer takes six seconds. Users
@@ -306,6 +312,9 @@ Choose the instrument for a check of text.
 
 Words can be corrected. Actions have effects. This section treats the most reliable form of
 protection: the check immediately before the effect.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the written mandate of an agent
+and its off switch in {AIG:19.3}.
 
 ![Figure 15.3 — The model proposes, and a check outside it decides](../../assets/diagrams/rendered/ch15-action.png){#fig-15-3 width="100%"}
 
@@ -436,6 +445,9 @@ Choose where the rules for actions are enforced.
 
 A safe system knows how to do less. This section describes the retreat in steps, the stop, and the
 return to work.
+
+At software level, the *AI Software Engineering Handbook* covers timeouts, circuit breakers and
+graceful degradation in code in {AIE:9.3}.
 
 ![Figure 15.4 — Levels of operation between full function and stop](../../assets/diagrams/rendered/ch15-degradation.png){#fig-15-4 width="100%"}
 

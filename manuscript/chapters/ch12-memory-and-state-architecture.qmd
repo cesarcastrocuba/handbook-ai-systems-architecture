@@ -160,6 +160,9 @@ Choose how much a system remembers.
 The state of the current work is the most frequent and least problematic kind of memory. This
 section shows how it is kept reliable.
 
+At software level, the *AI Software Engineering Handbook* covers state, checkpoints and resumption
+in the runtime in {AIE:8.2}.
+
 ![Figure 12.2 — State lives in the application and survives the call](../../assets/diagrams/rendered/ch12-state.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Session State

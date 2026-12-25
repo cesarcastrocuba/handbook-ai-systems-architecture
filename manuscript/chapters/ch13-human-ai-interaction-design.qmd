@@ -291,6 +291,10 @@ Choose how a proposal is presented.
 "Human in the loop" stands in nearly every concept. This section turns the phrase into a task that a
 person can actually fulfil.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the forms and conditions of
+human oversight that works in {AIG:14.4}. At software level, the *AI Software Engineering Handbook*
+covers the proposal-and-approval pattern in a component in {AIE:5.5.3}.
+
 ![Figure 13.3 — Four forms of oversight, chosen by consequence and number](../../assets/diagrams/rendered/ch13-oversight.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Choosing the Point
@@ -555,6 +559,9 @@ Choose how a case reaches a person.
 People have a right to know with whom they are dealing, and to be able to use what is offered. This
 section connects the legal duties with good design.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the duty to tell people that it
+is AI and to mark content in {AIG:14.3}.
+
 ![Figure 13.5 — Disclosure, access and an alternative belong together](../../assets/diagrams/rendered/ch13-disclosure.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Saying That It Is an AI
@@ -569,7 +576,8 @@ obvious from the circumstances. The information is given at the latest at the fi
 and accessibly. In practice: a name that does not sound like a colleague, a sentence at the
 beginning and a permanent sign. On the telephone, it is spoken. When a person takes over, this is
 said as well. The question "Are you a human?" always receives a true answer, ensured by a test.
-Chapter 11 of the *Enterprise AI Governance Handbook* describes the legal background.
+{AIG:14.3} of the *Enterprise AI Governance Handbook* describes the duty and {AIG:11.1} its legal
+background.
 
 **Why it is needed.** Customers do not mind an assistant. They mind having been deceived. A name, a
 photograph and "I am typing …" save no time and cost trust as soon as the deception is noticed.

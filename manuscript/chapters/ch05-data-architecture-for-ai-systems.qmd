@@ -91,7 +91,8 @@ timing, changes and permitted use.
 before changes. Permitted purposes: read, search, summarize, train. Contact in the event of faults.
 Automatic checks on both sides. An example from operation: "Prices are complete by 04:30. If more
 than 0.5% are missing, the owner receives an alarm, and the assistant gives no price." The
-*Enterprise AI Governance Handbook* describes contracts from the viewpoint of the enterprise.
+*Enterprise AI Governance Handbook* describes contracts from the viewpoint of the enterprise in
+{AIG:17.2.2}.
 
 **Why it is needed.** The owner of a source does not know that a forecast depends on column 14.
 During a clean-up, the column receives a new meaning. Nothing fails, and the forecast becomes slowly
@@ -161,6 +162,9 @@ Choose how the system reaches the data of a source.
 
 Between a source and its use lie steps that select, clean and transform. This section describes
 three pipelines that look similar and must remain separate.
+
+At software level, the *AI Software Engineering Handbook* covers test data for evaluations in code
+in {AIE:10.5.4}.
 
 ![Figure 5.2 — Three pipelines with common sources and strict separation](../../assets/diagrams/rendered/ch05-pipelines.png){#fig-5-2 width="100%"}
 
@@ -403,6 +407,9 @@ Choose where embeddings are stored.
 
 The behaviour of an AI system can only be explained if its data can be explained. This section
 describes how quality is checked, origin recorded and a state preserved.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers data products and the promises
+of a data contract in {AIG:17.2}.
 
 ![Figure 5.4 — From an answer back to the original record](../../assets/diagrams/rendered/ch05-lineage.png){#fig-5-4 width="100%"}
 
