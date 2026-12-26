@@ -356,6 +356,8 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Tempo and Stripe. *Machine Payments Protocol*. 2026.
 - Universal Commerce Protocol. Specification, Google and partners. 2026.
 - Visa. *Trusted Agent Protocol*. 2025.
+- Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp,
+  LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.
 - Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio
   (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n,
   Power Automate (Microsoft), Workato, Zapier.

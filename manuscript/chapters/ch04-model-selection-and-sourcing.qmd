@@ -452,7 +452,7 @@ helps to translate a design between them. It does not compare quality or price.
 
 | Building block | Amazon Web Services | Google Cloud | Microsoft Azure | Open source to run yourself |
 | :--- | :--- | :--- | :--- | :--- |
-| Catalogue of hosted models | Amazon Bedrock | Model Garden in Gemini Enterprise Agent Platform (formerly Vertex AI) | Microsoft Foundry Models | Hugging Face TGI, Ollama, vLLM |
+| Catalogue of hosted models | Amazon Bedrock | Model Garden in Gemini Enterprise Agent Platform (formerly Vertex AI) | Microsoft Foundry Models | Serving software for open-weight models, such as SGLang and vLLM (Section 4.4.2) |
 | Runtime for agents | Amazon Bedrock AgentCore | Agent Engine | Foundry Agent Service | Agent Development Kit, LangGraph, Microsoft Agent Framework |
 | Filters for input and output | Amazon Bedrock Guardrails | Model Armor | Azure AI Content Safety | Llama Guard, NeMo Guardrails |
 | Evaluation | Amazon Bedrock Evaluations | Gen AI evaluation service | Foundry evaluations | DeepEval, promptfoo, Ragas |
@@ -486,6 +486,33 @@ different things, so the licence is read. Accelerators, rented or bought. Servin
 monitoring and updates. Own responsibility for safety filters and for checking the origin of files.
 Two to four people with rare skills. In exchange: no change without your decision, fixed costs, data
 in a known place. Chapter 17 discusses serving.
+
+The serving software depends on who uses the model. On one person's computer or in a test, the goal
+is a quick start: download a model, run it on the available processor and offer a local interface.
+For many users in production, the goal is throughput and control: many requests at the same time,
+efficient use of expensive accelerators, scaling, versions and metrics.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it is built for |
+| :--- | :--- | :--- |
+| Running a model on one computer or in a test | Docker Model Runner, llama.cpp, LM Studio, Ollama, RamaLama | A model downloaded and started with one command or one window, on a laptop or workstation, often reduced in precision; a local interface compatible with common model APIs |
+| Serving a model to many users | SGLang, TensorRT-LLM, vLLM | Many requests at the same time on server accelerators, with batching, reuse of the beginning of prompts and splitting of large models across devices |
+| Platforms for serving on a cluster | KServe | Models deployed, scaled and versioned on Kubernetes, with an engine of the row above inside |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Most of these are open source. LM Studio is a desktop application free for use at work but not open
+source, and parts of TensorRT-LLM fall under a licence of NVIDIA, whose accelerators it is built
+for. The two uses meet in the middle: Docker Model Runner can use vLLM as an engine, and RamaLama
+runs models in containers that can also serve in production. The local tools are the easy way to try
+an open-weight model and to work without a network; they are not a production service, since they
+lack authentication, scaling and limits, and Docker Model Runner documents that its interface has no
+authentication at all. A model left reachable on the network is a service that anyone can use.
+Projects also end: a serving engine that many teams used was put into maintenance in 2026 and its
+makers now point to others. Chapter 17 treats latency, caching and batching; the *AI Software
+Engineering Handbook* describes in {AIE:20.1} the workstations on which developers run models and
+agents locally.
 
 **Why it is needed.** Reasons that carry weight are strict requirements for the location of data,
 very high constant volume, and adapted models. "It is free" is not one of them. The licence costs

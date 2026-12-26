@@ -316,7 +316,8 @@ dependence on that cloud. Agents inside business software are fastest where the 
 product. Coordinators of agent teams sit above coding and business agents of several suppliers. They
 assign work along an organization chart, count costs against budgets and stop work for approval.
 The rules of this section apply to all four: one place decides on order, repetition and end, and the
-state of the business process lives outside any single agent product.
+state of the business process lives outside any single agent product. The libraries below the frameworks, such as LangChain,
+whose agents run on LangGraph, are compared in the *AI Software Engineering Handbook* ({AIE:8.1}).
 
 **Why it is needed.** Each provider shows a drawing with its own product in the middle and the
 others around it. The drawings are all correct, and they cannot all be built at the same time.
