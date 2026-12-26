@@ -452,11 +452,11 @@ helps to translate a design between them. It does not compare quality or price.
 
 | Building block | Amazon Web Services | Google Cloud | Microsoft Azure | Open source to run yourself |
 | :--- | :--- | :--- | :--- | :--- |
-| Catalogue of hosted models | Amazon Bedrock | Model Garden in Gemini Enterprise Agent Platform (formerly Vertex AI) | Microsoft Foundry Models | vLLM, Ollama, Hugging Face TGI |
-| Runtime for agents | Amazon Bedrock AgentCore | Agent Engine | Foundry Agent Service | LangGraph, Microsoft Agent Framework, Agent Development Kit |
-| Filters for input and output | Amazon Bedrock Guardrails | Model Armor | Azure AI Content Safety | NeMo Guardrails, Llama Guard |
-| Evaluation | Amazon Bedrock Evaluations | Gen AI evaluation service | Foundry evaluations | promptfoo, Ragas, DeepEval |
-| Search over embeddings | Amazon S3 Vectors, Amazon OpenSearch Service | Vector Search | Azure AI Search | See Section 6.2.3 |
+| Catalogue of hosted models | Amazon Bedrock | Model Garden in Gemini Enterprise Agent Platform (formerly Vertex AI) | Microsoft Foundry Models | Hugging Face TGI, Ollama, vLLM |
+| Runtime for agents | Amazon Bedrock AgentCore | Agent Engine | Foundry Agent Service | Agent Development Kit, LangGraph, Microsoft Agent Framework |
+| Filters for input and output | Amazon Bedrock Guardrails | Model Armor | Azure AI Content Safety | Llama Guard, NeMo Guardrails |
+| Evaluation | Amazon Bedrock Evaluations | Gen AI evaluation service | Foundry evaluations | DeepEval, promptfoo, Ragas |
+| Search over embeddings | Amazon OpenSearch Service, Amazon S3 Vectors | Vector Search | Azure AI Search | See Section 6.2.3 |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
