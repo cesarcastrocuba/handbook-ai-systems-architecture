@@ -173,6 +173,33 @@ certain conditions, whoever could edit a flow could run code on the server. Quic
 and few editors are the minimum. The editing interface cannot be reached from the internet, and a
 gateway stands in front of the triggers.
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it is built for |
+| :--- | :--- | :--- |
+| General automation with model and agent steps | Make, n8n, Power Automate, Zapier | Flows between business applications, with thousands of connectors, to which model steps and agent nodes were added |
+| Builders of AI applications and agents | Copilot Studio, Dify, Langflow | Assistants, agents and retrieval pipelines drawn on a canvas and published as a chat, an interface or a tool server |
+| Integration platforms as a service | Boomi, MuleSoft Anypoint Platform, Workato | Integration between enterprise systems, with mappings, a managed runtime and operation by an integration team |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The three kinds overlap more every year, but they start from different places. General automation
+starts from the connector and the trigger: a new form entry creates a ticket and a message, and a
+model step classifies the entry on the way. A builder of AI applications starts from the model: the
+canvas holds prompts, retrieval, tools and the loop of an agent, and the connectors to business
+systems are fewer. An integration platform as a service starts from the systems of record: it moves
+and maps data between them with the guarantees that the *Solutions Architecture Handbook* describes
+in {SA:10.6}, and it adds agent features on top. A flow that only notifies people fits the first
+kind; an assistant over documents fits the second; an order that must reach the warehouse exactly
+once belongs to the third or to code.
+
+The licence deserves a look before the first flow. Some platforms that can run on the
+organization's own servers publish their source under conditions that limit commercial use, such as
+the Sustainable Use License of n8n or the conditions that Dify adds to Apache 2.0. Others, such as
+Langflow, use an open source licence without such conditions. Open projects can also stop: a visual
+agent builder that many teams used was archived by its owner in 2026. The questions in the table
+above apply to every kind, and the exit plan matters most where the flows hold the logic.
+
 **Why it is needed.** A drawing with six boxes looks harmless, and it can read the mailbox, change
 orders and write to customers. In an experiment by security researchers with invented data, a
 booking agent built without code revealed the card details of other customers. It also changed the
