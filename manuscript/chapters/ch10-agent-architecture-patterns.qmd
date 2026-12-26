@@ -241,6 +241,64 @@ partial delivery. The solution became a workflow with one free step, five readin
 of twelve calls. It clarified 63% of the discrepancies completely. The cost per case was between 4
 and 11 cents. The supplier's agent had solved 58% in the test, at 9 to 180 cents.
 
+### 10.1.8 From Prompt to Graph
+
+**Definition.** Prompt, context, loop and graph are four layers of design around a model. Each names
+what the team shapes: the words, what the model sees, the run that repeats, and the map of steps.
+
+**Purpose.** The sequence gives teams one vocabulary to decide how much structure a task needs, and
+shows where each layer is treated in this handbook.
+
+**What it includes.** *Prompt*: the instruction, examples and the form of the answer. *Context*:
+everything the model sees when it answers, such as documents, tool results, memory and their order.
+*Loop*: the model has tools and a state, and repeats until a stop condition holds; the model decides
+what happens next. *Graph*: the team fixes the nodes, the routes between them and the checkpoints in
+advance; the graph decides what happens next. A node can be plain code, one model call or a small
+loop. At a checkpoint the state is stored, a rule is checked or a person approves.
+
+The terms are recent, and each author uses them in their own way. Anthropic described context
+engineering in September 2025 as the natural progression of prompt engineering. Loop and graph
+engineering come from a debate on X in September 2026. Peter Steinberger asked whether people still
+talked about loops or had moved to graphs. Hamel Husain answered with an article titled "Loop
+Engineering Is Dead. Enter Graph Engineering", and others replied that loops are not dead. The
+graph adds no new idea to Section 10.1.1: a loop is an agent, and a graph is a workflow with free
+steps (Sections 10.1.2 and 10.1.4). What it stresses is that routes and checkpoints are designed,
+versioned and tested like any other part, as the state machine of Section 12.2.3 does.
+
+Some authors add *harness engineering* between context and loop. Mitchell Hashimoto used the phrase
+in February 2026 for building a fix each time an agent makes a mistake. An OpenAI team described the
+documents, linters, tests and monitoring it built around its coding agents. Birgitta Böckeler
+describes a harness as guides and sensors. This handbook treats the harness as the frame of Section
+10.1.3: loops and graphs both need it, so it is not a rung of its own.
+
+The layers add up. A graph node still needs a good prompt and the right context, and a loop can sit
+inside a graph. The sequence is not a ladder on which the last step is always best. Many tasks end at
+the prompt or at the context, and each further layer adds cost, latency and things that can fail.
+
+![Figure 10.2 — Each layer keeps the ones before; the harness frames loops and graphs](../../assets/diagrams/rendered/ch10-prompt-to-graph.png){#fig-10-2 width="100%"}
+
+| Layer | What the team designs | Enough when | Where |
+| :--- | :--- | :--- | :--- |
+| Prompt | Instruction, examples, form of the answer | All the input is in the request | Section 7.2 |
+| Context | Selection, order and size of what the model sees | The answer depends on knowledge outside the request | Chapter 7 |
+| Loop | Tools, state, stop condition, budget | The path is unknown and the result can be checked | Section 10.2 |
+| Graph | Nodes, routes, checkpoints, resumable state | The steps are known, some need judgment, the process must be audited | Sections 10.1.2, 10.1.4, 12.2.3 |
+
+In the *AI Software Engineering Handbook*, the same layers are treated for code: prompts in
+{AIE:6.1}, context in {AIE:13.1}, the loop in {AIE:8.1}, and goals and loops in {AIE:20.4}.
+
+**Why it is needed.** The words travel faster than their meaning. A team that reads "loop
+engineering is dead" may rebuild a working loop as a graph, or the reverse. The layers help to place
+a fault. A wrong answer from the right data points to the prompt. A missing fact points to the
+context. An agent that runs in circles points to the loop. A skipped business rule belongs in the
+graph, where code enforces it.
+
+**Example.** The invoice discrepancies of Section 10.1.7 passed through all four layers. A prompt
+first sorted each discrepancy into a type. Delivery notes and price agreements were then added as
+context. The search for the cause became a loop with five reading tools and a limit of twelve calls.
+The whole became a graph of thirteen steps, with that loop as one node and a checkpoint before
+booking. Classifying a discrepancy still uses only the prompt and the context.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The agent as a substitute for a process description. Nobody knows exactly how the case is handled
 today, and the agent is supposed to find out. It finds a way, a different one each time, and no one
@@ -265,7 +323,7 @@ how it copes with errors.
 At software level, the *AI Software Engineering Handbook* covers the agent loop in code in
 {AIE:8.1}.
 
-![Figure 10.2 — The model proposes, the frame decides whether to continue](../../assets/diagrams/rendered/ch10-loop.png){#fig-10-2 width="100%"}
+![Figure 10.3 — The model proposes, the frame decides whether to continue](../../assets/diagrams/rendered/ch10-loop.png){#fig-10-3 width="100%"}
 
 ### 10.2.1 Reasoning and Acting
 
@@ -395,7 +453,7 @@ Determine how the end of a task is recognized.
 Longer tasks need more than a look at the next step. This section describes how agents plan and how
 a plan becomes a means of control.
 
-![Figure 10.3 — A plan that is checked before and adapted during the work](../../assets/diagrams/rendered/ch10-planning.png){#fig-10-3 width="100%"}
+![Figure 10.4 — A plan that is checked before and adapted during the work](../../assets/diagrams/rendered/ch10-planning.png){#fig-10-4 width="100%"}
 
 ### 10.3.1 Planning Before Acting
 
@@ -516,7 +574,7 @@ At enterprise level, the *Enterprise AI Governance Handbook* covers the levels o
 and the criteria for assigning them in {AIG:7.2}. At software level, the *AI Software Engineering
 Handbook* covers least privilege per step and isolated execution in the runtime in {AIE:8.3}.
 
-![Figure 10.4 — Autonomy rises with evidence and falls with an incident](../../assets/diagrams/rendered/ch10-autonomy.png){#fig-10-4 width="100%"}
+![Figure 10.5 — Autonomy rises with evidence and falls with an incident](../../assets/diagrams/rendered/ch10-autonomy.png){#fig-10-5 width="100%"}
 
 ### 10.4.1 Levels per Action
 
@@ -646,7 +704,7 @@ Choose how an action is released to the agent.
 The best decision about an agent is sometimes to do without one. This section provides criteria and
 simpler alternatives.
 
-![Figure 10.5 — Five questions before building an agent](../../assets/diagrams/rendered/ch10-questions.png){#fig-10-5 width="100%"}
+![Figure 10.6 — Five questions before building an agent](../../assets/diagrams/rendered/ch10-questions.png){#fig-10-6 width="100%"}
 
 ### 10.5.1 Five Questions
 
@@ -793,7 +851,7 @@ that prepare an action. The table shows its mandate.
 | Refund above 20 euros | 3 | Employee approves |
 | Block account, change address | None | Not available as a tool |
 
-![Figure 10.6 — The free step within a fixed process](../../assets/diagrams/rendered/ch10-retailer-agent.png){#fig-10-6 width="100%"}
+![Figure 10.7 — The free step within a fixed process](../../assets/diagrams/rendered/ch10-retailer-agent.png){#fig-10-7 width="100%"}
 
 **Costs and measures.** The introduction took five months, including two months in which the agent
 only proposed. A case costs 7 cents on average, with a maximum of 60 cents. The time for a decision

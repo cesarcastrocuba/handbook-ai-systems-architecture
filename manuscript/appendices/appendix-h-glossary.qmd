@@ -46,6 +46,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Context | The complete input of a model for one call, measured in tokens. | 7.1.1 |
 | Context budget | A maximum length and a rule for overflow for each part of the context. | 7.1.3 |
 | Context degradation | The decline in quality that occurs as the amount of input grows, long before the window is full. | 7.1.2 |
+| Context engineering | Designing what a model sees when it answers: selection, order and size of instructions, documents, tool results and memory. | 10.1.8 |
 | Context leakage | The transfer of information from one person, case or tenant into the context of another. | 7.5.4 |
 | Context window | The maximum amount of tokens that a model can take into account in one call, including input and output. | 4.1.2 |
 | Contextual enrichment | Information added to a passage that would be missing when it stands alone. | 6.1.3 |
@@ -78,11 +79,13 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Feature store | A service that supplies features for training with historical values and for operation with current ones. | 5.3.2 |
 | Feedback loop | A situation in which a system influences the data from which it later learns or by which it is judged. | 5.5.4, 23.2.2 |
 | Freshness | The time between a change in the source and its effect in the answers. | 6.5.2 |
+| Graph engineering | Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that the graph and not the model decides the next step. | 10.1.8 |
 | Grounded answer | An answer that rests on supplied passages or data and cites them. | 3.3.2, 6.5.3 |
 | Guardrail | A check on inputs, outputs or actions that limits the consequences of errors of a model. | 15.2, 15.3 |
 | Handover package | Everything that a receiving person needs in order to continue a case without asking again. | 13.4.2 |
 | Hard limit | A requirement whose violation is unacceptable in every single case, regardless of average quality. | 2.3.3 |
 | Harm catalogue | A list of the kinds of damage that a system can cause, with examples from its own field. | 15.1.2 |
+| Harness | The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks. | 10.1.3 |
 | Hidden consumption | Calls that are not triggered directly by a user request, or that lead to no useful result. | 18.1.3 |
 | Hybrid search | Search by several methods in parallel, with their lists of hits merged into one. | 6.3.2 |
 | Idempotency | The property that carrying out an operation several times has the same effect as carrying it out once. | 8.5.2 |
@@ -95,6 +98,7 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | Latency budget | The permitted total time, distributed among the steps with an owner for each share. | 17.1.3 |
 | Layered safety | Several controls arranged so that the failure of one does not lead to the harm. | 15.1.5 |
 | Lineage | The record of the sources and steps from which a data set, an index, a model or an answer arose. | 5.4.3 |
+| Loop engineering | Designing an agentic system as a model that uses tools and repeats until a stop condition holds, deciding the next step itself. | 10.1.8 |
 | Memory | All information that is stored outside the model and is available to it in later calls. | 12.1.1 |
 | Memory poisoning | The deliberate insertion of false or harmful content into the memory of a system so that it takes effect later. | 12.5.3 |
 | Model card | A description of a model on a few pages: intended use, training, results by group, limits and risks. | 22.2.1 |

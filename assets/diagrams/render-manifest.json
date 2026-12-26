@@ -285,6 +285,11 @@
       "source_sha256": "87594e6fad72b2484d805f34c85c6e3d8d172b800327f28366af172132c6c5b6",
       "styled_source_sha256": "d1d7e77a6873363074443eccc6f3b7992b4e3ec9cd290d7319d7f7b608c8a2c6"
     },
+    "ch10-prompt-to-graph": {
+      "png_sha256": "f061c80ff0a22b232496ddfa77bb07cc69426101c2120f28f7636967f0c7cb33",
+      "source_sha256": "ee98a280ff50a79e569abd858bfe6da0afbdb05534c4ab590fd521a2fa548b7e",
+      "styled_source_sha256": "285738a4b7d8df8fed39ba82b03dc2ebed0f1fa08b6c68b904cc534bda695cd2"
+    },
     "ch10-questions": {
       "png_sha256": "d81beee27d862139ea2ca895c104eeac0420d848e45381169a36cc7d68081e2d",
       "source_sha256": "9b1cac241b1566a101895c8647e7d92dd99952c72085ddd6562a67e80024c644",
