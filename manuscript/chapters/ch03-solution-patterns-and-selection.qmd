@@ -139,23 +139,6 @@ and one ranking. The order assistant was the only one that also acted. The teams
 pattern met for an hour. Two of them were just about to write the same component for splitting
 documents, and a third already had a working one.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Everything becomes a conversation. A chat window is chosen because the model can converse. Users
-must then formulate what a button could have said, and they type "invoice status 4711" as into a
-search field. Choose the interaction according to the task. Many of the best AI functions have no
-text field.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose the form in which the system supports a task.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Estimate or classify in the background | Frequent, uniform decisions | Great effect, hardly visible; needs measured results |
-| Answer or draft for a person | Judgement remains with people | Quick benefit; quality depends on attention |
-| Act within limits | Clear rules, reversible effects | Complete relief; needs control and evidence |
-:::
-
 ### 3.1.6 Patterns in the Physical World
 
 **Definition.** Physical patterns let a model perceive or move things in a store, a warehouse or a
@@ -204,6 +187,23 @@ safety function is unchanged. The first update after three months arrived with t
 Letting the model also watch for people. It is tempting to reuse the camera and the model that
 already see the goods. A safety function that shares a camera, a model or a computer with the task
 fails together with it. Keep the safety path separate in sensors, logic and power.
+:::
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Everything becomes a conversation. A chat window is chosen because the model can converse. Users
+must then formulate what a button could have said, and they type "invoice status 4711" as into a
+search field. Choose the interaction according to the task. Many of the best AI functions have no
+text field.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the form in which the system supports a task.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Estimate or classify in the background | Frequent, uniform decisions | Great effect, hardly visible; needs measured results |
+| Answer or draft for a person | Judgement remains with people | Quick benefit; quality depends on attention |
+| Act within limits | Clear rules, reversible effects | Complete relief; needs control and evidence |
 :::
 
 ## 3.2 Rules, Classical Models and Generative Models {#sec-rules-classical-generative}

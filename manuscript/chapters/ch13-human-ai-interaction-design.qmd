@@ -736,22 +736,6 @@ version after every pause. The team corrected 14 points in three weeks. The answ
 once, when it is complete. The way to a person is a button with words. The pause for speaking can be
 set from one to six seconds, and a third of all customers use the longer setting.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Disclosure in the terms of use. Somewhere on page 14, it says that automated systems may be used.
-This fulfils no duty and informs nobody. Put the notice where the conversation begins, in one
-sentence that a child understands, and say at once what the other way is.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how the presence of AI is made visible.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Notice at the start and permanent sign | Conversation with customers | Clear and simple; must exist in every channel |
-| Mark on each contribution | Documents, proposals, mixed work | Precise; must survive copying and export |
-| Explanation on request | Decisions about people | Depth where needed; data must be stored in advance |
-:::
-
 ### 13.5.6 Marking Generated Content
 
 **Definition.** Content marking attaches to a generated image, sound, video or text a sign of its
@@ -801,6 +785,22 @@ several, which was its proper place.
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Treating "no mark" as "genuine". Most tools apply no mark, and the common processing removes many.
 Use a found mark to raise attention, never a missing one to lower it.
+:::
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Disclosure in the terms of use. Somewhere on page 14, it says that automated systems may be used.
+This fulfils no duty and informs nobody. Put the notice where the conversation begins, in one
+sentence that a child understands, and say at once what the other way is.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how the presence of AI is made visible.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Notice at the start and permanent sign | Conversation with customers | Clear and simple; must exist in every channel |
+| Mark on each contribution | Documents, proposals, mixed work | Precise; must survive copying and export |
+| Explanation on request | Decisions about people | Depth where needed; data must be stored in advance |
 :::
 
 ## 13.6 Worked Example — Approvals for the Returns Agent {#sec-approvals-returns-agent}
