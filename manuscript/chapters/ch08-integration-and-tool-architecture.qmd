@@ -328,6 +328,21 @@ The interface believes nothing that the caller says about itself. A name in a re
 not an identity. The *Enterprise AI Governance Handbook* covers purchases by such agents in
 {AIG:19.4}. Section 11.3 treats messages between agents of different enterprises.
 
+Several protocols describe parts of a purchase by an agent. In December 2026, none covered all of
+them, and several overlapped. They are listed by the question they answer.
+
+**Market examples (as of December 2026).**
+
+| Question | Protocol | Sponsor and state |
+| :--- | :--- | :--- |
+| Which products, which basket, which checkout? | Agentic Commerce Protocol (ACP) | OpenAI and Stripe, September 2025 |
+| Which products, which basket, which checkout? | Universal Commerce Protocol (UCP) | Google with retail partners, January 2026 |
+| What did the person permit? | Agent Payments Protocol (AP2) | Google, September 2025; given to the FIDO Alliance in April 2026 |
+| Who is the calling agent? | Trusted Agent Protocol; Mastercard Agent Pay | Visa with Cloudflare, October 2025; Mastercard, April 2025 |
+| How is a machine paid? | x402; Machine Payments Protocol | Coinbase, May 2025; Tempo and Stripe, March 2026 |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
 **Why it is needed.** The agents come whether they are invited or not. Without an interface, they
 fill in the form with a wrong date, and customer service talks to a person who has never seen the
 form. With one, the shop at least decides what can be done.

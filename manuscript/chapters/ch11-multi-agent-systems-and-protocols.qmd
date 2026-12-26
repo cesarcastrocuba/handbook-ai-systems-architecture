@@ -295,6 +295,20 @@ agents. At the end of 2026, they were not yet stable, so your own layer translat
 Several orchestrators in one process are a warning sign. If two products each believe that they are
 directing, both repeat a failed step. One place decides on order, repetition and end.
 
+Frameworks and platforms for orchestration fall into three groups. A framework is a library in
+your own code. A platform runs agents as a service. A product contains agents for one area, such as
+a service desk.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Framework, open source | Agent Development Kit (Google), CrewAI, LangGraph, LlamaIndex Workflows, Microsoft Agent Framework (successor of AutoGen and Semantic Kernel), OpenAI Agents SDK, Strands Agents (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
+| Agent platform of a cloud | Amazon Bedrock AgentCore, Agent Engine in Gemini Enterprise Agent Platform, Foundry Agent Service | Identity, memory, tracing and limits as a service |
+| Agents inside business software | Agents of service-desk, CRM and ERP suppliers | Strong inside the product, weak at its boundary |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
 **Why it is needed.** Each provider shows a drawing with its own product in the middle and the
 others around it. The drawings are all correct, and they cannot all be built at the same time.
 

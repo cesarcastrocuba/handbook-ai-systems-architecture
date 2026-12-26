@@ -264,6 +264,17 @@ the data, the same rules apply as for the model (Chapter 4). A trial with ten re
 more than a list of functions. Charity Majors and others have described the criterion: can new
 questions be asked without new code?
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples | Note |
+| :--- | :--- | :--- |
+| Common format | OpenTelemetry semantic conventions for generative AI | Status Development; names may still change (Section 21.2.2) |
+| Specialized, open source | Arize Phoenix, Langfuse, MLflow, OpenLIT | Can run in your own environment |
+| Specialized, as a service | Datadog LLM Observability, LangSmith, Weights & Biases Weave | Search, comparison and assessment of cases |
+| Of a cloud platform | Evaluation and tracing in Amazon Bedrock, Gemini Enterprise Agent Platform and Microsoft Foundry | Close to the models of that cloud |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
 **Why it is needed.** A tool is often chosen for its beautiful dashboard. In the incident, however,
 nobody is looking for a dashboard. The question is: "All cases since Tuesday, in which passage X was
 found, tool Y was not called, and the customer called again". Tools that can answer this without a

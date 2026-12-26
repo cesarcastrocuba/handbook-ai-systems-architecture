@@ -445,6 +445,21 @@ Quotas. A lifecycle of versions determined by the provider. Little influence on 
 such as filters. The gateway of the enterprise lies in between, as the *Enterprise AI Governance
 Handbook* describes.
 
+The three large cloud platforms offer the same building blocks under different names. The table
+helps to translate a design between them. It does not compare quality or price.
+
+**Market examples (as of December 2026).**
+
+| Building block | Amazon Web Services | Google Cloud | Microsoft Azure | Open source to run yourself |
+| :--- | :--- | :--- | :--- | :--- |
+| Catalogue of hosted models | Amazon Bedrock | Model Garden in Gemini Enterprise Agent Platform (formerly Vertex AI) | Microsoft Foundry Models | vLLM, Ollama, Hugging Face TGI |
+| Runtime for agents | Amazon Bedrock AgentCore | Agent Engine | Foundry Agent Service | LangGraph, Microsoft Agent Framework, Agent Development Kit |
+| Filters for input and output | Amazon Bedrock Guardrails | Model Armor | Azure AI Content Safety | NeMo Guardrails, Llama Guard |
+| Evaluation | Amazon Bedrock Evaluations | Gen AI evaluation service | Foundry evaluations | promptfoo, Ragas, DeepEval |
+| Search over embeddings | Amazon S3 Vectors, Amazon OpenSearch Service | Vector Search | Azure AI Search | See Section 6.2.3 |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
 **Why it is needed.** For most enterprises, this is the sensible beginning and often remains so.
 Capacity grows with demand, and new models arrive without any investment. The price is dependence on
 somebody else's calendar and on their availability. It must be managed consciously, through tests, a

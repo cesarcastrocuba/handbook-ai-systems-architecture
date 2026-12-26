@@ -321,4 +321,42 @@ These works are listed in Appendix G and complete the sources of the chapters.
   assessment*.
 - ISO/IEC/IEEE 42010:2022. *Software, systems and enterprise — Architecture description*.
 - JSON Schema. *JSON Schema Specification*, Draft 2020-12.
+- Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.5.
+  October 2026.
+- IEC 61508:2010. *Functional safety of electrical/electronic/programmable electronic safety-related
+  systems*, edition 2.0.
+- ISO 3691-4:2023. *Industrial trucks — Safety requirements and verification — Part 4: Driverless
+  industrial trucks and their systems*.
+- ISO 10218-1:2025 and ISO 10218-2:2025. *Robotics — Safety requirements — Industrial robots* and
+  *Industrial robot applications and robot cells*.
+- Regulation (EU) 2023/1230 on machinery. 2023.
 - Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act). 2023.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products as examples, not as
+recommendations. Their documentation is updated continuously and is cited without a date.
+
+- Agentic Commerce Protocol. Specification, OpenAI and Stripe.
+- Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).
+- Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock
+  Guardrails, Amazon OpenSearch Service and Amazon S3 Vectors.
+- Coinbase. *x402* specification. 2025.
+- Google. Documentation of Gemini Enterprise Agent Platform (formerly Vertex AI), Agent Development
+  Kit, Model Armor and SynthID.
+- IPTC. *Digital Source Type* vocabulary.
+- Mastercard. *Agent Pay*. 2025.
+- Meta. *Video Seal* (open source). 2024.
+- Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety,
+  Azure AI Search and Microsoft Agent Framework.
+- Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch,
+  Langfuse, LangGraph, Llama Guard, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT,
+  OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM, Weaviate.
+- OpenAI. *Agents SDK* documentation.
+- Tempo and Stripe. *Machine Payments Protocol*. 2026.
+- Universal Commerce Protocol. Specification, Google and partners. 2026.
+- Visa. *Trusted Agent Protocol*. 2025.
+- Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB Atlas
+  Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.
+- Agentic Commerce Protocol information site. "Agentic Commerce: A Map of Protocols, 2024-2026".
+  2026.
