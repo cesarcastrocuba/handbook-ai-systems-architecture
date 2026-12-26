@@ -51,6 +51,9 @@ the current edition before you rely on a field name, a clause or a date.
 | AI 100-2 | NIST, edition E2025 | Taxonomy of attacks and mitigations | 16 |
 | EN 304 223 | ETSI, V2.1.1, 2025 | Baseline security of models and systems | 16, 20 |
 | ISO/IEC 27001 | ISO/IEC, 2022 | Management of information security around the system | 16 |
+| ISO 10218-1 and ISO 10218-2 | ISO, 2025 | Safety of industrial robots and robot applications | 3.1.6 |
+| ISO 3691-4 | ISO, 2023 | Safety of driverless industrial trucks | 3.1.6 |
+| IEC 61508 | IEC, edition 2.0, 2010 | Functional safety of electrical and programmable systems | 3.1.6 |
 
 : References on safety and security
 
@@ -63,6 +66,7 @@ and effects have been examined (Section 16.1.4).
 | :--- | :--- | :--- | :--- |
 | Model Context Protocol | Agentic AI Foundation, version 2026-07-28 | Connection of applications with tools and data | 8 |
 | Agent2Agent Protocol | Agentic AI Foundation, version 1.0, 2026 | Tasks between agents of different origin | 11, 23 |
+| C2PA Technical Specification | Coalition for Content Provenance and Authenticity, version 2.5, October 2026 | Signed provenance of generated content | 13.5.6 |
 | OAuth 2.0 | IETF RFC 6749, 2012 | Authorization for access to interfaces | 8, 16 |
 | OAuth 2.0 Token Exchange | IETF RFC 8693, 2020 | Rights on behalf of a person | 8, 16 |
 | JSON Schema | Draft 2020-12 | Form of outputs and tool parameters | 1, 8 |
@@ -104,6 +108,7 @@ function decides.
 | General product safety | Regulation (EU) 2023/988 | Reports of danger must reach a person quickly | 15 |
 | Accessibility | Directive (EU) 2019/882 | Services that everybody can use | 13 |
 | Data Act | Regulation (EU) 2023/2854 | Switching between providers of data processing | 4, 19 |
+| Machinery Regulation | Regulation (EU) 2023/1230, applies from 20 January 2027 | Independent safety function; third-party assessment for self-evolving safety components | 3.1.6 |
 
 : Laws with consequences for the design of AI systems
 

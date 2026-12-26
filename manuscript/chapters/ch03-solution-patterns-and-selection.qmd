@@ -139,6 +139,56 @@ and one ranking. The order assistant was the only one that also acted. The teams
 pattern met for an hour. Two of them were just about to write the same component for splitting
 documents, and a third already had a working one.
 
+### 3.1.6 Patterns in the Physical World
+
+**Definition.** Physical patterns let a model perceive or move things in a store, a warehouse or a
+vehicle, through cameras, sensors, robots or driverless trucks.
+
+**Purpose.** They extend the catalogue to places where an error is a collision or a fall, and not a
+wrong sentence.
+
+**What it includes.** Three forms are common in retail. *Seeing* reads shelves, labels or damage from
+images. *Guiding* tells a person or a machine where to go, for example a picking route. *Moving*
+lets a robot arm pick or a mobile robot carry goods. The first two only inform. The third acts on
+the world, and it needs a different architecture.
+
+The rule for moving is simple: the model proposes, and a separate safety function decides whether
+motion is allowed. That function is built without machine learning, from sensors, speed limits and
+protective stops. Standards describe it: ISO 10218-1 and ISO 10218-2 for industrial robots, revised
+in 2025, and ISO 3691-4 for driverless industrial trucks. IEC 61508 covers functional safety in
+general.
+
+The law follows the same line. The Machinery Regulation (EU) 2023/1230 applies from 20 January 2027.
+It lists safety components with fully or partially self-evolving behaviour using machine learning
+among the high-risk machinery that needs third-party conformity assessment. The AI Act now leaves AI
+in machinery to machinery law (Section B of its Annex I). The *Enterprise AI Governance Handbook*
+explains this timetable in {AIG:11.1.4}.
+
+| Question | Seeing or guiding | Moving |
+| :--- | :--- | :--- |
+| Effect of an error | Wrong information, a person corrects | Damage or injury before anyone can react |
+| Who stops it | The person who reads it | An independent safety function |
+| Evidence | Accuracy on own data | Safety case, standards, conformity assessment |
+| Updates of the model | Through evaluation (Chapter 14) | Also through a new safety assessment |
+
+**Why it is needed.** Teams that come from chat systems carry over their habits. They test with a
+reference dataset and release when the average is good. A robot that is right 99.9% of the time
+still drives into a person once in a thousand journeys. Only a function that cannot be persuaded,
+and that does not learn, makes that number irrelevant.
+
+**Example.** The retailer tested a picking arm in one of its distribution centres for small parts.
+The supplier's model chose grip points from camera images and reached 96% first-time grips. The
+architects asked one question: what stops the arm when a person enters the cell? The answer was a
+light curtain and a safety controller, certified separately and unaffected by the model. The
+retailer's own contract added that each model update comes with the supplier's statement that the
+safety function is unchanged. The first update after three months arrived with that statement.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Letting the model also watch for people. It is tempting to reuse the camera and the model that
+already see the goods. A safety function that shares a camera, a model or a computer with the task
+fails together with it. Keep the safety path separate in sensors, logic and power.
+:::
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Everything becomes a conversation. A chat window is chosen because the model can converse. Users
 must then formulate what a button could have said, and they type "invoice status 4711" as into a
@@ -751,6 +801,7 @@ models do. It lay in an interface that had passed on too much.
 
 ## 3.8 Further Reading
 
+- Regulation (EU) 2023/1230 on machinery. 2023.
 - Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
 - Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
   2020.

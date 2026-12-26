@@ -736,6 +736,57 @@ version after every pause. The team corrected 14 points in three weeks. The answ
 once, when it is complete. The way to a person is a button with words. The pause for speaking can be
 set from one to six seconds, and a third of all customers use the longer setting.
 
+### 13.5.6 Marking Generated Content
+
+**Definition.** Content marking attaches to a generated image, sound, video or text a sign of its
+origin that a machine can read, and that survives as much handling as possible.
+
+**Purpose.** It lets others recognize generated content, and it lets the enterprise recognize what
+others send to it.
+
+**What it includes.** Three techniques work together. *Signed metadata* records who made the content
+and with which tool. The C2PA specification of the Coalition for Content Provenance and
+Authenticity defines such manifests, called Content Credentials; version 2.5 appeared in October
+2026. *Watermarks* hide a signal in the pixels, the sound or the choice of words. *Fingerprints*
+store a hash of the content with the provider, so that a copy can be looked up later. Metadata is
+exact but is often removed when a file is uploaded or converted. A watermark survives more, and
+cropping, compression or rewording weaken it. Watermarks in text are the weakest.
+
+Article 50(2) of the AI Act requires providers of generative systems to mark output in a
+machine-readable way. Section 13.5.2 shows the notice for people, and the *Enterprise AI Governance Handbook* gives the dates in {AIG:11.1.4}.
+The architecture has two directions. Outgoing: marking happens in the service that generates, not
+in each application, and it is tested after the usual processing steps. Incoming: a missing mark
+proves nothing, because marks are lost or never applied. A present mark is a clue, and a
+suspicious case still goes to a person.
+
+**Market examples (as of December 2026).**
+
+| Technique | Examples | What to check |
+| :--- | :--- | :--- |
+| Signed metadata | C2PA Content Credentials; IPTC digital source type | Whether the publishing chain keeps the manifest |
+| Watermark for images and video | Google SynthID; Meta Video Seal (open source); TrustMark (open source) | Robustness after cropping and compression |
+| Watermark for text | SynthID Text (open source) | Strength falls with short or edited text |
+| Detection services | Offers of the model providers and of specialized firms | Error rates on your own material |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+**Why it is needed.** Customers can now produce a convincing photo of a broken product in seconds.
+Marketing publishes generated images every week. Without marking, the enterprise cannot meet its
+duty for the first and cannot defend itself against the second. With marking alone, it believes it
+can, and a stripped file passes as genuine.
+
+**Example.** The returns assistant received about 2,100 photos of damaged goods a month. A review of
+one month found 14 photos with a provider's watermark and 3 with Content Credentials naming an
+image generator. All 17 cases went to people, and 11 were confirmed as fraud. Two weeks later, the
+same customers sent screenshots of generated images, without any mark. The team kept the check, and
+it added order history and delivery data as the main evidence. The mark had become one clue among
+several, which was its proper place.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Treating "no mark" as "genuine". Most tools apply no mark, and the common processing removes many.
+Use a found mark to raise attention, never a missing one to lower it.
+:::
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Disclosure in the terms of use. Somewhere on page 14, it says that automated systems may be used.
 This fulfils no duty and informs nobody. Put the notice where the conversation begins, in one
@@ -853,6 +904,8 @@ forgotten that deciding takes time.
 
 ## 13.8 Further Reading
 
+- Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.5.
+  October 2026.
 - Amershi, S. et al. "Guidelines for Human-AI Interaction". *CHI Conference on Human Factors in
   Computing Systems*, 2019.
 - Google PAIR. *People + AI Guidebook*.

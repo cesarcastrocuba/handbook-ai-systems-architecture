@@ -68,6 +68,7 @@ in {AIG:D} of the *Enterprise AI Governance Handbook*. A team should answer each
 | Hosting was decided by comparing cost, protection and staff | Decision record | 4.4 |
 | Tuning, if any, has an owner for the next version | Plan for renewal | 4.5.5 |
 | The decision has an expiry | Date or event | 4.2.5 |
+| A system that moves things has a safety function independent of the model | Safety case, separate sensors | 3.1.6 |
 
 : Checklist for pattern and model
 
@@ -156,6 +157,7 @@ in {AIG:D} of the *Enterprise AI Governance Handbook*. A team should answer each
 | Deletion reaches derived data | Test with a planted person | 16.5.3 |
 | Models, tools and data from others are listed | Bill of materials | 16.1.5, 22.2.4 |
 | Tests also look for deviation without an attacker | Case with a tempting forbidden way | 15.5.6 |
+| Generated media are marked in the generating service, and the mark survives publishing | Test after processing | 13.5.6 |
 
 : Checklist for safety, security and privacy
 
