@@ -305,6 +305,7 @@ a service desk.
 | :--- | :--- | :--- |
 | Framework, open source | Agent Development Kit (Google), CrewAI, LangGraph, LlamaIndex Workflows, Microsoft Agent Framework (successor of AutoGen and Semantic Kernel), OpenAI Agents SDK, Strands Agents (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
 | Agent platform of a cloud | Amazon Bedrock AgentCore, Agent Engine in Gemini Enterprise Agent Platform, Foundry Agent Service | Identity, memory, tracing and limits as a service |
+| Coordinator of agent teams | Paperclip (open source) and similar | Roles, reporting lines, budgets and approvals above agents from several suppliers |
 | Agents inside business software | Agents of service-desk, CRM and ERP suppliers | Strong inside the product, weak at its boundary |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.

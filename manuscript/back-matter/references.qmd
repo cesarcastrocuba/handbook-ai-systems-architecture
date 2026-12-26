@@ -350,7 +350,7 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety,
   Azure AI Search and Microsoft Agent Framework.
 - Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch,
-  Langfuse, LangGraph, Llama Guard, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT,
+  Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT,
   OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM, Weaviate.
 - OpenAI. *Agents SDK* documentation.
 - Tempo and Stripe. *Machine Payments Protocol*. 2026.
