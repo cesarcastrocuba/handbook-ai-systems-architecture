@@ -343,6 +343,13 @@ them, and several overlapped. They are listed by the question they answer.
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
+Checkout protocols let an assistant read the catalogue and place an order with the merchant's own
+system. Permission protocols carry a signed proof of what the person allowed, such as an amount and
+a period. Agent identity schemes let a website recognize that a request comes from a known agent and
+not from an unknown bot. Payment protocols let software pay per request. A retailer does not need all
+of them. It starts with the checkout protocol used by the assistants its customers actually use,
+keeps its own limits and confirmations (above), and treats the others as options to watch.
+
 **Why it is needed.** The agents come whether they are invited or not. Without an interface, they
 fill in the form with a wrong date, and customer service talks to a person who has never seen the
 form. With one, the shop at least decides what can be done.

@@ -460,6 +460,15 @@ helps to translate a design between them. It does not compare quality or price.
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
+The catalogue gives access to models of several makers under one contract, one bill and one set of
+data commitments. The runtime for agents hosts the loop of an agent with identity, memory and
+tracing, so that the team does not build them. Filters check inputs and outputs for harmful content,
+attacks and personal data (Chapter 15). Evaluation runs reference datasets and judges (Chapter 14).
+Search over embeddings stores the index (Chapter 6). A team that uses all five from one cloud gains
+speed and accepts dependence; a team that runs the open-source column keeps control and carries the
+operation. Most enterprises mix: the catalogue and filters from a cloud, evaluation and orchestration
+in their own code, so that the design survives a change of provider.
+
 **Why it is needed.** For most enterprises, this is the sensible beginning and often remains so.
 Capacity grows with demand, and new models arrive without any investment. The price is dependence on
 somebody else's calendar and on their availability. It must be managed consciously, through tests, a

@@ -275,6 +275,13 @@ questions be asked without new code?
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
+The common format comes first, because it keeps the other choices open: data recorded in OpenTelemetry
+form can be sent to several of the tools at once. Open-source tools can run where the data must stay.
+Services offer the richest functions for searching and assessing cases, and they receive contents
+that may include personal data (Section 21.1.3). Cloud tools are close to the models of that cloud
+and weaker across clouds. The test with ten real incidents, described above, decides between them
+better than a list of functions.
+
 **Why it is needed.** A tool is often chosen for its beautiful dashboard. In the incident, however,
 nobody is looking for a dashboard. The question is: "All cases since Tuesday, in which passage X was
 found, tool Y was not called, and the customer called again". Tools that can answer this without a
