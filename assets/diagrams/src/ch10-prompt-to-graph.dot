@@ -1,0 +1,6 @@
+digraph G { rankdir=LR;
+ p [label="Prompt\nwhat the model is told"]; c [label="Context\nwhat the model sees"]; l [label="Loop\nthe model decides\nthe next step"]; g [class="focal", label="Graph\nnodes, routes, checkpoints\ndecide the next step"];
+ h [label="Harness: tools, limits,\nchecks (Section 10.1.3)"];
+ p -> c [label="adds"]; c -> l [label="adds"]; l -> g [label="becomes a node of"];
+ h -> l [style=dashed, dir=none]; h -> g [style=dashed, dir=none];
+}

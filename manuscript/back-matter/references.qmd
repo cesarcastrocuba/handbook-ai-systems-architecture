@@ -130,6 +130,8 @@ in the version that was current in December
 - Anthropic. "Claude Code Auto Mode". March 2026.
 - Anthropic. "How We Built Our Multi-Agent Research System". 2025.
 - Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
+- Böckeler, B. "Harness Engineering — First Thoughts". *Exploring Generative AI*, martinfowler.com,
+  17 February 2026.
 - Buçinca, Z., Malaya, M. B. and Gajos, K. Z. "To Trust or to Think: Cognitive Forcing Functions Can
   Reduce Overreliance on AI in AI-assisted Decision-making". *Proceedings of the ACM on
   Human-Computer Interaction*, 5(CSCW1), 2021.
@@ -145,11 +147,17 @@ in the version that was current in December
 - ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and
   Services*. 2026.
 - Google PAIR. *People + AI Guidebook*.
+- Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.
+- Hoang, N. "Graph Engineering for AI Agents: From Prompts and Loops to Workflows". *Towards Data
+  Science*, 14 September 2026.
+- Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, September 2026.
 - Infocomm Media Development Authority. *Model AI Governance Framework for Agentic AI*. 2026.
 - Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
 - Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
 - Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
   Factors*, 46(1), 2004.
+- Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11 February
+  2026.
 - Luo, Y. et al. "Characteristics and Challenges of Low-Code Development: The Practitioners'
   Perspective". *ESEM*, 2021.
 - Ma, X. et al. "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows".
@@ -174,6 +182,8 @@ in the version that was current in December
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744.
+- Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, September
+  2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
 - Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on

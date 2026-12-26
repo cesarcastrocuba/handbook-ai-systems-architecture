@@ -1,68 +1,68 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.7.0",
+      "edition": "1.8.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.7.0/book-source.zip",
-      "source_sha256": "928ea6cd9fd67a8ea20eb1b419bef6a97aa5c785464cdc4c4f6356a6d9b1d2a6",
-      "tag": "v1.7.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "cc8845eb22ca618a7f4649d681f2b1bfcb09a870869f1f52add0a720c26f4240",
+      "tag": "v1.8.0"
     },
     "AIG": {
-      "edition": "1.6.1",
+      "edition": "1.7.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
       "slug": "enterprise-ai-governance-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.6.1/book-source.zip",
-      "source_sha256": "d59fc5df88934b13158da52874209e822f4955d214758eebcdb86d3798ef9dda",
-      "tag": "v1.6.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.7.0/book-source.zip",
+      "source_sha256": "db819763568ae39db20e014e322ba8d87e87fc37b89d13be5400cebd5075e157",
+      "tag": "v1.7.0"
     },
     "DIR": {
-      "edition": "1.12.0",
+      "edition": "1.13.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.12.0/book-source.zip",
-      "source_sha256": "7b38197b701cdb6466b323eb1d5258f98ae0753dac1055b4998c2c33b5b7e3d6",
-      "tag": "v1.12.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/book-source.zip",
+      "source_sha256": "78d742275b4c04fb87fcc4174d2a5ae988414520cbc6a9be80965a8c212af1c6",
+      "tag": "v1.13.0"
     },
     "EA": {
-      "edition": "1.9.0",
+      "edition": "1.10.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.9.0/book-source.zip",
-      "source_sha256": "03c0e2c021f1ef074f072a782297b0b9c7ba310bf5aa663ecdb5417a0c444d05",
-      "tag": "v1.9.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "45cd7b347a39babf73cfa925398d966a563b788ed71fa3b02961f259862c9b3f",
+      "tag": "v1.10.0"
     },
     "SA": {
-      "edition": "6.12.0",
+      "edition": "6.13.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.12.0/book-source.zip",
-      "source_sha256": "e3b7a9e41f724b88299e0762e27c4a1d3f7f1d5089e18067d705b9346ee0258b",
-      "tag": "v6.12.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.0/book-source.zip",
+      "source_sha256": "a38e56556c5c70a2d9d41bfaebb1d907d0ea614bc8455a7d232457cd08b5ea54",
+      "tag": "v6.13.0"
     },
     "SEC": {
-      "edition": "1.12.1",
+      "edition": "1.13.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.12.1/book-source.zip",
-      "source_sha256": "1f768eadd2b3108be31df3e188ef943f0b0738e66f12fb6748e753f1358773ab",
-      "tag": "v1.12.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/book-source.zip",
+      "source_sha256": "ba7288c868c7c90590252790488b184f2a18535efcc005a4d4a8f0d4f0f392de",
+      "tag": "v1.13.0"
     },
     "SSD": {
-      "edition": "1.12.1",
+      "edition": "1.13.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
       "slug": "secure-software-delivery-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.12.1/book-source.zip",
-      "source_sha256": "0f4ea57c9c324b7376562ebbc6e24ddb31c28e3589b7ef8d2022f2c4ea613787",
-      "tag": "v1.12.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/book-source.zip",
+      "source_sha256": "f1168ae73ac232b2b41f7e341a69b1ab58b4e262201e1f23eccb12b3d664260e",
+      "tag": "v1.13.0"
     },
     "SW": {
-      "edition": "1.9.0",
+      "edition": "1.10.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.9.0/book-source.zip",
-      "source_sha256": "a4dfbac092e3987d794b02320fe81a0bc21ff436c2d41927e38b31d68d93988e",
-      "tag": "v1.9.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "8da5989800f5f4760ad8b6238005589508abd30f90f767030ff021cbc5aa34ef",
+      "tag": "v1.10.0"
     }
   },
   "companions": [
@@ -184,6 +184,11 @@
       "title": "12.3 Writing Specifications Agents Can Use",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch12-specification-driven-development.html#sec-writing-specifications"
     },
+    "AIE:13.1": {
+      "number": "13.1",
+      "title": "13.1 Repository Instructions",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch13-context-engineering-for-codebases.html#sec-repository-instructions"
+    },
     "AIE:13.2": {
       "number": "13.2",
       "title": "13.2 Documentation Agents Can Use",
@@ -223,6 +228,11 @@
       "number": "20.2",
       "title": "20.2 Specialized Agent Roles",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch20-multi-agent-development-workflows.html#sec-specialized-roles"
+    },
+    "AIE:20.4": {
+      "number": "20.4",
+      "title": "20.4 Background and Scheduled Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch20-multi-agent-development-workflows.html#sec-background-agents"
     },
     "AIE:23.5": {
       "number": "23.5",
