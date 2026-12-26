@@ -378,6 +378,23 @@ difference.
 | Text memories | Database with search by meaning | Search with filter by person |
 | Procedures | Repository with versions | By task |
 
+The products for agent memory have become a category of their own. They decide what is worth
+remembering, store it, and return the relevant entries before each answer.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Memory layers to add to an agent | Cognee, Mem0, Zep and its open-source graph engine Graphiti | Extract facts from conversations and return them by search; some keep a graph with times, so that a later fact replaces an earlier one |
+| Agent frameworks built around memory | Letta (formerly MemGPT) | The agent manages its own memory in blocks that it reads and rewrites, with a server that keeps agents and their state |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Cognee, Graphiti, Letta and Mem0 are open source, and most of them are also offered as a cloud
+service; Zep is a commercial service built on Graphiti. The table of kinds above still applies: such a product is a store for the fourth row, text memories, and should not swallow the
+other four. Before choosing one, the team checks that it can delete the entries of one person,
+export them in a format of its own and run without the product's cloud.
+
 **Why it is needed.** There are now many products for "agent memory", and most combine all five rows
 in one store. This makes the start easy and the first request for deletion difficult. The table
 shows that the enterprise already has four of the five places. Only the fourth is new, and it is the

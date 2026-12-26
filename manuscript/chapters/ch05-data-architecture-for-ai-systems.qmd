@@ -130,6 +130,25 @@ reliability, frequency, behaviour in the event of failure and the possibility of
 Content from outside is untrusted and can contain instructions (Chapter 16). Synthetic data are
 marked as such, and they do not serve as the only basis for evaluation.
 
+Content from the web needs tools of its own, and permission comes before technique. The site's terms
+of use, the robots.txt file, copyright and the rules on text and data mining decide whether a page
+may be read and stored; a tool that can get round blocks does not change that.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it does |
+| :--- | :--- | :--- |
+| Crawling frameworks | Crawlee, Scrapy | Visit many pages under the team's control, with queues, limits per site, retries and a real browser where needed |
+| Extraction for models | Crawl4AI, Firecrawl, Trafilatura | Turn a page into clean Markdown or text without menus and advertising, ready for an index or a prompt |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+A framework is for a team that crawls regularly and must respect limits per site; extraction tools
+are for turning pages into text that a model can use. Crawl4AI, Crawlee, Scrapy and Trafilatura are
+open source under permissive licences; Firecrawl is a service whose server is also published under
+the AGPL. Pages read this way are untrusted content and can carry instructions for the model
+(Chapter 16); they also change without notice, so each copy keeps its address and date.
+
 **Why it is needed.** The weather service is part of the forecast, although it appears in no
 diagram. When its format changed one Friday, the retailer ordered fresh food for the weather of the
 previous week. External sources need the same contract as internal ones, plus a plan for the day on

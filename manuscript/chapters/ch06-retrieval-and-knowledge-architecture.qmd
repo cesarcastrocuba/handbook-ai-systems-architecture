@@ -53,6 +53,25 @@ headings and not as a sequence of numbers. Descriptions for images that carry in
 recognition for scans, with a value for confidence. A visual check of 30 random pages for each type
 of document: original on the left, extracted text on the right.
 
+Extraction tools fall into two kinds. Libraries run on the enterprise's own machines, often with
+small models for layout and tables. Services of cloud and model providers do the same behind an
+interface and are billed per page.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Libraries run in house | Docling, Marker, MinerU, Unstructured | Documents stay inside; layout, tables and formulas as Markdown or JSON; quality depends on the hardware and the models chosen |
+| Extraction services | Amazon Textract, Azure Document Intelligence, Google Document AI, LlamaParse | Nothing to operate; forms, handwriting and many languages; pages leave the enterprise and are paid per page |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The licences need a look. Docling is under the MIT licence and Unstructured under Apache 2.0. The
+code of Marker is under Apache 2.0, but its model weights are free only for research, personal use
+and small companies. MinerU adds conditions to Apache 2.0 for very large users and for services
+offered to third parties. No tool reads every document well: the check of 30 pages decides, not the
+name of the tool.
+
 **Why it is needed.** Extraction errors are silent. The text looks like text, only the second column
 has been mixed with the first. The search finds the passage, and the model makes sense of the
 confusion. Whoever has never compared the extracted text with the original searches for the error at
@@ -199,6 +218,20 @@ test with 200 pairs of question and passage from your own users. Criteria: langu
 question in one language and a passage in another; maximum length; size of the vector; location;
 price; possibility of self-hosting. Two or three candidates are enough.
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Embedding models as a service | Cohere Embed, Gemini Embedding (Google), OpenAI embeddings, Voyage AI (MongoDB) | Called through an interface and paid per token; passages leave the enterprise; the provider can retire a version |
+| Open-weight embedding models | BGE-M3, Multilingual E5, Nomic Embed, Qwen3 Embedding | Run in house on modest hardware; many languages; the enterprise keeps the version as long as it likes |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The families change their versions several times a year, and each new version needs a new index
+(Section 5.3.4). An open-weight model that the enterprise hosts stays the same until the enterprise
+decides otherwise; a service can withdraw a version with some months of notice. Both kinds appear
+near the top of public comparisons, which is why the enterprise's own 200 pairs decide.
+
 **Why it is needed.** The first place in a ranking was achieved with English encyclopedia articles.
 The retailer searches in Portuguese instructions for ovens. In its own test, a model from the middle
 of the list was in front, and it cost a fifth. The test took two days, and it is repeated at each
@@ -226,7 +259,7 @@ on where the data already lives and who operates it.
 | :--- | :--- | :--- |
 | Extension of an existing database | MongoDB Atlas Vector Search, Oracle AI Vector Search, pgvector for PostgreSQL | Passages and attributes already live there; filters with joins |
 | Search engine with vectors | Elasticsearch, OpenSearch, Vespa | Words and meaning in one query (Section 6.3) |
-| Dedicated vector database | Milvus, Pinecone, Qdrant, Weaviate | Very large indexes, many collections |
+| Dedicated vector database | LanceDB, Milvus, Pinecone, Qdrant, Weaviate | Very large indexes, many collections |
 | Service of a cloud platform | Amazon S3 Vectors, Azure AI Search, Vector Search in Google Cloud | Little operation, data in that cloud |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -696,6 +729,48 @@ a reorganization plan. The assistant had worked correctly. The folder had been r
 employees for three years, and nobody had known. The search was stopped for two weeks. An
 examination of 61 folders with broad rights led to 14 corrections. The test with four accounts has
 been part of every release ever since.
+
+### 6.5.6 Ready-Made Assistants over Documents
+
+**Definition.** A ready-made assistant over documents is a finished product that ingests a
+collection, builds the index and answers questions with citations, without the enterprise building
+the pipeline of this chapter.
+
+**Purpose.** It gives a team grounded answers in days and shows whether the collection is good
+enough before anything is built.
+
+**What it includes.** Every such product contains the parts of Sections 6.1 to 6.5: extraction,
+passages, embeddings, an index, search and citations. What differs is who decides about them and
+where they run. Open-source products are installed on the enterprise's own servers, often with a
+model served in house (Section 4.4.2). Commercial products connect to the enterprise's file stores,
+mail and tickets and respect their permissions. Choosing one means asking whether permissions are
+checked at query time (Section 6.5.1), which parts can be configured, whether the index can be
+exported and how answers are evaluated.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Open-source assistants run in house | AnythingLLM, Khoj, Open WebUI, RAGFlow | Installed in an hour, with local or hosted models; the enterprise operates them and checks their settings itself |
+| Commercial assistants over enterprise content | Glean, NotebookLM Enterprise (Google) | Connectors to many business systems, permissions taken from the sources, operation by the provider |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The licences differ. AnythingLLM is under the MIT licence and RAGFlow under Apache 2.0; Khoj uses
+the AGPL, and Open WebUI uses a licence of its own that requires keeping its branding. A ready-made
+assistant is the right first step for a team, a department or a test of the collection. It becomes
+the wrong one when the answers feed a process, when several collections with different owners must
+be combined, or when the defaults for passages and search cannot be changed. Then the parts of this
+chapter are built, and the ready-made assistant has already shown which questions matter.
+
+**Why it is needed.** Many projects begin by building a pipeline for a collection that nobody has
+yet looked at with a working assistant. A product installed in an afternoon shows within a week
+whether the documents answer the questions at all.
+
+**Example.** Before funding a retrieval project for the buying department, the retailer installed
+an open-source assistant on one server with the 2,300 supplier documents. In two weeks, 19 buyers
+asked 640 questions. A third of the failed answers came from scanned contracts without text, which
+the project then put first. The assistant was switched off when the project went live.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A technical user with all rights. The search reads with a service account because it is simpler, and
