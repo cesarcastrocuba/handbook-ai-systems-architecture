@@ -753,7 +753,7 @@ exact but is often removed when a file is uploaded or converted. A watermark sur
 cropping, compression or rewording weaken it. Watermarks in text are the weakest.
 
 Article 50(2) of the AI Act requires providers of generative systems to mark output in a
-machine-readable way. Section 13.5.2 shows the notice for people, and {AIG:11.1.4} gives the dates.
+machine-readable way. Section 13.5.2 shows the notice for people, and the *Enterprise AI Governance Handbook* gives the dates in {AIG:11.1.4}.
 The architecture has two directions. Outgoing: marking happens in the service that generates, not
 in each application, and it is tested after the usual processing steps. Incoming: a missing mark
 proves nothing, because marks are lost or never applied. A present mark is a clue, and a
