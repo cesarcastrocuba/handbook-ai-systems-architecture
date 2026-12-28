@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Systems Architecture Handbook: chapter 21, 21. Observability and Production Evaluation

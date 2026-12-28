@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 90
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Systems Architecture Handbook: chapter 3, 3. Solution Patterns and Selection

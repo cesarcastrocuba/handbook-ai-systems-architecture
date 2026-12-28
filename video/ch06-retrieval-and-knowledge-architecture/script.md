@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Systems Architecture Handbook: chapter 6, 6. Retrieval and Knowledge Architecture

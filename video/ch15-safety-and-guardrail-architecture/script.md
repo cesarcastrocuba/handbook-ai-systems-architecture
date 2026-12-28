@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 90
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Systems Architecture Handbook: chapter 15, 15. Safety and Guardrail Architecture
