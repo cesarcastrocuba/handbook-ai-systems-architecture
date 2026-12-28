@@ -6,7 +6,7 @@
 | Subtitle | From Use Case to Operation |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.8.0 |
+| Version | 1.8.1 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.8.1 | December 2026 | Links to the data trilogy: Chapter 5 opens with a paragraph on the three data handbooks, and the Further Reading of Chapters 5, 6, 12, 16 and 20 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (22 links). The link lock is refreshed. No other text changes. |
 | 1.8.0 | December 2026 | From prompt to graph: Section 10.1.8 describes prompt, context, loop and graph as four layers of design around a model, with a figure and a table of when each layer is enough. It explains the recent terms context, harness, loop and graph engineering and their sources, says that the layers add up and that the last is not always best, and links Chapters 7 and 12 and the *AI Software Engineering Handbook*. Later figures of Chapter 10 are renumbered; the glossary and the references follow. |
 | 1.7.0 | December 2026 | Market examples and new subjects: Chapter 3 adds patterns in the physical world, with the independent safety function and the Machinery Regulation; Chapter 13 adds marking of generated content (C2PA, watermarks, fingerprints). Chapters 4, 5, 6, 8, 10, 11, 12 and 21 add dated tables of market examples: cloud building blocks, serving software for models, web crawling and extraction, document extraction, embedding models, vector search, ready-made assistants over documents, agent commerce protocols, visual platforms for flows and agents, orchestration frameworks, memory for agents and observability tools. Products are named only in these tables, as examples and not recommendations. The checklist, the glossary, Appendix G and the references follow, and the link lock moves to the current editions of the other books. |
 | 1.6.0 | December 2026 | On the web, the Reference Cards page opens with an index of the cards and has a full-screen button under each card (toolkit 0.51.0) |

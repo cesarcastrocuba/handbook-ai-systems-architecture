@@ -17,6 +17,11 @@ versions. It then treats feedback, the only data that the system produces itself
 follows the data of two very different systems and shows how a test result became excellent through
 leaked answers.
 
+The data trilogy develops the subject of this chapter in three books. The *Data Governance Handbook*
+covers policy, privacy and the data lifecycle from {DG:1.1}. The *Data Architecture Handbook* covers
+stores, platforms and resilience from {DA:1.1}. The *Data Engineering Handbook* covers pipelines,
+data products and their operation from {DE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A prototype with exported files is to become a system with live data.
 - Nobody can say which version of the data a model or an index was built from.
@@ -783,3 +788,8 @@ data?"
   (ML)*, 2024–2025.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
   Information Processing Systems 28*, 2015.
+- Section 5.1 in the data trilogy: *Data Governance Handbook*, [Section 3.2, Owners, Stewards and Custodians]({DG:3.2}).
+- Section 5.2 in the data trilogy: *Data Engineering Handbook*, [Section 20.1, Feature Pipelines]({DE:20.1}) and [Section 21.1, Extracting Documents from Storage]({DE:21.1}).
+- Section 5.3 in the data trilogy: *Data Architecture Handbook*, [Section 20.1, Feature Stores]({DA:20.1}) and [Section 9.3, Dedicated, Integrated and Library Vector Stores]({DA:9.3}).
+- Section 5.4 in the data trilogy: *Data Governance Handbook*, [Section 9.4, Impact Analysis]({DG:9.4}); *Data Engineering Handbook*, [Section 20.3, Versioning Training Data]({DE:20.3}).
+- Section 5.5 in the data trilogy: *Data Architecture Handbook*, [Section 20.5, Evaluation and Feedback Data]({DA:20.5}).

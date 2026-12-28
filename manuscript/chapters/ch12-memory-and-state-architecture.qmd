@@ -788,3 +788,4 @@ each field: "What happens if this is wrong, and who in the house might change it
 - Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
   2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.
+- Section 12.5 in the data trilogy: *Data Governance Handbook*, [Section 19.3, Indexes, Embeddings and Their Retention]({DG:19.3}).

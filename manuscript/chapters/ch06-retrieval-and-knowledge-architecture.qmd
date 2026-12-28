@@ -900,3 +900,8 @@ minutes, we would have seen the error in the text."
 - Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05.
   2026.
 - Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
+- Section 6.1 in the data trilogy: *Data Engineering Handbook*, [Section 21.2, Chunking and Enrichment]({DE:21.2}).
+- Section 6.2 in the data trilogy: *Data Architecture Handbook*, [Section 9.2, Index Algorithms]({DA:9.2}); *Data Engineering Handbook*, [Section 22.1, Writing to Vector Stores]({DE:22.1}).
+- Section 6.3 in the data trilogy: *Data Architecture Handbook*, [Section 9.4, Hybrid Search and Filters]({DA:9.4}).
+- Section 6.4 in the data trilogy: *Data Architecture Handbook*, [Section 21.5, Knowledge Graphs and Graph-Based Retrieval]({DA:21.5}).
+- Section 6.5 in the data trilogy: *Data Architecture Handbook*, [Section 21.3, Permission-Aware Retrieval]({DA:21.3}) and [Section 21.4, Freshness and Change Feeds]({DA:21.4}).
