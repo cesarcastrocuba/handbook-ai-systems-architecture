@@ -805,3 +805,4 @@ one point. It is a true one. The employee who had sent the screenshots was invit
 - ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence: Baseline Cyber Security Requirements
   for AI Models and Systems*. 2025.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*.
+- Section 20.2 in the data trilogy: *Data Engineering Handbook*, [Section 22.3, Re-Indexing and Embedding Model Changes]({DE:22.3}).

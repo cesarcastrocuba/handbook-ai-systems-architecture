@@ -834,3 +834,5 @@ framed in the team's office. Beneath it is written: "Who can write here?"
 - Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
   KI-Systeme mit RAG-Methode*. October 2025.
 - Regulation (EU) 2016/679 (General Data Protection Regulation), Articles 5, 17, 22, 25 and 35.
+- Section 16.4 in the data trilogy: *Data Governance Handbook*, [Section 16.4, Retention in Backups, Logs and Indexes]({DG:16.4}).
+- Section 16.5 in the data trilogy: *Data Governance Handbook*, [Section 10.4, Data Subject Rights at Scale]({DG:10.4}).
