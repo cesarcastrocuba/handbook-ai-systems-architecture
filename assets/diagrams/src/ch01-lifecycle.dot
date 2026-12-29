@@ -3,6 +3,8 @@ digraph G { rankdir=TB;
  f [label="Frame"]; x [label="Explore"]; b [label="Build"]; r [label="Release"];
  e [class="focal", label="Evaluation cases\ngrow at every stage"];
  o [label="Operate"]; c [label="Change"]; t [label="Retire"];
- f -> x -> b -> r; f -> e [dir=both, style=dashed]; b -> e [dir=both, style=dashed]; r -> o; e -> o [dir=both, style=dashed]; e -> c [dir=both, style=dashed];
+ f -> x -> b -> r; r -> o;
+ f -> e [dir=both, style=dashed]; x -> e [dir=both, style=dashed]; b -> e [dir=both, style=dashed]; r -> e [dir=both, style=dashed];
+ e -> o [dir=both, style=dashed]; e -> c [dir=both, style=dashed]; e -> t [dir=both, style=dashed];
  t -> c -> o [style=invis]; o -> c [constraint=false]; c -> t [constraint=false];
 }

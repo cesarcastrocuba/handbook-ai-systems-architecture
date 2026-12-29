@@ -532,7 +532,7 @@ central model for difficult cases. {SA:12.6} covers the architecture of edge sys
 
 **Why it is needed.** In a cold store without a network, the best cloud model is worth nothing. A
 camera that counts people locally and sends only a number raises fewer questions of data protection
-than one that sends images. The difficulty is less the model than the fleet. After a year, 180
+than one that sends images. The difficulty is less the model than the fleet. After a year, 220
 stores easily have nine versions in operation.
 
 ### 4.4.4 Comparing the Cost

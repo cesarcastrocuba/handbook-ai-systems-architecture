@@ -107,7 +107,9 @@ users of its own accord.
 purpose? Can it be switched off centrally? Do users see their entries? Does the memory of private
 and business use mix? Is it included in information, deletion and export? Does it influence results
 so that they are no longer comparable? Default setting: off, until these questions have been
-answered. Entry in the register as a data store.
+answered. Entry in the register as a data store. Model interfaces can also keep state at the
+provider: stored conversations, responses or files. Each is a data store with its own retention.
+Record it in the register, and switch it off when the application keeps the state itself.
 
 **Why it is needed.** The general assistant for office staff received a memory with an update. After
 three weeks, it knew salary discussions, a pregnancy and the plans for a reorganization, neatly
@@ -242,7 +244,7 @@ only not always still true.
 **Definition.** State transfer passes the current state of a case to another system or a person so
 that they can continue without asking again.
 
-**Purpose.** It makes a change of the processor possible at any time.
+**Purpose.** It makes a change of who handles the case possible at any time.
 
 **What it includes.** A record with fixed fields: who, what, what has been done, what was promised,
 what is open, why it is being handed over. Generated from the state and not only from a summary of
@@ -376,6 +378,7 @@ difference.
 | Task | Database or process engine | By identifier |
 | Preferences | Table of the customer system | By person |
 | Text memories | Database with search by meaning | Search with filter by person |
+| Statements with time | Graph or table with valid-from and valid-until | By person and date |
 | Procedures | Repository with versions | By task |
 
 The products for agent memory have become a category of their own. They decide what is worth
@@ -391,14 +394,15 @@ remembering, store it, and return the relevant entries before each answer.
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
 Cognee, Graphiti, Letta and Mem0 are open source, and most of them are also offered as a cloud
-service; Zep is a commercial service built on Graphiti. The table of kinds above still applies: such a product is a store for the fourth row, text memories, and should not swallow the
-other four. Before choosing one, the team checks that it can delete the entries of one person,
-export them in a format of its own and run without the product's cloud.
+service; Zep is a commercial service built on Graphiti. The table of kinds above still applies: such
+a product is a store for text memories and, with a graph, for statements with time. It should not
+swallow the other four. Before choosing one, the team checks that it can delete the entries of one
+person, export them in a format of its own and run without the product's cloud.
 
-**Why it is needed.** There are now many products for "agent memory", and most combine all five rows
+**Why it is needed.** There are now many products for "agent memory", and most combine all six rows
 in one store. This makes the start easy and the first request for deletion difficult. The table
-shows that the enterprise already has four of the five places. Only the fourth is new, and it is the
-one that is needed least often.
+shows that the enterprise already has four of the six places. Only the rows for text memories and
+statements with time are new, and they are needed least often.
 
 **Example.** The assistant for buyers received a text memory with strict rules: only statements
 about suppliers and processes, one sentence each, with a link to the conversation. A new entry is a
@@ -530,9 +534,10 @@ looked for the reason.
 **Example.** The office assistant had stored 420,000 text entries for 1,200 office employees when
 its memory was switched off. The project group reviewed 500 at random, with the consent of those
 concerned. Of these, 38% were outdated, 21% trivial and 9% sensitive. Eleven per cent had been
-useful at least once. The new version stores only what users confirm. The number of entries per
-person fell from 350 to 14. In a survey, satisfaction with the assistant rose. The comment mentioned
-most often was that it finally no longer brought up old projects.
+useful at least once. The remaining 21% were correct but had never been recalled. The new version
+stores only what users confirm. The number of entries per person fell from 350 to 14. In a survey,
+satisfaction with the assistant rose. The comment mentioned most often was that it finally no longer
+brought up old projects.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Memory by summary. After each conversation, a model writes "the most important points" into the
@@ -702,7 +707,9 @@ everything.
 remembered. The contact channel comes from the first list. Language, form of address, delivery time
 and "substitute wanted or not" were proposed later by the service centre, and preferred brands or
 types of product by the team for substitutes. Each passed the check of Section 12.1.2. The assistant
-asks before it writes the first time. A page in the account shows all fields with their origin.
+asks before it writes the first time. Language and form of address became fields of the customer
+account, so the assistant reads them there. A page in the account shows all fields with their
+origin.
 
 ![Figure 12.6 — Six fields, a question before writing and one place to see them all](../../assets/diagrams/rendered/ch12-retailer-memory.png){#fig-12-6 width="100%"}
 
@@ -785,8 +792,8 @@ each field: "What happens if this is wrong, and who in the house might change it
 - Dong, S. et al. "Memory Injection Attacks on LLM Agents via Query-Only Interaction". arXiv
   2503.03704, 2025.
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
-- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016. Articles 5, 9, 15 to 17 and
-  25.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016. Articles 5, 9, 15 to 17, 20,
+  21, 25 and 35.
 - Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
   2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.

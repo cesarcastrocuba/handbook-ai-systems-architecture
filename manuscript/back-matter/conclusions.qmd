@@ -70,7 +70,7 @@ The store assistant began as the prototype of an enthusiastic developer. It answ
 correctly. Then it received owners, thresholds, tables with headings, a budget for its context and a
 smaller model. It learned that a third of its users write in other languages. It lost its memory
 after four minutes, since the next question often comes from another person. At the end, it answered
-9,000 questions a day in 180 stores. People there began to believe it about the things it could do,
+9,000 questions a day in 220 stores. People there began to believe it about the things it could do,
 because it said what it could not.
 
 The returns agent received a limit of 20 euros and divided 57 euros into three parts. It received
