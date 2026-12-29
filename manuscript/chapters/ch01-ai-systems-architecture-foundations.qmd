@@ -13,7 +13,7 @@ errors. The system must also bear a busy Saturday and explain itself to an audit
 describes what an AI system consists of. It shows how a component that answers with probabilities
 changes the design around it. It introduces the quality attributes that decide whether such a system
 is acceptable, and the lifecycle through which it passes. It closes with the views that make the
-design discussable, and with the scoping of an assistant for the employees of 180 stores.
+design discussable, and with the scoping of an assistant for the employees of 220 stores.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A prototype has convinced its audience, and somebody now asks for an architecture.
@@ -69,9 +69,10 @@ models and tools. Controls run through all of them.
 
 **Purpose.** The division gives every responsibility a place and shows which parts are missing.
 
-**What it includes.** The five kinds in the table. Not every system needs all of them in a developed
-form. A forecast has hardly any interaction, and a classifier needs no tools. An empty field should
-be a decision and not an oversight.
+**What it includes.** The table lists the five kinds and the controls. Controls are the sixth field,
+and they lie across the other five. Not every system needs all of them in a developed form. A
+forecast has hardly any interaction, and a classifier needs no tools. An empty field should be a
+decision and not an oversight.
 
 | Kind | Task | Typical question of the architect |
 | :--- | :--- | :--- |
@@ -84,7 +85,7 @@ be a decision and not an oversight.
 
 **Why it is needed.** Without a shared division, each specialist draws a different picture. Data
 scientists draw a pipeline, developers draw services and suppliers draw their product. The gaps lie
-between the pictures. A common map with five fields takes ten minutes and finds most of these gaps.
+between the pictures. A common map with six fields takes ten minutes and finds most of these gaps.
 
 ### 1.1.3 Deterministic and Probabilistic Parts
 
@@ -320,9 +321,9 @@ shared names.
 functional adaptability, user controllability, transparency, robustness and intervenability to
 product quality. To quality in use, it adds the mitigation of societal and ethical risks. It also
 redefines functional correctness, because AI systems do not guarantee correct results in all
-observed circumstances. A successor of the standard was in its final stage of approval at the time
-of writing. For daily use, four groups are enough: task quality, safety with security and privacy,
-runtime behaviour, and control by people.
+observed circumstances. Its second edition (ISO/IEC FDIS 25059) was registered for formal approval
+in July 2026. For daily use, four groups are enough: task quality, safety with security and
+privacy, runtime behaviour, and control by people.
 
 **Why it is needed.** Teams usually speak about the accuracy of answers and the cost of tokens.
 Lists such as this one raise the uncomfortable questions early. Can an operator intervene? What
@@ -686,15 +687,15 @@ Decide how much is documented.
 | :--- | :--- | :--- |
 | System card and path of one request | Minimal risk, small team | One day of work; sufficient for most reviews |
 | All six views and decision records | Several teams, elevated risk | Good basis for change and audit; needs an owner |
-| Complete technical documentation | High-risk use or product for others | Required by law; plan it from the first day |
+| Complete technical documentation | High-risk use under the AI Act | Required by Article 11; plan it from the first day |
 :::
 
 ## 1.6 Worked Example — Scoping the Store Knowledge Assistant {#sec-scoping-store-assistant}
 
-**Context and constraints.** The reference retailer operates 180 stores with about 7,200 employees.
-Their operating rules fill 1,900 pages in four systems. Employees with a question call the regional
-office 5,200 times a month, with a median wait of eleven minutes. The portfolio had funded an
-assistant that answers such questions on the six shared handheld devices of a store. The
+**Context and constraints.** The reference retailer operates 220 stores and has about 7,200
+employees. Their operating rules fill 1,900 pages in four systems. Employees with a question call
+the regional office 5,200 times a month, with a median wait of eleven minutes. The portfolio had
+funded an assistant that answers such questions on the six shared handheld devices of a store. The
 introduction to the stores is told in {AIG:8.6} of the *Enterprise AI Governance Handbook*. This
 book follows the design. The team consisted of five people and had twelve weeks until the pilot. No
 personal log of employees was permitted, and answers had to be available in many languages.

@@ -198,8 +198,9 @@ All handbooks of the three trilogies use the same organization. It is a fictitio
 omnichannel retailer, described in the *Enterprise Architecture Handbook*. Its assumptions are
 fixed:
 
-- The retailer sells through about 180 own stores with 7,200 employees, a web shop, a mobile app and
-  a marketplace. It works in nine countries and supplies 62 franchise stores.
+- The retailer sells through about 220 stores (180 own and 40 from an acquired chain) and has about
+  7,200 employees. It also sells through a web shop, a mobile app and a marketplace. It works in
+  nine countries and supplies 62 franchise stores.
 - It operates in the European Union, so the [AI Act]{source=eu-regulation-2024-1689}, data protection law and the rights of employee
   representatives apply.
 - Its enterprise AI practice is described in the *Enterprise AI Governance Handbook*. Uses have been

@@ -127,7 +127,7 @@ sentence can only come from a person. It should be short, and it should have cos
 **Definition.** Evidence reuse derives the forms required by different regulations and customers
 from one common set of facts.
 
-**Purpose.** It avoids contradictions between documents and multiple work.
+**Purpose.** It avoids contradictions between documents and duplicate work.
 
 **What it includes.** A collection of statements with identifiers, sources and dates. Views on it
 for the [AI Act]{source=eu-regulation-2024-1689}, data protection, information security, customers and works council. A table that
@@ -205,7 +205,7 @@ limits, supervision and contacts.
 knowledge. The numbers come from the pipeline and the sentences from people. The section "What it
 does not do well" is mandatory and must contain something. The card has a number and a date, and it
 is linked in the place where the system is used. Previous cards remain available. It is written for
-the system and not for the model, because users have to do with the system. The same model can be
+the system and not for the model, because users deal with the system. The same model can be
 harmless in one and risky in another.
 
 | Section | Content | Source |
@@ -463,7 +463,11 @@ provider if it puts its name on a high-risk system or changes it substantially. 
 a new purpose makes a system high-risk. The architect notices such changes first. A connection of
 the recommendation to a personnel decision, for example, is a few lines of code. After the
 amendments of 2026, the duties for the uses listed in Annex III apply from 2 December 2027. For
-products under Annex I, it is 2 August 2028.
+products under Annex I, it is 2 August 2028. Some deployers of a high-risk system must also assess
+the effects on fundamental rights before first use (Article 27). This covers public bodies, private
+providers of public services, and users of credit scoring or life and health insurance pricing.
+[ISO/IEC 42005]{source=iso-iec-42005} gives a structure for such an assessment. The architect
+supplies its facts: purpose, affected groups, oversight and logs.
 
 **Why it is needed.** The classification is made by the legal department at the beginning. The
 change that overturns it takes place two years later in a sprint. "We also show the forecast to the
@@ -479,8 +483,9 @@ place in the design and a proof.
 
 **What it includes.** The table for Articles 9 to 15. For each line, one or more building blocks
 from the earlier chapters. The proof should arise from operation and not be written separately.
-Where harmonized standards exist, they are the simplest path. At the end of 2026, [EN 18286]{source=en-18286} on
-quality management is available and covers Article 17. Others are still being prepared. The most
+Where harmonized standards exist, they are the simplest path. Since October 2026, [EN
+18286]{source=en-18286} on quality management is cited in the Official Journal. It gives a
+presumption of conformity for Articles 17(1) and 11(1). Others are still being prepared. The most
 demanding requirement is usually data and not technology. It is therefore examined first.
 
 | Requirement | Design property | Evidence |
@@ -528,7 +533,9 @@ described in the file: which parts may change, within which limits, with which t
 not count as substantial. This includes new documents, a new model version with the same results per
 group and adjusted thresholds within a range. Others trigger a new assessment: a new purpose, new
 groups of people, less supervision. The pipeline asks the question for each release and records the
-answer. The limits are chosen generously and tested strictly.
+answer. The limits are chosen generously and tested strictly. The Act states this for systems that
+continue to learn (Article 43(4)). Whether a replaced model version qualifies needs legal
+confirmation.
 
 **Why it is needed.** Without a plan, there are two bad ways. The system is frozen because each
 change could be substantial, and it ages. Or it is changed as usual, and the assessment refers to a
@@ -711,12 +718,12 @@ Choose how much is disclosed on request.
 
 ## 22.6 Worked Example — The Evidence File of the Assistant {#sec-evidence-file-assistant}
 
-**Context and constraints.** After the incident with wrong return periods (Chapter 20), a customer
-had complained to the consumer authority of her country. In July, it wrote to the retailer. It
-wanted to know how the assistant worked, how its statements were checked, which version had answered
-on 14 May and who had released it. The period was 15 working days. The assistant was not a high-risk
-system. The retailer nevertheless had an evidence file for it, with 84 pages. It had been praised by
-an external consultant.
+**Context and constraints.** Customer assistant version 4 had given wrong return periods (Chapter
+20). After this incident, a customer had complained to the consumer authority of her country. In
+July, it wrote to the retailer. It wanted to know how the assistant worked, how its statements were
+checked, which version had answered on 14 May and who had released it. The period was 15 working
+days. The assistant was not a high-risk system. The retailer nevertheless had an evidence file for
+it, with 84 pages. It had been praised by an external consultant.
 
 **Alternatives considered.** The team discussed how to answer.
 

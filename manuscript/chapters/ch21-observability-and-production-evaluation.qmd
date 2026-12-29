@@ -711,7 +711,7 @@ Choose which incidents are examined in depth.
 
 ## 21.6 Worked Example — Finding the Cause of Wrong Answers {#sec-cause-of-wrong-answers}
 
-**Context and constraints.** The store assistant answered 9,000 questions a day in 180 stores. It
+**Context and constraints.** The store assistant answered 9,000 questions a day in 220 stores. It
 had grown to twelve topics with 5,200 passages. Quality was at 94%, traces had been recorded from
 the beginning, and the dashboard had nine values. The operations team consisted of four people. On a
 Monday, two store managers reported strange answers about warranty for electrical devices. The

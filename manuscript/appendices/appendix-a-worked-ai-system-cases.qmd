@@ -11,9 +11,10 @@ All figures are illustrative. They describe a fictitious company and are not ben
 ## A.1 The Reference Organization
 
 **Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
-companion trilogies. It sells through about 180 own stores with 7,200 employees, a web shop, a
-mobile app and a marketplace. It works in nine countries, has 1.9 million active customer accounts
-and buys from about 3,100 suppliers.
+companion trilogies. It sells through about 220 stores (180 own and 40 from an acquired chain) and
+has about 7,200 employees. It also sells through a web shop, a mobile app and a marketplace. It
+works in nine countries, has 1.9 million active customer accounts and buys from about 3,100
+suppliers.
 
 **The setting for AI.** The *Enterprise AI Governance Handbook* describes how the enterprise
 selected 12 uses, set up a board and built a shared platform ({AIG:A}). This book begins where a use
@@ -146,7 +147,7 @@ weeks. What it lacked was not intelligence but a comparison with yesterday.
 
 ## A.5 Prediction, Extraction and Sorting
 
-**Fresh food.** A forecast proposes 1.1 million quantities for three days, for 2,000 products in 180
+**Fresh food.** A forecast proposes 1.3 million quantities for three days, for 2,000 products in 220
 stores. Waste fell from 7.8 to 6.0% of sales, and availability rose from 88 to 95%. In between lay a
 phase in which empty shelves were read as low demand. The figures looked excellent, while the
 retailer lost an estimated 340,000 euros of margin (Section 9.6).

@@ -682,7 +682,7 @@ Determine how long a session keeps its context.
 
 ## 7.6 Worked Example — A Context Budget for the Assistant {#sec-context-budget-assistant}
 
-**Context and constraints.** The store assistant was to be extended from the pilot to all 180
+**Context and constraints.** The store assistant was to be extended from the pilot to all 220
 stores, with up to 9,000 questions a day. The first reaction had to appear within three seconds,
 even with a weak connection. The annual budget for operation was 60,000 euros. About 30% of the
 questions were follow-up questions. The handheld devices belong to the store: up to 14 employees use

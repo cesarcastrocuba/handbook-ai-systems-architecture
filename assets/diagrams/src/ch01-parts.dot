@@ -1,6 +1,7 @@
 digraph G { rankdir=LR;
  u [label="People and\ntheir work"];
- subgraph cluster_s { label="AI system"; i [label="Interaction"]; o [class="focal", label="Orchestration"]; k [label="Knowledge\nand data"]; m [label="Models"]; t [label="Tools and\ncore systems"]; }
- c [label="Controls: identity, evaluation,\nguardrails, traces, limits"];
- u -> i; i -> o; o -> k; o -> m; o -> t; c -> o [style=dashed, dir=both];
+ subgraph cluster_s { label="AI system"; i [label="Interaction"]; o [class="focal", label="Orchestration"]; k [label="Knowledge\nand data"]; m [label="Models"]; t [label="Tools and\ncore systems"];
+  c [label="Controls across all parts: identity,\nevaluation, guardrails, traces, limits"]; }
+ u -> i; i -> o; o -> k; o -> m; o -> t;
+ c -> i [style=dashed, arrowhead=none]; c -> o [style=dashed, arrowhead=none]; c -> k [style=dashed, arrowhead=none]; c -> m [style=dashed, arrowhead=none]; c -> t [style=dashed, arrowhead=none];
 }
