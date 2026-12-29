@@ -1,5 +1,5 @@
 {
-  "commit": "34bc68eb5d75624a32989e6643c1e4240c2f4fe6",
+  "commit": "ebd068635ff8d5f0b6d17b4b529e238ec2c7666e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -418,6 +418,9 @@
       "url": "https://learn.microsoft.com/azure/ai-foundry/agents/overview"
     },
     "microsoft-foundry-evaluations": {
+      "aliases": [
+        "Microsoft Foundry evaluations"
+      ],
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Foundry evaluations",
@@ -2645,6 +2648,7 @@
         "architecture"
       ],
       "book_definitions": {
+        "AIE": "The state before a change, measured in the same way as the state after it.",
         "AIS": "The present process or a simple method, with measured results, against which a system is compared."
       },
       "definition": "The measured state before an AI use is introduced, against which its effect is judged.",
@@ -2817,6 +2821,9 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "AIE": "An opposite action that reverses a completed step."
+      },
       "definition": "Opposite actions that reverse the completed steps of a process when a later step fails.",
       "example": {
         "source": "book:AIS:8.5.5",
@@ -2866,6 +2873,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "AIE": "Everything a model receives for one call."
+      },
       "definition": "The complete input of a model for one call, measured in tokens.",
       "example": {
         "source": "book:AIS:7.1.1",
@@ -3333,6 +3343,7 @@
         "ai"
       ],
       "book_definitions": {
+        "AIE": "The measurement of the behaviour of a model-backed component with cases and rates.",
         "AIS": "The planned proof, with cases, of how well a system does its task and where it does not."
       },
       "definition": "Systematic testing of outputs against defined expectations, before release and in operation.",
@@ -3634,6 +3645,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks."
+      },
       "definition": "The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks.",
       "example": {
         "source": "book:AIS:10.1.3",
@@ -4037,6 +4051,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "AIE": "A model that evaluates outputs by stated criteria."
+      },
       "definition": "A language model that assesses the outputs of another system according to a written criterion.",
       "example": {
         "source": "book:AIS:14.3.4",
@@ -4048,6 +4065,9 @@
       "note": "One criterion per call, with definition and borderline examples.",
       "reviewed": "2026-12-29",
       "source": "book:AIS:14.3.4",
+      "synonyms": [
+        "Judge"
+      ],
       "term": "Model judge"
     },
     "nist-acronym": {
@@ -4243,6 +4263,7 @@
         "ai"
       ],
       "book_definitions": {
+        "AIE": "The instructions and materials that are given to a model in text.",
         "AIS": "The input of a model for one call; in this book mostly divided into instruction and other context."
       },
       "definition": "The instruction and context given to a generative model.",
@@ -4630,6 +4651,9 @@
         "ai",
         "architecture"
       ],
+      "book_definitions": {
+        "AIE": "A new version that receives real inputs without its output taking effect."
+      },
       "definition": "Processing of real requests by a new version without anyone seeing its results.",
       "example": {
         "source": "book:AIS:20.4.1",
@@ -4641,12 +4665,18 @@
       "note": "Nobody sees the new version's results.",
       "reviewed": "2026-12-29",
       "source": "book:AIS:20.4.1",
+      "synonyms": [
+        "Shadow"
+      ],
       "term": "Shadow operation"
     },
     "skill": {
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "AIE": "A described procedure that an agent loads when a task requires it."
+      },
       "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
       "example": {
         "source": "book:AIS:7.3.6",
@@ -4952,6 +4982,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "AIE": "The unit of text in which models read, write and are billed.",
         "AIS": "The unit of text that a model reads and writes and for which a provider charges."
       },
       "definition": "The unit in which language models process and bill text.",
@@ -4966,6 +4997,9 @@
         "ai",
         "architecture"
       ],
+      "book_definitions": {
+        "AIE": "A function that a model can propose and that code executes."
+      },
       "definition": "A named function with parameters that a model can propose to call.",
       "example": {
         "source": "book:AIS:8.1.1",
