@@ -779,6 +779,7 @@ for it: "Our best figures were our worst weeks."
 
 ## 9.8 Further Reading
 
+<!-- library:further-reading ch09 -->
 - Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.
 - Makridakis, S., Spiliotis, E. and Assimakopoulos, V. "M5 Accuracy Competition: Results, Findings,
   and Conclusions". *International Journal of Forecasting*, 38(4), 2022.
@@ -795,3 +796,5 @@ for it: "Our best figures were our worst weeks."
   Neural Information Processing Systems 30*, 2017.
 - Athey, S., Keleher, N. and Spiess, J. "Machine Learning Who to Nudge: Causal vs Predictive
   Targeting in a Field Experiment on Student Financial Aid Renewal". arXiv 2310.08672, 2024.
+
+<!-- /library -->

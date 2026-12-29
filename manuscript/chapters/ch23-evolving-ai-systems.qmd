@@ -806,13 +806,17 @@ concerned politeness, and she was right.
 
 ## 23.8 Further Reading
 
+<!-- library:further-reading ch23 -->
 - Kim, H. L. "When the Model Retires: An Empirical Study of LLM Migration in Open-Source
   Applications". arXiv 2609.31288, 2026.
-- Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *NeurIPS*, 2015.
+- Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
+  Information Processing Systems* 28, 2015.
 - Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
 - Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
-- Agentic AI Foundation. *Model Context Protocol Specification*. Version 2026-07-28.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+- Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
+
+<!-- /library -->

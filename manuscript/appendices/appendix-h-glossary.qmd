@@ -11,7 +11,8 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 
 ## H.1 Terms
 
-| Term | Meaning | See |
+<!-- library:glossary terms -->
+| Term | Meaning | Defined in |
 | :--- | :--- | :--- |
 | Acceptance rate | The minimum share of acceptable results, stated together with the size of the sample. | 2.4.2 |
 | Action guardrail | A rule outside the model that evaluates each intended action before the system concerned carries it out. | 15.3.1 |
@@ -170,8 +171,11 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 
 : Terms used in this handbook
 
+<!-- /library -->
+
 ## H.2 Acronyms
 
+<!-- library:glossary acronyms -->
 | Acronym | Meaning | See |
 | :--- | :--- | :--- |
 | A2A | Agent2Agent Protocol | 11.3.2 |
@@ -196,3 +200,5 @@ above all for agents, memory and guardrails. Ask for the meaning before you comp
 | WCAG | Web Content Accessibility Guidelines | 13.5.3 |
 
 : Acronyms used in this handbook
+
+<!-- /library -->

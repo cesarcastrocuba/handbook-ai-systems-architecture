@@ -154,13 +154,13 @@ the world, and it needs a different architecture.
 
 The rule for moving is simple: the model proposes, and a separate safety function decides whether
 motion is allowed. That function is built without machine learning, from sensors, speed limits and
-protective stops. Standards describe it: ISO 10218-1 and ISO 10218-2 for industrial robots, revised
-in 2025, and ISO 3691-4 for driverless industrial trucks. IEC 61508 covers functional safety in
+protective stops. Standards describe it: [ISO 10218-1 and ISO 10218-2]{source=ii-2025-robotics-safety-requirements} for industrial robots, revised
+in 2025, and [ISO 3691-4]{source=iso-3691-4} for driverless industrial trucks. [IEC 61508]{source=iec-61508} covers functional safety in
 general.
 
-The law follows the same line. The Machinery Regulation (EU) 2023/1230 applies from 20 January 2027.
+The law follows the same line. The Machinery [Regulation (EU) 2023/1230]{source=eu-regulation-2023-1230} applies from 20 January 2027.
 It lists safety components with fully or partially self-evolving behaviour using machine learning
-among the high-risk machinery that needs third-party conformity assessment. The AI Act now leaves AI
+among the high-risk machinery that needs third-party conformity assessment. The [AI Act]{source=eu-regulation-2024-1689} now leaves AI
 in machinery to machinery law (Section B of its Annex I). The *Enterprise AI Governance Handbook*
 explains this timetable in {AIG:11.1.4}.
 
@@ -801,6 +801,7 @@ models do. It lay in an interface that had passed on too much.
 
 ## 3.8 Further Reading
 
+<!-- library:further-reading ch03 -->
 - Regulation (EU) 2023/1230 on machinery. 2023.
 - Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
 - Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
@@ -811,3 +812,5 @@ models do. It lay in an interface that had passed on too much.
 - Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
+
+<!-- /library -->

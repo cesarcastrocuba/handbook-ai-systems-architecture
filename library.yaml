@@ -1,0 +1,701 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: AIS
+references:
+  groups:
+    foundations-requirements-and-models:
+    - alammar-2024-hands-large-language
+    - amazon-web-services-2026-customize-model-reinforcement
+    - amazon-web-services-2025-aws-well-architected
+    - anthropic-2024-building-effective-agents
+    - bass-2021-software-architecture-practice
+    - bass-2025-engineering-ai-systems
+    - dettmers-2023-qlora-efficient-finetuning
+    - google-cloud-well-architected-framework
+    - hinton-2015-distilling-knowledge-neural
+    - hu-2022-lora-low-rank
+    - huyen-2025-ai-engineering-building
+    - huyen-2022-designing-machine-learning
+    - iso-iec-25059
+    - iso-iec-5338
+    - kastner-2025-machine-learning-production
+    - lakshmanan-2025-generative-ai-design
+    - lakshmanan-2020-machine-learning-design
+    - lewis-2020-retrieval-augmented-generation
+    - liang-2023-holistic-evaluation-language
+    - microsoft-azure-well-architected
+    - mitchell-2019-model-cards-model
+    - petrov-2023-language-model-tokenizers
+    - ribeiro-2020-beyond-accuracy-behavioral
+    - sculley-2015-hidden-technical-debt
+    - vaswani-2017-attention-is-all
+    - yan-2024-what-we-learned
+    data-retrieval-context-tools-and-prediction:
+    - agent-skills-2026-specification
+    - agentic-ai-foundation-2026-model-context-protocol
+    - amazon-web-services-2026-well-architected-framework
+    - ansari-2024-chronos-learning-language
+    - anthropic-2026-computer-use-tool
+    - anthropic-2025-effective-context-engineering
+    - anthropic-2025-introducing-advanced-tool
+    - anthropic-2024-introducing-contextual-retrieval
+    - anthropic-2026-programmatic-tool-calling
+    - anthropic-2025-writing-effective-tools
+    - athey-2024-machine-learning-who
+    - berryman-2025-prompt-engineering-llms
+    - cormack-2009-reciprocal-rank-fusion
+    - covington-2016-deep-neural-networks
+    - edge-2024-local-global-graph
+    - es-2024-ragas-automated-evaluation
+    - hohpe-2003-enterprise-integration-patterns
+    - hong-2025-context-rot-how
+    - hsieh-2024-ruler-what-s
+    - hyndman-2021-forecasting-principles-practice
+    - iso-iec-5259-series
+    - jones-2025-code-execution-mcp
+    - karpukhin-2020-dense-passage-retrieval
+    - kleppmann-2026-designing-data-intensive
+    - kohavi-2020-trustworthy-online-controlled
+    - kuntz-2025-os-harm-benchmark
+    - liu-2024-lost-middle-how
+    - lundberg-2017-unified-approach-interpreting
+    - makridakis-2022-m5-accuracy-competition
+    - malkov-2020-efficient-robust-approximate
+    - microsoft-2026-agentic-retrieval-azure
+    - newman-2021-building-microservices
+    - nygard-2018-release-it-design
+    - packer-2023-memgpt-towards-llms
+    - sambasivan-2021-everyone-wants-do
+    - schick-2023-toolformer-language-models
+    - thakur-2021-beir-heterogeneous-benchmark
+    - tranquillin-2023-architecting-data-machine
+    - w3c-2021-trace-context
+    - wmlcg-2026-webmcp
+    agents-memory-and-people:
+    - agentic-ai-foundation-2026-agent2agent-a2a-protocol
+    - albada-2025-building-applications-ai
+    - amershi-2019-guidelines-human-ai
+    - anthropic-2026-claude-code-auto
+    - anthropic-2025-how-we-built
+    - bainbridge-1983-ironies-automation
+    - bockeler-2026-harness-engineering-first
+    - bu-inca-2021-trust-or-think
+    - cemri-2025-why-do-multi
+    - conway-1968-how-do-committees
+    - dissanayake-2026-looks-fine-me
+    - dong-2025-memory-injection-attacks
+    - elish-2019-moral-crumple-zones
+    - etsi-2026-en-301-549
+    - google-pair-people-ai-guidebook
+    - hashimoto-2026-my-ai-adoption
+    - hoang-2026-graph-engineering-ai
+    - husain-2026-loop-engineering-is
+    - imda-2026-model-ai-governance
+    - kim-2025-towards-science-scaling
+    - kwa-2025-measuring-ai-ability
+    - lee-2004-trust-automation-designing
+    - lopopolo-2026-harness-engineering-leveraging
+    - luo-2021-characteristics-challenges-low
+    - ma-2026-demystifying-lifecycle-failures
+    - metr-2026-ai-r-d
+    - model-context-protocol-2026-mcp-apps
+    - nist-2025-national-vulnerability-database
+    - openai-2026-voice-agents
+    - opentelemetry-2026-semantic-conventions-genai
+    - ogsp-2025-owasp-top-10
+    - parasuraman-1997-humans-automation-use
+    - park-2023-generative-agents-interactive
+    - passi-2026-oversight-fallacy-why
+    - popoca-moran-2026-latency-speech-recognition
+    - eu-regulation-2016-679
+    - eu-regulation-2024-1689
+    - steinberger-2026-are-we-still
+    - stivers-2009-universals-cultural-variation
+    - tang-2026-characterizing-large-language
+    - w3c-2023-web-content-accessibility
+    - wooldridge-2009-introduction-multiagent-systems
+    - wu-2025-longmemeval-benchmarking-chat
+    - wu-2023-autogen-enabling-next
+    - yao-2023-react-synergizing-reasoning
+    - zetland-2025-microsoft-copilot-studio
+    quality-safety-security-performance-cost-and-reliability:
+    - anthropic-2025-postmortem-three-recent
+    - anthropic-2026-demystifying-evals-ai
+    - beurer-kellner-2025-design-patterns-securing
+    - beyer-2026-site-reliability-engineering
+    - breck-2017-ml-test-score
+    - chen-2023-frugalgpt-how-use
+    - chen-2023-how-is-chatgpt
+    - cottier-2025-llm-inference-prices
+    - datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen
+    - dean-2013-tail-scale
+    - debenedetti-2025-defeating-prompt-injections
+    - etsi-en-304-223
+    - edpb-2024-opinion-28-2024
+    - finops-foundation-2026-ai-finops-overview
+    - focus-specification
+    - gama-2014-survey-concept-drift
+    - google-cloud-2026-unit-economics-agentic
+    - green-software-foundation-2026-sci-ai-specification
+    - greshake-2023-not-what-you
+    - gu-2025-auditing-prompt-caching
+    - info-tech-research-group-2026-overlapping-ai-outages
+    - iso-iec-ts-42119-2
+    - iso-iec-ts-4213
+    - kapoor-2024-ai-agents-that
+    - kapoor-2026-holistic-agent-leaderboard
+    - kwon-2023-efficient-memory-management
+    - leveson-2011-engineering-safer-world
+    - leviathan-2023-fast-inference-transformers
+    - li-2026-decomposing-measuring-evaluation
+    - meta-2025-agents-rule-two
+    - miller-2024-adding-error-bars
+    - mitre-atlas-adversarial-threat
+    - crtbc-2024-moffatt-v-air
+    - morris-2023-text-embeddings-reveal
+    - nasr-2025-attacker-moves-second
+    - nist-2026-design-tenets-agent
+    - nist-2024-artificial-intelligence-risk
+    - nielsen-1993-usability-engineering
+    - ong-2024-routellm-learning-route
+    - ogsp-2026-agent-control-standard
+    - ogsp-2026-owasp-top-10
+    - owasp-foundation-owasp-ai-exchange
+    - owasp-2025-ai-testing
+    - reason-2000-human-error-models
+    - rebedea-2023-nemo-guardrails-toolkit
+    - reddy-2025-echoleak-first-real
+    - eu-regulation-2023-988
+    - rottger-2024-xstest-test-suite
+    - schroeder-2025-vcache-verified-semantic
+    - shankar-2024-who-validates-validators
+    - storment-2023-cloud-finops
+    - trail-of-bits-2025-weaponizing-image-scaling
+    - vassilev-2025-adversarial-machine-learning
+    - willison-2025-lethal-trifecta-ai
+    - yao-2024-bench-benchmark-tool
+    - zheng-2023-judging-llm-as
+    delivery-operation-and-evidence:
+    - en-18286
+    - gebru-2021-datasheets-datasets
+    - iso-iec-24970
+    - kim-2026-when-model-retires
+    - kreuzberger-2023-machine-learning-operations
+    - majors-2026-observability-engineering
+    - nist-2026-si-rmf-2
+    - opentelemetry-semantic-conventions-generative
+    - cyclonedx-machine-learning-bill
+    - shankar-2022-operationalizing-machine-learning
+    - spdx-2024-spdx-specification-3
+    further-standards-and-laws:
+    - eu-directive-2019-882
+    - ietf-2012-rfc-6749-oauth
+    - ietf-2020-rfc-8693-oauth
+    - iso-9241-210
+    - iso-iec-21031
+    - iso-iec-tr-20226
+    - iso-iec-22989
+    - iso-iec-23053
+    - iso-iec-23894
+    - iso-iec-25010
+    - iso-iec-27001
+    - iso-iec-42001
+    - iso-iec-42005
+    - iso-iec-ieee-42010
+    - json-schema-2020-json-schema-specification
+    - ccpa-2026-c2pa-technical-specification
+    - iec-61508
+    - iso-3691-4
+    - ii-2025-robotics-safety-requirements
+    - eu-regulation-2023-1230
+    - eu-regulation-2023-2854
+    documentation-for-the-market-examples:
+    - agentic-commerce-protocol
+    - agent-payments-protocol-ap2
+    - documentation-aws-ai-services
+    - coinbase-2025-x402
+    - documentation-google-ai-services
+    - iptc-digital-source-type
+    - mastercard-2025-agent-pay
+    - meta-2024-video-seal
+    - documentation-microsoft-ai-services
+    - documentation-open-source-ai-projects
+    - openai-agents-sdk
+    - tempo-2026-machine-payments-protocol
+    - universal-commerce-protocol-2026
+    - visa-2025-trusted-agent-protocol
+    - extraction-of-documents
+    - embedding-models
+    - market-web-crawling-extraction
+    - memory-for-agents
+    - assistants-over-documents
+    - market-model-serving-software
+    - market-visual-flow-agent-platforms
+    - vendors-of-services
+    - acp-2026-agentic-commerce-map
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        acceptance-rate: 2.4.2
+        action-guardrail: 15.3.1
+        action-provenance: 16.3.5
+        agent: 10.1.3
+        agent-budget: 10.2.4
+        agent-commerce-protocol: 8.2.6
+        agentic-retrieval: 6.3.6
+        ai-bill-of-materials: 22.2.4
+        ai-incident: 21.5.1
+        ai-system: 1.1.1
+        ai-technical-debt: 23.2.1
+        answer-cache: 17.2.3
+        appropriate-reliance: 13.2.1
+        approval-fatigue: 13.3.3
+        approximate-search: 6.2.3
+        authoritative-source: 5.1.2
+        autonomy-level: 10.4.1
+        base-rate: 15.2.4
+        baseline: 2.1.3, 9.1.2
+        bounded-authority: 10.4.2
+        canary-cases: 19.3.3
+        canary-release: 20.4.2
+        capability-set: 14.5.2
+        cascade: 17.3.3
+        case: 2.4.1
+        chunking: 6.1.2
+        compaction: 7.4.2
+        compensation: 8.5.5, 19.5.4
+        connector: 10.1.6
+        content-credentials: 13.5.6
+        context: 7.1.1
+        context-budget: 7.1.3
+        context-degradation: 7.1.2
+        context-engineering: 10.1.8
+        context-leakage: 7.5.4
+        context-window: 4.1.2
+        contextual-enrichment: 6.1.3
+        contract-at-the-edge-of-the-model: 1.2.3
+        control-loop: 10.2.1
+        correlated-failure: 19.1.4
+        cost-of-a-solved-case: 18.2.2
+        cumulative-limit: 15.3.2
+        data-contract: 5.1.3
+        data-minimization-for-prompts: 16.4.1
+        degradation-level: 15.4.2
+        delegated-access: 16.3.2
+        derived-data: 5.3.5
+        deterministic-part: 1.1.3
+        distillation: 4.5.4
+        drift: 19.3.1
+        durable-execution: 19.5.1
+        egress-control: 16.2.5
+        embedding: 6.2.1
+        error-amplification: 11.5.2
+        error-budget: 19.4.3
+        error-cost: 2.2.4
+        evaluation: '14.1'
+        evaluation-awareness: 15.5.6
+        evaluation-plan: 14.1.5
+        evidence-file: 22.5.1
+        exclusion-criterion: 4.2.1
+        failover-exercise: 19.2.5
+        feature: 5.3.1
+        feature-store: 5.3.2
+        feedback-loop: 5.5.4, 23.2.2
+        freshness: 6.5.2
+        graph-engineering: 10.1.8
+        grounded-answer: 3.3.2, 6.5.3
+        guardrail: 15.2, 15.3
+        handover-package: 13.4.2
+        hard-limit: 2.3.3
+        harm-catalogue: 15.1.2
+        harness: 10.1.3
+        hidden-consumption: 18.1.3
+        hybrid-search: 6.3.2
+        idempotency: 8.5.2
+        identity-propagation: 8.3.3
+        index-version: 20.2.4
+        information-flow-control: 16.2.4
+        instruction: 7.2.1
+        judge-calibration: 14.3.5
+        knowledge-graph: 6.4.3
+        latency-budget: 17.1.3
+        layered-safety: 15.1.5
+        lineage: 5.4.3
+        loop-engineering: 10.1.8
+        memory: 12.1.1
+        memory-poisoning: 12.5.3
+        model-card: 22.2.1
+        model-fallback: 19.2.3
+        model-judge: 14.3.4
+        model-free-mode: 19.2.4
+        non-goal: 2.1.4
+        offline-and-online-evaluation: 14.1.2
+        oversight-point: 13.3.1
+        paired-comparison: 14.5.3, 23.1.4
+        pattern: 3.1.1
+        plausible-error: 1.2.4
+        prefix-caching: 17.2.2
+        probabilistic-forecast: 9.1.4
+        probabilistic-part: 1.1.3
+        programmatic-tool-calling: 8.1.6
+        prompt: 7.1, 7.2
+        prompt-injection: 16.2.1
+        prompt-migration: 23.1.3
+        quality-gate: 14.5.1, 20.3.2
+        quality-scenario: 2.3.2
+        quota: 17.4.2
+        reasoning-model: 4.1.3
+        record: 22.3.1
+        red-teaming: 15.5.2
+        regression-set: 14.5.2
+        reinforcement-tuning: 4.5.1
+        release-bundle: 20.2.2
+        reranker: 6.3.3
+        retention-schedule: 16.5.2, 22.3.3
+        retrieval: 3.3.2, 6
+        return-path: 13.4.4
+        rollback: 20.5.1
+        routing: 3.4.2, 17.3.2
+        safe-state: 15.4.1
+        screen-operating-agent: 8.4.6
+        segment: 2.4.3, 23.1.4
+        service-level: 19.4.1
+        shadow-operation: 20.4.1
+        skill: 7.3.6
+        smallest-sufficient-model: 4.2.4
+        source: 5.1.1
+        staircase: 3.5.1
+        state-machine: 12.2.3
+        step-up-confirmation: 16.3.4
+        stop-switch: 15.4.4
+        structured-memory: 12.3.1
+        substantial-modification: 22.4.4
+        synthetic-case: 14.2.4
+        system-boundary: 1.1.5
+        system-card: 1.5.4, 22.2.2
+        tail-latency: 17.1.4
+        task-budget: 18.5.2
+        task-quality: 1.3.2
+        telemetry-adapter: 21.2.3
+        termination-condition: 10.2.2
+        threshold: 2.2.5, 9.3.2
+        token: 4.1.2
+        tool: 8.1.1
+        tool-double: 20.1.4
+        tool-gateway: 8.3.1
+        trace: 21.1.1
+        tuning: 3.3.3, 4.5
+        uplift-model: 9.2.6
+        vector-store: 5.3.3
+        visual-platform: 10.1.6
+        voice-assistant: 13.1.6
+        workflow: 10.1.1
+      caption: Terms used in this handbook
+    acronyms:
+      columns:
+      - Acronym
+      - Meaning
+      - See
+      terms:
+        a2a-acronym: 11.3.2
+        ann-acronym: 6.2.3
+        bm25-acronym: 6.3.1
+        edpb-acronym: 16.5.4
+        etsi-acronym: 16.1.4
+        focus-acronym: 18.4.1
+        gdpr-acronym: 12.5.1, 16.5
+        hnsw-acronym: 6.2.3
+        imda-acronym: '13.8'
+        llm-acronym: 4.1.1
+        lora-acronym: 4.5.1
+        mast-acronym: 11.5.1
+        mcp-acronym: '8.2'
+        ml-acronym: 3.2.2
+        mlops-acronym: '20.8'
+        nist-acronym: '15.8'
+        owasp-acronym: 16.1.4
+        rag-acronym: 3.3.2, 6
+        spdx-acronym: 22.2.4
+        wcag-acronym: 13.5.3
+      caption: Acronyms used in this handbook
+further_reading:
+  groups:
+    ch01:
+    - huyen-2025-ai-engineering-building
+    - kastner-2025-machine-learning-production
+    - bass-2025-engineering-ai-systems
+    - bass-2021-software-architecture-practice
+    - yan-2024-what-we-learned
+    - amazon-web-services-2025-aws-well-architected
+    - google-cloud-well-architected-framework
+    - microsoft-azure-well-architected
+    - iso-iec-5338
+    - iso-iec-25059
+    - sculley-2015-hidden-technical-debt
+    - mitchell-2019-model-cards-model
+    ch02:
+    - huyen-2025-ai-engineering-building
+    - huyen-2022-designing-machine-learning
+    - kastner-2025-machine-learning-production
+    - bass-2021-software-architecture-practice
+    - iso-iec-25059
+    - ribeiro-2020-beyond-accuracy-behavioral
+    ch03:
+    - eu-regulation-2023-1230
+    - lakshmanan-2025-generative-ai-design
+    - lakshmanan-2020-machine-learning-design
+    - anthropic-2024-building-effective-agents
+    - lewis-2020-retrieval-augmented-generation
+    - yan-2024-what-we-learned
+    - huyen-2025-ai-engineering-building
+    - huyen-2022-designing-machine-learning
+    ch04:
+    - huyen-2025-ai-engineering-building
+    - alammar-2024-hands-large-language
+    - vaswani-2017-attention-is-all
+    - hu-2022-lora-low-rank
+    - dettmers-2023-qlora-efficient-finetuning
+    - hinton-2015-distilling-knowledge-neural
+    - liang-2023-holistic-evaluation-language
+    - petrov-2023-language-model-tokenizers
+    - bass-2025-engineering-ai-systems
+    - amazon-web-services-2026-customize-model-reinforcement
+    ch05:
+    - sambasivan-2021-everyone-wants-do
+    - huyen-2022-designing-machine-learning
+    - kleppmann-2026-designing-data-intensive
+    - tranquillin-2023-architecting-data-machine
+    - lakshmanan-2020-machine-learning-design
+    - iso-iec-5259-series
+    - sculley-2015-hidden-technical-debt
+    ch06:
+    - lewis-2020-retrieval-augmented-generation
+    - karpukhin-2020-dense-passage-retrieval
+    - thakur-2021-beir-heterogeneous-benchmark
+    - cormack-2009-reciprocal-rank-fusion
+    - malkov-2020-efficient-robust-approximate
+    - edge-2024-local-global-graph
+    - anthropic-2024-introducing-contextual-retrieval
+    - es-2024-ragas-automated-evaluation
+    - alammar-2024-hands-large-language
+    - lakshmanan-2025-generative-ai-design
+    - amazon-web-services-2026-well-architected-framework
+    - microsoft-2026-agentic-retrieval-azure
+    ch07:
+    - anthropic-2025-effective-context-engineering
+    - berryman-2025-prompt-engineering-llms
+    - liu-2024-lost-middle-how
+    - hong-2025-context-rot-how
+    - hsieh-2024-ruler-what-s
+    - packer-2023-memgpt-towards-llms
+    - huyen-2025-ai-engineering-building
+    - agent-skills-2026-specification
+    ch08:
+    - hohpe-2003-enterprise-integration-patterns
+    - agentic-ai-foundation-2026-model-context-protocol
+    - anthropic-2025-writing-effective-tools
+    - anthropic-2025-introducing-advanced-tool
+    - schick-2023-toolformer-language-models
+    - newman-2021-building-microservices
+    - nygard-2018-release-it-design
+    - w3c-2021-trace-context
+    - anthropic-2026-computer-use-tool
+    - kuntz-2025-os-harm-benchmark
+    - anthropic-2026-programmatic-tool-calling
+    - jones-2025-code-execution-mcp
+    - wmlcg-2026-webmcp
+    ch09:
+    - hyndman-2021-forecasting-principles-practice
+    - makridakis-2022-m5-accuracy-competition
+    - ansari-2024-chronos-learning-language
+    - covington-2016-deep-neural-networks
+    - kohavi-2020-trustworthy-online-controlled
+    - huyen-2022-designing-machine-learning
+    - lakshmanan-2020-machine-learning-design
+    - lundberg-2017-unified-approach-interpreting
+    - athey-2024-machine-learning-who
+    ch10:
+    - anthropic-2024-building-effective-agents
+    - yao-2023-react-synergizing-reasoning
+    - albada-2025-building-applications-ai
+    - kwa-2025-measuring-ai-ability
+    - metr-2026-ai-r-d
+    - ogsp-2025-owasp-top-10
+    - imda-2026-model-ai-governance
+    - lakshmanan-2025-generative-ai-design
+    - tang-2026-characterizing-large-language
+    - ma-2026-demystifying-lifecycle-failures
+    - nist-2025-national-vulnerability-database
+    - zetland-2025-microsoft-copilot-studio
+    - luo-2021-characteristics-challenges-low
+    ch11:
+    - cemri-2025-why-do-multi
+    - kim-2025-towards-science-scaling
+    - anthropic-2025-how-we-built
+    - agentic-ai-foundation-2026-agent2agent-a2a-protocol
+    - wu-2023-autogen-enabling-next
+    - albada-2025-building-applications-ai
+    - conway-1968-how-do-committees
+    - wooldridge-2009-introduction-multiagent-systems
+    - opentelemetry-2026-semantic-conventions-genai
+    ch12:
+    - packer-2023-memgpt-towards-llms
+    - park-2023-generative-agents-interactive
+    - wu-2025-longmemeval-benchmarking-chat
+    - dong-2025-memory-injection-attacks
+    - ogsp-2025-owasp-top-10
+    - eu-regulation-2016-679: Articles 5, 9, 15 to 17 and 25.
+    - kleppmann-2026-designing-data-intensive
+    - anthropic-2025-effective-context-engineering
+    ch13:
+    - ccpa-2026-c2pa-technical-specification
+    - amershi-2019-guidelines-human-ai
+    - google-pair-people-ai-guidebook
+    - parasuraman-1997-humans-automation-use
+    - lee-2004-trust-automation-designing
+    - bainbridge-1983-ironies-automation
+    - bu-inca-2021-trust-or-think
+    - dissanayake-2026-looks-fine-me
+    - passi-2026-oversight-fallacy-why
+    - elish-2019-moral-crumple-zones
+    - anthropic-2026-claude-code-auto
+    - eu-regulation-2024-1689: Articles 5, 14, 50 and 86.
+    - w3c-2023-web-content-accessibility
+    - etsi-2026-en-301-549
+    - openai-2026-voice-agents
+    - popoca-moran-2026-latency-speech-recognition
+    - stivers-2009-universals-cultural-variation
+    - model-context-protocol-2026-mcp-apps
+    ch14:
+    - huyen-2025-ai-engineering-building
+    - yan-2024-what-we-learned
+    - anthropic-2026-demystifying-evals-ai
+    - zheng-2023-judging-llm-as
+    - shankar-2024-who-validates-validators
+    - yao-2024-bench-benchmark-tool
+    - miller-2024-adding-error-bars
+    - ribeiro-2020-beyond-accuracy-behavioral
+    - liang-2023-holistic-evaluation-language
+    - breck-2017-ml-test-score
+    - iso-iec-ts-42119-2
+    - iso-iec-ts-4213
+    - iso-iec-25059
+    - owasp-2025-ai-testing
+    ch15:
+    - lakshmanan-2025-generative-ai-design
+    - nist-2024-artificial-intelligence-risk
+    - ogsp-2026-owasp-top-10
+    - ogsp-2026-agent-control-standard
+    - owasp-2025-ai-testing
+    - nasr-2025-attacker-moves-second
+    - rottger-2024-xstest-test-suite
+    - rebedea-2023-nemo-guardrails-toolkit
+    - beurer-kellner-2025-design-patterns-securing
+    - reason-2000-human-error-models
+    - leveson-2011-engineering-safer-world
+    - crtbc-2024-moffatt-v-air
+    - eu-regulation-2023-988
+    - eu-regulation-2024-1689: Article 14.
+    - ogsp-2025-owasp-top-10: ASI10 Rogue Agents.
+    - li-2026-decomposing-measuring-evaluation
+    ch16:
+    - ogsp-2026-owasp-top-10
+    - ogsp-2025-owasp-top-10
+    - owasp-foundation-owasp-ai-exchange
+    - mitre-atlas-adversarial-threat
+    - vassilev-2025-adversarial-machine-learning
+    - nist-2026-design-tenets-agent
+    - etsi-en-304-223
+    - greshake-2023-not-what-you
+    - beurer-kellner-2025-design-patterns-securing
+    - debenedetti-2025-defeating-prompt-injections
+    - reddy-2025-echoleak-first-real
+    - willison-2025-lethal-trifecta-ai
+    - meta-2025-agents-rule-two
+    - trail-of-bits-2025-weaponizing-image-scaling
+    - morris-2023-text-embeddings-reveal
+    - edpb-2024-opinion-28-2024
+    - datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen
+    - eu-regulation-2016-679: Articles 5, 17, 22, 25 and 35.
+    ch17:
+    - huyen-2025-ai-engineering-building
+    - bass-2025-engineering-ai-systems
+    - nielsen-1993-usability-engineering
+    - dean-2013-tail-scale
+    - chen-2023-frugalgpt-how-use
+    - ong-2024-routellm-learning-route
+    - schroeder-2025-vcache-verified-semantic
+    - gu-2025-auditing-prompt-caching
+    - kwon-2023-efficient-memory-management
+    - leviathan-2023-fast-inference-transformers
+    - amazon-web-services-2025-aws-well-architected
+    - microsoft-azure-well-architected
+    ch18:
+    - storment-2023-cloud-finops
+    - finops-foundation-2026-ai-finops-overview
+    - focus-specification
+    - google-cloud-2026-unit-economics-agentic
+    - amazon-web-services-2025-aws-well-architected
+    - cottier-2025-llm-inference-prices
+    - chen-2023-frugalgpt-how-use
+    - kapoor-2024-ai-agents-that
+    - kapoor-2026-holistic-agent-leaderboard
+    - huyen-2025-ai-engineering-building
+    - iso-iec-21031
+    - iso-iec-tr-20226
+    - green-software-foundation-2026-sci-ai-specification
+    ch19:
+    - nygard-2018-release-it-design
+    - beyer-2026-site-reliability-engineering
+    - kastner-2025-machine-learning-production
+    - bass-2025-engineering-ai-systems
+    - sculley-2015-hidden-technical-debt
+    - gama-2014-survey-concept-drift
+    - chen-2023-how-is-chatgpt
+    - anthropic-2025-postmortem-three-recent
+    - info-tech-research-group-2026-overlapping-ai-outages
+    - amazon-web-services-2025-aws-well-architected
+    - google-cloud-well-architected-framework
+    ch20:
+    - huyen-2022-designing-machine-learning
+    - bass-2025-engineering-ai-systems
+    - breck-2017-ml-test-score
+    - kreuzberger-2023-machine-learning-operations
+    - shankar-2022-operationalizing-machine-learning
+    - kim-2026-when-model-retires
+    - iso-iec-5338
+    - etsi-en-304-223
+    - google-cloud-well-architected-framework
+    ch21:
+    - beyer-2026-site-reliability-engineering
+    - majors-2026-observability-engineering
+    - opentelemetry-semantic-conventions-generative
+    - shankar-2024-who-validates-validators
+    - shankar-2022-operationalizing-machine-learning
+    - huyen-2025-ai-engineering-building
+    - eu-regulation-2024-1689: Article 73.
+    - ogsp-2025-owasp-top-10
+    ch22:
+    - eu-regulation-2024-1689: Articles 9 to 19, 25, 26, 43 and 53 and Annexes IV and XII.
+    - en-18286
+    - iso-iec-24970
+    - mitchell-2019-model-cards-model
+    - gebru-2021-datasheets-datasets
+    - nist-2024-artificial-intelligence-risk
+    - nist-2026-si-rmf-2
+    - kastner-2025-machine-learning-production
+    - spdx-2024-spdx-specification-3
+    - cyclonedx-machine-learning-bill
+    ch23:
+    - kim-2026-when-model-retires
+    - sculley-2015-hidden-technical-debt
+    - shankar-2022-operationalizing-machine-learning
+    - gama-2014-survey-concept-drift
+    - kwa-2025-measuring-ai-ability
+    - metr-2026-ai-r-d
+    - huyen-2025-ai-engineering-building
+    - agentic-ai-foundation-2026-model-context-protocol

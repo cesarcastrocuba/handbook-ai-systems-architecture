@@ -268,7 +268,7 @@ questions be asked without new code?
 
 | Kind | Examples | Note |
 | :--- | :--- | :--- |
-| Common format | OpenTelemetry semantic conventions for generative AI | Status Development; names may still change (Section 21.2.2) |
+| Common format | [OpenTelemetry semantic conventions for generative AI]{source=opentelemetry-semantic-conventions-generative} | Status Development; names may still change (Section 21.2.2) |
 | Specialized, open source | Arize Phoenix, Langfuse, MLflow, OpenLIT | Can run in your own environment |
 | Specialized, as a service | Datadog LLM Observability, LangSmith, Weights & Biases Weave | Search, comparison and assessment of cases |
 | Of a cloud platform | Evaluation and tracing in Amazon Bedrock, Gemini Enterprise Agent Platform and Microsoft Foundry | Close to the models of that cloud |
@@ -600,7 +600,7 @@ cause damage or almost cause it.
 **What it includes.** Classes by effect, as in the rest of the enterprise, with examples from AI.
 Wrong statements on which many people relied. Disadvantage for a group. Disclosure of foreign data.
 Actions without a mandate. Near misses are included, since they cost nothing. Certain incidents have
-to be reported by law. For high-risk systems, the AI Act provides for periods of between 2 and 15
+to be reported by law. For high-risk systems, the [AI Act]{source=eu-regulation-2024-1689} provides for periods of between 2 and 15
 days, according to severity. The *Enterprise AI Governance Handbook* deals with these duties and
 their dates in {AIG:21.5.3}. The procedure is the same as for other incidents (compare {SA:14.3}),
 and only the questions differ.
@@ -811,13 +811,17 @@ minute. Nobody ordered a dinner this time.
 
 ## 21.8 Further Reading
 
+<!-- library:further-reading ch21 -->
 - Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
 - Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
-- OpenTelemetry. *Semantic Conventions for Generative AI*. Version 0.1.0 (Development status),
-  November 2026.
+- OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
+  Foundation, in development.
 - Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs
   with Human Preferences". *UIST*, 2024.
 - Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
-- Regulation (EU) 2024/1689. *Artificial Intelligence Act*, Article 73.
-- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Article 73.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+
+<!-- /library -->

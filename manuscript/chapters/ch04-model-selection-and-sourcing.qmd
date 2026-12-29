@@ -835,6 +835,7 @@ they were.
 
 ## 4.8 Further Reading
 
+<!-- library:further-reading ch04 -->
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and
   Generation*. O'Reilly Media, 2024.
@@ -854,3 +855,5 @@ they were.
   Essentials*. Addison-Wesley, 2025.
 - Amazon Web Services. "Customize a model with reinforcement fine-tuning in Amazon Bedrock".
   Documentation, 2026.
+
+<!-- /library -->

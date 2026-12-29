@@ -790,19 +790,24 @@ one point. It is a true one. The employee who had sent the screenshots was invit
 
 ## 20.8 Further Reading
 
-- Huyen, C. *Designing Machine Learning Systems*. O'Reilly, 2022.
+<!-- library:further-reading ch20 -->
+- Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
   Essentials*. Addison-Wesley, 2025.
 - Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt
-  Reduction". *IEEE Big Data*, 2017.
+  Reduction". *IEEE International Conference on Big Data*, 2017.
 - Kreuzberger, D., Kühl, N. and Hirschl, S. "Machine Learning Operations (MLOps): Overview,
   Definition, and Architecture". *IEEE Access*, 2023.
 - Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.
 - Kim, H. L. "When the Model Retires: An Empirical Study of LLM Migration in Open-Source
   Applications". arXiv 2609.31288, 2026.
-- ISO/IEC 5338:2023. *Information Technology: Artificial Intelligence: AI System Life Cycle
-  Processes*.
-- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence: Baseline Cyber Security Requirements
-  for AI Models and Systems*. 2025.
-- Google Cloud. *Well-Architected Framework: AI and ML Perspective*.
-- Section 20.2 in the data trilogy: *Data Engineering Handbook*, [Section 22.3, Re-Indexing and Embedding Model Changes]({DE:22.3}).
+- ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
+  processes*.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
+- Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
+
+<!-- /library -->
+
+- Section 20.2 in the data trilogy: *Data Engineering Handbook*, [Section 22.3, Re-Indexing and
+  Embedding Model Changes]({DE:22.3}).

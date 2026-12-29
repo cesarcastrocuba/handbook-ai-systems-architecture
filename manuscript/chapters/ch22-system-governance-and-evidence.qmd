@@ -18,7 +18,7 @@ fourteen months.
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Documentation is written after the development or before the audit.
 - An authority, customer or auditor may ask how a system decides.
-- A system may be high-risk under the AI Act, or a customer uses it for such a purpose.
+- A system may be high-risk under the [AI Act]{source=eu-regulation-2024-1689}, or a customer uses it for such a purpose.
 - Nobody can say for how long logs are kept and why.
 - Several departments ask for the same information in different forms.
 :::
@@ -130,7 +130,7 @@ from one common set of facts.
 **Purpose.** It avoids contradictions between documents and multiple work.
 
 **What it includes.** A collection of statements with identifiers, sources and dates. Views on it
-for the AI Act, data protection, information security, customers and works council. A table that
+for the [AI Act]{source=eu-regulation-2024-1689}, data protection, information security, customers and works council. A table that
 shows which statement fulfils which requirement. The *Enterprise AI Governance Handbook* describes
 the common controls behind it in {AIG:10.5.3}. The view adds an order and wording but no facts. If a
 fact changes, all the views become new. {SA:4.9} describes the general principle of evidence that is
@@ -185,7 +185,7 @@ group, limits and risks.
 statement of results for different groups and conditions and not only on average. For purchased
 models, the provider supplies the card. It is read with three questions: what was tested that
 resembles our use? What is expressly excluded? What is missing? For models of one's own, the
-enterprise writes it. Under the AI Act, providers of general-purpose models have to give information
+enterprise writes it. Under the [AI Act]{source=eu-regulation-2024-1689}, providers of general-purpose models have to give information
 to those who build systems with them. It covers capabilities, limits and technical conditions. This
 information belongs in the file.
 
@@ -249,8 +249,8 @@ and libraries of a system with version and origin.
 **Purpose.** It answers questions across many systems within minutes.
 
 **What it includes.** For each part, name, version, supplier, licence, checksum and end date.
-Established formats for software have been extended for this purpose, such as the AI profile of SPDX
-3.0 and the model descriptions in CycloneDX. The list arises in the pipeline from the bundle. It is
+Established formats for software have been extended for this purpose, such as the AI profile of [SPDX]{source=spdx-2024-spdx-specification-3}
+3.0 and the model descriptions in [CycloneDX]{source=cyclonedx-machine-learning-bill}. The list arises in the pipeline from the bundle. It is
 collected centrally, so that a query across all uses is possible. The typical questions: where is
 this model used? Which systems contain this library with its new weakness? What ends in March?
 {SEC:20.4}
@@ -346,10 +346,10 @@ during the entire life of the system.
 
 **Purpose.** It makes sure that risks, changes and supervision can be reconstructed.
 
-**What it includes.** For high-risk systems, the AI Act demands automatic recording. It must allow
+**What it includes.** For high-risk systems, the [AI Act]{source=eu-regulation-2024-1689} demands automatic recording. It must allow
 situations of risk to be recognized, operation to be monitored and the system to be observed after
 its introduction. In practice, five groups: use of the system, decisions with inputs, interventions
-by people, changes of version, faults and stops. A common standard for this, ISO/IEC 24970 on
+by people, changes of version, faults and stops. A common standard for this, [ISO/IEC 24970]{source=iso-iec-24970} on
 logging in AI systems, had been approved and was under publication at the end of 2026. The model in
 it is useful for other systems as well. For agents, each action with an effect is added, with its
 mandate.
@@ -445,7 +445,7 @@ Choose where records are stored.
 If a system counts as high-risk, requirements become design tasks. This section translates them for
 the person who has to build. It does not replace legal advice.
 
-At enterprise level, the *Enterprise AI Governance Handbook* covers the AI Act, its risk classes and
+At enterprise level, the *Enterprise AI Governance Handbook* covers the [AI Act]{source=eu-regulation-2024-1689}, its risk classes and
 its amended timetable in {AIG:11.1}.
 
 ![Figure 22.4 — Each legal requirement becomes a property of the design and a piece of evidence](../../assets/diagrams/rendered/ch22-requirements.png){#fig-22-4 width="100%"}
@@ -453,7 +453,7 @@ its amended timetable in {AIG:11.1}.
 ### 22.4.1 Who Has Which Role
 
 **Definition.** The regulatory role states whether an enterprise is the provider or the deployer of
-a system in the sense of the AI Act.
+a system in the sense of the [AI Act]{source=eu-regulation-2024-1689}.
 
 **Purpose.** It decides who has to build and prove, and who has to use correctly and supervise.
 
@@ -479,7 +479,7 @@ place in the design and a proof.
 
 **What it includes.** The table for Articles 9 to 15. For each line, one or more building blocks
 from the earlier chapters. The proof should arise from operation and not be written separately.
-Where harmonized standards exist, they are the simplest path. At the end of 2026, EN 18286 on
+Where harmonized standards exist, they are the simplest path. At the end of 2026, [EN 18286]{source=en-18286} on
 quality management is available and covers Article 17. Others are still being prepared. The most
 demanding requirement is usually data and not technology. It is therefore examined first.
 
@@ -807,18 +807,24 @@ done that, since her own authority was just introducing an assistant.
 
 ## 22.8 Further Reading
 
-- Regulation (EU) 2024/1689. *Artificial Intelligence Act*, as amended by Regulation (EU) 2026/1744,
-  Articles 9 to 19, 25, 26, 43 and 53 and Annexes IV and XII.
-- EN 18286:2026. *Artificial Intelligence: Quality Management System for EU AI Act Regulatory
-  Purposes*.
-- ISO/IEC 24970. *Artificial Intelligence: AI System Logging*. Approved, under publication in
+<!-- library:further-reading ch22 -->
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 9 to
+  19, 25, 26, 43 and 53 and Annexes IV and XII.
+- EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
+  Purposes*. CEN and CENELEC.
+- ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication in
   December 2026.
-- Mitchell, M. et al. "Model Cards for Model Reporting". *FAT\* '19*, 2019.
+- Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on Fairness,
+  Accountability, and Transparency (FAT\*)*, 2019.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
-- NIST. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence
-  Profile*. NIST AI 600-1, 2024.
-- NIST. *Super Intelligence Risk Management Framework (SI RMF) 2.0*. SP 2400-101, initial public
-  draft, December 2026. Planned successor of the AI Risk Management Framework.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management
+  Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+- National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
+  draft, December 2026.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
-- OWASP Foundation. *CycloneDX: Machine Learning Bill of Materials*.
+- CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and
+  later.
+
+<!-- /library -->

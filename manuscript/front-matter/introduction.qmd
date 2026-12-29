@@ -200,7 +200,7 @@ fixed:
 
 - The retailer sells through about 180 own stores with 7,200 employees, a web shop, a mobile app and
   a marketplace. It works in nine countries and supplies 62 franchise stores.
-- It operates in the European Union, so the AI Act, data protection law and the rights of employee
+- It operates in the European Union, so the [AI Act]{source=eu-regulation-2024-1689}, data protection law and the rights of employee
   representatives apply.
 - Its enterprise AI practice is described in the *Enterprise AI Governance Handbook*. Uses have been
   funded, tiers assigned and a shared platform with a gateway and an evaluation service exists or is

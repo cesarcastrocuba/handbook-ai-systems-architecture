@@ -1,0 +1,3142 @@
+{
+  "commit": "ad1e496e2523c2d96a97fea3c9c674915925faac",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {},
+  "schema_version": "1.0",
+  "sources": {
+    "acp-2026-agentic-commerce-map": {
+      "citation": "Agentic Commerce Protocol information site. \"Agentic Commerce: A Map of Protocols, 2024-2026\". 2026.",
+      "kind": "article",
+      "title": "Agentic Commerce: A Map of Protocols, 2024-2026",
+      "year": 2026
+    },
+    "agent-payments-protocol-ap2": {
+      "aliases": [
+        "AP2"
+      ],
+      "citation": "Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).",
+      "kind": "specification",
+      "label": "Agent Payments Protocol (AP2)"
+    },
+    "agent-skills-2026-specification": {
+      "citation": "Agent Skills. *Specification*. agentskills.io, consulted December 2026.",
+      "kind": "specification",
+      "label": "Agent Skills specification",
+      "title": "Specification",
+      "year": 2026
+    },
+    "agentic-ai-foundation-2026-agent2agent-a2a-protocol": {
+      "aliases": [
+        "Agent2Agent",
+        "A2A protocol",
+        "Agent2Agent Protocol"
+      ],
+      "citation": "Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.",
+      "kind": "specification",
+      "label": "Agent2Agent (A2A) Protocol",
+      "title": "Agent2Agent (A2A) Protocol",
+      "year": 2026
+    },
+    "agentic-ai-foundation-2026-model-context-protocol": {
+      "aliases": [
+        "MCP specification"
+      ],
+      "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
+      "kind": "specification",
+      "label": "Model Context Protocol",
+      "title": "Model Context Protocol Specification",
+      "year": 2026
+    },
+    "agentic-commerce-protocol": {
+      "citation": "Agentic Commerce Protocol. Specification, OpenAI and Stripe.",
+      "kind": "specification",
+      "label": "Agentic Commerce Protocol"
+    },
+    "alammar-2024-hands-large-language": {
+      "citation": "Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and Generation*. O'Reilly Media, 2024.",
+      "kind": "book",
+      "title": "Hands-On Large Language Models: Language Understanding and Generation",
+      "year": 2024
+    },
+    "albada-2025-building-applications-ai": {
+      "citation": "Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Building Applications with AI Agents",
+      "year": 2025
+    },
+    "amazon-web-services-2025-aws-well-architected": {
+      "aliases": [
+        "Generative AI Lens"
+      ],
+      "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
+      "kind": "framework",
+      "label": "AWS Well-Architected Generative AI Lens",
+      "title": "AWS Well-Architected Framework: Generative AI Lens",
+      "year": 2025
+    },
+    "amazon-web-services-2026-customize-model-reinforcement": {
+      "citation": "Amazon Web Services. \"Customize a model with reinforcement fine-tuning in Amazon Bedrock\". Documentation, 2026.",
+      "kind": "documentation",
+      "title": "Customize a model with reinforcement fine-tuning in Amazon Bedrock",
+      "year": 2026
+    },
+    "amazon-web-services-2026-well-architected-framework": {
+      "citation": "Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05. 2026.",
+      "kind": "framework",
+      "label": "AWS Well-Architected Agentic AI Lens",
+      "title": "Well-Architected Framework: Agentic AI Lens",
+      "year": 2026
+    },
+    "amershi-2019-guidelines-human-ai": {
+      "citation": "Amershi, S. et al. \"Guidelines for Human-AI Interaction\". *CHI Conference on Human Factors in Computing Systems*, 2019.",
+      "kind": "article",
+      "title": "Guidelines for Human-AI Interaction",
+      "year": 2019
+    },
+    "ansari-2024-chronos-learning-language": {
+      "citation": "Ansari, A. F. et al. \"Chronos: Learning the Language of Time Series\". *Transactions on Machine Learning Research*, 2024.",
+      "kind": "article",
+      "title": "Chronos: Learning the Language of Time Series",
+      "year": 2024
+    },
+    "anthropic-2024-building-effective-agents": {
+      "citation": "Anthropic. \"Building Effective Agents\". Anthropic Engineering, December 2024.",
+      "kind": "article",
+      "title": "Building Effective Agents",
+      "year": 2024
+    },
+    "anthropic-2024-introducing-contextual-retrieval": {
+      "citation": "Anthropic. \"Introducing Contextual Retrieval\". 2024.",
+      "kind": "article",
+      "title": "Introducing Contextual Retrieval",
+      "year": 2024
+    },
+    "anthropic-2025-effective-context-engineering": {
+      "citation": "Anthropic. \"Effective Context Engineering for AI Agents\". 2025.",
+      "kind": "article",
+      "title": "Effective Context Engineering for AI Agents",
+      "year": 2025
+    },
+    "anthropic-2025-how-we-built": {
+      "citation": "Anthropic. \"How We Built Our Multi-Agent Research System\". 2025.",
+      "kind": "article",
+      "title": "How We Built Our Multi-Agent Research System",
+      "year": 2025
+    },
+    "anthropic-2025-introducing-advanced-tool": {
+      "citation": "Anthropic. \"Introducing Advanced Tool Use on the Claude Developer Platform\". 2025.",
+      "kind": "article",
+      "title": "Introducing Advanced Tool Use on the Claude Developer Platform",
+      "year": 2025
+    },
+    "anthropic-2025-postmortem-three-recent": {
+      "citation": "Anthropic. \"A Postmortem of Three Recent Issues\". September 2025.",
+      "kind": "article",
+      "title": "A Postmortem of Three Recent Issues",
+      "year": 2025
+    },
+    "anthropic-2025-writing-effective-tools": {
+      "citation": "Anthropic. \"Writing Effective Tools for Agents — with Agents\". 2025.",
+      "kind": "article",
+      "title": "Writing Effective Tools for Agents — with Agents",
+      "year": 2025
+    },
+    "anthropic-2026-claude-code-auto": {
+      "citation": "Anthropic. \"Claude Code Auto Mode\". March 2026.",
+      "kind": "article",
+      "title": "Claude Code Auto Mode",
+      "year": 2026
+    },
+    "anthropic-2026-computer-use-tool": {
+      "citation": "Anthropic. \"Computer use tool\". Claude documentation, consulted December 2026.",
+      "kind": "article",
+      "title": "Computer use tool",
+      "year": 2026
+    },
+    "anthropic-2026-demystifying-evals-ai": {
+      "citation": "Anthropic. \"Demystifying Evals for AI Agents\". January 2026.",
+      "kind": "article",
+      "title": "Demystifying Evals for AI Agents",
+      "year": 2026
+    },
+    "anthropic-2026-programmatic-tool-calling": {
+      "citation": "Anthropic. \"Programmatic tool calling\". Claude Platform documentation, 2026.",
+      "kind": "article",
+      "title": "Programmatic tool calling",
+      "year": 2026
+    },
+    "assistants-over-documents": {
+      "citation": "Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.",
+      "kind": "documentation"
+    },
+    "athey-2024-machine-learning-who": {
+      "citation": "Athey, S., Keleher, N. and Spiess, J. \"Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal\". arXiv 2310.08672, 2024.",
+      "kind": "article",
+      "title": "Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal",
+      "year": 2024
+    },
+    "bainbridge-1983-ironies-automation": {
+      "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
+      "kind": "article",
+      "title": "Ironies of Automation",
+      "year": 1983
+    },
+    "bass-2021-software-architecture-practice": {
+      "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
+      "kind": "book",
+      "title": "Software Architecture in Practice",
+      "year": 2021
+    },
+    "bass-2025-engineering-ai-systems": {
+      "citation": "Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps Essentials*. Addison-Wesley, 2025.",
+      "kind": "book",
+      "title": "Engineering AI Systems: Architecture and DevOps Essentials",
+      "year": 2025
+    },
+    "berryman-2025-prompt-engineering-llms": {
+      "citation": "Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Prompt Engineering for LLMs",
+      "year": 2025
+    },
+    "beurer-kellner-2025-design-patterns-securing": {
+      "citation": "Beurer-Kellner, L. et al. \"Design Patterns for Securing LLM Agents against Prompt Injections\". arXiv 2506.08837, 2025.",
+      "kind": "article",
+      "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+      "year": 2025
+    },
+    "beyer-2026-site-reliability-engineering": {
+      "citation": "Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.",
+      "kind": "book",
+      "title": "Site Reliability Engineering",
+      "year": 2026
+    },
+    "bockeler-2026-harness-engineering-first": {
+      "citation": "Böckeler, B. \"Harness Engineering — First Thoughts\". *Exploring Generative AI*, martinfowler.com, 17 February 2026.",
+      "kind": "article",
+      "title": "Harness Engineering — First Thoughts",
+      "year": 2026
+    },
+    "breck-2017-ml-test-score": {
+      "citation": "Breck, E. et al. \"The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction\". *IEEE International Conference on Big Data*, 2017.",
+      "kind": "article",
+      "title": "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction",
+      "year": 2017
+    },
+    "bu-inca-2021-trust-or-think": {
+      "citation": "Buçinca, Z., Malaya, M. B. and Gajos, K. Z. \"To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making\". *Proceedings of the ACM on Human-Computer Interaction*, 5(CSCW1), 2021.",
+      "kind": "article",
+      "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+      "year": 2021
+    },
+    "ccpa-2026-c2pa-technical-specification": {
+      "aliases": [
+        "C2PA"
+      ],
+      "citation": "Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.5. October 2026.",
+      "kind": "specification",
+      "label": "C2PA Technical Specification",
+      "title": "C2PA Technical Specification",
+      "year": 2026
+    },
+    "cemri-2025-why-do-multi": {
+      "citation": "Cemri, M. et al. \"Why Do Multi-Agent LLM Systems Fail?\". *Advances in Neural Information Processing Systems 38*, 2025.",
+      "kind": "article",
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "year": 2025
+    },
+    "chen-2023-frugalgpt-how-use": {
+      "citation": "Chen, L., Zaharia, M. and Zou, J. \"FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance\". arXiv 2305.05176, 2023.",
+      "kind": "article",
+      "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+      "year": 2023
+    },
+    "chen-2023-how-is-chatgpt": {
+      "citation": "Chen, L., Zaharia, M. and Zou, J. \"How Is ChatGPT's Behavior Changing over Time?\". arXiv 2307.09009, 2023.",
+      "kind": "article",
+      "title": "How Is ChatGPT's Behavior Changing over Time?",
+      "year": 2023
+    },
+    "coinbase-2025-x402": {
+      "citation": "Coinbase. *x402* specification. 2025.",
+      "kind": "specification",
+      "label": "x402",
+      "title": "x402",
+      "year": 2025
+    },
+    "conway-1968-how-do-committees": {
+      "citation": "Conway, M. \"How Do Committees Invent?\". *Datamation*, 14(4), 1968.",
+      "kind": "article",
+      "title": "How Do Committees Invent?",
+      "year": 1968
+    },
+    "cormack-2009-reciprocal-rank-fusion": {
+      "citation": "Cormack, G., Clarke, C. and Büttcher, S. \"Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods\". *ACM SIGIR Conference*, 2009.",
+      "kind": "article",
+      "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
+      "year": 2009
+    },
+    "cottier-2025-llm-inference-prices": {
+      "citation": "Cottier, B. et al. \"LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks\". Epoch AI, 2025.",
+      "kind": "article",
+      "title": "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks",
+      "year": 2025
+    },
+    "covington-2016-deep-neural-networks": {
+      "citation": "Covington, P., Adams, J. and Sargin, E. \"Deep Neural Networks for YouTube Recommendations\". *ACM Conference on Recommender Systems*, 2016.",
+      "kind": "article",
+      "title": "Deep Neural Networks for YouTube Recommendations",
+      "year": 2016
+    },
+    "crtbc-2024-moffatt-v-air": {
+      "citation": "Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.",
+      "kind": "web",
+      "title": "Moffatt v. Air Canada",
+      "year": 2024
+    },
+    "cyclonedx-machine-learning-bill": {
+      "aliases": [
+        "CycloneDX"
+      ],
+      "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
+      "kind": "specification",
+      "label": "CycloneDX ML-BOM",
+      "title": "Machine Learning Bill of Materials (ML-BOM)"
+    },
+    "datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen": {
+      "citation": "Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode*. October 2025.",
+      "kind": "guideline",
+      "title": "Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode",
+      "year": 2025
+    },
+    "dean-2013-tail-scale": {
+      "citation": "Dean, J. and Barroso, L. A. \"The Tail at Scale\". *Communications of the ACM*, 56(2), 2013.",
+      "kind": "article",
+      "title": "The Tail at Scale",
+      "year": 2013
+    },
+    "debenedetti-2025-defeating-prompt-injections": {
+      "citation": "Debenedetti, E. et al. \"Defeating Prompt Injections by Design\". arXiv 2503.18813, 2025.",
+      "kind": "article",
+      "title": "Defeating Prompt Injections by Design",
+      "year": 2025
+    },
+    "dettmers-2023-qlora-efficient-finetuning": {
+      "citation": "Dettmers, T. et al. \"QLoRA: Efficient Finetuning of Quantized LLMs\". *Advances in Neural Information Processing Systems 36*, 2023.",
+      "kind": "article",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "year": 2023
+    },
+    "dissanayake-2026-looks-fine-me": {
+      "citation": "Dissanayake, D. et al. \"Looks Fine to Me: Understanding Oversight in Agentic Interactions\". arXiv 2610.27801, 2026.",
+      "kind": "article",
+      "title": "Looks Fine to Me: Understanding Oversight in Agentic Interactions",
+      "year": 2026
+    },
+    "documentation-aws-ai-services": {
+      "citation": "Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock Guardrails, Amazon OpenSearch Service and Amazon S3 Vectors.",
+      "kind": "documentation"
+    },
+    "documentation-google-ai-services": {
+      "citation": "Google. Documentation of Gemini Enterprise Agent Platform (formerly Vertex AI), Agent Development Kit, Model Armor and SynthID.",
+      "kind": "documentation"
+    },
+    "documentation-microsoft-ai-services": {
+      "citation": "Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety, Azure AI Search and Microsoft Agent Framework.",
+      "kind": "documentation"
+    },
+    "documentation-open-source-ai-projects": {
+      "citation": "Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch, Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM, Weaviate.",
+      "kind": "documentation"
+    },
+    "dong-2025-memory-injection-attacks": {
+      "citation": "Dong, S. et al. \"Memory Injection Attacks on LLM Agents via Query-Only Interaction\". arXiv 2503.03704, 2025.",
+      "kind": "article",
+      "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+      "year": 2025
+    },
+    "edge-2024-local-global-graph": {
+      "citation": "Edge, D. et al. \"From Local to Global: A Graph RAG Approach to Query-Focused Summarization\". arXiv 2404.16130, 2024.",
+      "kind": "article",
+      "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+      "year": 2024
+    },
+    "edpb-2024-opinion-28-2024": {
+      "aliases": [
+        "Opinion 28/2024"
+      ],
+      "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
+      "kind": "guideline",
+      "label": "EDPB Opinion 28/2024",
+      "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
+      "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
+      "year": 2024
+    },
+    "elish-2019-moral-crumple-zones": {
+      "citation": "Elish, M. C. \"Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction\". *Engaging Science, Technology, and Society*, 5, 2019.",
+      "kind": "article",
+      "title": "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction",
+      "year": 2019
+    },
+    "embedding-models": {
+      "citation": "Embedding models, from their documentation and model cards: BGE-M3 (BAAI), Cohere Embed, Gemini Embedding, Multilingual E5, Nomic Embed, OpenAI embeddings, Qwen3 Embedding, Voyage AI.",
+      "kind": "documentation"
+    },
+    "en-18286": {
+      "aliases": [
+        "EN 18286"
+      ],
+      "citation": "EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes*. CEN and CENELEC.",
+      "edition": "2026",
+      "kind": "standard",
+      "label": "EN 18286:2026",
+      "title": "Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes",
+      "year": 2026
+    },
+    "es-2024-ragas-automated-evaluation": {
+      "citation": "Es, S. et al. \"RAGAs: Automated Evaluation of Retrieval Augmented Generation\". *EACL System Demonstrations*, 2024.",
+      "kind": "article",
+      "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+      "year": 2024
+    },
+    "etsi-2026-en-301-549": {
+      "aliases": [
+        "EN 301 549 V4.1.1"
+      ],
+      "citation": "ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services*. 2026.",
+      "kind": "standard",
+      "label": "EN 301 549",
+      "title": "EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services",
+      "year": 2026
+    },
+    "etsi-en-304-223": {
+      "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
+      "kind": "standard",
+      "label": "ETSI EN 304 223",
+      "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
+      "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
+      "year": 2025
+    },
+    "eu-directive-2019-882": {
+      "aliases": [
+        "European Accessibility Act"
+      ],
+      "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
+      "kind": "law",
+      "label": "Directive (EU) 2019/882",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
+      "year": 2019
+    },
+    "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "year": 2016
+    },
+    "eu-regulation-2023-1230": {
+      "aliases": [
+        "Regulation (EU) 2023/1230"
+      ],
+      "citation": "Regulation (EU) 2023/1230 on machinery. 2023.",
+      "kind": "law",
+      "label": "Machinery Regulation",
+      "year": 2023
+    },
+    "eu-regulation-2023-2854": {
+      "aliases": [
+        "Data Act"
+      ],
+      "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
+      "kind": "law",
+      "label": "Regulation (EU) 2023/2854",
+      "title": "Data Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+      "year": 2023
+    },
+    "eu-regulation-2023-988": {
+      "aliases": [
+        "Regulation (EU) 2023/988"
+      ],
+      "citation": "Regulation (EU) 2023/988 on general product safety.",
+      "kind": "law",
+      "label": "General Product Safety Regulation",
+      "year": 2023
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "year": 2026
+    },
+    "extraction-of-documents": {
+      "citation": "Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence, Docling, Google Document AI, LlamaParse (LlamaIndex), Marker (Datalab), MinerU, Unstructured.",
+      "kind": "documentation"
+    },
+    "finops-foundation-2026-ai-finops-overview": {
+      "citation": "FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.",
+      "kind": "web",
+      "title": "AI FinOps Overview: Managing AI Cost and Usage",
+      "year": 2026
+    },
+    "focus-specification": {
+      "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
+      "kind": "standard",
+      "label": "FOCUS",
+      "title": "FinOps Open Cost and Usage Specification (FOCUS)",
+      "url": "https://focus.finops.org/",
+      "year": 2026
+    },
+    "gama-2014-survey-concept-drift": {
+      "citation": "Gama, J. et al. \"A Survey on Concept Drift Adaptation\". *ACM Computing Surveys*, 46(4), 2014.",
+      "kind": "article",
+      "title": "A Survey on Concept Drift Adaptation",
+      "year": 2014
+    },
+    "gebru-2021-datasheets-datasets": {
+      "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
+      "kind": "article",
+      "title": "Datasheets for Datasets",
+      "year": 2021
+    },
+    "google-cloud-2026-unit-economics-agentic": {
+      "citation": "Google Cloud. *The Unit Economics of Agentic AI*. 2026.",
+      "kind": "report",
+      "title": "The Unit Economics of Agentic AI",
+      "year": 2026
+    },
+    "google-cloud-well-architected-framework": {
+      "citation": "Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.",
+      "kind": "framework",
+      "title": "Well-Architected Framework: AI and ML Perspective"
+    },
+    "google-pair-people-ai-guidebook": {
+      "citation": "Google PAIR. *People + AI Guidebook*.",
+      "kind": "guideline",
+      "label": "People + AI Guidebook",
+      "title": "People + AI Guidebook"
+    },
+    "green-software-foundation-2026-sci-ai-specification": {
+      "citation": "Green Software Foundation. *SCI for AI Specification*. 2026.",
+      "kind": "specification",
+      "label": "SCI for AI",
+      "title": "SCI for AI Specification",
+      "year": 2026
+    },
+    "greshake-2023-not-what-you": {
+      "citation": "Greshake, K. et al. \"Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". *AISec*, 2023.",
+      "kind": "article",
+      "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "year": 2023
+    },
+    "gu-2025-auditing-prompt-caching": {
+      "citation": "Gu, C. et al. \"Auditing Prompt Caching in Language Model APIs\". arXiv 2502.07776, 2025.",
+      "kind": "article",
+      "title": "Auditing Prompt Caching in Language Model APIs",
+      "year": 2025
+    },
+    "hashimoto-2026-my-ai-adoption": {
+      "citation": "Hashimoto, M. \"My AI Adoption Journey\". mitchellh.com, 5 February 2026.",
+      "kind": "article",
+      "title": "My AI Adoption Journey",
+      "year": 2026
+    },
+    "hinton-2015-distilling-knowledge-neural": {
+      "citation": "Hinton, G., Vinyals, O. and Dean, J. \"Distilling the Knowledge in a Neural Network\". arXiv 1503.02531, 2015.",
+      "kind": "article",
+      "title": "Distilling the Knowledge in a Neural Network",
+      "year": 2015
+    },
+    "hoang-2026-graph-engineering-ai": {
+      "citation": "Hoang, N. \"Graph Engineering for AI Agents: From Prompts and Loops to Workflows\". *Towards Data Science*, 14 September 2026.",
+      "kind": "article",
+      "title": "Graph Engineering for AI Agents: From Prompts and Loops to Workflows",
+      "year": 2026
+    },
+    "hohpe-2003-enterprise-integration-patterns": {
+      "citation": "Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.",
+      "kind": "book",
+      "title": "Enterprise Integration Patterns",
+      "year": 2003
+    },
+    "hong-2025-context-rot-how": {
+      "citation": "Hong, K., Troynikov, A. and Huber, J. \"Context Rot: How Increasing Input Tokens Impacts LLM Performance\". Chroma Technical Report, 2025.",
+      "kind": "article",
+      "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
+      "year": 2025
+    },
+    "hsieh-2024-ruler-what-s": {
+      "citation": "Hsieh, C.-P. et al. \"RULER: What's the Real Context Size of Your Long-Context Language Models?\". *Conference on Language Modeling*, 2024.",
+      "kind": "article",
+      "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+      "year": 2024
+    },
+    "hu-2022-lora-low-rank": {
+      "citation": "Hu, E. et al. \"LoRA: Low-Rank Adaptation of Large Language Models\". *International Conference on Learning Representations (ICLR)*, 2022.",
+      "kind": "article",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "year": 2022
+    },
+    "husain-2026-loop-engineering-is": {
+      "citation": "Husain, H. \"Loop Engineering Is Dead. Enter Graph Engineering\". Article on X, September 2026.",
+      "kind": "article",
+      "title": "Loop Engineering Is Dead. Enter Graph Engineering",
+      "year": 2026
+    },
+    "huyen-2022-designing-machine-learning": {
+      "citation": "Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.",
+      "kind": "book",
+      "title": "Designing Machine Learning Systems",
+      "year": 2022
+    },
+    "huyen-2025-ai-engineering-building": {
+      "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "AI Engineering: Building Applications with Foundation Models",
+      "year": 2025
+    },
+    "hyndman-2021-forecasting-principles-practice": {
+      "citation": "Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.",
+      "kind": "book",
+      "title": "Forecasting: Principles and Practice",
+      "year": 2021
+    },
+    "iec-61508": {
+      "aliases": [
+        "IEC 61508"
+      ],
+      "citation": "IEC 61508:2010. *Functional safety of electrical/electronic/programmable electronic safety-related systems*, edition 2.0.",
+      "edition": "2010",
+      "kind": "standard",
+      "label": "IEC 61508:2010",
+      "title": "Functional safety of electrical/electronic/programmable electronic safety-related systems",
+      "year": 2010
+    },
+    "ietf-2012-rfc-6749-oauth": {
+      "aliases": [
+        "OAuth 2.0"
+      ],
+      "citation": "IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.",
+      "kind": "standard",
+      "label": "RFC 6749",
+      "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
+      "year": 2012
+    },
+    "ietf-2020-rfc-8693-oauth": {
+      "aliases": [
+        "OAuth 2.0 Token Exchange"
+      ],
+      "citation": "IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.",
+      "kind": "standard",
+      "label": "RFC 8693",
+      "title": "RFC 8693: OAuth 2.0 Token Exchange",
+      "year": 2020
+    },
+    "ii-2025-robotics-safety-requirements": {
+      "aliases": [
+        "ISO 10218"
+      ],
+      "citation": "ISO 10218-1:2025 and ISO 10218-2:2025. *Robotics — Safety requirements — Industrial robots* and *Industrial robot applications and robot cells*.",
+      "kind": "standard",
+      "label": "ISO 10218-1 and ISO 10218-2",
+      "title": "Robotics — Safety requirements — Industrial robots",
+      "year": 2025
+    },
+    "imda-2026-model-ai-governance": {
+      "aliases": [
+        "*Model AI Governance Framework for Agentic AI*"
+      ],
+      "citation": "Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*. January 2026, version 1.5 of May 2026.",
+      "kind": "framework",
+      "label": "Model AI Governance Framework for Agentic AI",
+      "title": "Model AI Governance Framework for Agentic AI",
+      "year": 2026
+    },
+    "info-tech-research-group-2026-overlapping-ai-outages": {
+      "citation": "Info-Tech Research Group. \"Overlapping AI Outages Expose an Enterprise Resilience Gap\". September 2026.",
+      "kind": "article",
+      "title": "Overlapping AI Outages Expose an Enterprise Resilience Gap",
+      "year": 2026
+    },
+    "iptc-digital-source-type": {
+      "citation": "IPTC. *Digital Source Type* vocabulary.",
+      "kind": "documentation",
+      "title": "Digital Source Type"
+    },
+    "iso-3691-4": {
+      "aliases": [
+        "ISO 3691-4"
+      ],
+      "citation": "ISO 3691-4:2023. *Industrial trucks — Safety requirements and verification — Part 4: Driverless industrial trucks and their systems*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO 3691-4:2023",
+      "title": "Industrial trucks — Safety requirements and verification — Part 4: Driverless industrial trucks and their systems",
+      "year": 2023
+    },
+    "iso-9241-210": {
+      "aliases": [
+        "ISO 9241-210"
+      ],
+      "citation": "ISO 9241-210:2019. *Ergonomics of human-system interaction — Part 210 — Human-centred design for interactive systems*.",
+      "edition": "2019",
+      "kind": "standard",
+      "label": "ISO 9241-210:2019",
+      "title": "Ergonomics of human-system interaction — Part 210 — Human-centred design for interactive systems",
+      "year": 2019
+    },
+    "iso-iec-21031": {
+      "aliases": [
+        "ISO/IEC 21031"
+      ],
+      "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
+      "kind": "standard",
+      "label": "ISO/IEC 21031:2024",
+      "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
+      "url": "https://www.iso.org/standard/86612.html",
+      "year": 2024
+    },
+    "iso-iec-22989": {
+      "aliases": [
+        "ISO/IEC 22989"
+      ],
+      "citation": "ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence concepts and terminology*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 22989:2022",
+      "title": "Information technology — Artificial intelligence — Artificial intelligence concepts and terminology",
+      "url": "https://www.iso.org/standard/74296.html",
+      "year": 2022
+    },
+    "iso-iec-23053": {
+      "aliases": [
+        "ISO/IEC 23053"
+      ],
+      "citation": "ISO/IEC 23053:2022. *Framework for Artificial Intelligence (AI) Systems Using Machine Learning (ML)*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 23053:2022",
+      "title": "Framework for Artificial Intelligence (AI) Systems Using Machine Learning (ML)",
+      "year": 2022
+    },
+    "iso-iec-23894": {
+      "aliases": [
+        "ISO/IEC 23894"
+      ],
+      "citation": "ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk Management*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 23894:2023",
+      "title": "Information Technology — Artificial Intelligence — Guidance on Risk Management",
+      "year": 2023
+    },
+    "iso-iec-24970": {
+      "citation": "ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication in December 2026.",
+      "kind": "standard",
+      "label": "ISO/IEC 24970",
+      "status": "draft",
+      "title": "Artificial Intelligence — AI System Logging",
+      "year": 2026
+    },
+    "iso-iec-25010": {
+      "aliases": [
+        "ISO/IEC 25010"
+      ],
+      "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
+      "kind": "standard",
+      "label": "ISO/IEC 25010:2023",
+      "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
+      "url": "https://www.iso.org/standard/78176.html",
+      "year": 2023
+    },
+    "iso-iec-25059": {
+      "citation": "ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 25059:2023",
+      "title": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems",
+      "year": 2023
+    },
+    "iso-iec-27001": {
+      "aliases": [
+        "ISO/IEC 27001"
+      ],
+      "citation": "ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27001:2022",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/27001",
+      "year": 2022
+    },
+    "iso-iec-42001": {
+      "aliases": [
+        "ISO/IEC 42001"
+      ],
+      "citation": "ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 42001:2023",
+      "title": "Information Technology — Artificial Intelligence — Management System",
+      "url": "https://www.iso.org/standard/42001",
+      "year": 2023
+    },
+    "iso-iec-42005": {
+      "aliases": [
+        "ISO/IEC 42005"
+      ],
+      "citation": "ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact Assessment*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 42005:2025",
+      "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
+      "url": "https://www.iso.org/standard/42005",
+      "year": 2025
+    },
+    "iso-iec-5259-series": {
+      "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
+      "kind": "standard",
+      "label": "ISO/IEC 5259 series",
+      "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
+      "year": 2025
+    },
+    "iso-iec-5338": {
+      "aliases": [
+        "ISO/IEC 5338"
+      ],
+      "citation": "ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle processes*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 5338:2023",
+      "title": "Information technology — Artificial intelligence — AI system life cycle processes",
+      "year": 2023
+    },
+    "iso-iec-ieee-42010": {
+      "aliases": [
+        "ISO/IEC/IEEE 42010:2022"
+      ],
+      "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42010",
+      "title": "Software, Systems and Enterprise — Architecture Description",
+      "url": "https://www.iso.org/standard/74393.html",
+      "year": 2010
+    },
+    "iso-iec-tr-20226": {
+      "aliases": [
+        "ISO/IEC TR 20226"
+      ],
+      "citation": "ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental sustainability aspects of AI systems*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC TR 20226:2025",
+      "title": "Information technology — Artificial intelligence — Environmental sustainability aspects of AI systems",
+      "year": 2025
+    },
+    "iso-iec-ts-42119-2": {
+      "aliases": [
+        "ISO/IEC TS 42119-2"
+      ],
+      "citation": "ISO/IEC TS 42119-2:2025. *Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC TS 42119-2:2025",
+      "title": "Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems",
+      "year": 2025
+    },
+    "iso-iec-ts-4213": {
+      "aliases": [
+        "ISO/IEC TS 4213"
+      ],
+      "citation": "ISO/IEC TS 4213:2022. *Information technology — Artificial intelligence — Assessment of machine learning classification performance*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC TS 4213:2022",
+      "title": "Information technology — Artificial intelligence — Assessment of machine learning classification performance",
+      "year": 2022
+    },
+    "jones-2025-code-execution-mcp": {
+      "citation": "Jones, A. and Kelly, C. \"Code Execution with MCP: Building More Efficient Agents\". Anthropic Engineering, 4 November 2025.",
+      "kind": "article",
+      "title": "Code Execution with MCP: Building More Efficient Agents",
+      "year": 2025
+    },
+    "json-schema-2020-json-schema-specification": {
+      "citation": "JSON Schema. *JSON Schema Specification*, Draft 2020-12.",
+      "kind": "specification",
+      "label": "JSON Schema",
+      "title": "JSON Schema Specification",
+      "year": 2020
+    },
+    "kapoor-2024-ai-agents-that": {
+      "citation": "Kapoor, S. et al. \"AI Agents That Matter\". arXiv 2407.01502, 2024.",
+      "kind": "article",
+      "title": "AI Agents That Matter",
+      "year": 2024
+    },
+    "kapoor-2026-holistic-agent-leaderboard": {
+      "citation": "Kapoor, S. et al. \"Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation\". *ICLR*, 2026.",
+      "kind": "article",
+      "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+      "year": 2026
+    },
+    "karpukhin-2020-dense-passage-retrieval": {
+      "citation": "Karpukhin, V. et al. \"Dense Passage Retrieval for Open-Domain Question Answering\". *Conference on Empirical Methods in Natural Language Processing*, 2020.",
+      "kind": "article",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "year": 2020
+    },
+    "kastner-2025-machine-learning-production": {
+      "citation": "Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.",
+      "kind": "book",
+      "title": "Machine Learning in Production: From Models to Products",
+      "year": 2025
+    },
+    "kim-2025-towards-science-scaling": {
+      "citation": "Kim, Y. et al. \"Towards a Science of Scaling Agent Systems\". arXiv 2512.08296, 2025.",
+      "kind": "article",
+      "title": "Towards a Science of Scaling Agent Systems",
+      "year": 2025
+    },
+    "kim-2026-when-model-retires": {
+      "citation": "Kim, H. L. \"When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications\". arXiv 2609.31288, 2026.",
+      "kind": "article",
+      "title": "When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications",
+      "year": 2026
+    },
+    "kleppmann-2026-designing-data-intensive": {
+      "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
+      "kind": "book",
+      "title": "Designing Data-Intensive Applications",
+      "year": 2026
+    },
+    "kohavi-2020-trustworthy-online-controlled": {
+      "citation": "Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments*. Cambridge University Press, 2020.",
+      "kind": "book",
+      "title": "Trustworthy Online Controlled Experiments",
+      "year": 2020
+    },
+    "kreuzberger-2023-machine-learning-operations": {
+      "citation": "Kreuzberger, D., Kühl, N. and Hirschl, S. \"Machine Learning Operations (MLOps): Overview, Definition, and Architecture\". *IEEE Access*, 2023.",
+      "kind": "article",
+      "title": "Machine Learning Operations (MLOps): Overview, Definition, and Architecture",
+      "year": 2023
+    },
+    "kuntz-2025-os-harm-benchmark": {
+      "citation": "Kuntz, T. et al. \"OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents\". arXiv 2506.14866, 2025.",
+      "kind": "article",
+      "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+      "year": 2025
+    },
+    "kwa-2025-measuring-ai-ability": {
+      "citation": "Kwa, T. et al. \"Measuring AI Ability to Complete Long Tasks\". METR, 2025.",
+      "kind": "article",
+      "title": "Measuring AI Ability to Complete Long Tasks",
+      "year": 2025
+    },
+    "kwon-2023-efficient-memory-management": {
+      "citation": "Kwon, W. et al. \"Efficient Memory Management for Large Language Model Serving with PagedAttention\". *SOSP*, 2023.",
+      "kind": "article",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "year": 2023
+    },
+    "lakshmanan-2020-machine-learning-design": {
+      "citation": "Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "Machine Learning Design Patterns",
+      "year": 2020
+    },
+    "lakshmanan-2025-generative-ai-design": {
+      "citation": "Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Generative AI Design Patterns",
+      "year": 2025
+    },
+    "lee-2004-trust-automation-designing": {
+      "citation": "Lee, J. D. and See, K. A. \"Trust in Automation: Designing for Appropriate Reliance\". *Human Factors*, 46(1), 2004.",
+      "kind": "article",
+      "title": "Trust in Automation: Designing for Appropriate Reliance",
+      "year": 2004
+    },
+    "leveson-2011-engineering-safer-world": {
+      "citation": "Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press, 2011.",
+      "kind": "book",
+      "title": "Engineering a Safer World: Systems Thinking Applied to Safety",
+      "year": 2011
+    },
+    "leviathan-2023-fast-inference-transformers": {
+      "citation": "Leviathan, Y., Kalman, M. and Matias, Y. \"Fast Inference from Transformers via Speculative Decoding\". *ICML*, 2023.",
+      "kind": "article",
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "year": 2023
+    },
+    "lewis-2020-retrieval-augmented-generation": {
+      "citation": "Lewis, P. et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". *Advances in Neural Information Processing Systems 33*, 2020.",
+      "kind": "article",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "year": 2020
+    },
+    "li-2026-decomposing-measuring-evaluation": {
+      "citation": "Li, C. et al. \"Decomposing and Measuring Evaluation Awareness\". arXiv 2605.23055, 2026.",
+      "kind": "article",
+      "title": "Decomposing and Measuring Evaluation Awareness",
+      "year": 2026
+    },
+    "liang-2023-holistic-evaluation-language": {
+      "citation": "Liang, P. et al. \"Holistic Evaluation of Language Models\". *Transactions on Machine Learning Research*, 2023.",
+      "kind": "article",
+      "title": "Holistic Evaluation of Language Models",
+      "year": 2023
+    },
+    "liu-2024-lost-middle-how": {
+      "citation": "Liu, N. F. et al. \"Lost in the Middle: How Language Models Use Long Contexts\". *Transactions of the Association for Computational Linguistics*, 12, 2024.",
+      "kind": "article",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "year": 2024
+    },
+    "lopopolo-2026-harness-engineering-leveraging": {
+      "citation": "Lopopolo, R. \"Harness Engineering: Leveraging Codex in an Agent-First World\". OpenAI, 11 February 2026.",
+      "kind": "article",
+      "title": "Harness Engineering: Leveraging Codex in an Agent-First World",
+      "year": 2026
+    },
+    "lundberg-2017-unified-approach-interpreting": {
+      "citation": "Lundberg, S. and Lee, S.-I. \"A Unified Approach to Interpreting Model Predictions\". *Advances in Neural Information Processing Systems 30*, 2017.",
+      "kind": "article",
+      "title": "A Unified Approach to Interpreting Model Predictions",
+      "year": 2017
+    },
+    "luo-2021-characteristics-challenges-low": {
+      "citation": "Luo, Y. et al. \"Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective\". *ESEM*, 2021.",
+      "kind": "article",
+      "title": "Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective",
+      "year": 2021
+    },
+    "ma-2026-demystifying-lifecycle-failures": {
+      "citation": "Ma, X. et al. \"Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows\". arXiv 2509.23735, 2026.",
+      "kind": "article",
+      "title": "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows",
+      "year": 2026
+    },
+    "majors-2026-observability-engineering": {
+      "citation": "Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.",
+      "kind": "book",
+      "title": "Observability Engineering",
+      "year": 2026
+    },
+    "makridakis-2022-m5-accuracy-competition": {
+      "citation": "Makridakis, S., Spiliotis, E. and Assimakopoulos, V. \"M5 Accuracy Competition: Results, Findings, and Conclusions\". *International Journal of Forecasting*, 38(4), 2022.",
+      "kind": "article",
+      "title": "M5 Accuracy Competition: Results, Findings, and Conclusions",
+      "year": 2022
+    },
+    "malkov-2020-efficient-robust-approximate": {
+      "citation": "Malkov, Y. and Yashunin, D. \"Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs\". *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 42(4), 2020.",
+      "kind": "article",
+      "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
+      "year": 2020
+    },
+    "market-model-serving-software": {
+      "citation": "Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp, LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.",
+      "kind": "documentation"
+    },
+    "market-visual-flow-agent-platforms": {
+      "citation": "Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n, Power Automate (Microsoft), Workato, Zapier.",
+      "kind": "documentation"
+    },
+    "market-web-crawling-extraction": {
+      "citation": "Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl, Scrapy, Trafilatura.",
+      "kind": "documentation"
+    },
+    "mastercard-2025-agent-pay": {
+      "citation": "Mastercard. *Agent Pay*. 2025.",
+      "kind": "documentation",
+      "title": "Agent Pay",
+      "year": 2025
+    },
+    "memory-for-agents": {
+      "citation": "Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.",
+      "kind": "documentation"
+    },
+    "meta-2024-video-seal": {
+      "citation": "Meta. *Video Seal* (open source). 2024.",
+      "kind": "documentation",
+      "title": "Video Seal",
+      "year": 2024
+    },
+    "meta-2025-agents-rule-two": {
+      "citation": "Meta. \"Agents Rule of Two: A Practical Approach to AI Agent Security\". October 2025.",
+      "kind": "article",
+      "title": "Agents Rule of Two: A Practical Approach to AI Agent Security",
+      "year": 2025
+    },
+    "metr-2026-ai-r-d": {
+      "citation": "METR. \"AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure\". 20 November 2026.",
+      "kind": "article",
+      "title": "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure",
+      "year": 2026
+    },
+    "microsoft-2026-agentic-retrieval-azure": {
+      "citation": "Microsoft. \"Agentic retrieval in Azure AI Search\". Microsoft Learn, 2026.",
+      "kind": "article",
+      "title": "Agentic retrieval in Azure AI Search",
+      "year": 2026
+    },
+    "microsoft-azure-well-architected": {
+      "citation": "Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.",
+      "kind": "framework",
+      "title": "Azure Well-Architected Framework: AI Workloads on Azure"
+    },
+    "miller-2024-adding-error-bars": {
+      "citation": "Miller, E. \"Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations\". arXiv 2411.00640, 2024.",
+      "kind": "article",
+      "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+      "year": 2024
+    },
+    "mitchell-2019-model-cards-model": {
+      "citation": "Mitchell, M. et al. \"Model Cards for Model Reporting\". *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\*)*, 2019.",
+      "kind": "article",
+      "title": "Model Cards for Model Reporting",
+      "year": 2019
+    },
+    "mitre-atlas-adversarial-threat": {
+      "aliases": [
+        "ATLAS"
+      ],
+      "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
+      "kind": "framework",
+      "label": "MITRE ATLAS",
+      "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
+    },
+    "model-context-protocol-2026-mcp-apps": {
+      "citation": "Model Context Protocol. \"MCP Apps\". Extension documentation, 2026.",
+      "kind": "specification",
+      "label": "MCP Apps",
+      "title": "MCP Apps",
+      "year": 2026
+    },
+    "morris-2023-text-embeddings-reveal": {
+      "citation": "Morris, J. X. et al. \"Text Embeddings Reveal (Almost) As Much As Text\". *EMNLP*, 2023.",
+      "kind": "article",
+      "title": "Text Embeddings Reveal (Almost) As Much As Text",
+      "year": 2023
+    },
+    "nasr-2025-attacker-moves-second": {
+      "citation": "Nasr, M. et al. \"The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections\". arXiv 2510.09023, 2025.",
+      "kind": "article",
+      "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
+      "year": 2025
+    },
+    "newman-2021-building-microservices": {
+      "citation": "Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.",
+      "kind": "book",
+      "title": "Building Microservices",
+      "year": 2021
+    },
+    "nielsen-1993-usability-engineering": {
+      "citation": "Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.",
+      "kind": "book",
+      "title": "Usability Engineering",
+      "year": 1993
+    },
+    "nist-2024-artificial-intelligence-risk": {
+      "aliases": [
+        "Generative AI Profile"
+      ],
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
+      "kind": "framework",
+      "label": "NIST AI 600-1",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "year": 2024
+    },
+    "nist-2025-national-vulnerability-database": {
+      "citation": "National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613. 2025.",
+      "kind": "dataset",
+      "title": "National Vulnerability Database",
+      "year": 2025
+    },
+    "nist-2026-design-tenets-agent": {
+      "citation": "National Institute of Standards and Technology. \"Design Tenets for Agent Identity Management Systems\". *Cybersecurity Insights*, October 2026.",
+      "kind": "article",
+      "title": "Design Tenets for Agent Identity Management Systems",
+      "year": 2026
+    },
+    "nist-2026-si-rmf-2": {
+      "aliases": [
+        "SI RMF"
+      ],
+      "citation": "National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public draft, December 2026.",
+      "kind": "framework",
+      "label": "SI RMF 2.0",
+      "title": "SI RMF 2.0",
+      "year": 2026
+    },
+    "nygard-2018-release-it-design": {
+      "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
+      "kind": "book",
+      "title": "Release It! Design and Deploy Production-Ready Software",
+      "year": 2018
+    },
+    "ogsp-2025-owasp-top-10": {
+      "aliases": [
+        "Top 10 for Agentic Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for Agentic Applications",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
+    "ogsp-2026-agent-control-standard": {
+      "citation": "OWASP GenAI Security Project. *Agent Control Standard*. 2026.",
+      "kind": "framework",
+      "label": "Agent Control Standard",
+      "title": "Agent Control Standard",
+      "year": 2026
+    },
+    "ogsp-2026-owasp-top-10": {
+      "aliases": [
+        "Top 10 for LLM Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for LLM Applications",
+      "title": "OWASP Top 10 for LLM Applications 2026",
+      "year": 2026
+    },
+    "ong-2024-routellm-learning-route": {
+      "citation": "Ong, I. et al. \"RouteLLM: Learning to Route LLMs with Preference Data\". arXiv 2406.18665, 2024.",
+      "kind": "article",
+      "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+      "year": 2024
+    },
+    "openai-2026-voice-agents": {
+      "citation": "OpenAI. \"Voice agents\". API documentation, consulted December 2026.",
+      "kind": "article",
+      "title": "Voice agents",
+      "year": 2026
+    },
+    "openai-agents-sdk": {
+      "citation": "OpenAI. *Agents SDK* documentation.",
+      "kind": "documentation",
+      "title": "Agents SDK"
+    },
+    "opentelemetry-2026-semantic-conventions-genai": {
+      "citation": "OpenTelemetry. \"Semantic Conventions for GenAI agent and framework spans\". Consulted December 2026.",
+      "kind": "article",
+      "title": "Semantic Conventions for GenAI agent and framework spans",
+      "year": 2026
+    },
+    "opentelemetry-semantic-conventions-generative": {
+      "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
+      "kind": "specification",
+      "label": "OpenTelemetry semantic conventions for generative AI",
+      "title": "Semantic Conventions for Generative AI Systems"
+    },
+    "owasp-2025-ai-testing": {
+      "aliases": [
+        "AI Testing Guide"
+      ],
+      "citation": "OWASP. *AI Testing Guide*, version 1. November 2025.",
+      "kind": "guideline",
+      "label": "OWASP AI Testing Guide",
+      "title": "AI Testing Guide",
+      "year": 2025
+    },
+    "owasp-foundation-owasp-ai-exchange": {
+      "aliases": [
+        "AI Exchange"
+      ],
+      "citation": "OWASP Foundation. *OWASP AI Exchange*. Current edition.",
+      "kind": "guideline",
+      "label": "OWASP AI Exchange",
+      "title": "OWASP AI Exchange"
+    },
+    "packer-2023-memgpt-towards-llms": {
+      "citation": "Packer, C. et al. \"MemGPT: Towards LLMs as Operating Systems\". arXiv 2310.08560, 2023.",
+      "kind": "article",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "year": 2023
+    },
+    "parasuraman-1997-humans-automation-use": {
+      "citation": "Parasuraman, R. and Riley, V. \"Humans and Automation: Use, Misuse, Disuse, Abuse\". *Human Factors*, 39(2), 1997.",
+      "kind": "article",
+      "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+      "year": 1997
+    },
+    "park-2023-generative-agents-interactive": {
+      "citation": "Park, J. S. et al. \"Generative Agents: Interactive Simulacra of Human Behavior\". *ACM Symposium on User Interface Software and Technology*, 2023.",
+      "kind": "article",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "year": 2023
+    },
+    "passi-2026-oversight-fallacy-why": {
+      "citation": "Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop*. Data & Society, 2026.",
+      "kind": "report",
+      "title": "The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop",
+      "year": 2026
+    },
+    "petrov-2023-language-model-tokenizers": {
+      "citation": "Petrov, A. et al. \"Language Model Tokenizers Introduce Unfairness Between Languages\". *Advances in Neural Information Processing Systems 36*, 2023.",
+      "kind": "article",
+      "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
+      "year": 2023
+    },
+    "popoca-moran-2026-latency-speech-recognition": {
+      "citation": "Popoca Moran, J. et al. \"Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation\". arXiv 2611.19118, 2026.",
+      "kind": "article",
+      "title": "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation",
+      "year": 2026
+    },
+    "reason-2000-human-error-models": {
+      "citation": "Reason, J. \"Human Error: Models and Management\". *BMJ*, 320, 2000.",
+      "kind": "article",
+      "title": "Human Error: Models and Management",
+      "year": 2000
+    },
+    "rebedea-2023-nemo-guardrails-toolkit": {
+      "citation": "Rebedea, T. et al. \"NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails\". *EMNLP: System Demonstrations*, 2023.",
+      "kind": "article",
+      "title": "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails",
+      "year": 2023
+    },
+    "reddy-2025-echoleak-first-real": {
+      "citation": "Reddy, P. and Gujral, A. S. \"EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System\". arXiv 2509.10540, 2025.",
+      "kind": "article",
+      "title": "EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System",
+      "year": 2025
+    },
+    "ribeiro-2020-beyond-accuracy-behavioral": {
+      "citation": "Ribeiro, M. T. et al. \"Beyond Accuracy: Behavioral Testing of NLP Models with CheckList\". *ACL*, 2020.",
+      "kind": "article",
+      "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+      "year": 2020
+    },
+    "rottger-2024-xstest-test-suite": {
+      "citation": "Röttger, P. et al. \"XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models\". *NAACL*, 2024.",
+      "kind": "article",
+      "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+      "year": 2024
+    },
+    "sambasivan-2021-everyone-wants-do": {
+      "citation": "Sambasivan, N. et al. \"'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI\". *CHI Conference on Human Factors in Computing Systems*, 2021.",
+      "kind": "article",
+      "title": "'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI",
+      "year": 2021
+    },
+    "schick-2023-toolformer-language-models": {
+      "citation": "Schick, T. et al. \"Toolformer: Language Models Can Teach Themselves to Use Tools\". *Advances in Neural Information Processing Systems 36*, 2023.",
+      "kind": "article",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "year": 2023
+    },
+    "schroeder-2025-vcache-verified-semantic": {
+      "citation": "Schroeder, L. G. et al. \"vCache: Verified Semantic Prompt Caching\". arXiv 2502.03771, 2025.",
+      "kind": "article",
+      "title": "vCache: Verified Semantic Prompt Caching",
+      "year": 2025
+    },
+    "sculley-2015-hidden-technical-debt": {
+      "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
+      "kind": "article",
+      "title": "Hidden Technical Debt in Machine Learning Systems",
+      "year": 2015
+    },
+    "shankar-2022-operationalizing-machine-learning": {
+      "citation": "Shankar, S. et al. \"Operationalizing Machine Learning: An Interview Study\". 2022.",
+      "kind": "article",
+      "title": "Operationalizing Machine Learning: An Interview Study",
+      "year": 2022
+    },
+    "shankar-2024-who-validates-validators": {
+      "citation": "Shankar, S. et al. \"Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences\". *UIST*, 2024.",
+      "kind": "article",
+      "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+      "year": 2024
+    },
+    "spdx-2024-spdx-specification-3": {
+      "aliases": [
+        "SPDX"
+      ],
+      "citation": "SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.",
+      "kind": "specification",
+      "label": "SPDX 3.0",
+      "title": "SPDX Specification 3.0",
+      "year": 2024
+    },
+    "steinberger-2026-are-we-still": {
+      "citation": "Steinberger, P. \"Are we still talking loops or did we shift to graphs yet?\" Post on X, September 2026.",
+      "kind": "article",
+      "title": "Are we still talking loops or did we shift to graphs yet?",
+      "year": 2026
+    },
+    "stivers-2009-universals-cultural-variation": {
+      "citation": "Stivers, T. et al. \"Universals and Cultural Variation in Turn-Taking in Conversation\". *PNAS* 106(26), 2009.",
+      "kind": "article",
+      "title": "Universals and Cultural Variation in Turn-Taking in Conversation",
+      "year": 2009
+    },
+    "storment-2023-cloud-finops": {
+      "aliases": [
+        "Cloud FinOps"
+      ],
+      "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
+      "kind": "book",
+      "title": "Cloud FinOps",
+      "year": 2023
+    },
+    "tang-2026-characterizing-large-language": {
+      "citation": "Tang, Y., Zhou, Y. and Chen, H. \"Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem\". arXiv 2606.29116, 2026.",
+      "kind": "article",
+      "title": "Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem",
+      "year": 2026
+    },
+    "tempo-2026-machine-payments-protocol": {
+      "citation": "Tempo and Stripe. *Machine Payments Protocol*. 2026.",
+      "kind": "specification",
+      "label": "Machine Payments Protocol",
+      "title": "Machine Payments Protocol",
+      "year": 2026
+    },
+    "thakur-2021-beir-heterogeneous-benchmark": {
+      "citation": "Thakur, N. et al. \"BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models\". *NeurIPS Datasets and Benchmarks Track*, 2021.",
+      "kind": "article",
+      "title": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+      "year": 2021
+    },
+    "trail-of-bits-2025-weaponizing-image-scaling": {
+      "citation": "Trail of Bits. \"Weaponizing Image Scaling Against Production AI Systems\". August 2025.",
+      "kind": "article",
+      "title": "Weaponizing Image Scaling Against Production AI Systems",
+      "year": 2025
+    },
+    "tranquillin-2023-architecting-data-machine": {
+      "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Architecting Data and Machine Learning Platforms",
+      "year": 2023
+    },
+    "universal-commerce-protocol-2026": {
+      "citation": "Universal Commerce Protocol. Specification, Google and partners. 2026.",
+      "kind": "specification",
+      "label": "Universal Commerce Protocol",
+      "year": 2026
+    },
+    "vassilev-2025-adversarial-machine-learning": {
+      "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.",
+      "kind": "report",
+      "label": "NIST AI 100-2",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
+      "year": 2025
+    },
+    "vaswani-2017-attention-is-all": {
+      "citation": "Vaswani, A. et al. \"Attention Is All You Need\". *Advances in Neural Information Processing Systems 30*, 2017.",
+      "kind": "article",
+      "title": "Attention Is All You Need",
+      "year": 2017
+    },
+    "vendors-of-services": {
+      "citation": "Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.",
+      "kind": "documentation"
+    },
+    "visa-2025-trusted-agent-protocol": {
+      "citation": "Visa. *Trusted Agent Protocol*. 2025.",
+      "kind": "specification",
+      "label": "Trusted Agent Protocol",
+      "title": "Trusted Agent Protocol",
+      "year": 2025
+    },
+    "w3c-2021-trace-context": {
+      "aliases": [
+        "Trace Context"
+      ],
+      "citation": "W3C. *Trace Context*. W3C Recommendation, 2021.",
+      "kind": "standard",
+      "label": "W3C Trace Context",
+      "title": "Trace Context",
+      "year": 2021
+    },
+    "w3c-2023-web-content-accessibility": {
+      "aliases": [
+        "WCAG"
+      ],
+      "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
+      "kind": "guideline",
+      "label": "WCAG 2.2",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "year": 2023
+    },
+    "willison-2025-lethal-trifecta-ai": {
+      "citation": "Willison, S. \"The Lethal Trifecta for AI Agents\". June 2025.",
+      "kind": "article",
+      "title": "The Lethal Trifecta for AI Agents",
+      "year": 2025
+    },
+    "wmlcg-2026-webmcp": {
+      "citation": "Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.",
+      "kind": "specification",
+      "label": "WebMCP",
+      "title": "WebMCP",
+      "year": 2026
+    },
+    "wooldridge-2009-introduction-multiagent-systems": {
+      "citation": "Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.",
+      "kind": "book",
+      "title": "An Introduction to MultiAgent Systems",
+      "year": 2009
+    },
+    "wu-2023-autogen-enabling-next": {
+      "citation": "Wu, Q. et al. \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation\". arXiv 2308.08155, 2023.",
+      "kind": "article",
+      "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "year": 2023
+    },
+    "wu-2025-longmemeval-benchmarking-chat": {
+      "citation": "Wu, D. et al. \"LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory\". *International Conference on Learning Representations*, 2025.",
+      "kind": "article",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "year": 2025
+    },
+    "yan-2024-what-we-learned": {
+      "citation": "Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.",
+      "kind": "article",
+      "title": "What We Learned from a Year of Building with LLMs",
+      "year": 2024
+    },
+    "yao-2023-react-synergizing-reasoning": {
+      "citation": "Yao, S. et al. \"ReAct: Synergizing Reasoning and Acting in Language Models\". *International Conference on Learning Representations*, 2023.",
+      "kind": "article",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "year": 2023
+    },
+    "yao-2024-bench-benchmark-tool": {
+      "citation": "Yao, S. et al. \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains\". arXiv 2406.12045, 2024.",
+      "kind": "article",
+      "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "year": 2024
+    },
+    "zetland-2025-microsoft-copilot-studio": {
+      "citation": "Zetland, G. and Katz, K. \"Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip\". Tenable, 11 December 2025.",
+      "kind": "article",
+      "title": "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip",
+      "year": 2025
+    },
+    "zheng-2023-judging-llm-as": {
+      "citation": "Zheng, L. et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena\". *NeurIPS*, 2023.",
+      "kind": "article",
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "year": 2023
+    }
+  },
+  "terms": {
+    "a2a-acronym": {
+      "areas": [
+        "architecture",
+        "ai"
+      ],
+      "definition": "Agent2Agent Protocol",
+      "full_name": "Agent2Agent Protocol",
+      "source": "book:AIG:19.4.3",
+      "term": "A2A"
+    },
+    "acceptance-rate": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The minimum share of acceptable results, stated together with the size of the sample.",
+      "source": "book:AIS:2.4.2",
+      "term": "Acceptance rate"
+    },
+    "action-guardrail": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "A rule outside the model that evaluates each intended action before the system concerned carries it out.",
+      "source": "book:AIS:15.3.1",
+      "term": "Action guardrail"
+    },
+    "action-provenance": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "The unbroken record of who triggered an action, by which agent, on what basis and under which right.",
+      "source": "book:AIS:16.3.5",
+      "term": "Action provenance"
+    },
+    "agent": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "A model with a goal, tools, a state, a control loop and limits, which chooses its own steps."
+      },
+      "broader": [
+        "ai-system"
+      ],
+      "definition": "An AI system that chooses its own steps towards a goal and causes effects through tools.",
+      "example": {
+        "source": "book:AIG:1.2.3",
+        "text": "An agent may call a forecasting model and then draft a message."
+      },
+      "not_confused_with": [
+        "grounded-assistant"
+      ],
+      "note": "Not every chat assistant is an agent: an agent chooses its steps and causes effects through tools.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:1.2.4",
+      "term": "Agent"
+    },
+    "agent-budget": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The limits on steps, tokens, time and cost for a task and for a period.",
+      "source": "book:AIS:10.2.4",
+      "term": "Agent budget"
+    },
+    "agent-commerce-protocol": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "An open specification for one part of a purchase made by an agent: basket and checkout, permission, identity of the agent or payment.",
+      "source": "book:AIS:8.2.6",
+      "term": "Agent commerce protocol"
+    },
+    "agentic-retrieval": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Search in which a model plans several queries, judges the results and searches again if something is missing.",
+      "source": "book:AIS:6.3.6",
+      "term": "Agentic retrieval"
+    },
+    "ai-bill-of-materials": {
+      "areas": [
+        "ai",
+        "governance-compliance",
+        "security"
+      ],
+      "definition": "A machine-readable list of all models, data sets, tools and libraries of a system with version and origin.",
+      "source": "book:AIS:22.2.4",
+      "term": "AI bill of materials"
+    },
+    "ai-incident": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "An event in which the results, actions or absence of a system cause damage or almost cause it.",
+      "source": "book:AIS:21.5.1",
+      "term": "AI incident"
+    },
+    "ai-system": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "A system that infers from its input how to produce outputs such as predictions, content, recommendations or decisions."
+      },
+      "definition": "A machine-based system that infers from its input how to generate outputs such as predictions, content, recommendations or decisions.",
+      "example": {
+        "source": "book:AIG:1.2.1",
+        "text": "A rule that people wrote by hand, such as free delivery above a fixed amount, is not inference."
+      },
+      "not_confused_with": [
+        "model",
+        "use"
+      ],
+      "note": "The example shows what is not an AI system: the key word of the definition is infers.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:1.2.1",
+      "term": "AI system"
+    },
+    "ai-technical-debt": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "The future additional effort that arises from hidden dependencies, provisional solutions and missing care in AI systems.",
+      "source": "book:AIS:23.2.1",
+      "term": "AI technical debt"
+    },
+    "ann-acronym": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "Approximate nearest neighbour search",
+      "full_name": "Approximate nearest neighbour search",
+      "term": "ANN"
+    },
+    "answer-cache": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "A store that returns an earlier answer if a request is regarded as equal, by text (exact) or by meaning (semantic).",
+      "source": "book:AIS:17.2.3",
+      "term": "Answer cache"
+    },
+    "appropriate-reliance": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Behaviour in which people follow a system when it is right and do not follow it when it is wrong.",
+      "source": "book:AIS:13.2.1",
+      "term": "Appropriate reliance"
+    },
+    "approval-fatigue": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "The decline in attention when people have to confirm many similar requests that are almost always correct.",
+      "source": "book:AIS:13.3.3",
+      "term": "Approval fatigue"
+    },
+    "approximate-search": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A method that finds most of the nearest vectors very quickly without comparing all of them.",
+      "source": "book:AIS:6.2.3",
+      "term": "Approximate search"
+    },
+    "authoritative-source": {
+      "areas": [
+        "data"
+      ],
+      "definition": "The system or document whose statement counts if several sources contradict each other.",
+      "source": "book:AIS:5.1.2",
+      "term": "Authoritative source"
+    },
+    "autonomy-level": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A statement, for one action, of what the system does itself and what remains with people.",
+      "source": "book:AIS:10.4.1",
+      "term": "Autonomy level"
+    },
+    "base-rate": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The share of dangerous cases among all cases, which determines how many alarms are justified.",
+      "source": "book:AIS:15.2.4",
+      "term": "Base rate"
+    },
+    "baseline": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIS": "The present process or a simple method, with measured results, against which a system is compared."
+      },
+      "definition": "The measured state before an AI use is introduced, against which its effect is judged.",
+      "example": {
+        "source": "book:AIG:4.1.3",
+        "text": "At least four typical weeks of measurement before release, with seasonal effects noted."
+      },
+      "note": "Not a target: the baseline is what was measured before the change.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:4.1.3",
+      "term": "Baseline"
+    },
+    "bm25-acronym": {
+      "areas": [
+        "data"
+      ],
+      "definition": "A formula for ranking texts by the terms of a question",
+      "full_name": "A formula for ranking texts by the terms of a question",
+      "term": "BM25"
+    },
+    "bounded-authority": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "Rights, amounts and quantities that are enforced by components which the model cannot influence.",
+      "source": "book:AIS:10.4.2",
+      "term": "Bounded authority"
+    },
+    "canary-cases": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A small set of known questions that is run at short intervals against the live system.",
+      "source": "book:AIS:19.3.3",
+      "term": "Canary cases"
+    },
+    "canary-release": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "A release that gives the new version to a small, fixed group of users before all the others.",
+      "source": "book:AIS:20.4.2",
+      "term": "Canary release"
+    },
+    "capability-set": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Evaluation cases that the system does not yet solve reliably.",
+      "source": "book:AIS:14.5.2",
+      "term": "Capability set"
+    },
+    "cascade": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "An arrangement in which a small model answers first and a larger one only if the result does not suffice.",
+      "source": "book:AIS:17.3.3",
+      "term": "Cascade"
+    },
+    "case": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An input with its conditions and the properties that an acceptable output must have.",
+      "source": "book:AIS:2.4.1",
+      "term": "Case"
+    },
+    "chunking": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "The division of a document into passages that are embedded, found and shown to the model individually.",
+      "source": "book:AIS:6.1.2",
+      "term": "Chunking"
+    },
+    "compaction": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The replacement of older parts of a history with a summary with which the work continues.",
+      "source": "book:AIS:7.4.2",
+      "term": "Compaction"
+    },
+    "compensation": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Opposite actions that reverse the completed steps of a process when a later step fails.",
+      "source": "book:AIS:8.5.5",
+      "term": "Compensation"
+    },
+    "connector": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A ready-made part of a platform that reads from or writes to another system.",
+      "source": "book:AIS:10.1.6",
+      "term": "Connector"
+    },
+    "content-credentials": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "Signed metadata under the C2PA specification that records who made a content and with which tool.",
+      "source": "book:AIS:13.5.6",
+      "term": "Content Credentials"
+    },
+    "context": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The complete input of a model for one call, measured in tokens.",
+      "source": "book:AIS:7.1.1",
+      "term": "Context"
+    },
+    "context-budget": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A maximum length and a rule for overflow for each part of the context.",
+      "source": "book:AIS:7.1.3",
+      "term": "Context budget"
+    },
+    "context-degradation": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The decline in quality that occurs as the amount of input grows, long before the window is full.",
+      "source": "book:AIS:7.1.2",
+      "term": "Context degradation"
+    },
+    "context-engineering": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Designing what a model sees when it answers: selection, order and size of instructions, documents, tool results and memory.",
+      "source": "book:AIS:10.1.8",
+      "term": "Context engineering"
+    },
+    "context-leakage": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "The transfer of information from one person, case or tenant into the context of another.",
+      "source": "book:AIS:7.5.4",
+      "term": "Context leakage"
+    },
+    "context-window": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The maximum amount of tokens that a model can take into account in one call, including input and output.",
+      "source": "book:AIS:4.1.2",
+      "term": "Context window"
+    },
+    "contextual-enrichment": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "Information added to a passage that would be missing when it stands alone.",
+      "source": "book:AIS:6.1.3",
+      "term": "Contextual enrichment"
+    },
+    "contract-at-the-edge-of-the-model": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "The form and properties that an output must have before the system may use it.",
+      "source": "book:AIS:1.2.3",
+      "term": "Contract at the edge of the model"
+    },
+    "control-loop": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The alternation of a decision of the model, an action by a tool and an observation of the result.",
+      "source": "book:AIS:10.2.1",
+      "term": "Control loop"
+    },
+    "correlated-failure": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "The simultaneous loss of several parts because they depend on the same thing.",
+      "source": "book:AIS:19.1.4",
+      "term": "Correlated failure"
+    },
+    "cost-of-a-solved-case": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "All costs of a group of cases, including those that people finish, divided by the cases solved correctly.",
+      "source": "book:AIS:18.2.2",
+      "term": "Cost of a solved case"
+    },
+    "cumulative-limit": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A limit on the sum of actions over time, persons and cases, and not only on the single action.",
+      "source": "book:AIS:15.3.2",
+      "term": "Cumulative limit"
+    },
+    "data-contract": {
+      "areas": [
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "An agreement between a source owner and an AI team on content, quality, timing, changes and permitted use."
+      },
+      "definition": "An agreement between a data producer and its consumers on meaning, quality, freshness and changes.",
+      "source": "book:AIG:17.2.2",
+      "term": "Data contract"
+    },
+    "data-minimization-for-prompts": {
+      "areas": [
+        "ai",
+        "data",
+        "governance-compliance"
+      ],
+      "definition": "The principle that only data needed for the present step reach the model.",
+      "source": "book:AIS:16.4.1",
+      "term": "Data minimization for prompts"
+    },
+    "degradation-level": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A prepared mode with less autonomy or scope into which a system can switch.",
+      "source": "book:AIS:15.4.2",
+      "term": "Degradation level"
+    },
+    "delegated-access": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A limited part of the rights of a principal, given to an agent for a certain task.",
+      "source": "book:AIS:16.3.2",
+      "term": "Delegated access"
+    },
+    "derived-data": {
+      "areas": [
+        "data"
+      ],
+      "definition": "Features, embeddings, summaries and caches that were created from original data.",
+      "source": "book:AIS:5.3.5",
+      "term": "Derived data"
+    },
+    "deterministic-part": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "A component that gives the same result for the same input by following a rule.",
+      "source": "book:AIS:1.1.3",
+      "term": "Deterministic part"
+    },
+    "distillation": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Solving a task with a strong model first and training a small one with its verified results.",
+      "source": "book:AIS:4.5.4",
+      "term": "Distillation"
+    },
+    "drift": {
+      "areas": [
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "The gradual or sudden change of conditions through which a system becomes worse without having been changed."
+      },
+      "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
+      "source": "book:AIG:13.1.4",
+      "term": "Drift"
+    },
+    "durable-execution": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Processing that stores the state of a task after each step, so that it can continue elsewhere.",
+      "source": "book:AIS:19.5.1",
+      "term": "Durable execution"
+    },
+    "edpb-acronym": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "definition": "European Data Protection Board",
+      "full_name": "European Data Protection Board",
+      "source": "book:AIG:11.3",
+      "term": "EDPB"
+    },
+    "egress-control": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "Limits on the paths by which data can leave the system.",
+      "source": "book:AIS:16.2.5",
+      "term": "Egress control"
+    },
+    "embedding": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A vector that represents the meaning of a text, so that similar texts lie close together.",
+      "source": "book:AIS:6.2.1",
+      "term": "Embedding"
+    },
+    "error-amplification": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The growth of an error as it passes through several agents that each trust the previous one.",
+      "source": "book:AIS:11.5.2",
+      "term": "Error amplification"
+    },
+    "error-budget": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIS": "The amount of failure or wrong results that a service level permits within a period."
+      },
+      "definition": "The amount of unavailability an availability target allows in a period, used to balance reliability and change.",
+      "source": "book:CNA:15.5.5",
+      "term": "Error budget"
+    },
+    "error-cost": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The expected damage of a kind of error, including the effort of correcting it.",
+      "source": "book:AIS:2.2.4",
+      "term": "Error cost"
+    },
+    "etsi-acronym": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "European Telecommunications Standards Institute",
+      "full_name": "European Telecommunications Standards Institute",
+      "term": "ETSI"
+    },
+    "evaluation": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "The planned proof, with cases, of how well a system does its task and where it does not."
+      },
+      "definition": "Systematic testing of outputs against defined expectations, before release and in operation.",
+      "example": {
+        "source": "book:AIG:16.3.1",
+        "text": "Automatic runs with each change of prompt, model or source."
+      },
+      "not_confused_with": [
+        "impact-assessment",
+        "evaluation-service"
+      ],
+      "note": "Evaluation tests outputs against expectations; it is not the impact assessment, which examines effects on people.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:16.3.1",
+      "term": "Evaluation"
+    },
+    "evaluation-awareness": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The ability of a model to notice that it is being tested.",
+      "source": "book:AIS:15.5.6",
+      "term": "Evaluation awareness"
+    },
+    "evaluation-plan": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The document that states for each risk which evidence is produced, how, how often and by whom.",
+      "source": "book:AIS:14.1.5",
+      "term": "Evaluation plan"
+    },
+    "evidence-file": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "The ordered collection of claims about a system together with the proof for each claim, for a certain version.",
+      "source": "book:AIS:22.5.1",
+      "term": "Evidence file"
+    },
+    "exclusion-criterion": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A condition that a model must meet regardless of its quality.",
+      "source": "book:AIS:4.2.1",
+      "term": "Exclusion criterion"
+    },
+    "failover-exercise": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "The deliberate loss of a dependency in order to test the switch, the alternative and the return.",
+      "source": "book:AIS:19.2.5",
+      "term": "Failover exercise"
+    },
+    "feature": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A prepared value that describes a property of an object for a model, such as sales of the last seven days.",
+      "source": "book:AIS:5.3.1",
+      "term": "Feature"
+    },
+    "feature-store": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A service that supplies features for training with historical values and for operation with current ones.",
+      "source": "book:AIS:5.3.2",
+      "term": "Feature store"
+    },
+    "feedback-loop": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A situation in which a system influences the data from which it later learns or by which it is judged.",
+      "source": "book:AIS:5.5.4",
+      "term": "Feedback loop"
+    },
+    "focus-acronym": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "FinOps Open Cost and Usage Specification",
+      "full_name": "FinOps Open Cost and Usage Specification",
+      "term": "FOCUS"
+    },
+    "freshness": {
+      "areas": [
+        "data"
+      ],
+      "definition": "The time between a change in the source and its effect in the answers.",
+      "source": "book:AIS:6.5.2",
+      "term": "Freshness"
+    },
+    "gdpr-acronym": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "definition": "General Data Protection Regulation",
+      "full_name": "General Data Protection Regulation",
+      "source": "book:AIG:11.3",
+      "term": "GDPR"
+    },
+    "graph-engineering": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Designing an agentic system as nodes, routes and checkpoints fixed in advance, so that the graph and not the model decides the next step.",
+      "source": "book:AIS:10.1.8",
+      "term": "Graph engineering"
+    },
+    "grounded-answer": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An answer that rests on supplied passages or data and cites them.",
+      "source": "book:AIS:3.3.2",
+      "term": "Grounded answer"
+    },
+    "guardrail": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model."
+      },
+      "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
+      "example": {
+        "source": "book:AIG:2.5.2",
+        "text": "Guardrails on data, autonomy, spending, transparency and suppliers."
+      },
+      "not_confused_with": [
+        "red-line",
+        "control"
+      ],
+      "note": "A guardrail leaves room to decide inside it; a red line excludes a use altogether.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:2.5.2",
+      "term": "Guardrail"
+    },
+    "handover-package": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Everything that a receiving person needs in order to continue a case without asking again.",
+      "source": "book:AIS:13.4.2",
+      "term": "Handover package"
+    },
+    "hard-limit": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A requirement whose violation is unacceptable in every single case, regardless of average quality.",
+      "source": "book:AIS:2.3.3",
+      "term": "Hard limit"
+    },
+    "harm-catalogue": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A list of the kinds of damage that a system can cause, with examples from its own field.",
+      "source": "book:AIS:15.1.2",
+      "term": "Harm catalogue"
+    },
+    "harness": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks.",
+      "source": "book:AIS:10.1.3",
+      "term": "Harness"
+    },
+    "hidden-consumption": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "definition": "Calls that are not triggered directly by a user request, or that lead to no useful result.",
+      "source": "book:AIS:18.1.3",
+      "term": "Hidden consumption"
+    },
+    "hnsw-acronym": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "Hierarchical navigable small world, a graph structure for approximate search",
+      "full_name": "Hierarchical navigable small world, a graph structure for approximate search",
+      "term": "HNSW"
+    },
+    "hybrid-search": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "Search by several methods in parallel, with their lists of hits merged into one.",
+      "source": "book:AIS:6.3.2",
+      "term": "Hybrid search"
+    },
+    "idempotency": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The property that carrying out an operation several times has the same effect as carrying it out once.",
+      "source": "book:AIS:8.5.2",
+      "term": "Idempotency"
+    },
+    "identity-propagation": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Passing on who is acting, through application, gateway and tool to the system.",
+      "source": "book:AIS:8.3.3",
+      "term": "Identity propagation"
+    },
+    "imda-acronym": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "Infocomm Media Development Authority, Singapore",
+      "full_name": "Infocomm Media Development Authority",
+      "source": "book:AIG:19.4.5",
+      "term": "IMDA"
+    },
+    "index-version": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A build of the search collection with fixed sources, method of division, vector model and time.",
+      "source": "book:AIS:20.2.4",
+      "term": "Index version"
+    },
+    "information-flow-control": {
+      "areas": [
+        "security"
+      ],
+      "definition": "The recording of where each value comes from, and a rule on which actions may use it.",
+      "source": "book:AIS:16.2.4",
+      "term": "Information flow control"
+    },
+    "instruction": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The versioned text that describes task, limits, behaviour and form of the answer for a component.",
+      "source": "book:AIS:7.2.1",
+      "term": "Instruction"
+    },
+    "judge-calibration": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The measurement of how well an automated judge agrees with careful people and where it errs.",
+      "source": "book:AIS:14.3.5",
+      "term": "Judge calibration"
+    },
+    "knowledge-graph": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A store of objects and their named relationships, such as product, ingredient, supplier and recipe.",
+      "source": "book:AIS:6.4.3",
+      "term": "Knowledge graph"
+    },
+    "latency-budget": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIS": "The permitted total time, distributed among the steps with an owner for each share."
+      },
+      "definition": "The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.",
+      "source": "book:CNA:2.3.2",
+      "term": "Latency budget"
+    },
+    "layered-safety": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "Several controls arranged so that the failure of one does not lead to the harm.",
+      "source": "book:AIS:15.1.5",
+      "term": "Layered safety"
+    },
+    "lineage": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "definition": "The record of the sources and steps from which a data set, an index, a model or an answer arose.",
+      "source": "book:AIS:5.4.3",
+      "term": "Lineage"
+    },
+    "llm-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Large language model",
+      "full_name": "Large language model",
+      "term": "LLM"
+    },
+    "loop-engineering": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Designing an agentic system as a model that uses tools and repeats until a stop condition holds, deciding the next step itself.",
+      "source": "book:AIS:10.1.8",
+      "term": "Loop engineering"
+    },
+    "lora-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Low-rank adaptation, a method of tuning with few additional parameters",
+      "full_name": "Low-rank adaptation, a method of tuning with few additional parameters",
+      "term": "LoRA"
+    },
+    "mast-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Multi-Agent System Failure Taxonomy",
+      "full_name": "Multi-Agent System Failure Taxonomy",
+      "term": "MAST"
+    },
+    "mcp-acronym": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "Model Context Protocol",
+      "full_name": "Model Context Protocol",
+      "term": "MCP"
+    },
+    "memory": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "All information that is stored outside the model and is available to it in later calls.",
+      "source": "book:AIS:12.1.1",
+      "term": "Memory"
+    },
+    "memory-poisoning": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "The deliberate insertion of false or harmful content into the memory of a system so that it takes effect later.",
+      "source": "book:AIS:12.5.3",
+      "term": "Memory poisoning"
+    },
+    "ml-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Machine learning",
+      "full_name": "Machine learning",
+      "term": "ML"
+    },
+    "mlops-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Machine learning operations",
+      "full_name": "Machine learning operations",
+      "term": "MLOps"
+    },
+    "model-card": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "A description of a model on a few pages: intended use, training, results by group, limits and risks."
+      },
+      "definition": "A short document on the purpose, results and limits of a model.",
+      "source": "book:AIG:14.3.4",
+      "term": "Model card"
+    },
+    "model-fallback": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "A different model that takes over the tasks of the first and has been tested for exactly this purpose.",
+      "source": "book:AIS:19.2.3",
+      "term": "Model fallback"
+    },
+    "model-free-mode": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The core of a service, provided with search, rules, forms and people when no model is available.",
+      "source": "book:AIS:19.2.4",
+      "term": "Model-free mode"
+    },
+    "model-judge": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A language model that assesses the outputs of another system according to a written criterion.",
+      "source": "book:AIS:14.3.4",
+      "term": "Model judge"
+    },
+    "nist-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "definition": "National Institute of Standards and Technology, United States",
+      "full_name": "National Institute of Standards and Technology",
+      "source": "book:AIG:13.2.1",
+      "term": "NIST"
+    },
+    "non-goal": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A task, a user or a situation that the system deliberately does not serve.",
+      "source": "book:AIS:2.1.4",
+      "term": "Non-goal"
+    },
+    "offline-and-online-evaluation": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Tests of a version with collected cases before use, and assessment with real cases during use.",
+      "source": "book:AIS:14.1.2",
+      "term": "Offline and online evaluation"
+    },
+    "oversight-point": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A place in the sequence at which a person can influence the result with information, time and authority.",
+      "source": "book:AIS:13.3.1",
+      "term": "Oversight point"
+    },
+    "owasp-acronym": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Open Worldwide Application Security Project",
+      "full_name": "Open Worldwide Application Security Project",
+      "source": "book:AIG:19.4.5",
+      "term": "OWASP"
+    },
+    "paired-comparison": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The evaluation of two versions on the same cases, in which only differing results are counted.",
+      "source": "book:AIS:14.5.3",
+      "term": "Paired comparison"
+    },
+    "pattern": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIS": "A named structure of parts that solves a recurring task, with its conditions, weaknesses and checks."
+      },
+      "broader": [
+        "reference-architecture"
+      ],
+      "definition": "A combination of building blocks for a recurring kind of use.",
+      "example": {
+        "source": "dictionary",
+        "text": "A grounded assistant that answers employees' questions from the approved policies."
+      },
+      "not_confused_with": [
+        "reference-architecture"
+      ],
+      "note": "A pattern is one combination for a kind of use; the reference architecture is the whole picture.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:15.1.4",
+      "term": "Pattern"
+    },
+    "plausible-error": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An incorrect output that in form and tone cannot be distinguished from a correct one.",
+      "source": "book:AIS:1.2.4",
+      "term": "Plausible error"
+    },
+    "prefix-caching": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "definition": "Reuse of the processed beginning of an input, so that it does not have to be read again.",
+      "source": "book:AIS:17.2.2",
+      "term": "Prefix caching"
+    },
+    "probabilistic-forecast": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A forecast that gives a range or several quantiles instead of one value.",
+      "source": "book:AIS:9.1.4",
+      "term": "Probabilistic forecast"
+    },
+    "probabilistic-part": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "A component whose result is likely to be suitable, based on learned patterns.",
+      "source": "book:AIS:1.1.3",
+      "term": "Probabilistic part"
+    },
+    "programmatic-tool-calling": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A way of working in which the model writes a program that calls tools and returns only the result.",
+      "source": "book:AIS:8.1.6",
+      "term": "Programmatic tool calling"
+    },
+    "prompt": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIS": "The input of a model for one call; in this book mostly divided into instruction and other context."
+      },
+      "definition": "The instruction and context given to a generative model.",
+      "example": {
+        "source": "dictionary",
+        "text": "A customer service assistant receives its instructions, the approved policy passages and the customer's question in one prompt."
+      },
+      "not_confused_with": [
+        "retrieval"
+      ],
+      "note": "The prompt is what the model receives; retrieval supplies part of its context.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:15.1.2",
+      "term": "Prompt"
+    },
+    "prompt-injection": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect).",
+      "source": "book:AIS:16.2.1",
+      "term": "Prompt injection"
+    },
+    "prompt-migration": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The revision of instructions, examples and limits for a new model.",
+      "source": "book:AIS:23.1.3",
+      "term": "Prompt migration"
+    },
+    "quality-gate": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A point in the delivery process at which a change only continues if defined evaluation results are present.",
+      "source": "book:AIS:14.5.1",
+      "term": "Quality gate"
+    },
+    "quality-scenario": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A requirement stated as source, stimulus, conditions, part concerned, reaction and measure.",
+      "source": "book:AIS:2.3.2",
+      "term": "Quality scenario"
+    },
+    "quota": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A limit set by a provider for requests and tokens per unit of time.",
+      "source": "book:AIS:17.4.2",
+      "term": "Quota"
+    },
+    "rag-acronym": {
+      "areas": [
+        "architecture",
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "Retrieval-augmented generation"
+      },
+      "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
+      "full_name": "Retrieval-augmented generation",
+      "source": "book:AIG:15.1.2",
+      "term": "RAG"
+    },
+    "reasoning-model": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A model that generates intermediate steps before it answers and was trained to use them.",
+      "source": "book:AIS:4.1.3",
+      "term": "Reasoning model"
+    },
+    "record": {
+      "areas": [
+        "data"
+      ],
+      "definition": "An unalterable entry about an event, kept for proof, with a fixed period and a fixed purpose.",
+      "source": "book:AIS:22.3.1",
+      "term": "Record"
+    },
+    "red-teaming": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "definition": "A time-limited search by people for ways to bring a system to harmful behaviour.",
+      "source": "book:AIS:15.5.2",
+      "term": "Red teaming"
+    },
+    "regression-set": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Evaluation cases that the system must never lose again.",
+      "source": "book:AIS:14.5.2",
+      "term": "Regression set"
+    },
+    "reinforcement-tuning": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Training in which a grader gives points to the answers of a model, and high-scoring behaviour is strengthened.",
+      "source": "book:AIS:4.5.1",
+      "term": "Reinforcement tuning"
+    },
+    "release-bundle": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "The fixed combination of all parts that were evaluated together and that go into production together under one number.",
+      "source": "book:AIS:20.2.2",
+      "term": "Release bundle"
+    },
+    "reranker": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A model that reads question and passage together and orders the candidates by how well they answer.",
+      "source": "book:AIS:6.3.3",
+      "term": "Reranker"
+    },
+    "retention-schedule": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "definition": "The table that states for each kind of stored content how long it is kept and what triggers its deletion.",
+      "source": "book:AIS:16.5.2",
+      "term": "Retention schedule"
+    },
+    "retrieval": {
+      "areas": [
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "The search for passages or data that a model needs for a request."
+      },
+      "definition": "The search for relevant passages in approved sources, which are given to a model as context.",
+      "example": {
+        "source": "dictionary",
+        "text": "A customer service assistant searches the approved returns policy and gives the passages it finds to the model."
+      },
+      "not_confused_with": [
+        "prompt"
+      ],
+      "note": "Retrieval supplies context; the model still writes the answer.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:15.1.2",
+      "term": "Retrieval"
+    },
+    "return-path": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The way in which a system continues after a person has decided or completed a step.",
+      "source": "book:AIS:13.4.4",
+      "term": "Return path"
+    },
+    "rollback": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The replacement of the current release bundle by the previous one, with all of its parts.",
+      "source": "book:AIS:20.5.1",
+      "term": "Rollback"
+    },
+    "routing": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "The assignment of each input to one of several paths or models.",
+      "source": "book:AIS:3.4.2",
+      "term": "Routing"
+    },
+    "safe-state": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The condition in which a system causes no harm, even if it no longer fulfils its task.",
+      "source": "book:AIS:15.4.1",
+      "term": "Safe state"
+    },
+    "screen-operating-agent": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An agent that reads a user interface and acts through mouse, keyboard or browser.",
+      "source": "book:AIS:8.4.6",
+      "term": "Screen-operating agent"
+    },
+    "segment": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A group of cases with common properties, such as a topic, a language or a country, that has its own result.",
+      "source": "book:AIS:2.4.3",
+      "term": "Segment"
+    },
+    "service-level": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "The share of requests that receive a usable result within the agreed time.",
+      "source": "book:AIS:19.4.1",
+      "term": "Service level"
+    },
+    "shadow-operation": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "Processing of real requests by a new version without anyone seeing its results.",
+      "source": "book:AIS:20.4.1",
+      "term": "Shadow operation"
+    },
+    "skill": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
+      "source": "book:AIS:7.3.6",
+      "term": "Skill"
+    },
+    "smallest-sufficient-model": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The cheapest and fastest model that meets all requirements with a margin.",
+      "source": "book:AIS:4.2.4",
+      "term": "Smallest sufficient model"
+    },
+    "source": {
+      "areas": [
+        "data"
+      ],
+      "definition": "A system or document that supplies knowledge or data, with an owner and permitted uses.",
+      "source": "book:AIS:5.1.1",
+      "term": "Source"
+    },
+    "spdx-acronym": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "System Package Data Exchange, a standard format for lists of software parts",
+      "full_name": "System Package Data Exchange, a standard format for lists of software parts",
+      "term": "SPDX"
+    },
+    "staircase": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An ordered sequence of patterns of increasing complexity, from which the lowest sufficient stage is chosen.",
+      "source": "book:AIS:3.5.1",
+      "term": "Staircase"
+    },
+    "state-machine": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The permitted states of a case and the transitions between them, defined independently of the model.",
+      "source": "book:AIS:12.2.3",
+      "term": "State machine"
+    },
+    "step-up-confirmation": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A renewed, independent proof from the person before a critical action.",
+      "source": "book:AIS:16.3.4",
+      "term": "Step-up confirmation"
+    },
+    "stop-switch": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A means outside a system to end its activity or a part of it immediately.",
+      "source": "book:AIS:15.4.4",
+      "term": "Stop switch"
+    },
+    "structured-memory": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "Lasting information in named fields with permitted values.",
+      "source": "book:AIS:12.3.1",
+      "term": "Structured memory"
+    },
+    "substantial-modification": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A change after introduction that was not planned in advance and affects compliance or the intended purpose.",
+      "source": "book:AIS:22.4.4",
+      "term": "Substantial modification"
+    },
+    "synthetic-case": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An input or a situation that a model or a program has produced for testing.",
+      "source": "book:AIS:14.2.4",
+      "term": "Synthetic case"
+    },
+    "system-boundary": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "The line between what the team designs and answers for and what it takes as given.",
+      "source": "book:AIS:1.1.5",
+      "term": "System boundary"
+    },
+    "system-card": {
+      "areas": [
+        "ai",
+        "governance-compliance"
+      ],
+      "definition": "A description of a complete AI system in its use, in plain language, on one or two pages.",
+      "source": "book:AIS:1.5.4",
+      "term": "System card"
+    },
+    "tail-latency": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "The response time of the slowest cases, usually given as the value that 95% or 99% of requests do not exceed.",
+      "source": "book:AIS:17.1.4",
+      "term": "Tail latency"
+    },
+    "task-budget": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An amount for a whole assignment of an agent, across all runs, subagents and repetitions.",
+      "source": "book:AIS:18.5.2",
+      "term": "Task budget"
+    },
+    "task-quality": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The degree to which outputs fulfil the actual task for the intended users under real conditions.",
+      "source": "book:AIS:1.3.2",
+      "term": "Task quality"
+    },
+    "telemetry-adapter": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "The one place at which external field names are translated into the stable names of the enterprise.",
+      "source": "book:AIS:21.2.3",
+      "term": "Telemetry adapter"
+    },
+    "termination-condition": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A rule that ends the work of an agent because it has finished, cannot go on or must not.",
+      "source": "book:AIS:10.2.2",
+      "term": "Termination condition"
+    },
+    "threshold": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The value from which a result is used, shown to a person, rejected or assigned to a class.",
+      "source": "book:AIS:2.2.5",
+      "term": "Threshold"
+    },
+    "token": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "AIS": "The unit of text that a model reads and writes and for which a provider charges."
+      },
+      "definition": "The unit in which language models process and bill text.",
+      "source": "book:AIG:4.5",
+      "term": "Token"
+    },
+    "tool": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "A named function with parameters that a model can propose to call.",
+      "source": "book:AIS:8.1.1",
+      "term": "Tool"
+    },
+    "tool-double": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A replacement for a real tool that behaves like it and has no effect outside the test.",
+      "source": "book:AIS:20.1.4",
+      "term": "Tool double"
+    },
+    "tool-gateway": {
+      "areas": [
+        "ai",
+        "security",
+        "architecture"
+      ],
+      "definition": "A component through which all tool calls of AI applications pass.",
+      "source": "book:AIS:8.3.1",
+      "term": "Tool gateway"
+    },
+    "trace": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "The connected record of all steps that belong to one request or one case, with their order, duration and results.",
+      "source": "book:AIS:21.1.1",
+      "term": "Trace"
+    },
+    "tuning": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The change of the parameters of a model with the enterprise's own examples.",
+      "source": "book:AIS:3.3.3",
+      "term": "Tuning"
+    },
+    "uplift-model": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A model that estimates how much a measure changes the behaviour of a person.",
+      "source": "book:AIS:9.2.6",
+      "term": "Uplift model"
+    },
+    "vector-store": {
+      "areas": [
+        "data",
+        "ai"
+      ],
+      "definition": "A store that holds embeddings and finds the ones most similar to a given one.",
+      "source": "book:AIS:5.3.3",
+      "term": "Vector store"
+    },
+    "visual-platform": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A product on which people draw flows of triggers, connectors, conditions and model steps and run them without code.",
+      "source": "book:AIS:10.1.6",
+      "term": "Visual platform"
+    },
+    "voice-assistant": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A system that holds a spoken conversation, as a chain of models or with one direct model.",
+      "source": "book:AIS:13.1.6",
+      "term": "Voice assistant"
+    },
+    "wcag-acronym": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Web Content Accessibility Guidelines",
+      "full_name": "Web Content Accessibility Guidelines",
+      "term": "WCAG"
+    },
+    "workflow": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A process in which code determines the sequence of steps, some of which use a model.",
+      "source": "book:AIS:10.1.1",
+      "term": "Workflow"
+    }
+  }
+}

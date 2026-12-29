@@ -811,7 +811,8 @@ has been reading the measure "wrong hits" every month since then, before the mea
 
 ## 17.8 Further Reading
 
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
+<!-- library:further-reading ch17 -->
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
   Essentials*. Addison-Wesley, 2025.
 - Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
@@ -825,5 +826,7 @@ has been reading the measure "wrong hits" every month since then, before the mea
   PagedAttention". *SOSP*, 2023.
 - Leviathan, Y., Kalman, M. and Matias, Y. "Fast Inference from Transformers via Speculative
   Decoding". *ICML*, 2023.
-- AWS. *Well-Architected Framework: Generative AI Lens*. 2025.
-- Microsoft. *Azure Well-Architected Framework: AI Workloads*. Microsoft Learn.
+- Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
+- Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.
+
+<!-- /library -->

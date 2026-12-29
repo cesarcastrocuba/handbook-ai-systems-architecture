@@ -448,7 +448,7 @@ points of a pipeline.
 permitted values, relationships. Distribution: has the average or the share of missing values
 shifted compared with last week? Purpose: does the result still pass a small set of evaluation
 cases? For each check, a reaction: continue with a note, use the last good state or stop. The
-ISO/IEC 5259 series describes measures and processes of data quality for analytics and machine
+[ISO/IEC 5259 series]{source=iso-iec-5259-series} describes measures and processes of data quality for analytics and machine
 learning.
 
 **Why it is needed.** A program crashes when a field is missing. A model takes the gap as
@@ -775,6 +775,7 @@ data?"
 
 ## 5.8 Further Reading
 
+<!-- library:further-reading ch05 -->
 - Sambasivan, N. et al. "'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in
   High-Stakes AI". *CHI Conference on Human Factors in Computing Systems*, 2021.
 - Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
@@ -784,12 +785,21 @@ data?"
   Platforms*. O'Reilly Media, 2023.
 - Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media,
   2020.
-- ISO/IEC 5259 series, *Artificial intelligence — Data quality for analytics and machine learning
-  (ML)*, 2024–2025.
+- ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
+  (ML)*, Parts 1 to 5. 2024 and 2025.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems 28*, 2015.
-- Section 5.1 in the data trilogy: *Data Governance Handbook*, [Section 3.2, Owners, Stewards and Custodians]({DG:3.2}).
-- Section 5.2 in the data trilogy: *Data Engineering Handbook*, [Section 20.1, Feature Pipelines]({DE:20.1}) and [Section 21.1, Extracting Documents from Storage]({DE:21.1}).
-- Section 5.3 in the data trilogy: *Data Architecture Handbook*, [Section 20.1, Feature Stores]({DA:20.1}) and [Section 9.3, Dedicated, Integrated and Library Vector Stores]({DA:9.3}).
-- Section 5.4 in the data trilogy: *Data Governance Handbook*, [Section 9.4, Impact Analysis]({DG:9.4}); *Data Engineering Handbook*, [Section 20.3, Versioning Training Data]({DE:20.3}).
-- Section 5.5 in the data trilogy: *Data Architecture Handbook*, [Section 20.5, Evaluation and Feedback Data]({DA:20.5}).
+  Information Processing Systems* 28, 2015.
+
+<!-- /library -->
+
+- Section 5.1 in the data trilogy: *Data Governance Handbook*, [Section 3.2, Owners, Stewards and
+  Custodians]({DG:3.2}).
+- Section 5.2 in the data trilogy: *Data Engineering Handbook*, [Section 20.1, Feature
+  Pipelines]({DE:20.1}) and [Section 21.1, Extracting Documents from Storage]({DE:21.1}).
+- Section 5.3 in the data trilogy: *Data Architecture Handbook*, [Section 20.1, Feature
+  Stores]({DA:20.1}) and [Section 9.3, Dedicated, Integrated and Library Vector Stores]({DA:9.3}).
+- Section 5.4 in the data trilogy: *Data Governance Handbook*, [Section 9.4, Impact
+  Analysis]({DG:9.4}); *Data Engineering Handbook*, [Section 20.3, Versioning Training
+  Data]({DE:20.3}).
+- Section 5.5 in the data trilogy: *Data Architecture Handbook*, [Section 20.5, Evaluation and
+  Feedback Data]({DA:20.5}).

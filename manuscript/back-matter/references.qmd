@@ -9,6 +9,7 @@ in the version that was current in December
 
 ## Foundations, Requirements and Models
 
+<!-- library:references foundations-requirements-and-models -->
 - Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and
   Generation*. O'Reilly Media, 2024.
 - Amazon Web Services. "Customize a model with reinforcement fine-tuning in Amazon Bedrock".
@@ -30,7 +31,7 @@ in the version that was current in December
 - Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
 - ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and
   Evaluation (SQuaRE) — Quality model for AI systems*.
-- ISO/IEC 5338:2023, *Information technology — Artificial intelligence — AI system life cycle
+- ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
   processes*.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
@@ -40,21 +41,24 @@ in the version that was current in December
   Neural Information Processing Systems 33*, 2020.
 - Liang, P. et al. "Holistic Evaluation of Language Models". *Transactions on Machine Learning
   Research*, 2023.
-- Microsoft. *Azure Well-Architected Framework: AI Workloads*. Microsoft Learn.
-- Mitchell, M. et al. "Model Cards for Model Reporting". *Conference on Fairness, Accountability,
-  and Transparency*, 2019.
+- Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.
+- Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on Fairness,
+  Accountability, and Transparency (FAT\*)*, 2019.
 - Petrov, A. et al. "Language Model Tokenizers Introduce Unfairness Between Languages". *Advances in
   Neural Information Processing Systems 36*, 2023.
 - Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList". *ACL*,
   2020.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems 28*, 2015.
+  Information Processing Systems* 28, 2015.
 - Vaswani, A. et al. "Attention Is All You Need". *Advances in Neural Information Processing Systems
   30*, 2017.
 - Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
 
+<!-- /library -->
+
 ## Data, Retrieval, Context, Tools and Prediction
 
+<!-- library:references data-retrieval-context-tools-and-prediction -->
 - Agent Skills. *Specification*. agentskills.io, consulted December 2026.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05.
@@ -84,8 +88,8 @@ in the version that was current in December
 - Hsieh, C.-P. et al. "RULER: What's the Real Context Size of Your Long-Context Language Models?".
   *Conference on Language Modeling*, 2024.
 - Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.
-- ISO/IEC 5259 series, *Artificial intelligence — Data quality for analytics and machine learning
-  (ML)*, 2024–2025.
+- ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning
+  (ML)*, Parts 1 to 5. 2024 and 2025.
 - Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
   Engineering, 4 November 2025.
 - Karpukhin, V. et al. "Dense Passage Retrieval for Open-Domain Question Answering". *Conference on
@@ -107,8 +111,8 @@ in the version that was current in December
   Intelligence*, 42(4), 2020.
 - Microsoft. "Agentic retrieval in Azure AI Search". Microsoft Learn, 2026.
 - Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
-- Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
-  2018.
+- Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
+  edition, 2018.
 - Packer, C. et al. "MemGPT: Towards LLMs as Operating Systems". arXiv 2310.08560, 2023.
 - Sambasivan, N. et al. "'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in
   High-Stakes AI". *CHI Conference on Human Factors in Computing Systems*, 2021.
@@ -121,9 +125,12 @@ in the version that was current in December
 - W3C. *Trace Context*. W3C Recommendation, 2021.
 - Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
 
+<!-- /library -->
+
 ## Agents, Memory and People
 
-- Agentic AI Foundation. *Agent2Agent (A2A) Protocol Specification*, version 1.0. 2026.
+<!-- library:references agents-memory-and-people -->
+- Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
 - Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
 - Amershi, S. et al. "Guidelines for Human-AI Interaction". *CHI Conference on Human Factors in
   Computing Systems*, 2019.
@@ -151,7 +158,8 @@ in the version that was current in December
 - Hoang, N. "Graph Engineering for AI Agents: From Prompts and Loops to Workflows". *Towards Data
   Science*, 14 September 2026.
 - Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, September 2026.
-- Infocomm Media Development Authority. *Model AI Governance Framework for Agentic AI*. 2026.
+- Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
+  January 2026, version 1.5 of May 2026.
 - Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
 - Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
 - Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
@@ -170,7 +178,7 @@ in the version that was current in December
 - OpenAI. "Voice agents". API documentation, consulted December 2026.
 - OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
   2026.
-- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. December 2025.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
 - Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human
   Factors*, 39(2), 1997.
 - Park, J. S. et al. "Generative Agents: Interactive Simulacra of Human Behavior". *ACM Symposium on
@@ -181,7 +189,7 @@ in the version that was current in December
   Phone Negotiation". arXiv 2611.19118, 2026.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
-  Intelligence Act), as amended by Regulation (EU) 2026/1744.
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
 - Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, September
   2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
@@ -199,8 +207,11 @@ in the version that was current in December
 - Zetland, G. and Katz, K. "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection
   Leaked Credit Cards and Booked a $0 Trip". Tenable, 11 December 2025.
 
+<!-- /library -->
+
 ## Quality, Safety, Security, Performance, Cost and Reliability
 
+<!-- library:references quality-safety-security-performance-cost-and-reliability -->
 - Anthropic. "A Postmortem of Three Recent Issues". September 2025.
 - Anthropic. "Demystifying Evals for AI Agents". January 2026.
 - Beurer-Kellner, L. et al. "Design Patterns for Securing LLM Agents against Prompt Injections".
@@ -218,12 +229,12 @@ in the version that was current in December
   KI-Systeme mit RAG-Methode*. October 2025.
 - Dean, J. and Barroso, L. A. "The Tail at Scale". *Communications of the ACM*, 56(2), 2013.
 - Debenedetti, E. et al. "Defeating Prompt Injections by Design". arXiv 2503.18813, 2025.
-- ETSI. *EN 304 223 V2.1.1: Securing Artificial Intelligence — Baseline Cyber Security Requirements
-  for AI Models and Systems*. 2025.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
 - European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the
   Processing of Personal Data in the Context of AI Models*. December 2024.
-- FinOps Foundation. *FinOps for AI Overview*. Updated December 2026.
-- FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*, version 1.5. December 2026.
+- FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.
+- FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
 - Google Cloud. *The Unit Economics of Agentic AI*. 2026.
 - Green Software Foundation. *SCI for AI Specification*. 2026.
@@ -249,7 +260,7 @@ in the version that was current in December
 - Miller, E. "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations".
   arXiv 2411.00640, 2024.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.
-- *Moffatt v. Air Canada*, 2024 BCCRT 149. Civil Resolution Tribunal of British Columbia, 2024.
+- Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
 - Morris, J. X. et al. "Text Embeddings Reveal (Almost) As Much As Text". *EMNLP*, 2023.
 - Nasr, M. et al. "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM
   Jailbreaks and Prompt Injections". arXiv 2510.09023, 2025.
@@ -260,8 +271,8 @@ in the version that was current in December
 - Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.
 - Ong, I. et al. "RouteLLM: Learning to Route LLMs with Preference Data". arXiv 2406.18665, 2024.
 - OWASP GenAI Security Project. *Agent Control Standard*. 2026.
-- OWASP GenAI Security Project. *Top 10 for LLM Applications*, 2026 edition.
-- OWASP. *AI Exchange*.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- OWASP Foundation. *OWASP AI Exchange*. Current edition.
 - OWASP. *AI Testing Guide*, version 1. November 2025.
 - Reason, J. "Human Error: Models and Management". *BMJ*, 320, 2000.
 - Rebedea, T. et al. "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with
@@ -274,7 +285,7 @@ in the version that was current in December
 - Schroeder, L. G. et al. "vCache: Verified Semantic Prompt Caching". arXiv 2502.03771, 2025.
 - Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs
   with Human Preferences". *UIST*, 2024.
-- Storment, J. R. and Fuller, M. *Cloud FinOps*, 2nd ed. O'Reilly, 2023.
+- Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
 - Trail of Bits. "Weaponizing Image Scaling Against Production AI Systems". August 2025.
 - Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and
   Mitigations*. NIST AI 100-2 E2025, 2025.
@@ -283,10 +294,13 @@ in the version that was current in December
   2406.12045, 2024.
 - Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
 
+<!-- /library -->
+
 ## Delivery, Operation and Evidence
 
+<!-- library:references delivery-operation-and-evidence -->
 - EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
-  Purposes*.
+  Purposes*. CEN and CENELEC.
 - Gebru, T. et al. "Datasheets for Datasets". *Communications of the ACM*, 64(12), 2021.
 - ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication in
   December 2026.
@@ -295,41 +309,45 @@ in the version that was current in December
 - Kreuzberger, D., Kühl, N. and Hirschl, S. "Machine Learning Operations (MLOps): Overview,
   Definition, and Architecture". *IEEE Access*, 2023.
 - Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
-- National Institute of Standards and Technology. *Super Intelligence Risk Management Framework (SI
-  RMF) 2.0*. SP 2400-101, initial public draft, December 2026. Planned successor of the AI Risk
-  Management Framework.
-- OpenTelemetry. *Semantic Conventions for Generative AI*. Version 0.1.0 (Development status),
-  November 2026.
-- OWASP Foundation. *CycloneDX: Machine Learning Bill of Materials*.
+- National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public
+  draft, December 2026.
+- OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
+  Foundation, in development.
+- CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and
+  later.
 - Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
+
+<!-- /library -->
 
 ## Further Standards and Laws
 
 These works are listed in Appendix G and complete the sources of the chapters.
 
-- Directive (EU) 2019/882 on the accessibility requirements for products and services. 2019.
+<!-- library:references further-standards-and-laws -->
+- Directive (EU) 2019/882 on the accessibility requirements for products and services (European
+  Accessibility Act).
 - IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.
 - IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.
 - ISO 9241-210:2019. *Ergonomics of human-system interaction — Part 210 — Human-centred design for
   interactive systems*.
-- ISO/IEC 21031:2024. *Information technology — Software Carbon Intensity (SCI) specification*.
+- ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental
   sustainability aspects of AI systems*.
 - ISO/IEC 22989:2022. *Information technology — Artificial intelligence — Artificial intelligence
   concepts and terminology*.
 - ISO/IEC 23053:2022. *Framework for Artificial Intelligence (AI) Systems Using Machine Learning
   (ML)*.
-- ISO/IEC 23894:2023. *Information technology — Artificial intelligence — Guidance on risk
-  management*.
-- ISO/IEC 25010:2023. *Systems and software engineering — Systems and software Quality Requirements
-  and Evaluation (SQuaRE) — Product quality model*.
-- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information
-  security management systems — Requirements*.
-- ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
-- ISO/IEC 42005:2025. *Information technology — Artificial intelligence (AI) — AI system impact
-  assessment*.
-- ISO/IEC/IEEE 42010:2022. *Software, systems and enterprise — Architecture description*.
+- ISO/IEC 23894:2023. *Information Technology — Artificial Intelligence — Guidance on Risk
+  Management*.
+- ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements
+  and Evaluation (SQuaRE) — Product Quality Model*.
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*.
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
+- ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
+  Assessment*.
+- ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.
 - JSON Schema. *JSON Schema Specification*, Draft 2020-12.
 - Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.5.
   October 2026.
@@ -340,13 +358,16 @@ These works are listed in Appendix G and complete the sources of the chapters.
 - ISO 10218-1:2025 and ISO 10218-2:2025. *Robotics — Safety requirements — Industrial robots* and
   *Industrial robot applications and robot cells*.
 - Regulation (EU) 2023/1230 on machinery. 2023.
-- Regulation (EU) 2023/2854 on harmonised rules on fair access to and use of data (Data Act). 2023.
+- Regulation (EU) 2023/2854. *Data Act*. 2023.
+
+<!-- /library -->
 
 ## Documentation for the Market Examples
 
 The tables marked "Market examples (as of December 2026)" name products as examples, not as
 recommendations. Their documentation is updated continuously and is cited without a date.
 
+<!-- library:references documentation-for-the-market-examples -->
 - Agentic Commerce Protocol. Specification, OpenAI and Stripe.
 - Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).
 - Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock
@@ -360,8 +381,9 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety,
   Azure AI Search and Microsoft Agent Framework.
 - Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch,
-  Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT,
-  OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM, Weaviate.
+  Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama,
+  OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM,
+  Weaviate.
 - OpenAI. *Agents SDK* documentation.
 - Tempo and Stripe. *Machine Payments Protocol*. 2026.
 - Universal Commerce Protocol. Specification, Google and partners. 2026.
@@ -375,8 +397,8 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.
 - Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
   Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.
-- Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp,
-  LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.
+- Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp, LM
+  Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.
 - Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio
   (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n,
   Power Automate (Microsoft), Workato, Zapier.
@@ -384,3 +406,5 @@ recommendations. Their documentation is updated continuously and is cited withou
   Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.
 - Agentic Commerce Protocol information site. "Agentic Commerce: A Map of Protocols, 2024-2026".
   2026.
+
+<!-- /library -->

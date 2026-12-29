@@ -16,15 +16,15 @@ the current edition before you rely on a field name, a clause or a date.
 
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC 22989 | ISO/IEC, 2022 | Concepts and terms of AI | 1 |
-| ISO/IEC 23053 | ISO/IEC, 2022 | Framework for systems with machine learning | 1, 9 |
-| ISO/IEC 5338 | ISO/IEC, 2023 | Life cycle processes of AI systems | 1, 20 |
-| ISO/IEC 21031 | ISO/IEC, 2024 | Carbon intensity of software per unit | 18 |
-| ISO/IEC TR 20226 | ISO/IEC, 2025 | Environmental aspects of AI systems | 18 |
+| [ISO/IEC 22989]{source=iso-iec-22989} | ISO/IEC, 2022 | Concepts and terms of AI | 1 |
+| [ISO/IEC 23053]{source=iso-iec-23053} | ISO/IEC, 2022 | Framework for systems with machine learning | 1, 9 |
+| [ISO/IEC 5338]{source=iso-iec-5338} | ISO/IEC, 2023 | Life cycle processes of AI systems | 1, 20 |
+| [ISO/IEC 21031]{source=iso-iec-21031} | ISO/IEC, 2024 | Carbon intensity of software per unit | 18 |
+| [ISO/IEC TR 20226]{source=iso-iec-tr-20226} | ISO/IEC, 2025 | Environmental aspects of AI systems | 18 |
 | ISO/IEC 25059 | ISO/IEC, 2023 | Quality model for AI systems | 1, 2, 14 |
-| ISO/IEC 25010 | ISO/IEC, 2023 | General quality model for software and systems | 1, 2 |
-| ISO/IEC/IEEE 42010 | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 1 |
-| ISO/IEC 5259 series | ISO/IEC, 2024 and 2025 | Data quality for analytics and machine learning | 5 |
+| [ISO/IEC 25010]{source=iso-iec-25010} | ISO/IEC, 2023 | General quality model for software and systems | 1, 2 |
+| [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 1 |
+| [ISO/IEC 5259 series]{source=iso-iec-5259-series} | ISO/IEC, 2024 and 2025 | Data quality for analytics and machine learning | 5 |
 
 : References on concepts, lifecycle and quality
 
@@ -32,10 +32,10 @@ the current edition before you rely on a field name, a clause or a date.
 
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC TS 42119-2 | ISO/IEC, 2025 | Overview of testing AI systems | 14 |
-| ISO/IEC TS 4213 | ISO/IEC, 2022 | Measures for classification | 9, 14 |
-| AI Testing Guide | OWASP, version 1, November 2025 | Test cases for models, data and applications | 14, 15 |
-| Generative AI Profile | NIST AI 600-1, 2024 | Risks and actions, also as a source of test questions | 15, 22 |
+| [ISO/IEC TS 42119-2]{source=iso-iec-ts-42119-2} | ISO/IEC, 2025 | Overview of testing AI systems | 14 |
+| [ISO/IEC TS 4213]{source=iso-iec-ts-4213} | ISO/IEC, 2022 | Measures for classification | 9, 14 |
+| [AI Testing Guide]{source=owasp-2025-ai-testing} | OWASP, version 1, November 2025 | Test cases for models, data and applications | 14, 15 |
+| [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | NIST AI 600-1, 2024 | Risks and actions, also as a source of test questions | 15, 22 |
 
 : References on evaluation and testing
 
@@ -43,17 +43,17 @@ the current edition before you rely on a field name, a clause or a date.
 
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| Top 10 for LLM Applications | OWASP, edition 2026 | Common weaknesses of applications with language models | 16 |
-| Top 10 for Agentic Applications | OWASP, for 2026 | Common weaknesses of agents | 10, 16 |
-| Agent Control Standard | OWASP, 2026 | Controls for agents | 15, 16 |
-| AI Exchange | OWASP, updated continuously | Threats and controls in one overview | 16 |
-| ATLAS | MITRE, updated continuously | Techniques of attackers against AI systems | 16 |
+| [Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} | OWASP, edition 2026 | Common weaknesses of applications with language models | 16 |
+| [Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} | OWASP, for 2026 | Common weaknesses of agents | 10, 16 |
+| [Agent Control Standard]{source=ogsp-2026-agent-control-standard} | OWASP, 2026 | Controls for agents | 15, 16 |
+| [AI Exchange]{source=owasp-foundation-owasp-ai-exchange} | OWASP, updated continuously | Threats and controls in one overview | 16 |
+| [ATLAS]{source=mitre-atlas-adversarial-threat} | MITRE, updated continuously | Techniques of attackers against AI systems | 16 |
 | AI 100-2 | NIST, edition E2025 | Taxonomy of attacks and mitigations | 16 |
 | EN 304 223 | ETSI, V2.1.1, 2025 | Baseline security of models and systems | 16, 20 |
-| ISO/IEC 27001 | ISO/IEC, 2022 | Management of information security around the system | 16 |
-| ISO 10218-1 and ISO 10218-2 | ISO, 2025 | Safety of industrial robots and robot applications | 3.1.6 |
-| ISO 3691-4 | ISO, 2023 | Safety of driverless industrial trucks | 3.1.6 |
-| IEC 61508 | IEC, edition 2.0, 2010 | Functional safety of electrical and programmable systems | 3.1.6 |
+| [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 | Management of information security around the system | 16 |
+| [ISO 10218-1 and ISO 10218-2]{source=ii-2025-robotics-safety-requirements} | ISO, 2025 | Safety of industrial robots and robot applications | 3.1.6 |
+| [ISO 3691-4]{source=iso-3691-4} | ISO, 2023 | Safety of driverless industrial trucks | 3.1.6 |
+| [IEC 61508]{source=iec-61508} | IEC, edition 2.0, 2010 | Functional safety of electrical and programmable systems | 3.1.6 |
 
 : References on safety and security
 
@@ -64,17 +64,17 @@ and effects have been examined (Section 16.1.4).
 
 | Specification | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| Model Context Protocol | Agentic AI Foundation, version 2026-07-28 | Connection of applications with tools and data | 8 |
-| Agent2Agent Protocol | Agentic AI Foundation, version 1.0, 2026 | Tasks between agents of different origin | 11, 23 |
-| C2PA Technical Specification | Coalition for Content Provenance and Authenticity, version 2.5, October 2026 | Signed provenance of generated content | 13.5.6 |
-| OAuth 2.0 | IETF RFC 6749, 2012 | Authorization for access to interfaces | 8, 16 |
-| OAuth 2.0 Token Exchange | IETF RFC 8693, 2020 | Rights on behalf of a person | 8, 16 |
-| JSON Schema | Draft 2020-12 | Form of outputs and tool parameters | 1, 8 |
-| Trace Context | W3C Recommendation, 2021 | One trace across services | 8, 21 |
+| [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol} | Agentic AI Foundation, version 2026-07-28 | Connection of applications with tools and data | 8 |
+| [Agent2Agent Protocol]{source=agentic-ai-foundation-2026-agent2agent-a2a-protocol} | Agentic AI Foundation, version 1.0, 2026 | Tasks between agents of different origin | 11, 23 |
+| [C2PA Technical Specification]{source=ccpa-2026-c2pa-technical-specification} | Coalition for Content Provenance and Authenticity, version 2.5, October 2026 | Signed provenance of generated content | 13.5.6 |
+| [OAuth 2.0]{source=ietf-2012-rfc-6749-oauth} | IETF RFC 6749, 2012 | Authorization for access to interfaces | 8, 16 |
+| [OAuth 2.0 Token Exchange]{source=ietf-2020-rfc-8693-oauth} | IETF RFC 8693, 2020 | Rights on behalf of a person | 8, 16 |
+| [JSON Schema]{source=json-schema-2020-json-schema-specification} | Draft 2020-12 | Form of outputs and tool parameters | 1, 8 |
+| [Trace Context]{source=w3c-2021-trace-context} | W3C Recommendation, 2021 | One trace across services | 8, 21 |
 | Semantic conventions for generative AI | OpenTelemetry, version 0.1.0, November 2026; status Development | Names of fields in traces | 21 |
-| SPDX | SPDX, version 3.0, 2024, with AI and Dataset profiles | List of parts with models and data sets | 22 |
-| CycloneDX | OWASP Foundation, machine learning bill of materials | List of parts with models and data sets | 22 |
-| FOCUS | FinOps Foundation, version 1.5, December 2026 | Common format of cost and usage data | 18 |
+| [SPDX]{source=spdx-2024-spdx-specification-3} | SPDX, version 3.0, 2024, with AI and Dataset profiles | List of parts with models and data sets | 22 |
+| [CycloneDX]{source=cyclonedx-machine-learning-bill} | OWASP Foundation, machine learning bill of materials | List of parts with models and data sets | 22 |
+| [FOCUS]{source=focus-specification} | FinOps Foundation, version 1.5, December 2026 | Common format of cost and usage data | 18 |
 
 : Protocols and data formats
 
@@ -83,9 +83,9 @@ and effects have been examined (Section 16.1.4).
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
 | Web Content Accessibility Guidelines | W3C, version 2.2, 2023 | Accessible conversations, notices and forms | 13 |
-| EN 301 549 | ETSI, CEN and CENELEC, V4.1.1, 2026 | Accessibility of products and services in Europe | 13 |
-| ISO 9241-210 | ISO, 2019 | Human-centred design of interactive systems | 13 |
-| People + AI Guidebook | Google PAIR | Questions for the design of interaction, as a labelled example | 13 |
+| [EN 301 549]{source=etsi-2026-en-301-549} | ETSI, CEN and CENELEC, V4.1.1, 2026 | Accessibility of products and services in Europe | 13 |
+| [ISO 9241-210]{source=iso-9241-210} | ISO, 2019 | Human-centred design of interactive systems | 13 |
+| [People + AI Guidebook]{source=google-pair-people-ai-guidebook} | Google PAIR | Questions for the design of interaction, as a labelled example | 13 |
 | Agentic AI framework | IMDA, Singapore, January 2026, updated May 2026 | Responsibility and supervision of agents | 10, 13 |
 
 : References on people, interaction and accessibility
@@ -98,17 +98,17 @@ function decides.
 
 | Law | Edition and state | Consequence for a design | See |
 | :--- | :--- | :--- | :--- |
-| AI Act, Articles 9 to 15 | Regulation (EU) 2024/1689, amended by (EU) 2026/1744; high-risk uses of Annex III from 2 December 2027, products of Annex I from 2 August 2028 | Risk management, data, documentation, records, information, oversight, accuracy and security | 22 |
+| AI Act, Articles 9 to 15 | [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}, amended by (EU) 2026/1744; high-risk uses of Annex III from 2 December 2027, products of Annex I from 2 August 2028 | Risk management, data, documentation, records, information, oversight, accuracy and security | 22 |
 | AI Act, Article 14 | As above | People can understand, override and stop the system | 13, 15, 22 |
 | AI Act, Articles 18, 19 and 26 | As above | Documents for ten years, logs for at least six months | 22 |
 | AI Act, Article 50 | Applies since 2 August 2026; marking by systems already on the market since 2 December 2026 | Notice that one speaks with an AI; marking of generated content | 13 |
 | AI Act, Article 73 | As above, for high-risk systems | Report of serious incidents | 21 |
-| General Data Protection Regulation | Regulation (EU) 2016/679 | Purpose, minimization, deletion, information, automated decisions | 5, 12, 16 |
-| EDPB Opinion 28/2024 | December 2024 | Personal data in models | 16 |
-| General product safety | Regulation (EU) 2023/988 | Reports of danger must reach a person quickly | 15 |
-| Accessibility | Directive (EU) 2019/882 | Services that everybody can use | 13 |
-| Data Act | Regulation (EU) 2023/2854 | Switching between providers of data processing | 4, 19 |
-| Machinery Regulation | Regulation (EU) 2023/1230, applies from 20 January 2027 | Independent safety function; third-party assessment for self-evolving safety components | 3.1.6 |
+| General Data Protection Regulation | [Regulation (EU) 2016/679]{source=eu-regulation-2016-679} | Purpose, minimization, deletion, information, automated decisions | 5, 12, 16 |
+| [EDPB Opinion 28/2024]{source=edpb-2024-opinion-28-2024} | December 2024 | Personal data in models | 16 |
+| General product safety | [Regulation (EU) 2023/988]{source=eu-regulation-2023-988} | Reports of danger must reach a person quickly | 15 |
+| Accessibility | [Directive (EU) 2019/882]{source=eu-directive-2019-882} | Services that everybody can use | 13 |
+| Data Act | [Regulation (EU) 2023/2854]{source=eu-regulation-2023-2854} | Switching between providers of data processing | 4, 19 |
+| Machinery Regulation | [Regulation (EU) 2023/1230]{source=eu-regulation-2023-1230}, applies from 20 January 2027 | Independent safety function; third-party assessment for self-evolving safety components | 3.1.6 |
 
 : Laws with consequences for the design of AI systems
 
@@ -116,12 +116,12 @@ function decides.
 
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC 24970 | ISO/IEC, approved, under publication in December 2026 | Logging in AI systems; not yet published | 22 |
-| EN 18286 | CEN and CENELEC, 2026 | Quality management of providers for Article 17 of the AI Act | 22 |
-| ISO/IEC 42001 | ISO/IEC, 2023 | Management system of the enterprise for AI | 22 |
-| ISO/IEC 42005 | ISO/IEC, 2025 | Impact assessment of AI systems | 15, 22 |
-| ISO/IEC 23894 | ISO/IEC, 2023 | Guidance on risk management for AI | 15 |
-| SI RMF 2.0 | NIST SP 2400-101, initial public draft, December 2026 | "SI" for super intelligence, as NIST uses the term; planned successor of the AI Risk Management Framework; draft | 22 |
+| [ISO/IEC 24970]{source=iso-iec-24970} | ISO/IEC, approved, under publication in December 2026 | Logging in AI systems; not yet published | 22 |
+| [EN 18286]{source=en-18286} | CEN and CENELEC, 2026 | Quality management of providers for Article 17 of the [AI Act]{source=eu-regulation-2024-1689} | 22 |
+| [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 | Management system of the enterprise for AI | 22 |
+| [ISO/IEC 42005]{source=iso-iec-42005} | ISO/IEC, 2025 | Impact assessment of AI systems | 15, 22 |
+| [ISO/IEC 23894]{source=iso-iec-23894} | ISO/IEC, 2023 | Guidance on risk management for AI | 15 |
+| [SI RMF 2.0]{source=nist-2026-si-rmf-2} | NIST SP 2400-101, initial public draft, December 2026 | "SI" for super intelligence, as NIST uses the term; planned successor of the AI Risk Management Framework; draft | 22 |
 
 : References on records, evidence and management
 

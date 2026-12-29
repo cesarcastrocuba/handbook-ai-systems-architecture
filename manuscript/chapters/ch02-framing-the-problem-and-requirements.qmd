@@ -752,6 +752,7 @@ stands at the bottom, in small print.
 
 ## 2.8 Further Reading
 
+<!-- library:further-reading ch02 -->
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
@@ -761,3 +762,5 @@ stands at the bottom, in small print.
   Evaluation (SQuaRE) — Quality model for AI systems*.
 - Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList". *ACL*,
   2020.
+
+<!-- /library -->

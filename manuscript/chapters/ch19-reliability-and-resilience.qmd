@@ -811,18 +811,22 @@ yellow. The head of architecture finds this colour more reassuring than the gree
 
 ## 19.8 Further Reading
 
-- Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
-  2018.
+<!-- library:further-reading ch19 -->
+- Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
+  edition, 2018.
 - Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
   Essentials*. Addison-Wesley, 2025.
-- Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *NeurIPS*, 2015.
+- Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
+  Information Processing Systems* 28, 2015.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
 - Chen, L., Zaharia, M. and Zou, J. "How Is ChatGPT's Behavior Changing over Time?". arXiv
   2307.09009, 2023.
 - Anthropic. "A Postmortem of Three Recent Issues". September 2025.
 - Info-Tech Research Group. "Overlapping AI Outages Expose an Enterprise Resilience Gap". September
   2026.
-- AWS. *Well-Architected Framework: Generative AI Lens*. 2025.
-- Google Cloud. *Well-Architected Framework: AI and ML Perspective*.
+- Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
+- Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
+
+<!-- /library -->
