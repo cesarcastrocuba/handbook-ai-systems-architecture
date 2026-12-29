@@ -73,7 +73,7 @@ and effects have been examined (Section 16.1.4).
 | [Trace Context]{source=w3c-2021-trace-context} | W3C Recommendation, 2021 | One trace across services | 8, 21 |
 | [OpenTelemetry semantic conventions for generative AI]{source=opentelemetry-semantic-conventions-generative} | OpenTelemetry, version 0.1.0, November 2026; status Development | Names of fields in traces | 21 |
 | [SPDX]{source=spdx-2024-spdx-specification-3} | SPDX, version 3.0, 2024, with AI and Dataset profiles | List of parts with models and data sets | 22 |
-| [CycloneDX]{source=cyclonedx-machine-learning-bill} | OWASP Foundation, machine learning bill of materials | List of parts with models and data sets | 22 |
+| [CycloneDX ML-BOM]{source=cyclonedx-machine-learning-bill} | OWASP Foundation, machine learning bill of materials | List of parts with models and data sets | 22 |
 | [FOCUS]{source=focus-specification} | FinOps Foundation, version 1.5, December 2026 | Common format of cost and usage data | 18 |
 
 : Protocols and data formats

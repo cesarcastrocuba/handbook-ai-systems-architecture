@@ -1,5 +1,5 @@
 {
-  "commit": "ebd068635ff8d5f0b6d17b4b529e238ec2c7666e",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -205,6 +205,9 @@
       "url": "https://ai.google.dev/gemini-api/docs/embeddings"
     },
     "gemini-enterprise-agent-platform": {
+      "aliases": [
+        "Vertex AI"
+      ],
       "category": "model-catalogue",
       "licence": "commercial service",
       "name": "Gemini Enterprise Agent Platform",
@@ -271,7 +274,8 @@
     "google-vector-search": {
       "aliases": [
         "Vector Search",
-        "Vector Search in Google Cloud"
+        "Vector Search in Google Cloud",
+        "Vector Search in Gemini Enterprise Agent Platform"
       ],
       "category": "vector-search",
       "licence": "commercial service",
@@ -1044,9 +1048,6 @@
       "year": 2024
     },
     "cyclonedx-machine-learning-bill": {
-      "aliases": [
-        "CycloneDX"
-      ],
       "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
       "kind": "specification",
       "label": "CycloneDX ML-BOM",
@@ -1582,7 +1583,7 @@
       "label": "ISO/IEC/IEEE 42010",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
-      "year": 2010
+      "year": 2022
     },
     "iso-iec-tr-20226": {
       "aliases": [
@@ -2365,7 +2366,8 @@
         "ai"
       ],
       "book_definitions": {
-        "AIS": "A model with a goal, tools, a state, a control loop and limits, which chooses its own steps."
+        "AIS": "A model with a goal, tools, a state, a control loop and limits, which chooses its own steps.",
+        "SW": "A loop in which a model chooses tools, observes their results and continues until a goal or a limit is reached."
       },
       "broader": [
         "ai-system"
@@ -2519,6 +2521,9 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DA": "Approximate nearest neighbour"
+      },
       "definition": "Approximate nearest neighbour search",
       "full_name": "Approximate nearest neighbour search",
       "term": "ANN"
@@ -2598,6 +2603,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "EA": "The system designated as the source of truth for a type of data or attribute."
+      },
       "broader": [
         "source"
       ],
@@ -2615,6 +2623,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "DIR": "The degree to which an automated playbook may act on its own, from enrichment to autonomous containment."
+      },
       "definition": "A statement, for one action, of what the system does itself and what remains with people.",
       "example": {
         "source": "book:AIS:10.4.1",
@@ -2665,6 +2676,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DE": "Best Matching 25, a keyword ranking function"
+      },
       "definition": "A formula for ranking texts by the terms of a question",
       "full_name": "A formula for ranking texts by the terms of a question",
       "term": "BM25"
@@ -2713,6 +2727,10 @@
         "architecture",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SSD": "A release that exposes a new version to a small share of traffic first, with automated analysis before widening.",
+        "SW": "Releasing a change to a small share of traffic and widening it as health signals confirm it."
+      },
       "broader": [
         "progressive-delivery"
       ],
@@ -2787,6 +2805,9 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "SA": "The division of source content into retrievable units for indexing and retrieval."
+      },
       "definition": "The division of a document into passages that are embedded, found and shown to the model individually.",
       "example": {
         "source": "book:AIS:6.1.2",
@@ -2931,6 +2952,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "Designing the instructions, files, examples and tools an AI assistant receives for a task."
+      },
       "definition": "Designing what a model sees when it answers: selection, order and size of instructions, documents, tool results and memory.",
       "example": {
         "source": "book:AIS:10.1.8",
@@ -3094,7 +3118,10 @@
         "data"
       ],
       "book_definitions": {
-        "AIS": "An agreement between a source owner and an AI team on content, quality, timing, changes and permitted use."
+        "AIS": "An agreement between a source owner and an AI team on content, quality, timing, changes and permitted use.",
+        "DA": "An agreement on schema, meaning and guarantees between a producer and its consumers.",
+        "DE": "An agreement in code on schema, meaning, quality and service levels of a data set.",
+        "SA": "The versioned agreement between a data owner and its consumers covering schema, meaning, quality, freshness, permitted use and compatibility."
       },
       "definition": "An agreement between a data producer and its consumers on meaning, quality, freshness and changes.",
       "source": "book:AIG:17.2.2",
@@ -3210,7 +3237,9 @@
         "data"
       ],
       "book_definitions": {
-        "AIS": "The gradual or sudden change of conditions through which a system becomes worse without having been changed."
+        "AIS": "The gradual or sudden change of conditions through which a system becomes worse without having been changed.",
+        "SA": "A change in the distribution of inputs, sources, index freshness or model behavior that degrades outcomes without any code change.",
+        "SSD": "A difference between infrastructure as defined in code and as it actually exists."
       },
       "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
       "not_confused_with": [
@@ -3224,6 +3253,10 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "DE": "Execution that records each step so a workflow resumes after failure.",
+        "SW": "Running workflow code so that its progress is recorded step by step and it resumes from the last completed step after a failure or a long wait."
+      },
       "definition": "Processing that stores the state of a task after each step, so that it can continue elsewhere.",
       "example": {
         "source": "book:AIS:19.5.1",
@@ -3252,6 +3285,9 @@
         "security",
         "networking"
       ],
+      "book_definitions": {
+        "DIR": "Restricting and monitoring outbound connections from systems to approved destinations."
+      },
       "definition": "Limits on the paths by which data can leave the system.",
       "example": {
         "source": "book:AIS:16.2.5",
@@ -3270,6 +3306,11 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DA": "A vector of numbers that represents the meaning of a text, image or record.",
+        "DE": "A vector that represents the meaning of text or another object.",
+        "SA": "The vector representation of content that makes semantic search possible."
+      },
       "definition": "A vector that represents the meaning of a text, so that similar texts lie close together.",
       "example": {
         "source": "book:AIS:6.2.1",
@@ -3306,7 +3347,10 @@
         "architecture"
       ],
       "book_definitions": {
-        "AIS": "The amount of failure or wrong results that a service level permits within a period."
+        "AIS": "The amount of failure or wrong results that a service level permits within a period.",
+        "DA": "The amount of failure that a service level objective allows in a period.",
+        "SA": "The unreliability a service-level objective permits over its window, whether that objective is availability, latency or quality.",
+        "SW": "The amount of unreliability that a service-level objective allows over its window, used to balance change against stability."
       },
       "definition": "The amount of unavailability an availability target allows in a period, used to balance reliability and change.",
       "not_confused_with": [
@@ -3450,6 +3494,9 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DE": "A value derived from data and used as input to a model."
+      },
       "definition": "A prepared value that describes a property of an object for a model, such as sales of the last seven days.",
       "example": {
         "source": "book:AIS:5.3.1",
@@ -3468,6 +3515,10 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DA": "A store of features with an offline part for training and an online part for serving.",
+        "DE": "A system that computes, stores and serves features for training and inference."
+      },
       "definition": "A service that supplies features for training with historical values and for operation with current ones.",
       "example": {
         "source": "book:AIS:5.3.2",
@@ -3485,6 +3536,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "DG": "A feedback loop occurs when decisions based on data change the behaviour that produces the next data, so that a bias reinforces itself."
+      },
       "definition": "A situation in which a system influences the data from which it later learns or by which it is judged.",
       "example": {
         "source": "book:AIS:5.5.4",
@@ -3499,6 +3553,9 @@
       "areas": [
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "DA": "A common format for cloud cost and usage data, published by the FinOps Foundation."
+      },
       "definition": "FinOps Open Cost and Usage Specification",
       "full_name": "FinOps Open Cost and Usage Specification",
       "term": "FOCUS"
@@ -3507,6 +3564,9 @@
       "areas": [
         "data"
       ],
+      "book_definitions": {
+        "DE": "How old the newest data is when a consumer reads it."
+      },
       "definition": "The time between a change in the source and its effect in the answers.",
       "example": {
         "source": "book:AIS:6.5.2",
@@ -3525,6 +3585,9 @@
         "data",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "SA": "General Data Protection Regulation (EU Regulation 2016/679): the EU law governing processing of personal data."
+      },
       "definition": "General Data Protection Regulation",
       "full_name": "General Data Protection Regulation",
       "source": "book:AIG:11.3",
@@ -3575,7 +3638,11 @@
         "governance-compliance"
       ],
       "book_definitions": {
-        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model."
+        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "EA": "A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review.",
+        "SA": "The repeatable, usually automated, control that makes the standard observable in everyday delivery.",
+        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
+        "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
       },
       "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
       "example": {
@@ -3646,7 +3713,8 @@
         "ai"
       ],
       "book_definitions": {
-        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks."
+        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks.",
+        "SEC": "The software around a model that builds the context, calls tools, keeps memory and enforces permissions."
       },
       "definition": "The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks.",
       "example": {
@@ -3681,6 +3749,9 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DA": "A graph-based index for approximate nearest neighbour search."
+      },
       "definition": "Hierarchical navigable small world, a graph structure for approximate search",
       "full_name": "Hierarchical navigable small world, a graph structure for approximate search",
       "term": "HNSW"
@@ -3690,6 +3761,10 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DA": "Combining keyword and vector ranking in one query.",
+        "DE": "Search that combines keyword and similarity results."
+      },
       "broader": [
         "retrieval"
       ],
@@ -3707,6 +3782,10 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "DA": "The property that repeating an operation has the same effect as doing it once.",
+        "SA": "The property that repeating an operation has the same business effect as performing it once."
+      },
       "definition": "The property that carrying out an operation several times has the same effect as carrying it out once.",
       "example": {
         "source": "book:AIS:8.5.2",
@@ -3822,6 +3901,9 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DA": "A graph of entities and facts used for search, reasoning or retrieval."
+      },
       "definition": "A store of objects and their named relationships, such as product, ingredient, supplier and recipe.",
       "example": {
         "source": "book:AIS:6.4.3",
@@ -3841,7 +3923,8 @@
         "architecture"
       ],
       "book_definitions": {
-        "AIS": "The permitted total time, distributed among the steps with an owner for each share."
+        "AIS": "The permitted total time, distributed among the steps with an owner for each share.",
+        "SA": "The allocation of an end-to-end response objective across the segments a request traverses."
       },
       "definition": "The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.",
       "not_confused_with": [
@@ -3873,6 +3956,9 @@
         "data",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "DE": "The record of which data and jobs produce which data."
+      },
       "definition": "The record of the sources and steps from which a data set, an index, a model or an answer arose.",
       "example": {
         "source": "book:AIS:5.4.3",
@@ -3960,6 +4046,9 @@
         "ai",
         "security"
       ],
+      "book_definitions": {
+        "SEC": "Planting false or malicious content in an AI agent's stored memory or context so that it shapes later actions."
+      },
       "broader": [
         "prompt-injection"
       ],
@@ -3979,6 +4068,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "Machine learning: systems that learn patterns from data rather than following explicit rules."
+      },
       "definition": "Machine learning",
       "full_name": "Machine learning",
       "term": "ML"
@@ -3987,6 +4079,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "The practices that automate evaluation, release, registry and monitoring for model-based systems."
+      },
       "definition": "Machine learning operations",
       "full_name": "Machine learning operations",
       "term": "MLOps"
@@ -4074,6 +4169,10 @@
       "areas": [
         "governance-compliance"
       ],
+      "book_definitions": {
+        "DG": "National Institute of Standards and Technology",
+        "SA": "National Institute of Standards and Technology: the US body whose frameworks and special publications the book cites."
+      },
       "definition": "National Institute of Standards and Technology, United States",
       "full_name": "National Institute of Standards and Technology",
       "source": "book:AIG:13.2.1",
@@ -4135,6 +4234,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG and related guidance.",
+        "SW": "Open Worldwide Application Security Project: a community that publishes application security standards and guides."
+      },
       "definition": "Open Worldwide Application Security Project",
       "full_name": "Open Worldwide Application Security Project",
       "source": "book:AIG:19.4.5",
@@ -4284,6 +4387,11 @@
         "ai",
         "security"
       ],
+      "book_definitions": {
+        "SEC": "Instructions placed in input or retrieved content that cause an AI model to act against its intended use.",
+        "SSD": "Instructions hidden in content an AI system processes that cause it to act against its user's intent.",
+        "SW": "An attack in which text that reaches a model contains instructions that override the component's intended behaviour."
+      },
       "definition": "The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect).",
       "example": {
         "source": "book:AIS:16.2.1",
@@ -4318,6 +4426,10 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "An automated decision point that blocks promotion when defined evidence is missing or failing.",
+        "SW": "An automated pass-or-fail check that a change must meet before it can proceed."
+      },
       "definition": "A point in the delivery process at which a change only continues if defined evaluation results are present.",
       "example": {
         "source": "book:AIS:14.5.1",
@@ -4335,6 +4447,9 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "SW": "A structured statement of a quality requirement: source, stimulus, environment, artifact, response and measure."
+      },
       "definition": "A requirement stated as source, stimulus, conditions, part concerned, reaction and measure.",
       "example": {
         "source": "book:AIS:2.3.2",
@@ -4370,7 +4485,12 @@
         "data"
       ],
       "book_definitions": {
-        "AIS": "Retrieval-augmented generation"
+        "AIS": "Retrieval-augmented generation",
+        "DA": "Retrieval-augmented generation",
+        "DE": "Retrieval-augmented generation",
+        "DG": "Retrieval-augmented generation",
+        "SEC": "Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.",
+        "SW": "Supplying a model with information retrieved at request time so that its answers are grounded in the system's own data."
       },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
       "full_name": "Retrieval-augmented generation",
@@ -4503,6 +4623,9 @@
         "data",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "DG": "A retention schedule is an approved list of record classes, each with a retention period, a trigger event and a disposal action."
+      },
       "definition": "The table that states for each kind of stored content how long it is kept and what triggers its deletion.",
       "example": {
         "source": "book:AIS:16.5.2",
@@ -4519,7 +4642,8 @@
         "data"
       ],
       "book_definitions": {
-        "AIS": "The search for passages or data that a model needs for a request."
+        "AIS": "The search for passages or data that a model needs for a request.",
+        "SA": "The selection of content for the model’s context."
       },
       "definition": "The search for relevant passages in approved sources, which are given to a model as context.",
       "example": {
@@ -4675,7 +4799,9 @@
         "ai"
       ],
       "book_definitions": {
-        "AIE": "A described procedure that an agent loads when a task requires it."
+        "AIE": "A described procedure that an agent loads when a task requires it.",
+        "SEC": "A package of instructions, often with scripts, that an agent loads for a task.",
+        "SSD": "A package of instructions, often with scripts, that an agent loads for a task."
       },
       "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
       "example": {
@@ -4726,8 +4852,11 @@
         "security",
         "governance-compliance"
       ],
-      "definition": "System Package Data Exchange, a standard format for lists of software parts",
-      "full_name": "System Package Data Exchange, a standard format for lists of software parts",
+      "book_definitions": {
+        "SSD": "Software Package Data Exchange: an SBOM specification, standardized as ISO/IEC 5962."
+      },
+      "definition": "Software Package Data Exchange, a standard format for lists of software parts",
+      "full_name": "Software Package Data Exchange",
       "term": "SPDX"
     },
     "staircase": {
@@ -4750,6 +4879,9 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "SA": "The definition of which transitions between states are legal and which must be refused."
+      },
       "definition": "The permitted states of a case and the transitions between them, defined independently of the model.",
       "example": {
         "source": "book:AIS:12.2.3",
@@ -4880,6 +5012,9 @@
         "architecture",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SA": "The slowest part of the response-time distribution, such as the 99th percentile."
+      },
       "definition": "The response time of the slowest cases, usually given as the value that 95% or 99% of requests do not exceed.",
       "example": {
         "source": "book:AIS:17.1.4",
@@ -5034,6 +5169,9 @@
         "security",
         "architecture"
       ],
+      "book_definitions": {
+        "SEC": "A component that mediates an AI agent's use of tools, applying policy and delegated credentials."
+      },
       "broader": [
         "gateway"
       ],
@@ -5051,6 +5189,9 @@
         "architecture",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SA": "The journey of one request through the system, recorded as a tree of spans."
+      },
       "definition": "The connected record of all steps that belong to one request or one case, with their order, duration and results.",
       "example": {
         "source": "book:AIS:21.1.1",
@@ -5101,6 +5242,9 @@
         "data",
         "ai"
       ],
+      "book_definitions": {
+        "DE": "A store that indexes embeddings for similarity search, often with filters and keyword search."
+      },
       "definition": "A store that holds embeddings and finds the ones most similar to a given one.",
       "example": {
         "source": "book:AIS:5.3.3",
@@ -5150,6 +5294,10 @@
       "areas": [
         "architecture"
       ],
+      "book_definitions": {
+        "SA": "Web Content Accessibility Guidelines: the W3C criteria for accessible web content and interfaces.",
+        "SW": "Web Content Accessibility Guidelines: the W3C standard for accessible web content."
+      },
       "definition": "Web Content Accessibility Guidelines",
       "full_name": "Web Content Accessibility Guidelines",
       "term": "WCAG"

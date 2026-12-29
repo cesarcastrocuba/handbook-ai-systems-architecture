@@ -250,7 +250,7 @@ and libraries of a system with version and origin.
 
 **What it includes.** For each part, name, version, supplier, licence, checksum and end date.
 Established formats for software have been extended for this purpose, such as the AI profile of [SPDX]{source=spdx-2024-spdx-specification-3}
-3.0 and the model descriptions in [CycloneDX]{source=cyclonedx-machine-learning-bill}. The list arises in the pipeline from the bundle. It is
+3.0 and the model descriptions in [CycloneDX ML-BOM]{source=cyclonedx-machine-learning-bill}. The list arises in the pipeline from the bundle. It is
 collected centrally, so that a query across all uses is possible. The typical questions: where is
 this model used? Which systems contain this library with its new weakness? What ends in March?
 {SEC:20.4}
