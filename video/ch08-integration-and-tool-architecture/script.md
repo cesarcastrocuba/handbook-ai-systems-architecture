@@ -38,11 +38,11 @@ mistakes.
 - reveal: main @takeaway | panel-info @short | panel-takeaways @ideas | panel-when sections
   @sections
 
-Here is the chapter at a glance. At its center, the key takeaway: rights, limits and protection
-against double execution belong in the tool or behind it. In short, a model alone only writes text,
-and tools connect it to the systems that matter. The key ideas: the application decides whether a
-proposed call runs, descriptions and error messages instruct the model, and repetition must be made
-harmless. Six sections cover it.
+Here is the chapter at a glance. At its center, the key takeaway: access rights, limits and
+protection against double execution belong in the tool or behind it. In short, a model alone only
+writes text, and tools link it to the systems that matter. The key ideas: the application decides
+whether a proposed call runs, descriptions and error messages instruct the model, and repetition
+must be made harmless. Six sections cover it.
 
 ## 3. A question and its answer
 
