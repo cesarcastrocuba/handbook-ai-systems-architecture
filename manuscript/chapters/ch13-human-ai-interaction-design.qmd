@@ -764,8 +764,8 @@ suspicious case still goes to a person.
 | Technique | Examples | What to check |
 | :--- | :--- | :--- |
 | Signed metadata | C2PA Content Credentials; IPTC digital source type | Whether the publishing chain keeps the manifest |
-| Watermark for images and video | Google SynthID; Meta Video Seal (open source); TrustMark (open source) | Robustness after cropping and compression |
-| Watermark for text | SynthID Text (open source) | Strength falls with short or edited text |
+| Watermark for images and video | [Google SynthID]{product=google-synthid}; [Meta Video Seal]{product=meta-video-seal} (open source); [TrustMark]{product=trustmark} (open source) | Robustness after cropping and compression |
+| Watermark for text | [SynthID Text]{product=synthid-text} (open source) | Strength falls with short or edited text |
 | Detection services | Offers of the model providers and of specialized firms | Error rates on your own material |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.

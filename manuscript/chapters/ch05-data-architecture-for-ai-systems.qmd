@@ -143,8 +143,8 @@ may be read and stored; a tool that can get round blocks does not change that.
 
 | Kind | Examples | What it does |
 | :--- | :--- | :--- |
-| Crawling frameworks | Crawlee, Scrapy | Visit many pages under the team's control, with queues, limits per site, retries and a real browser where needed |
-| Extraction for models | Crawl4AI, Firecrawl, Trafilatura | Turn a page into clean Markdown or text without menus and advertising, ready for an index or a prompt |
+| Crawling frameworks | [Crawlee]{product=crawlee}, [Scrapy]{product=scrapy} | Visit many pages under the team's control, with queues, limits per site, retries and a real browser where needed |
+| Extraction for models | [Crawl4AI]{product=crawl4ai}, [Firecrawl]{product=firecrawl}, [Trafilatura]{product=trafilatura} | Turn a page into clean Markdown or text without menus and advertising, ready for an index or a prompt |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 

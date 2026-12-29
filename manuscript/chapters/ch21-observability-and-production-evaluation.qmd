@@ -269,9 +269,9 @@ questions be asked without new code?
 | Kind | Examples | Note |
 | :--- | :--- | :--- |
 | Common format | [OpenTelemetry semantic conventions for generative AI]{source=opentelemetry-semantic-conventions-generative} | Status Development; names may still change (Section 21.2.2) |
-| Specialized, open source | Arize Phoenix, Langfuse, MLflow, OpenLIT | Can run in your own environment |
-| Specialized, as a service | Datadog LLM Observability, LangSmith, Weights & Biases Weave | Search, comparison and assessment of cases |
-| Of a cloud platform | Evaluation and tracing in Amazon Bedrock, Gemini Enterprise Agent Platform and Microsoft Foundry | Close to the models of that cloud |
+| Specialized, open source | [Arize Phoenix]{product=arize-phoenix}, [Langfuse]{product=langfuse}, [MLflow]{product=mlflow}, [OpenLIT]{product=openlit} | Can run in your own environment |
+| Specialized, as a service | [Datadog LLM Observability]{product=datadog-llm-observability}, [LangSmith]{product=langsmith}, [Weights & Biases Weave]{product=weights-biases-weave} | Search, comparison and assessment of cases |
+| Of a cloud platform | Evaluation and tracing in Amazon Bedrock, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform} and Microsoft Foundry | Close to the models of that cloud |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 

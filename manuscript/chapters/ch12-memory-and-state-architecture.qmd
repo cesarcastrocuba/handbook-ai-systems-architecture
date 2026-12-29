@@ -385,8 +385,8 @@ remembering, store it, and return the relevant entries before each answer.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Memory layers to add to an agent | Cognee, Mem0, Zep and its open-source graph engine Graphiti | Extract facts from conversations and return them by search; some keep a graph with times, so that a later fact replaces an earlier one |
-| Agent frameworks built around memory | Letta (formerly MemGPT) | The agent manages its own memory in blocks that it reads and rewrites, with a server that keeps agents and their state |
+| Memory layers to add to an agent | [Cognee]{product=cognee}, [Mem0]{product=mem0}, [Zep]{product=zep} and its open-source graph engine Graphiti | Extract facts from conversations and return them by search; some keep a graph with times, so that a later fact replaces an earlier one |
+| Agent frameworks built around memory | [Letta]{product=letta} (formerly MemGPT) | The agent manages its own memory in blocks that it reads and rewrites, with a server that keeps agents and their state |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 

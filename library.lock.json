@@ -1,7 +1,753 @@
 {
-  "commit": "ad1e496e2523c2d96a97fea3c9c674915925faac",
+  "commit": "8ecfd2b60016841e249569229de67d63e43470cc",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
-  "products": {},
+  "products": {
+    "amazon-bedrock": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Amazon Bedrock",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/"
+    },
+    "amazon-bedrock-agentcore": {
+      "aliases": [
+        "Amazon Bedrock AgentCore"
+      ],
+      "category": "agent-runtime",
+      "licence": "proprietary service",
+      "name": "Amazon Bedrock AgentCore Runtime",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/agentcore/"
+    },
+    "amazon-bedrock-evaluations": {
+      "category": "evaluation",
+      "licence": "commercial service",
+      "name": "Amazon Bedrock Evaluations",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/evaluations/"
+    },
+    "amazon-bedrock-guardrails": {
+      "category": "guardrails",
+      "licence": "commercial service",
+      "name": "Amazon Bedrock Guardrails",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/guardrails/"
+    },
+    "amazon-opensearch-service": {
+      "category": "vector-search",
+      "licence": "commercial service",
+      "name": "Amazon OpenSearch Service",
+      "status": "active",
+      "url": "https://aws.amazon.com/opensearch-service/"
+    },
+    "amazon-s3-vectors": {
+      "category": "vector-search",
+      "licence": "commercial service",
+      "name": "Amazon S3 Vectors",
+      "status": "active",
+      "url": "https://aws.amazon.com/s3/features/vectors/"
+    },
+    "amazon-textract": {
+      "category": "document-extraction",
+      "licence": "commercial service",
+      "name": "Amazon Textract",
+      "status": "active",
+      "url": "https://aws.amazon.com/textract/"
+    },
+    "anythingllm": {
+      "category": "document-assistants",
+      "licence": "MIT",
+      "name": "AnythingLLM",
+      "status": "active",
+      "url": "https://anythingllm.com/"
+    },
+    "arize-phoenix": {
+      "category": "llm-observability",
+      "licence": "Elastic License 2.0",
+      "name": "Arize Phoenix",
+      "status": "active",
+      "url": "https://phoenix.arize.com/"
+    },
+    "azure-ai-content-safety": {
+      "category": "guardrails",
+      "licence": "commercial service",
+      "name": "Azure AI Content Safety",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-services/content-safety/"
+    },
+    "azure-ai-search": {
+      "category": "vector-search",
+      "licence": "commercial service",
+      "name": "Azure AI Search",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/search/"
+    },
+    "azure-document-intelligence": {
+      "category": "document-extraction",
+      "licence": "commercial service",
+      "name": "Azure Document Intelligence",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-services/document-intelligence/"
+    },
+    "bge-m3": {
+      "category": "embedding-models",
+      "licence": "MIT",
+      "name": "BGE-M3",
+      "status": "active",
+      "url": "https://huggingface.co/BAAI/bge-m3"
+    },
+    "boomi": {
+      "category": "integration-platforms",
+      "licence": "commercial service",
+      "name": "Boomi",
+      "status": "active",
+      "url": "https://boomi.com/"
+    },
+    "cognee": {
+      "category": "agent-memory",
+      "licence": "Apache-2.0",
+      "name": "Cognee",
+      "status": "active",
+      "url": "https://www.cognee.ai/"
+    },
+    "cohere-embed": {
+      "category": "embedding-models",
+      "licence": "commercial service",
+      "name": "Cohere Embed",
+      "status": "active",
+      "url": "https://cohere.com/embed"
+    },
+    "copilot-studio": {
+      "category": "visual-flow-platforms",
+      "licence": "commercial service",
+      "name": "Copilot Studio",
+      "status": "active",
+      "url": "https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio"
+    },
+    "crawl4ai": {
+      "category": "web-extraction",
+      "licence": "Apache-2.0",
+      "name": "Crawl4AI",
+      "status": "active",
+      "url": "https://github.com/unclecode/crawl4ai"
+    },
+    "crawlee": {
+      "category": "web-crawling",
+      "licence": "Apache-2.0",
+      "name": "Crawlee",
+      "status": "active",
+      "url": "https://crawlee.dev/"
+    },
+    "crewai": {
+      "category": "agent-framework",
+      "licence": "MIT",
+      "name": "CrewAI",
+      "status": "active",
+      "url": "https://www.crewai.com/"
+    },
+    "datadog-llm-observability": {
+      "category": "llm-observability",
+      "licence": "commercial service",
+      "name": "Datadog LLM Observability",
+      "status": "active",
+      "url": "https://www.datadoghq.com/product/llm-observability/"
+    },
+    "deepeval": {
+      "category": "evaluation",
+      "licence": "Apache-2.0",
+      "name": "DeepEval",
+      "status": "active",
+      "url": "https://github.com/confident-ai/deepeval"
+    },
+    "dify": {
+      "category": "visual-flow-platforms",
+      "licence": "Dify Open Source License (Apache-2.0 with additional conditions)",
+      "name": "Dify",
+      "status": "active",
+      "url": "https://dify.ai/"
+    },
+    "docker-model-runner": {
+      "category": "local-model-runtime",
+      "licence": "Apache-2.0",
+      "name": "Docker Model Runner",
+      "status": "active",
+      "url": "https://docs.docker.com/ai/model-runner/"
+    },
+    "docling": {
+      "category": "document-extraction",
+      "licence": "MIT",
+      "name": "Docling",
+      "status": "active",
+      "url": "https://github.com/docling-project/docling"
+    },
+    "elasticsearch": {
+      "SSPL or Elastic License 2.0": null,
+      "at the user's choice; service is commercial": null,
+      "category": "search-engine",
+      "licence": "AGPL-3.0",
+      "name": "Elasticsearch",
+      "status": "active",
+      "url": "https://www.elastic.co/elasticsearch"
+    },
+    "firecrawl": {
+      "category": "web-extraction",
+      "licence": "AGPL-3.0 (server); hosted service is commercial",
+      "name": "Firecrawl",
+      "status": "active",
+      "url": "https://www.firecrawl.dev/"
+    },
+    "gemini-embedding": {
+      "category": "embedding-models",
+      "licence": "commercial service",
+      "name": "Gemini Embedding",
+      "status": "active",
+      "url": "https://ai.google.dev/gemini-api/docs/embeddings"
+    },
+    "gemini-enterprise-agent-platform": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Gemini Enterprise Agent Platform",
+      "notes": "Formerly Vertex AI.",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform"
+    },
+    "glean": {
+      "category": "document-assistants",
+      "licence": "commercial service",
+      "name": "Glean",
+      "status": "active",
+      "url": "https://www.glean.com/"
+    },
+    "google-agent-development-kit": {
+      "aliases": [
+        "ADK"
+      ],
+      "category": "agent-framework",
+      "licence": "Apache-2.0",
+      "name": "Agent Development Kit",
+      "status": "active",
+      "url": "https://google.github.io/adk-docs/"
+    },
+    "google-agent-engine": {
+      "aliases": [
+        "Agent Engine in Gemini Enterprise Agent Platform"
+      ],
+      "category": "agent-runtime",
+      "licence": "commercial service",
+      "name": "Agent Engine",
+      "status": "active",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview"
+    },
+    "google-document-ai": {
+      "category": "document-extraction",
+      "licence": "commercial service",
+      "name": "Google Document AI",
+      "status": "active",
+      "url": "https://cloud.google.com/document-ai"
+    },
+    "google-gen-ai-evaluation-service": {
+      "category": "evaluation",
+      "licence": "commercial service",
+      "name": "Gen AI evaluation service",
+      "status": "active",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview"
+    },
+    "google-model-armor": {
+      "category": "guardrails",
+      "licence": "commercial service",
+      "name": "Model Armor",
+      "status": "active",
+      "url": "https://cloud.google.com/security/products/model-armor"
+    },
+    "google-synthid": {
+      "category": "content-provenance",
+      "licence": "commercial service",
+      "name": "Google SynthID",
+      "status": "active",
+      "url": "https://deepmind.google/models/synthid/"
+    },
+    "google-vector-search": {
+      "aliases": [
+        "Vector Search",
+        "Vector Search in Google Cloud"
+      ],
+      "category": "vector-search",
+      "licence": "commercial service",
+      "name": "Vector Search (Google Cloud)",
+      "status": "active",
+      "url": "https://cloud.google.com/vertex-ai/docs/vector-search/overview"
+    },
+    "khoj": {
+      "category": "document-assistants",
+      "licence": "AGPL-3.0",
+      "name": "Khoj",
+      "status": "active",
+      "url": "https://khoj.dev/"
+    },
+    "kserve": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "KServe",
+      "status": "active",
+      "url": "https://kserve.github.io/website/"
+    },
+    "lancedb": {
+      "category": "vector-search",
+      "licence": "Apache-2.0",
+      "name": "LanceDB",
+      "status": "active",
+      "url": "https://lancedb.com/"
+    },
+    "langflow": {
+      "category": "visual-flow-platforms",
+      "licence": "MIT",
+      "name": "Langflow",
+      "status": "active",
+      "url": "https://www.langflow.org/"
+    },
+    "langfuse": {
+      "category": "llm-observability",
+      "except the enterprise directories": null,
+      "licence": "MIT",
+      "name": "Langfuse",
+      "status": "active",
+      "url": "https://langfuse.com/"
+    },
+    "langgraph": {
+      "category": "agent-framework",
+      "licence": "MIT",
+      "name": "LangGraph",
+      "status": "active",
+      "url": "https://www.langchain.com/langgraph"
+    },
+    "langsmith": {
+      "category": "llm-observability",
+      "licence": "commercial service",
+      "name": "LangSmith",
+      "status": "active",
+      "url": "https://www.langchain.com/langsmith"
+    },
+    "letta": {
+      "category": "agent-memory",
+      "licence": "Apache-2.0",
+      "name": "Letta",
+      "status": "active",
+      "url": "https://www.letta.com/"
+    },
+    "llama-cpp": {
+      "category": "local-model-runtime",
+      "licence": "MIT",
+      "name": "llama.cpp",
+      "status": "active",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    "llama-guard": {
+      "category": "guardrails",
+      "licence": "Llama community licence (model weights)",
+      "name": "Llama Guard",
+      "status": "active",
+      "url": "https://github.com/meta-llama/PurpleLlama"
+    },
+    "llamaindex-workflows": {
+      "category": "agent-framework",
+      "licence": "MIT",
+      "name": "LlamaIndex Workflows",
+      "status": "active",
+      "url": "https://docs.llamaindex.ai/en/stable/module_guides/workflow/"
+    },
+    "llamaparse": {
+      "category": "document-extraction",
+      "licence": "commercial service",
+      "name": "LlamaParse",
+      "status": "active",
+      "url": "https://www.llamaindex.ai/llamaparse"
+    },
+    "lm-studio": {
+      "category": "local-model-runtime",
+      "free for use at work": null,
+      "licence": "proprietary",
+      "name": "LM Studio",
+      "status": "active",
+      "url": "https://lmstudio.ai/"
+    },
+    "make": {
+      "category": "visual-flow-platforms",
+      "licence": "commercial service",
+      "name": "Make",
+      "status": "active",
+      "url": "https://www.make.com/"
+    },
+    "marker": {
+      "category": "document-extraction",
+      "licence": "Apache-2.0 (code); model weights under separate terms",
+      "name": "Marker",
+      "status": "active",
+      "url": "https://github.com/datalab-to/marker"
+    },
+    "mem0": {
+      "category": "agent-memory",
+      "licence": "Apache-2.0",
+      "name": "Mem0",
+      "status": "active",
+      "url": "https://mem0.ai/"
+    },
+    "meta-video-seal": {
+      "category": "content-provenance",
+      "licence": "MIT",
+      "name": "Meta Video Seal",
+      "status": "active",
+      "url": "https://github.com/facebookresearch/videoseal"
+    },
+    "microsoft-agent-framework": {
+      "category": "agent-framework",
+      "licence": "MIT",
+      "name": "Microsoft Agent Framework",
+      "status": "active",
+      "url": "https://learn.microsoft.com/agent-framework/"
+    },
+    "microsoft-foundry-agent-service": {
+      "aliases": [
+        "Foundry Agent Service"
+      ],
+      "category": "agent-runtime",
+      "licence": "proprietary service",
+      "name": "Microsoft Foundry Agent Service",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/agents/overview"
+    },
+    "microsoft-foundry-evaluations": {
+      "category": "evaluation",
+      "licence": "commercial service",
+      "name": "Foundry evaluations",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/observability"
+    },
+    "microsoft-foundry-models": {
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Microsoft Foundry Models",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/foundry-models-overview"
+    },
+    "milvus": {
+      "category": "vector-search",
+      "licence": "Apache-2.0",
+      "name": "Milvus",
+      "status": "active",
+      "url": "https://milvus.io/"
+    },
+    "mineru": {
+      "category": "document-extraction",
+      "licence": "MinerU Open Source License (Apache-2.0 with additional terms)",
+      "name": "MinerU",
+      "status": "active",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    "mlflow": {
+      "category": "llm-observability",
+      "licence": "Apache-2.0",
+      "name": "MLflow",
+      "status": "active",
+      "url": "https://mlflow.org/"
+    },
+    "model-garden": {
+      "aliases": [
+        "Model Garden in Gemini Enterprise Agent Platform"
+      ],
+      "category": "model-catalogue",
+      "licence": "commercial service",
+      "name": "Model Garden",
+      "status": "active",
+      "url": "https://cloud.google.com/model-garden"
+    },
+    "mongodb-atlas-vector-search": {
+      "category": "vector-search",
+      "licence": "commercial service",
+      "name": "MongoDB Atlas Vector Search",
+      "status": "active",
+      "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
+    },
+    "mulesoft-anypoint-platform": {
+      "category": "integration-platforms",
+      "licence": "commercial",
+      "name": "MuleSoft Anypoint Platform",
+      "status": "active",
+      "url": "https://www.mulesoft.com/platform/enterprise-integration"
+    },
+    "multilingual-e5": {
+      "category": "embedding-models",
+      "licence": "MIT",
+      "name": "Multilingual E5",
+      "status": "active",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large"
+    },
+    "n8n": {
+      "category": "visual-flow-platforms",
+      "licence": "Sustainable Use License (source available) and n8n Enterprise License",
+      "name": "n8n",
+      "status": "active",
+      "url": "https://n8n.io/"
+    },
+    "nemo-guardrails": {
+      "category": "guardrails",
+      "licence": "Apache-2.0",
+      "name": "NeMo Guardrails",
+      "status": "active",
+      "url": "https://github.com/NVIDIA/NeMo-Guardrails"
+    },
+    "nomic-embed": {
+      "category": "embedding-models",
+      "licence": "Apache-2.0",
+      "name": "Nomic Embed",
+      "status": "active",
+      "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5"
+    },
+    "notebooklm-enterprise": {
+      "category": "document-assistants",
+      "licence": "commercial service",
+      "name": "NotebookLM Enterprise",
+      "status": "active",
+      "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+    },
+    "ollama": {
+      "category": "local-model-runtime",
+      "licence": "MIT",
+      "name": "Ollama",
+      "status": "active",
+      "url": "https://ollama.com/"
+    },
+    "open-webui": {
+      "category": "document-assistants",
+      "licence": "Open WebUI License (BSD-3-Clause with a branding clause)",
+      "name": "Open WebUI",
+      "status": "active",
+      "url": "https://openwebui.com/"
+    },
+    "openai-agents-sdk": {
+      "category": "agent-framework",
+      "licence": "MIT",
+      "name": "OpenAI Agents SDK",
+      "status": "active",
+      "url": "https://openai.github.io/openai-agents-python/"
+    },
+    "openai-embeddings": {
+      "category": "embedding-models",
+      "licence": "commercial service",
+      "name": "OpenAI embeddings",
+      "status": "active",
+      "url": "https://platform.openai.com/docs/guides/embeddings"
+    },
+    "openlit": {
+      "category": "llm-observability",
+      "licence": "Apache-2.0",
+      "name": "OpenLIT",
+      "status": "active",
+      "url": "https://openlit.io/"
+    },
+    "opensearch": {
+      "category": "search-engine",
+      "licence": "Apache-2.0",
+      "name": "OpenSearch",
+      "status": "active",
+      "url": "https://opensearch.org/"
+    },
+    "oracle-ai-vector-search": {
+      "category": "vector-search",
+      "licence": "commercial",
+      "name": "Oracle AI Vector Search",
+      "status": "active",
+      "url": "https://www.oracle.com/database/ai-vector-search/"
+    },
+    "paperclip": {
+      "category": "agent-coordination",
+      "licence": "MIT",
+      "name": "Paperclip",
+      "status": "active",
+      "url": "https://github.com/paperclipai/paperclip"
+    },
+    "pgvector": {
+      "aliases": [
+        "pgvector for PostgreSQL"
+      ],
+      "category": "vector-search",
+      "licence": "PostgreSQL License",
+      "name": "pgvector",
+      "status": "active",
+      "url": "https://github.com/pgvector/pgvector"
+    },
+    "pinecone": {
+      "category": "vector-search",
+      "licence": "commercial service",
+      "name": "Pinecone",
+      "status": "active",
+      "url": "https://www.pinecone.io/"
+    },
+    "power-automate": {
+      "category": "visual-flow-platforms",
+      "licence": "commercial service",
+      "name": "Power Automate",
+      "status": "active",
+      "url": "https://www.microsoft.com/power-platform/products/power-automate"
+    },
+    "promptfoo": {
+      "category": "evaluation",
+      "licence": "MIT",
+      "name": "promptfoo",
+      "status": "active",
+      "url": "https://www.promptfoo.dev/"
+    },
+    "qdrant": {
+      "category": "vector-search",
+      "licence": "Apache-2.0",
+      "name": "Qdrant",
+      "status": "active",
+      "url": "https://qdrant.tech/"
+    },
+    "qwen3-embedding": {
+      "category": "embedding-models",
+      "licence": "Apache-2.0",
+      "name": "Qwen3 Embedding",
+      "status": "active",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B"
+    },
+    "ragas": {
+      "category": "evaluation",
+      "licence": "Apache-2.0",
+      "name": "Ragas",
+      "status": "active",
+      "url": "https://github.com/explodinggradients/ragas"
+    },
+    "ragflow": {
+      "category": "document-assistants",
+      "licence": "Apache-2.0",
+      "name": "RAGFlow",
+      "status": "active",
+      "url": "https://ragflow.io/"
+    },
+    "ramalama": {
+      "category": "local-model-runtime",
+      "licence": "MIT",
+      "name": "RamaLama",
+      "status": "active",
+      "url": "https://github.com/containers/ramalama"
+    },
+    "scrapy": {
+      "category": "web-crawling",
+      "licence": "BSD-3-Clause",
+      "name": "Scrapy",
+      "status": "active",
+      "url": "https://scrapy.org/"
+    },
+    "sglang": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "SGLang",
+      "status": "active",
+      "url": "https://docs.sglang.ai/"
+    },
+    "strands-agents": {
+      "category": "agent-framework",
+      "licence": "Apache-2.0",
+      "name": "Strands Agents",
+      "status": "active",
+      "url": "https://strandsagents.com/"
+    },
+    "synthid-text": {
+      "category": "content-provenance",
+      "licence": "Apache-2.0",
+      "name": "SynthID Text",
+      "status": "active",
+      "url": "https://github.com/google-deepmind/synthid-text"
+    },
+    "tensorrt-llm": {
+      "category": "model-serving",
+      "licence": "Apache-2.0",
+      "name": "TensorRT-LLM",
+      "status": "active",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "with NVIDIA components under their own terms": null
+    },
+    "trafilatura": {
+      "category": "web-extraction",
+      "licence": "Apache-2.0",
+      "name": "Trafilatura",
+      "status": "active",
+      "url": "https://trafilatura.readthedocs.io/"
+    },
+    "trustmark": {
+      "category": "content-provenance",
+      "licence": "MIT",
+      "name": "TrustMark",
+      "status": "active",
+      "url": "https://github.com/adobe/trustmark"
+    },
+    "unstructured": {
+      "category": "document-extraction",
+      "licence": "Apache-2.0",
+      "name": "Unstructured",
+      "status": "active",
+      "url": "https://github.com/Unstructured-IO/unstructured"
+    },
+    "vespa": {
+      "category": "search-engine",
+      "licence": "Apache-2.0",
+      "name": "Vespa",
+      "status": "active",
+      "url": "https://vespa.ai/"
+    },
+    "vllm": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "vLLM",
+      "status": "active",
+      "url": "https://docs.vllm.ai/"
+    },
+    "voyage-ai": {
+      "category": "embedding-models",
+      "licence": "commercial service",
+      "name": "Voyage AI",
+      "status": "active",
+      "url": "https://www.voyageai.com/"
+    },
+    "weaviate": {
+      "category": "vector-search",
+      "licence": "BSD-3-Clause",
+      "name": "Weaviate",
+      "status": "active",
+      "url": "https://weaviate.io/"
+    },
+    "weights-biases-weave": {
+      "category": "llm-observability",
+      "licence": "Apache-2.0 (SDK); hosted service is commercial",
+      "name": "Weights & Biases Weave",
+      "status": "active",
+      "url": "https://wandb.ai/site/weave/"
+    },
+    "workato": {
+      "category": "integration-platforms",
+      "licence": "commercial service",
+      "name": "Workato",
+      "status": "active",
+      "url": "https://www.workato.com/"
+    },
+    "zapier": {
+      "category": "visual-flow-platforms",
+      "licence": "commercial service",
+      "name": "Zapier",
+      "status": "active",
+      "url": "https://zapier.com/"
+    },
+    "zep": {
+      "category": "agent-memory",
+      "licence": "commercial service",
+      "name": "Zep",
+      "status": "active",
+      "url": "https://www.getzep.com/"
+    }
+  },
   "schema_version": "1.0",
   "sources": {
     "acp-2026-agentic-commerce-map": {

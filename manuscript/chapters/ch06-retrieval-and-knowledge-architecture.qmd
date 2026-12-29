@@ -61,8 +61,8 @@ interface and are billed per page.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Libraries run in house | Docling, Marker, MinerU, Unstructured | Documents stay inside; layout, tables and formulas as Markdown or JSON; quality depends on the hardware and the models chosen |
-| Extraction services | Amazon Textract, Azure Document Intelligence, Google Document AI, LlamaParse | Nothing to operate; forms, handwriting and many languages; pages leave the enterprise and are paid per page |
+| Libraries run in house | [Docling]{product=docling}, [Marker]{product=marker}, [MinerU]{product=mineru}, [Unstructured]{product=unstructured} | Documents stay inside; layout, tables and formulas as Markdown or JSON; quality depends on the hardware and the models chosen |
+| Extraction services | [Amazon Textract]{product=amazon-textract}, [Azure Document Intelligence]{product=azure-document-intelligence}, [Google Document AI]{product=google-document-ai}, [LlamaParse]{product=llamaparse} | Nothing to operate; forms, handwriting and many languages; pages leave the enterprise and are paid per page |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -222,8 +222,8 @@ price; possibility of self-hosting. Two or three candidates are enough.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Embedding models as a service | Cohere Embed, Gemini Embedding (Google), OpenAI embeddings, Voyage AI (MongoDB) | Called through an interface and paid per token; passages leave the enterprise; the provider can retire a version |
-| Open-weight embedding models | BGE-M3, Multilingual E5, Nomic Embed, Qwen3 Embedding | Run in house on modest hardware; many languages; the enterprise keeps the version as long as it likes |
+| Embedding models as a service | [Cohere Embed]{product=cohere-embed}, [Gemini Embedding]{product=gemini-embedding} (Google), [OpenAI embeddings]{product=openai-embeddings}, [Voyage AI]{product=voyage-ai} (MongoDB) | Called through an interface and paid per token; passages leave the enterprise; the provider can retire a version |
+| Open-weight embedding models | [BGE-M3]{product=bge-m3}, [Multilingual E5]{product=multilingual-e5}, [Nomic Embed]{product=nomic-embed}, [Qwen3 Embedding]{product=qwen3-embedding} | Run in house on modest hardware; many languages; the enterprise keeps the version as long as it likes |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -257,10 +257,10 @@ on where the data already lives and who operates it.
 
 | Kind | Examples | Fits when |
 | :--- | :--- | :--- |
-| Extension of an existing database | MongoDB Atlas Vector Search, Oracle AI Vector Search, pgvector for PostgreSQL | Passages and attributes already live there; filters with joins |
-| Search engine with vectors | Elasticsearch, OpenSearch, Vespa | Words and meaning in one query (Section 6.3) |
-| Dedicated vector database | LanceDB, Milvus, Pinecone, Qdrant, Weaviate | Very large indexes, many collections |
-| Service of a cloud platform | Amazon S3 Vectors, Azure AI Search, Vector Search in Google Cloud | Little operation, data in that cloud |
+| Extension of an existing database | [MongoDB Atlas Vector Search]{product=mongodb-atlas-vector-search}, [Oracle AI Vector Search]{product=oracle-ai-vector-search}, [pgvector for PostgreSQL]{product=pgvector} | Passages and attributes already live there; filters with joins |
+| Search engine with vectors | [Elasticsearch]{product=elasticsearch}, [OpenSearch]{product=opensearch}, [Vespa]{product=vespa} | Words and meaning in one query (Section 6.3) |
+| Dedicated vector database | [LanceDB]{product=lancedb}, [Milvus]{product=milvus}, [Pinecone]{product=pinecone}, [Qdrant]{product=qdrant}, [Weaviate]{product=weaviate} | Very large indexes, many collections |
+| Service of a cloud platform | [Amazon S3 Vectors]{product=amazon-s3-vectors}, [Azure AI Search]{product=azure-ai-search}, [Vector Search in Google Cloud]{product=google-vector-search} | Little operation, data in that cloud |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -478,10 +478,10 @@ model took 1.6 seconds afterwards. The order in which the steps were introduced 
 per week of work.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-More passages as the answer to bad search. If the right text is missing among five, the team takes
-30. The measure for finding rises, but the measure for correct answers does not. The model now has
-    to do the search itself among noise, and each question costs six times as much. Improve the
-    order before you increase the amount.
+More passages as the answer to bad search. If the right text is missing among five, the team
+takes 30. The measure for finding rises, but the measure for correct answers does not. The model now has
+to do the search itself among noise, and each question costs six times as much. Improve the order
+before you increase the amount.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -600,12 +600,11 @@ and record.
 
 **Example.** A manufacturer recalled a spice mixture. The quality department asked the assistant
 which of its own products were affected. It named four, with sources. A check in the recipe database
-found
-19. The assistant had found the four product descriptions that mentioned the name of the mixture.
-    The team then built a prepared query: from the ingredient through recipes and batches to the
-    stores. It took six days, since all relationships already existed in two databases. Questions
-    with "which" and "all" have since been directed to queries, and the assistant states when it
-    cannot guarantee completeness.
+found 19. The assistant had found the four product descriptions that mentioned the name of the
+mixture. The team then built a prepared query: from the ingredient through recipes and batches to
+the stores. It took six days, since all relationships already existed in two databases. Questions
+with "which" and "all" have since been directed to queries, and the assistant states when it cannot
+guarantee completeness.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A graph because it is a graph. The enterprise extracts 400,000 relationships from documents with a
@@ -751,8 +750,8 @@ exported and how answers are evaluated.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Open-source assistants run in house | AnythingLLM, Khoj, Open WebUI, RAGFlow | Installed in an hour, with local or hosted models; the enterprise operates them and checks their settings itself |
-| Commercial assistants over enterprise content | Glean, NotebookLM Enterprise (Google) | Connectors to many business systems, permissions taken from the sources, operation by the provider |
+| Open-source assistants run in house | [AnythingLLM]{product=anythingllm}, [Khoj]{product=khoj}, [Open WebUI]{product=open-webui}, [RAGFlow]{product=ragflow} | Installed in an hour, with local or hosted models; the enterprise operates them and checks their settings itself |
+| Commercial assistants over enterprise content | [Glean]{product=glean}, [NotebookLM Enterprise]{product=notebooklm-enterprise} (Google) | Connectors to many business systems, permissions taken from the sources, operation by the provider |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
