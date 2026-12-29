@@ -135,8 +135,8 @@ The architecture must be built beforehand, for tidying up afterwards is not poss
 **Example.** Before deciding on a memory, the team of the customer assistant evaluated 1,200
 conversations. In 31%, customers mentioned something that they had already said. In two thirds of
 these cases, it was in the order system, and the assistant had simply not looked. A tool for the
-last three contacts solved this without any memory. In the remaining third, the subject was an open
-case: "as discussed yesterday". Only 4% concerned a lasting preference. The project therefore began
+last three contacts solved this without any memory. In most of the rest, the subject was an open
+case: "as discussed yesterday". Only 4% of all conversations concerned a lasting preference. The project therefore began
 with better access to existing data. It took two weeks and achieved most of the benefit.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
