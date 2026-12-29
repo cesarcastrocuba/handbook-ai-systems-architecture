@@ -709,7 +709,8 @@ to build its own model on bought infrastructure, because fresh food is part of i
 **Outcome.** Each night, the system calculates 1.3 million quantities, with three quantiles each.
 The run takes 70 minutes. A rule layer turns them into orders with package sizes and shelf space.
 Deviations above 20% go to planners with a reason. If the run fails, the benchmark supplies the
-quantities. The rollout proceeded in four steps from 12 to 220 stores.
+quantities. The rollout proceeded in four steps from 12 to 220 stores; the 40 acquired stores came
+in the last step.
 
 ![Figure 9.6 — The nightly path and the correction for empty shelves](../../assets/diagrams/rendered/ch09-retailer-forecast.png){#fig-9-6 width="100%"}
 

@@ -713,8 +713,8 @@ Choose where knowledge about persons is stored.
 **Context and constraints.** The returns agent could by now refund amounts between 20 and 150 euros
 with consistent evidence. The payment was made after four hours, unless an employee objected
 (Chapter 13). For the security department, this was a new class. Money left the house on the word of
-a model. It demanded a threat analysis before the extension to four more countries. Six people had
-nine days in total.
+a model. It demanded a threat analysis before the extension to four more countries. A team of six
+had nine calendar days for the analysis.
 
 **Alternatives considered.** The team chose between three approaches.
 
@@ -733,7 +733,7 @@ single unauthorized action.
 
 ![Figure 16.6 — The returns agent after the second analysis](../../assets/diagrams/rendered/ch16-retailer-returns.png){#fig-16-6 width="100%"}
 
-**Costs and measures.** The analysis and the measures cost 54 days of work. The introduction in the
+**Costs and measures.** The analysis and the measures together cost 54 days of work. The introduction in the
 four countries was delayed by three weeks. The share of cases solved remained unchanged, and one
 case cost 1.5 cents more because of the separate reader. The security department published the
 result internally as an example for other teams.
