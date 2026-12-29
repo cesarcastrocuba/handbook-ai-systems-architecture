@@ -21,7 +21,7 @@ the current edition before you rely on a field name, a clause or a date.
 | [ISO/IEC 5338]{source=iso-iec-5338} | ISO/IEC, 2023 | Life cycle processes of AI systems | 1, 20 |
 | [ISO/IEC 21031]{source=iso-iec-21031} | ISO/IEC, 2024 | Carbon intensity of software per unit | 18 |
 | [ISO/IEC TR 20226]{source=iso-iec-tr-20226} | ISO/IEC, 2025 | Environmental aspects of AI systems | 18 |
-| ISO/IEC 25059 | ISO/IEC, 2023 | Quality model for AI systems | 1, 2, 14 |
+| [ISO/IEC 25059]{source=iso-iec-25059} | ISO/IEC, 2023 | Quality model for AI systems | 1, 2, 14 |
 | [ISO/IEC 25010]{source=iso-iec-25010} | ISO/IEC, 2023 | General quality model for software and systems | 1, 2 |
 | [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 1 |
 | [ISO/IEC 5259 series]{source=iso-iec-5259-series} | ISO/IEC, 2024 and 2025 | Data quality for analytics and machine learning | 5 |
@@ -48,8 +48,8 @@ the current edition before you rely on a field name, a clause or a date.
 | [Agent Control Standard]{source=ogsp-2026-agent-control-standard} | OWASP, 2026 | Controls for agents | 15, 16 |
 | [AI Exchange]{source=owasp-foundation-owasp-ai-exchange} | OWASP, updated continuously | Threats and controls in one overview | 16 |
 | [ATLAS]{source=mitre-atlas-adversarial-threat} | MITRE, updated continuously | Techniques of attackers against AI systems | 16 |
-| AI 100-2 | NIST, edition E2025 | Taxonomy of attacks and mitigations | 16 |
-| EN 304 223 | ETSI, V2.1.1, 2025 | Baseline security of models and systems | 16, 20 |
+| [NIST AI 100-2]{source=vassilev-2025-adversarial-machine-learning} | NIST, edition E2025 | Taxonomy of attacks and mitigations | 16 |
+| [ETSI EN 304 223]{source=etsi-en-304-223} | ETSI, V2.1.1, 2025 | Baseline security of models and systems | 16, 20 |
 | [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 | Management of information security around the system | 16 |
 | [ISO 10218-1 and ISO 10218-2]{source=ii-2025-robotics-safety-requirements} | ISO, 2025 | Safety of industrial robots and robot applications | 3.1.6 |
 | [ISO 3691-4]{source=iso-3691-4} | ISO, 2023 | Safety of driverless industrial trucks | 3.1.6 |
@@ -71,7 +71,7 @@ and effects have been examined (Section 16.1.4).
 | [OAuth 2.0 Token Exchange]{source=ietf-2020-rfc-8693-oauth} | IETF RFC 8693, 2020 | Rights on behalf of a person | 8, 16 |
 | [JSON Schema]{source=json-schema-2020-json-schema-specification} | Draft 2020-12 | Form of outputs and tool parameters | 1, 8 |
 | [Trace Context]{source=w3c-2021-trace-context} | W3C Recommendation, 2021 | One trace across services | 8, 21 |
-| Semantic conventions for generative AI | OpenTelemetry, version 0.1.0, November 2026; status Development | Names of fields in traces | 21 |
+| [OpenTelemetry semantic conventions for generative AI]{source=opentelemetry-semantic-conventions-generative} | OpenTelemetry, version 0.1.0, November 2026; status Development | Names of fields in traces | 21 |
 | [SPDX]{source=spdx-2024-spdx-specification-3} | SPDX, version 3.0, 2024, with AI and Dataset profiles | List of parts with models and data sets | 22 |
 | [CycloneDX]{source=cyclonedx-machine-learning-bill} | OWASP Foundation, machine learning bill of materials | List of parts with models and data sets | 22 |
 | [FOCUS]{source=focus-specification} | FinOps Foundation, version 1.5, December 2026 | Common format of cost and usage data | 18 |
@@ -82,11 +82,11 @@ and effects have been examined (Section 16.1.4).
 
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
-| Web Content Accessibility Guidelines | W3C, version 2.2, 2023 | Accessible conversations, notices and forms | 13 |
+| [Web Content Accessibility Guidelines]{source=w3c-2023-web-content-accessibility} | W3C, version 2.2, 2023 | Accessible conversations, notices and forms | 13 |
 | [EN 301 549]{source=etsi-2026-en-301-549} | ETSI, CEN and CENELEC, V4.1.1, 2026 | Accessibility of products and services in Europe | 13 |
 | [ISO 9241-210]{source=iso-9241-210} | ISO, 2019 | Human-centred design of interactive systems | 13 |
 | [People + AI Guidebook]{source=google-pair-people-ai-guidebook} | Google PAIR | Questions for the design of interaction, as a labelled example | 13 |
-| Agentic AI framework | IMDA, Singapore, January 2026, updated May 2026 | Responsibility and supervision of agents | 10, 13 |
+| [Model AI Governance Framework for Agentic AI]{source=imda-2026-model-ai-governance} | IMDA, Singapore, January 2026, updated May 2026 | Responsibility and supervision of agents | 10, 13 |
 
 : References on people, interaction and accessibility
 
@@ -131,7 +131,7 @@ function decides.
 | :--- | :--- | :--- | :--- |
 | Well-architected frameworks | AWS, Google Cloud and Microsoft, as labelled examples | Questions for AI workloads | 1, 4 |
 | FinOps for AI | FinOps Foundation, 2026 | Allocation and control of cost | 18 |
-| Site Reliability Engineering | Google, 2nd edition 2026 | Service levels and error budgets | 19 |
+| [Site Reliability Engineering]{source=beyer-2026-site-reliability-engineering} | Google, 2nd edition 2026 | Service levels and error budgets | 19 |
 | MLOps overview | Kreuzberger, Kühl and Hirschl, 2023 | Roles and parts of the delivery of models | 20 |
 
 : Architecture and operation references

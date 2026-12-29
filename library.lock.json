@@ -1,5 +1,5 @@
 {
-  "commit": "8ecfd2b60016841e249569229de67d63e43470cc",
+  "commit": "f41124800c041e1d9c356631d2a2e6cf3dd5e34c",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -1506,6 +1506,9 @@
       "year": 2023
     },
     "iso-iec-25059": {
+      "aliases": [
+        "ISO/IEC 25059"
+      ],
       "citation": "ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems*.",
       "edition": "2023",
       "kind": "standard",
@@ -2214,7 +2217,8 @@
     },
     "w3c-2023-web-content-accessibility": {
       "aliases": [
-        "WCAG"
+        "WCAG",
+        "Web Content Accessibility Guidelines"
       ],
       "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
       "kind": "guideline",
