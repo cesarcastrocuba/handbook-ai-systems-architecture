@@ -303,9 +303,9 @@ a service desk.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Framework, open source | Agent Development Kit (Google), CrewAI, LangGraph, LlamaIndex Workflows, Microsoft Agent Framework (successor of AutoGen and Semantic Kernel), OpenAI Agents SDK, Strands Agents (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
-| Agent platform of a cloud | Agent Engine in Gemini Enterprise Agent Platform, Amazon Bedrock AgentCore, Foundry Agent Service | Identity, memory, tracing and limits as a service |
-| Coordinator of agent teams | Paperclip (open source) and similar | Roles, reporting lines, budgets and approvals above agents from several suppliers |
+| Framework, open source | [Agent Development Kit]{product=google-agent-development-kit} (Google), [CrewAI]{product=crewai}, [LangGraph]{product=langgraph}, [LlamaIndex Workflows]{product=llamaindex-workflows}, [Microsoft Agent Framework]{product=microsoft-agent-framework} (successor of AutoGen and Semantic Kernel), [OpenAI Agents SDK]{product=openai-agents-sdk}, [Strands Agents]{product=strands-agents} (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
+| Agent platform of a cloud | [Agent Engine in Gemini Enterprise Agent Platform]{product=google-agent-engine}, [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore}, [Foundry Agent Service]{product=microsoft-foundry-agent-service} | Identity, memory, tracing and limits as a service |
+| Coordinator of agent teams | [Paperclip]{product=paperclip} (open source) and similar | Roles, reporting lines, budgets and approvals above agents from several suppliers |
 | Agents inside business software | Agents of service-desk, CRM and ERP suppliers | Strong inside the product, weak at its boundary |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -381,7 +381,7 @@ builds on it. The word "assumption" in a field of its own is a crude means and a
 
 ### 11.3.2 The Agent2Agent Protocol
 
-**Definition.** Agent2Agent (A2A) is an open protocol with which agents of different origin discover
+**Definition.** [Agent2Agent]{source=agentic-ai-foundation-2026-agent2agent-a2a-protocol} (A2A) is an open protocol with which agents of different origin discover
 each other, assign tasks and exchange results.
 
 **Purpose.** It allows cooperation without knowledge of the other's inner structure.
@@ -390,7 +390,7 @@ each other, assign tasks and exchange results.
 and login. A *task* has an identifier, a history and a state, such as working, input required,
 completed, failed or rejected. *Messages* consist of parts with text, data or files. *Artifacts* are
 the results. Version 1.0 was published in 2026, and the protocol belongs to the Agentic AI
-Foundation, as does the Model Context Protocol. The other agent remains opaque: one sees the state
+Foundation, as does the [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol}. The other agent remains opaque: one sees the state
 and not the tools.
 
 **Why it is needed.** Between enterprises, nobody will give the other access to their tools. They
@@ -407,7 +407,7 @@ fixed input or as an agent with a task.
 
 **What it includes.** A tool if input and output are clear and the answer comes quickly: stock,
 price, status. An agent if the task is open, takes time, requires queries or if the other side
-decides for itself how to proceed. The Model Context Protocol connects an agent with tools and data,
+decides for itself how to proceed. The [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol} connects an agent with tools and data,
 and A2A connects agents with each other. Both can be used together. In cases of doubt, choose the
 tool: it is easier to test, cheaper and more predictable.
 
@@ -819,11 +819,12 @@ After the third one, people usually begin to laugh. After the fourth, they stop.
 
 ## 11.8 Further Reading
 
+<!-- library:further-reading ch11 -->
 - Cemri, M. et al. "Why Do Multi-Agent LLM Systems Fail?". *Advances in Neural Information
   Processing Systems 38*, 2025.
 - Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
 - Anthropic. "How We Built Our Multi-Agent Research System". 2025.
-- Agentic AI Foundation. *Agent2Agent (A2A) Protocol Specification*, version 1.0. 2026.
+- Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.
 - Wu, Q. et al. "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation". arXiv
   2308.08155, 2023.
 - Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
@@ -831,3 +832,5 @@ After the third one, people usually begin to laugh. After the fourth, they stop.
 - Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.
 - OpenTelemetry. "Semantic Conventions for GenAI agent and framework spans". Consulted December
   2026.
+
+<!-- /library -->

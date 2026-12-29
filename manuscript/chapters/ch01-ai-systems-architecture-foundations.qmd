@@ -52,7 +52,7 @@ responsible.
 **What it includes.** Software that prepares the input and processes the output. Knowledge and data
 that the model did not learn. Interfaces to other systems. Checks, limits and records. The work of
 people who supervise, correct and maintain. A model is a file with parameters or a service of a
-provider. It becomes a system through its use for a purpose. The legal definition in the AI Act
+provider. It becomes a system through its use for a purpose. The legal definition in the [AI Act]{source=eu-regulation-2024-1689}
 follows the same idea, and the *Enterprise AI Governance Handbook* explains its consequences in
 {AIG:1.2}.
 {SA:19.1} introduces the vocabulary at the level of a solution.
@@ -316,7 +316,7 @@ shared names.
 
 **Purpose.** It helps to discover requirements that nobody has expressed.
 
-**What it includes.** ISO/IEC 25059:2023 extends the familiar model of ISO/IEC 25010 for AI. It adds
+**What it includes.** [ISO/IEC 25059:2023]{source=iso-iec-25059} extends the familiar model of [ISO/IEC 25010]{source=iso-iec-25010} for AI. It adds
 functional adaptability, user controllability, transparency, robustness and intervenability to
 product quality. To quality in use, it adds the mitigation of societal and ethical risks. It also
 redefines functional correctness, because AI systems do not guarantee correct results in all
@@ -445,7 +445,7 @@ operating, changing and retiring.
 
 **Purpose.** It orders the work and shows which results a stage must deliver to the next.
 
-**What it includes.** The stages in the table. ISO/IEC 5338:2023 describes life cycle processes for
+**What it includes.** The stages in the table. [ISO/IEC 5338:2023]{source=iso-iec-5338} describes life cycle processes for
 AI systems and builds on the established standards for systems and software. It adds processes for
 data, knowledge and continuous validation. The stages are passed through several times, and each
 important change begins again with framing on a small scale.
@@ -791,6 +791,7 @@ the first week. It had not yet designed the way to them.
 
 ## 1.8 Further Reading
 
+<!-- library:further-reading ch01 -->
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
@@ -800,12 +801,14 @@ the first week. It had not yet designed the way to them.
 - Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
 - Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.
-- Microsoft. *Azure Well-Architected Framework: AI Workloads*. Microsoft Learn.
-- ISO/IEC 5338:2023, *Information technology — Artificial intelligence — AI system life cycle
+- Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.
+- ISO/IEC 5338:2023. *Information technology — Artificial intelligence — AI system life cycle
   processes*.
 - ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and
   Evaluation (SQuaRE) — Quality model for AI systems*.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems 28*, 2015.
-- Mitchell, M. et al. "Model Cards for Model Reporting". *Conference on Fairness, Accountability,
-  and Transparency*, 2019.
+  Information Processing Systems* 28, 2015.
+- Mitchell, M. et al. "Model Cards for Model Reporting". *Proceedings of the Conference on Fairness,
+  Accountability, and Transparency (FAT\*)*, 2019.
+
+<!-- /library -->

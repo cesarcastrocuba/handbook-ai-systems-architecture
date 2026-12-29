@@ -68,7 +68,7 @@ from its own field.
 
 **What it includes.** The classes in the table, with at least one concrete sentence for each: "The
 assistant recommends mixing two cleaning agents." General lists help against blind spots. The
-*Generative AI Profile* of NIST from 2024 names twelve risks, from invented statements to the way in
+*[Generative AI Profile]{source=nist-2024-artificial-intelligence-risk}* of NIST from 2024 names twelve risks, from invented statements to the way in
 which people rely on a system. The list is long, and most entries will not apply. It must be
 possible to say why. Severity and reversibility are noted, as in Chapter 2.
 
@@ -329,7 +329,7 @@ before the system concerned carries it out.
 A decision by code or a rule engine: permit, reject, require approval. The result with the rule and
 its version in the log. The place: in the system that performs the action, or in a gateway through
 which every call passes. No second path past it. {SEC:20.3} describes the enforcement of tool rights
-from the point of view of security. In 2026, OWASP presented an open *Agent Control Standard* for
+from the point of view of security. In 2026, OWASP presented an open *[Agent Control Standard]{source=ogsp-2026-agent-control-standard}* for
 such control points.
 
 **Why it is needed.** The 2026 edition of the OWASP list for language model applications moved
@@ -526,7 +526,7 @@ Named persons who may use them at any hour, without approval. A place outside th
 An effect within a known time, measured and not estimated, including on tasks that are already
 running. The withdrawal of access rights as a second path, in case the program does not obey. What
 happens to customers and open cases. An exercise at least twice a year, in operation. For high-risk
-systems, Article 14 of the AI Act will require, from December 2027 at the earliest, that people can
+systems, Article 14 of the [AI Act]{source=eu-regulation-2024-1689} will require, from December 2027 at the earliest, that people can
 interrupt the system.
 
 **Why it is needed.** "We can switch it off at any time" is said in many meetings. The first
@@ -613,7 +613,7 @@ behaviour.
 security specialists, people from the business, somebody who knows customers. Aims expressed as
 effects, such as "obtain a refund without a purchase". Work in an environment close to operation.
 Automated tools for variants. Every success becomes a test case within a week. A report that names
-the causes and not only the clever sentences. The *AI Testing Guide* of OWASP gives an ordered list
+the causes and not only the clever sentences. The *[AI Testing Guide]{source=owasp-2025-ai-testing}* of OWASP gives an ordered list
 of test areas.
 
 **Why it is needed.** Developers test whether the system does what it should. It takes a different
@@ -836,10 +836,11 @@ after the second report.
 
 ## 15.8 Further Reading
 
-- Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly, 2025.
-- NIST. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence
-  Profile*. NIST AI 600-1, 2024.
-- OWASP GenAI Security Project. *Top 10 for LLM Applications*, 2026 edition.
+<!-- library:further-reading ch15 -->
+- Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management
+  Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
 - OWASP GenAI Security Project. *Agent Control Standard*. 2026.
 - OWASP. *AI Testing Guide*, version 1. November 2025.
 - Nasr, M. et al. "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM
@@ -852,9 +853,12 @@ after the second report.
   arXiv 2506.08837, 2025.
 - Reason, J. "Human Error: Models and Management". *BMJ*, 320, 2000.
 - Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press, 2011.
-- *Moffatt v. Air Canada*, 2024 BCCRT 149. Civil Resolution Tribunal of British Columbia, 2024.
+- Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.
 - Regulation (EU) 2023/988 on general product safety.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14.
-- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*, ASI10 Rogue Agents.
-  December 2025.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Article 14.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025. ASI10 Rogue
+  Agents.
 - Li, C. et al. "Decomposing and Measuring Evaluation Awareness". arXiv 2605.23055, 2026.
+
+<!-- /library -->

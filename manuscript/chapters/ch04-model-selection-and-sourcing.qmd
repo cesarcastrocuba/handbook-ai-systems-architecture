@@ -452,11 +452,11 @@ helps to translate a design between them. It does not compare quality or price.
 
 | Building block | Amazon Web Services | Google Cloud | Microsoft Azure | Open source to run yourself |
 | :--- | :--- | :--- | :--- | :--- |
-| Catalogue of hosted models | Amazon Bedrock | Model Garden in Gemini Enterprise Agent Platform (formerly Vertex AI) | Microsoft Foundry Models | Serving software for open-weight models, such as SGLang and vLLM (Section 4.4.2) |
-| Runtime for agents | Amazon Bedrock AgentCore | Agent Engine | Foundry Agent Service | Agent Development Kit, LangGraph, Microsoft Agent Framework |
-| Filters for input and output | Amazon Bedrock Guardrails | Model Armor | Azure AI Content Safety | Llama Guard, NeMo Guardrails |
-| Evaluation | Amazon Bedrock Evaluations | Gen AI evaluation service | Foundry evaluations | DeepEval, promptfoo, Ragas |
-| Search over embeddings | Amazon OpenSearch Service, Amazon S3 Vectors | Vector Search | Azure AI Search | See Section 6.2.3 |
+| Catalogue of hosted models | [Amazon Bedrock]{product=amazon-bedrock} | [Model Garden in Gemini Enterprise Agent Platform]{product=model-garden} (formerly Vertex AI) | [Microsoft Foundry Models]{product=microsoft-foundry-models} | Serving software for open-weight models, such as SGLang and [vLLM]{product=vllm} (Section 4.4.2) |
+| Runtime for agents | [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore} | [Agent Engine]{product=google-agent-engine} | [Foundry Agent Service]{product=microsoft-foundry-agent-service} | [Agent Development Kit]{product=google-agent-development-kit}, [LangGraph]{product=langgraph}, [Microsoft Agent Framework]{product=microsoft-agent-framework} |
+| Filters for input and output | [Amazon Bedrock Guardrails]{product=amazon-bedrock-guardrails} | [Model Armor]{product=google-model-armor} | [Azure AI Content Safety]{product=azure-ai-content-safety} | [Llama Guard]{product=llama-guard}, [NeMo Guardrails]{product=nemo-guardrails} |
+| Evaluation | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations} | [Gen AI evaluation service]{product=google-gen-ai-evaluation-service} | [Foundry evaluations]{product=microsoft-foundry-evaluations} | [DeepEval]{product=deepeval}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} |
+| Search over embeddings | [Amazon OpenSearch Service]{product=amazon-opensearch-service}, [Amazon S3 Vectors]{product=amazon-s3-vectors} | [Vector Search]{product=google-vector-search} | [Azure AI Search]{product=azure-ai-search} | See Section 6.2.3 |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -496,9 +496,9 @@ efficient use of expensive accelerators, scaling, versions and metrics.
 
 | Kind | Examples | What it is built for |
 | :--- | :--- | :--- |
-| Running a model on one computer or in a test | Docker Model Runner, llama.cpp, LM Studio, Ollama, RamaLama | A model downloaded and started with one command or one window, on a laptop or workstation, often reduced in precision; a local interface compatible with common model APIs |
-| Serving a model to many users | SGLang, TensorRT-LLM, vLLM | Many requests at the same time on server accelerators, with batching, reuse of the beginning of prompts and splitting of large models across devices |
-| Platforms for serving on a cluster | KServe | Models deployed, scaled and versioned on Kubernetes, with an engine of the row above inside |
+| Running a model on one computer or in a test | [Docker Model Runner]{product=docker-model-runner}, [llama.cpp]{product=llama-cpp}, [LM Studio]{product=lm-studio}, [Ollama]{product=ollama}, [RamaLama]{product=ramalama} | A model downloaded and started with one command or one window, on a laptop or workstation, often reduced in precision; a local interface compatible with common model APIs |
+| Serving a model to many users | [SGLang]{product=sglang}, [TensorRT-LLM]{product=tensorrt-llm}, [vLLM]{product=vllm} | Many requests at the same time on server accelerators, with batching, reuse of the beginning of prompts and splitting of large models across devices |
+| Platforms for serving on a cluster | [KServe]{product=kserve} | Models deployed, scaled and versioned on Kubernetes, with an engine of the row above inside |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -835,6 +835,7 @@ they were.
 
 ## 4.8 Further Reading
 
+<!-- library:further-reading ch04 -->
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and
   Generation*. O'Reilly Media, 2024.
@@ -854,3 +855,5 @@ they were.
   Essentials*. Addison-Wesley, 2025.
 - Amazon Web Services. "Customize a model with reinforcement fine-tuning in Amazon Bedrock".
   Documentation, 2026.
+
+<!-- /library -->

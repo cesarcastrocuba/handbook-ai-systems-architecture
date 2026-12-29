@@ -141,8 +141,8 @@ a smaller system.
 began with a week in the department. Of 120 late deliveries, 71 had been announced by the supplier
 in an e-mail that nobody had read in time. The goal was reformulated: "Planners know about a delay
 within one hour of the supplier's message." The system now reads messages and recognizes order
-number and new date. A prediction was not built. Four fifths of the desired effect came from the
-messages.
+number and new date. A prediction was not built. Three fifths of the late deliveries, 71 of 120,
+were known from the messages.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The goal that describes the project. "Build a chatbot with retrieval and three integrations by June"
@@ -752,6 +752,7 @@ stands at the bottom, in small print.
 
 ## 2.8 Further Reading
 
+<!-- library:further-reading ch02 -->
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
@@ -761,3 +762,5 @@ stands at the bottom, in small print.
   Evaluation (SQuaRE) — Quality model for AI systems*.
 - Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList". *ACL*,
   2020.
+
+<!-- /library -->

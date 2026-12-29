@@ -416,10 +416,10 @@ causes per unit of work.
 
 **Purpose.** It makes a second kind of consumption visible, which the invoice shows only indirectly.
 
-**What it includes.** The standard ISO/IEC 21031 gives the method: emissions are related to one
-unit, such as a resolved case, and not to the system as a whole. The *SCI for AI* specification of
+**What it includes.** The standard [ISO/IEC 21031]{source=iso-iec-21031} gives the method: emissions are related to one
+unit, such as a resolved case, and not to the system as a whole. The *[SCI for AI]{source=green-software-foundation-2026-sci-ai-specification}* specification of
 the Green Software Foundation extends it to AI, from the preparation of data to operation. The
-technical report ISO/IEC TR 20226 lists the aspects to look at, with equipment, water and waste
+technical report [ISO/IEC TR 20226]{source=iso-iec-tr-20226} lists the aspects to look at, with equipment, water and waste
 among them.
 
 The levers of this section work here as well: fewer calls, shorter context, a smaller model. Two are
@@ -480,7 +480,7 @@ possible, a kind of task.
 **What it includes.** Marks on each call: application, step, version, environment, country. They are
 set by the gateway and not left to the goodwill of developers. A daily comparison with the
 provider's data, since one's own count and the invoice always differ slightly. Uniform names across
-providers. The open format FOCUS serves this purpose. Its version 1.5 of December 2026 describes
+providers. The open format [FOCUS]{source=focus-specification} serves this purpose. Its version 1.5 of December 2026 describes
 model, direction of tokens and use of the cache for the first time. Calls without a mark are
 rejected after a transition period.
 
@@ -834,11 +834,12 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 
 ## 18.8 Further Reading
 
-- Storment, J. R. and Fuller, M. *Cloud FinOps*, 2nd ed. O'Reilly, 2023.
-- FinOps Foundation. *FinOps for AI Overview*. Updated December 2026.
-- FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*, version 1.5. December 2026.
+<!-- library:further-reading ch18 -->
+- Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.
+- FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.
+- FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.
 - Google Cloud. *The Unit Economics of Agentic AI*. 2026.
-- AWS. *Well-Architected Framework: Generative AI Lens*. 2025.
+- Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.
 - Cottier, B. et al. "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks". Epoch
   AI, 2025.
 - Chen, L., Zaharia, M. and Zou, J. "FrugalGPT: How to Use Large Language Models While Reducing Cost
@@ -846,8 +847,10 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 - Kapoor, S. et al. "AI Agents That Matter". arXiv 2407.01502, 2024.
 - Kapoor, S. et al. "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent
   Evaluation". *ICLR*, 2026.
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
-- ISO/IEC 21031:2024. *Information technology — Software Carbon Intensity (SCI) specification*.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+- ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental
   sustainability aspects of AI systems*.
 - Green Software Foundation. *SCI for AI Specification*. 2026.
+
+<!-- /library -->

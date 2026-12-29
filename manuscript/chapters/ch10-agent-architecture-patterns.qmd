@@ -177,9 +177,9 @@ gateway stands in front of the triggers.
 
 | Kind | Examples | What it is built for |
 | :--- | :--- | :--- |
-| General automation with model and agent steps | Make, n8n, Power Automate, Zapier | Flows between business applications, with thousands of connectors, to which model steps and agent nodes were added |
-| Builders of AI applications and agents | Copilot Studio, Dify, Langflow | Assistants, agents and retrieval pipelines drawn on a canvas and published as a chat, an interface or a tool server |
-| Integration platforms as a service | Boomi, MuleSoft Anypoint Platform, Workato | Integration between enterprise systems, with mappings, a managed runtime and operation by an integration team |
+| General automation with model and agent steps | [Make]{product=make}, [n8n]{product=n8n}, [Power Automate]{product=power-automate}, [Zapier]{product=zapier} | Flows between business applications, with thousands of connectors, to which model steps and agent nodes were added |
+| Builders of AI applications and agents | [Copilot Studio]{product=copilot-studio}, [Dify]{product=dify}, [Langflow]{product=langflow} | Assistants, agents and retrieval pipelines drawn on a canvas and published as a chat, an interface or a tool server |
+| Integration platforms as a service | [Boomi]{product=boomi}, [MuleSoft Anypoint Platform]{product=mulesoft-anypoint-platform}, [Workato]{product=workato} | Integration between enterprise systems, with mappings, a managed runtime and operation by an integration team |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -920,15 +920,17 @@ her department had been added up for 30 years.
 
 ## 10.8 Further Reading
 
-- Anthropic. "Building Effective Agents". 2024.
+<!-- library:further-reading ch10 -->
+- Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
 - Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
   Conference on Learning Representations*, 2023.
 - Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
 - Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
-  Measure". November 2026.
-- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. 2025.
-- Infocomm Media Development Authority. *Model AI Governance Framework for Agentic AI*. 2026.
+  Measure". 20 November 2026.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+- Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
+  January 2026, version 1.5 of May 2026.
 - Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.
 - Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on
   N8n Ecosystem". arXiv 2606.29116, 2026.
@@ -940,3 +942,5 @@ her department had been added up for 30 years.
   Leaked Credit Cards and Booked a $0 Trip". Tenable, 11 December 2025.
 - Luo, Y. et al. "Characteristics and Challenges of Low-Code Development: The Practitioners'
   Perspective". *ESEM*, 2021.
+
+<!-- /library -->

@@ -188,7 +188,7 @@ the conversation share one state. If a person changes the date in the form, the 
 in the next sentence.
 
 The control comes either from the application itself or from a connected tool server. The extension
-*MCP Apps* describes the second way. The server delivers a small page, and the host shows it in a
+*[MCP Apps]{source=model-context-protocol-2026-mcp-apps}* describes the second way. The server delivers a small page, and the host shows it in a
 closed frame without access to the rest. Each tool call goes through the host, which decides which
 tools the page may use. The host also limits the outside addresses from which the page may load
 content. Support differs between hosts, so every control needs a text version.
@@ -374,7 +374,7 @@ result with information, time and authority.
 **What it includes.** The four forms in the table. Criteria: severity, reversibility, number of
 cases, recognizability of an error. An approval only makes sense if the person can recognize the
 error with the available information. Otherwise, a rule or a second system is needed at this point.
-For high-risk systems, Article 14 of the AI Act requires oversight by people who understand the
+For high-risk systems, Article 14 of the [AI Act]{source=eu-regulation-2024-1689} requires oversight by people who understand the
 limits of the system. They must be able to disregard its output and to stop it. This applies from 2
 December 2027 at the earliest. The article names the tendency to rely automatically on the output
 explicitly.
@@ -638,7 +638,7 @@ not with a person.
 
 **Purpose.** It allows them to judge statements correctly and to choose another way.
 
-**What it includes.** Article 50 of the AI Act has required this since 2 August 2026, unless it is
+**What it includes.** Article 50 of the [AI Act]{source=eu-regulation-2024-1689} has required this since 2 August 2026, unless it is
 obvious from the circumstances. The information is given at the latest at the first contact, clearly
 and accessibly. In practice: a name that does not sound like a colleague, a sentence at the
 beginning and a permanent sign. On the telephone, it is spoken. When a person takes over, this is
@@ -661,7 +661,7 @@ system.
 **What it includes.** Internally: a sign on proposals, summaries and automatically filled fields,
 which disappears only after a check. Externally: a notice on synthetic images, sound and video, and
 machine-readable marking by the provider. For decisions: that a system was involved, on which data,
-and how one can object. Article 86 of the AI Act gives persons affected by certain high-risk
+and how one can object. Article 86 of the [AI Act]{source=eu-regulation-2024-1689} gives persons affected by certain high-risk
 decisions a right to an explanation. The information must be generated during operation, for it
 cannot be reconstructed afterwards.
 
@@ -677,9 +677,9 @@ operate a system equally well.
 
 **Purpose.** It excludes nobody and improves use for all.
 
-**What it includes.** The Web Content Accessibility Guidelines (WCAG) 2.2, level AA, as the basis.
-The European Accessibility Act has applied since June 2025, for online shops among others. The
-European standard EN 301 549, version 4.1.1 of September 2026, refers to WCAG 2.2. Its citation in
+**What it includes.** The Web Content Accessibility Guidelines ([WCAG]{source=w3c-2023-web-content-accessibility}) 2.2, level AA, as the basis.
+The [European Accessibility Act]{source=eu-directive-2019-882} has applied since June 2025, for online shops among others. The
+European standard [EN 301 549]{source=etsi-2026-en-301-549}, version 4.1.1 of September 2026, refers to WCAG 2.2. Its citation in
 the Official Journal was still pending in December 2026. Particular to AI interfaces: text that
 appears gradually must not overwhelm a screen reader. New messages are announced. Time limits can be
 extended. Every spoken function can be used in writing, and vice versa. Unusual pronunciation and
@@ -701,7 +701,7 @@ not use.
 **What it includes.** Plain language, short sentences, no jargon. Apologies only with a consequence.
 No feigned feelings, no "I am sad that you are leaving". No pressure by scarcity, and no concealment
 of an alternative. Agreement is not kindness: the system contradicts when something is wrong.
-Article 5 of the AI Act prohibits manipulative techniques that cause considerable harm. The
+Article 5 of the [AI Act]{source=eu-regulation-2024-1689} prohibits manipulative techniques that cause considerable harm. The
 enterprise's own limit should lie far below this. Special care with children, and with people in
 distress. Rules are tested with examples like any other requirement.
 
@@ -745,14 +745,14 @@ origin that a machine can read, and that survives as much handling as possible.
 others send to it.
 
 **What it includes.** Three techniques work together. *Signed metadata* records who made the content
-and with which tool. The C2PA specification of the Coalition for Content Provenance and
+and with which tool. The [C2PA]{source=ccpa-2026-c2pa-technical-specification} specification of the Coalition for Content Provenance and
 Authenticity defines such manifests, called Content Credentials; version 2.5 appeared in October
 2026. *Watermarks* hide a signal in the pixels, the sound or the choice of words. *Fingerprints*
 store a hash of the content with the provider, so that a copy can be looked up later. Metadata is
 exact but is often removed when a file is uploaded or converted. A watermark survives more, and
 cropping, compression or rewording weaken it. Watermarks in text are the weakest.
 
-Article 50(2) of the AI Act requires providers of generative systems to mark output in a
+Article 50(2) of the [AI Act]{source=eu-regulation-2024-1689} requires providers of generative systems to mark output in a
 machine-readable way. Section 13.5.2 shows the notice for people, and the *Enterprise AI Governance Handbook* gives the dates in {AIG:11.1.4}.
 The architecture has two directions. Outgoing: marking happens in the service that generates, not
 in each application, and it is tested after the usual processing steps. Incoming: a missing mark
@@ -764,8 +764,8 @@ suspicious case still goes to a person.
 | Technique | Examples | What to check |
 | :--- | :--- | :--- |
 | Signed metadata | C2PA Content Credentials; IPTC digital source type | Whether the publishing chain keeps the manifest |
-| Watermark for images and video | Google SynthID; Meta Video Seal (open source); TrustMark (open source) | Robustness after cropping and compression |
-| Watermark for text | SynthID Text (open source) | Strength falls with short or edited text |
+| Watermark for images and video | [Google SynthID]{product=google-synthid}; [Meta Video Seal]{product=meta-video-seal} (open source); [TrustMark]{product=trustmark} (open source) | Robustness after cropping and compression |
+| Watermark for text | [SynthID Text]{product=synthid-text} (open source) | Strength falls with short or edited text |
 | Detection services | Offers of the model providers and of specialized firms | Error rates on your own material |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -904,6 +904,7 @@ forgotten that deciding takes time.
 
 ## 13.8 Further Reading
 
+<!-- library:further-reading ch13 -->
 - Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.5.
   October 2026.
 - Amershi, S. et al. "Guidelines for Human-AI Interaction". *CHI Conference on Human Factors in
@@ -924,7 +925,9 @@ forgotten that deciding takes time.
 - Elish, M. C. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction". *Engaging
   Science, Technology, and Society*, 5, 2019.
 - Anthropic. "Claude Code Auto Mode". March 2026.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act), Articles 5, 14, 50 and 86.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 5,
+  14, 50 and 86.
 - W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.
 - ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and
   Services*. 2026.
@@ -934,3 +937,5 @@ forgotten that deciding takes time.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
 - Model Context Protocol. "MCP Apps". Extension documentation, 2026.
+
+<!-- /library -->

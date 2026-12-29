@@ -12,7 +12,7 @@ integration, and most of it is. The patterns that Gregor Hohpe and Bobby Woolf c
 still apply. One thing is new. The caller is not a program whose behaviour is known but a model that
 reads a description and decides for itself. It may choose the wrong tool, invent a parameter or
 repeat a call because it became impatient. Interfaces must be built for such a caller. This chapter
-covers tools as interfaces and the Model Context Protocol, gateways and registries, access to
+covers tools as interfaces and the [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol}, gateways and registries, access to
 systems of record, and events and repetition. The closing case connects the order and stock systems
 and shows what a timeout of eight seconds can cost.
 
@@ -207,7 +207,7 @@ operation of an MCP server in {AIE:7.4}.
 
 ### 8.2.1 What the Protocol Provides
 
-**Definition.** The Model Context Protocol (MCP) is an open standard with which AI applications
+**Definition.** The [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol} (MCP) is an open standard with which AI applications
 discover and use tools, data and templates of servers.
 
 **Purpose.** It replaces individual connections with one interface that all sides understand.
@@ -313,7 +313,7 @@ customers or other enterprises.
 
 **What it includes.** An agent of a customer can already read the shop like a person. It misreads
 buttons, and the shop cannot tell what it intends. Two ways offer it functions. A public tool server
-is one. The other is a page that describes its own functions to the agent in the browser. WebMCP, a
+is one. The other is a page that describes its own functions to the agent in the browser. [WebMCP]{source=wmlcg-2026-webmcp}, a
 proposal by a community group at the W3C, takes this way. In December 2026, it is a draft and not a
 standard. A trial is reasonable, and a dependency is not.
 
@@ -335,11 +335,11 @@ them, and several overlapped. They are listed by the question they answer.
 
 | Question | Protocol | Sponsor and state |
 | :--- | :--- | :--- |
-| Which products, which basket, which checkout? | Agentic Commerce Protocol (ACP) | OpenAI and Stripe, September 2025 |
-| Which products, which basket, which checkout? | Universal Commerce Protocol (UCP) | Google with retail partners, January 2026 |
-| What did the person permit? | Agent Payments Protocol (AP2) | Google, September 2025; given to the FIDO Alliance in April 2026 |
-| Who is the calling agent? | Trusted Agent Protocol; Mastercard Agent Pay | Visa with Cloudflare, October 2025; Mastercard, April 2025 |
-| How is a machine paid? | x402; Machine Payments Protocol | Coinbase, May 2025; Tempo and Stripe, March 2026 |
+| Which products, which basket, which checkout? | [Agentic Commerce Protocol]{source=agentic-commerce-protocol} (ACP) | OpenAI and Stripe, September 2025 |
+| Which products, which basket, which checkout? | [Universal Commerce Protocol]{source=universal-commerce-protocol-2026} (UCP) | Google with retail partners, January 2026 |
+| What did the person permit? | [Agent Payments Protocol (AP2)]{source=agent-payments-protocol-ap2} | Google, September 2025; given to the FIDO Alliance in April 2026 |
+| Who is the calling agent? | [Trusted Agent Protocol]{source=visa-2025-trusted-agent-protocol}; Mastercard Agent Pay | Visa with Cloudflare, October 2025; Mastercard, April 2025 |
+| How is a machine paid? | [x402]{source=coinbase-2025-x402}; [Machine Payments Protocol]{source=tempo-2026-machine-payments-protocol} | Coinbase, May 2025; Tempo and Stripe, March 2026 |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -473,7 +473,7 @@ basis and with what result.
 **Purpose.** It makes effects explainable and errors reversible.
 
 **What it includes.** An identifier that connects conversation, model call, tool call and
-transaction in the system. The current version of the Model Context Protocol describes how the trace
+transaction in the system. The current version of the [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol} describes how the trace
 of a distributed system is passed along. Parameters and results without passwords and with masked
 personal data. Approvals with name and time. Storage separate from the application and unchangeable
 for writing tools. Evaluations: failed calls, unusual quantities, tools that are never used.
@@ -722,7 +722,7 @@ recognizes the intention.
 
 **What it includes.** Immediate return of an order number. Status: accepted, running, waiting for
 approval, done, failed. Query of the status by the model or, better, notification through an event.
-For the Model Context Protocol, an extension for tasks with exactly this pattern. The conversation
+For the [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol}, an extension for tasks with exactly this pattern. The conversation
 may end; the result reaches the user by another way. A maximum duration, after which somebody looks.
 The state is held by the system and not by the context of the model.
 
@@ -883,7 +883,7 @@ must not be written only for a reader."
 - The model proposes a call, and the application decides whether to execute it.
 - A few task-oriented tools are better than a complete interface.
 - Descriptions and error messages are instructions to the model.
-- The Model Context Protocol unifies connections, and it does not replace rights or checks.
+- The [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol} unifies connections, and it does not replace rights or checks.
 - Identity, limits and logs belong in a common gateway, business rules in the system.
 - Without data, a model answers anyway, unless its absence is made explicit.
 - Repetition cannot be prevented, but it can be made harmless.
@@ -900,6 +900,7 @@ must not be written only for a reader."
 
 ## 8.8 Further Reading
 
+<!-- library:further-reading ch08 -->
 - Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Anthropic. "Writing Effective Tools for Agents — with Agents". 2025.
@@ -907,8 +908,8 @@ must not be written only for a reader."
 - Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *Advances in
   Neural Information Processing Systems 36*, 2023.
 - Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.
-- Nygard, M. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic Bookshelf,
-  2018.
+- Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
+  edition, 2018.
 - W3C. *Trace Context*. W3C Recommendation, 2021.
 - Anthropic. "Computer use tool". Claude documentation, consulted December 2026.
 - Kuntz, T. et al. "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents". arXiv
@@ -917,3 +918,5 @@ must not be written only for a reader."
 - Jones, A. and Kelly, C. "Code Execution with MCP: Building More Efficient Agents". Anthropic
   Engineering, 4 November 2025.
 - Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.
+
+<!-- /library -->

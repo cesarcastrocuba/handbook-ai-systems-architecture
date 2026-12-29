@@ -114,8 +114,8 @@ systems.
 
 **What it includes.** The OWASP list of ten risks for applications with language models, in the
 edition of 2026. The separate list for agentic applications, which ranges from the hijacking of a
-goal to the rogue agent. MITRE ATLAS, which describes real attacks step by step. The taxonomy of
-NIST in the report AI 100-2 of 2025, for precise terms. ETSI EN 304 223, with basic security
+goal to the rogue agent. [MITRE ATLAS]{source=mitre-atlas-adversarial-threat}, which describes real attacks step by step. The taxonomy of
+NIST in the report AI 100-2 of 2025, for precise terms. [ETSI EN 304 223]{source=etsi-en-304-223}, with basic security
 requirements along the life cycle. Two of these are sufficient: a list for the questions, and ATLAS
 for the test. The catalogues are used after one's own analysis and not in its place.
 
@@ -649,7 +649,7 @@ reveal.
 
 **Purpose.** Knowing this clarifies what can be promised to the persons concerned.
 
-**What it includes.** The European Data Protection Board stated in Opinion 28/2024 that a model
+**What it includes.** The European Data Protection Board stated in [Opinion 28/2024]{source=edpb-2024-opinion-28-2024} that a model
 trained with personal data is not anonymous without further examination. It must be very unlikely
 that data can be obtained from it. Whoever uses a purchased model should ask how it was created. For
 one's own training: names and contacts are removed beforehand, and the composition is documented.
@@ -671,7 +671,7 @@ against decisions based solely on automated processing.
 
 **What it includes.** Information: which data does the assistant have about me, and where do they
 come from? Correction, including of derived statements. Objection to profiles. For decisions with
-legal or similarly significant effects, Article 22 of the GDPR restricts purely automated
+legal or similarly significant effects, Article 22 of the [GDPR]{source=eu-regulation-2016-679} restricts purely automated
 processing. A person must be able to intervene, and really be able to do so (Chapter 13). The
 architecture supplies the reasons: data used, rule applied, version. A function in the customer
 account fulfils simple requests immediately. Requests on behalf of others need proof of authority,
@@ -809,15 +809,17 @@ framed in the team's office. Beneath it is written: "Who can write here?"
 
 ## 16.8 Further Reading
 
-- OWASP GenAI Security Project. *Top 10 for LLM Applications*, 2026 edition.
-- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. December 2025.
-- OWASP. *AI Exchange*.
+<!-- library:further-reading ch16 -->
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+- OWASP Foundation. *OWASP AI Exchange*. Current edition.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.
 - Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and
   Mitigations*. NIST AI 100-2 E2025, 2025.
-- NIST. "Design Tenets for Agent Identity Management Systems". *Cybersecurity Insights*, October
-  2026.
-- ETSI. *EN 304 223 V2.1.1: Baseline Cyber Security Requirements for AI Models and Systems*. 2025.
+- National Institute of Standards and Technology. "Design Tenets for Agent Identity Management
+  Systems". *Cybersecurity Insights*, October 2026.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
 - Greshake, K. et al. "Not What You've Signed Up For: Compromising Real-World LLM-Integrated
   Applications with Indirect Prompt Injection". *AISec*, 2023.
 - Beurer-Kellner, L. et al. "Design Patterns for Securing LLM Agents against Prompt Injections".
@@ -833,6 +835,12 @@ framed in the team's office. Beneath it is written: "Who can write here?"
   Processing of Personal Data in the Context of AI Models*. December 2024.
 - Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer
   KI-Systeme mit RAG-Methode*. October 2025.
-- Regulation (EU) 2016/679 (General Data Protection Regulation), Articles 5, 17, 22, 25 and 35.
-- Section 16.4 in the data trilogy: *Data Governance Handbook*, [Section 16.4, Retention in Backups, Logs and Indexes]({DG:16.4}).
-- Section 16.5 in the data trilogy: *Data Governance Handbook*, [Section 10.4, Data Subject Rights at Scale]({DG:10.4}).
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016. Articles 5, 17, 22, 25 and
+  35.
+
+<!-- /library -->
+
+- Section 16.4 in the data trilogy: *Data Governance Handbook*, [Section 16.4, Retention in Backups,
+  Logs and Indexes]({DG:16.4}).
+- Section 16.5 in the data trilogy: *Data Governance Handbook*, [Section 10.4, Data Subject Rights
+  at Scale]({DG:10.4}).

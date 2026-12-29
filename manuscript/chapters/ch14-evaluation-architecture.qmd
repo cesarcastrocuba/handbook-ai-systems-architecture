@@ -133,7 +133,7 @@ by which method, how often and by whom.
 **What it includes.** One line for each risk or requirement: the measure, the method, the threshold,
 the time and the person responsible. The error costs from Chapter 2 determine the depth. For a
 summary for internal use, 50 cases and a glance each month are enough. For an agent with money, all
-three levels are needed, together with attacks. The technical specification ISO/IEC TS 42119-2 of
+three levels are needed, together with attacks. The technical specification [ISO/IEC TS 42119-2]{source=iso-iec-ts-42119-2} of
 2025 applies the established process of software testing to AI systems in this risk-based way. The
 plan also names what is not tested. {SA:16.1} describes the test strategy to which it belongs.
 
@@ -337,7 +337,7 @@ which kinds of errors it makes.
 
 **What it includes.** Four counts: rightly found, wrongly reported, missed, rightly left alone. From
 these come precision, the share of reports that are justified, and recall, the share of real cases
-that are found. The weight between them follows from the error costs. ISO/IEC TS 4213 describes how
+that are found. The weight between them follows from the error costs. [ISO/IEC TS 4213]{source=iso-iec-ts-4213} describes how
 such comparisons are carried out and reported fairly. The refusal to answer is measured in the same
 way: how often did the system refuse rightly, and how often without reason? For search, the measures
 of Chapter 6 apply, and for forecasts those of Chapter 9.
@@ -809,8 +809,9 @@ The judge considers it somewhat curt. It is no longer asked.
 
 ## 14.8 Further Reading
 
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
-- Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly, 2024.
+<!-- library:further-reading ch14 -->
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+- Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.
 - Anthropic. "Demystifying Evals for AI Agents". January 2026.
 - Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
 - Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs
@@ -821,13 +822,16 @@ The judge considers it somewhat curt. It is no longer asked.
   arXiv 2411.00640, 2024.
 - Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList". *ACL*,
   2020.
-- Liang, P. et al. "Holistic Evaluation of Language Models". arXiv 2211.09110, 2022.
+- Liang, P. et al. "Holistic Evaluation of Language Models". *Transactions on Machine Learning
+  Research*, 2023.
 - Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt
   Reduction". *IEEE International Conference on Big Data*, 2017.
-- ISO/IEC TS 42119-2:2025. *Artificial intelligence — Testing of AI — Part 2: Overview of testing AI
-  systems*.
+- ISO/IEC TS 42119-2:2025. *Artificial intelligence — Testing of AI — Part 2 — Overview of testing
+  AI systems*.
 - ISO/IEC TS 4213:2022. *Information technology — Artificial intelligence — Assessment of machine
   learning classification performance*.
-- ISO/IEC 25059:2023. *Software engineering — Systems and software Quality Requirements and
+- ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and
   Evaluation (SQuaRE) — Quality model for AI systems*.
 - OWASP. *AI Testing Guide*, version 1. November 2025.
+
+<!-- /library -->
