@@ -774,7 +774,7 @@ comparison thus measured the models and not the search.
 **Outcome.** The fourth option was chosen. A small classifier recognizes the topic. Questions about
 food safety go to the medium model, and all others to the small one. A specialized reranker sorts
 the passages. The large model remained in use as a judge for the evaluation, since it runs there
-only once a night. Figure 4.6 shows that a classifier routes each question to a small or medium model, with food safety and other languages going to the medium one, while a large model judges every night.
+only once a night. Figure 4.6 shows the design after the language correction described below: a classifier routes each question to a small or medium model, with food safety and other languages going to the medium one, while a large model judges every night.
 
 ![Figure 4.6 — Three tasks, three sizes of model and one judge](../../assets/diagrams/rendered/ch04-retailer-models.png){#fig-4-6 width="100%"}
 
