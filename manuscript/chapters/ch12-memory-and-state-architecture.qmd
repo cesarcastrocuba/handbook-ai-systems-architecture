@@ -579,7 +579,7 @@ objection regarding data on them, including memories.
 what is remembered, why, for how long? A view of the entries in the application itself, not only on
 request by letter. Correction, deletion, export, switching off without disadvantages. Conclusions
 about a person are also personal data. Minimization by design. Examination of effects before the
-introduction. {SEC:16.3} of the *Security Architecture Handbook* covers these rights in detail.
+introduction. {SEC:16.3} covers these rights in detail.
 
 **Why it is needed.** A person asks: "What do you know about me?" An assistant with memory should be
 able to answer this question better than anyone. If it answers "I don't store any data", although a
@@ -617,7 +617,7 @@ worded conversation. Research has shown that ordinary queries alone can be enoug
 entries in the shared memory of an agent. The effect is delayed, survives the end of the
 conversation and affects others if the memory is shared. The OWASP list for agentic applications
 names memory and context poisoning as a risk of its own. Countermeasures follow in the next unit.
-{SEC:20.2} of the *Security Architecture Handbook* covers the protection of data and retrieval.
+{SEC:20.2} covers the protection of data and retrieval.
 
 **Why it is needed.** An injected instruction in a conversation ends with the conversation. The same
 sentence in memory is read again every day, with the authority of one's own knowledge. The attacker

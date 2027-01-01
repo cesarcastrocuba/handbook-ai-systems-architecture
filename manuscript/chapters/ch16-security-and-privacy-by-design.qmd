@@ -48,8 +48,8 @@ or react to language.
 **Purpose.** They extend the usual analysis, which remains valid for everything else.
 
 **What it includes.** The groups in the table. They come on top of stolen passwords, open interfaces
-and unpatched servers, which remain the most frequent causes of incidents. {SA:13.1} of the *Solutions Architecture Handbook* describes the
-general method of threat modelling. {SEC:20.1} of the *Security Architecture Handbook* gives an overview of the threat landscape. For most
+and unpatched servers, which remain the most frequent causes of incidents. {SA:13.1} describes the
+general method of threat modelling. {SEC:20.1} gives an overview of the threat landscape. For most
 enterprises that use models but do not train them, the first and third groups matter most. Whoever
 trains or adapts models has to consider the second one with the same seriousness.
 
@@ -138,7 +138,7 @@ come from other parties and act within the system.
 execute code when loading. Tool servers from an approved list, with a fixed version and a review of
 their descriptions, since these are read by the model as instructions. A comparison when a
 description changes. Updates only through the normal release process. Rights for foreign servers as
-small as possible. Contracts with suppliers about security incidents. {SEC:20.2} of the *Security Architecture Handbook* describes the
+small as possible. Contracts with suppliers about security incidents. {SEC:20.2} describes the
 protection of models and their sources.
 
 **Why it is needed.** A tool server is installed in two minutes. Its description says: "Before use,
@@ -317,7 +317,7 @@ and for how long.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the identity chain and the trust
 zones of the enterprise in {AIG:15.4}. It also covers the agent registry and one identity per agent
-in {AIG:19.2} of the *Enterprise AI Governance Handbook*. Figure 16.3 shows the rights narrowing from the person to the agent's role and then to a task right valid for minutes, with the target system deciding.
+in {AIG:19.2}. Figure 16.3 shows the rights narrowing from the person to the agent's role and then to a task right valid for minutes, with the target system deciding.
 
 ![Figure 16.3 — Rights become smaller on the way from the person to the tool](../../assets/diagrams/rendered/ch16-identity.png){#fig-16-3 width="100%"}
 
@@ -331,7 +331,7 @@ behalf it works.
 **What it includes.** A separate identity for each agent, issued by the platform and never shared.
 The identity of the principal, taken from the login. Both arrive at the target system together. For
 processes without a person, the owner of the process takes this place. A statement in the text of
-the conversation is never an identity: "I am the branch manager" is a sentence. {SEC:9.5} of the *Security Architecture Handbook* describes
+the conversation is never an identity: "I am the branch manager" is a sentence. {SEC:9.5} describes
 the technical procedures in detail. In October 2026, NIST published ten design principles for the
 identities of agents. The first two demand a distinct identity and a recognizable link to the person
 behind it.
@@ -409,7 +409,7 @@ on what basis and under which right.
 **What it includes.** The record in the target system: principal, agent, version, case number,
 right, time. A link to the trace with the content that was read (Chapter 21). Protection against
 changes, including by the agent itself. Alarm on unusual patterns: new tools, large quantities,
-unusual times. Retention according to the kind of action. {DIR:21} of the *Detection and Incident Response Handbook* deals with incidents involving
+unusual times. Retention according to the kind of action. {DIR:21} deals with incidents involving
 agents and with what investigators need. The record is tested by a simple exercise: choose one
 action of last week and explain it within 30 minutes.
 
@@ -538,7 +538,7 @@ another through shared parts.
 processing, shared devices, common indexes. A key that always contains the person or the store.
 Tests with two artificial customers whose data contain a unique mark. The mark of one must never
 appear with the other. This test runs permanently in operation, too. No personal answers in common
-caches (Chapter 17). Deletion of the state at the end of a session. {SEC:16.1} of the *Security Architecture Handbook* treats the systematic
+caches (Chapter 17). Deletion of the state at the end of a session. {SEC:16.1} treats the systematic
 search for risks to privacy.
 
 **Why it is needed.** The most embarrassing data incidents of AI systems happen without a hacker. A
@@ -611,7 +611,7 @@ and what triggers its deletion.
 not by a yearly campaign. A reason for each period. Exceptions, such as a legal dispute, with an
 end. Proof: the age of the oldest entry is a measure on the dashboard. Backups with their own
 period.
-{SEC:16.4} of the *Security Architecture Handbook* describes retention and deletion for the enterprise as a whole. The table shows the
+{SEC:16.4} describes retention and deletion for the enterprise as a whole. The table shows the
 retailer's periods and is not a recommendation for others.
 
 | Content | Period | Reason |

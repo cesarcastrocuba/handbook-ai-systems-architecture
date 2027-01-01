@@ -76,7 +76,7 @@ writing or by speaking.
 empty field that does not say what is possible, slow for frequent tasks, results that are hard to
 compare. A good middle way combines both. The conversation understands the wish, and the result
 appears as a table, a map or a form with buttons. Speech needs its own design: short answers, a
-repetition of numbers, an interruption at any time. {SA:19.5} of the *Solutions Architecture Handbook* places these choices within the
+repetition of numbers, an interruption at any time. {SA:19.5} places these choices within the
 governance of AI.
 
 **Why it is needed.** "Move my delivery to Thursday" is one sentence in a conversation and seven
@@ -410,7 +410,7 @@ well-founded decision in a short time.
 original evidence and not only the conclusion. What is unusual about this case. What cannot be
 reversed. Equal effort for consent and refusal, and no button selected in advance. Further
 possibilities: change, ask, pass on. A rule for silence: nothing happens, or a deputy takes over.
-The action carried out is exactly the one that was shown, down to the last parameter. {SEC:20.3} of the *Security Architecture Handbook*
+The action carried out is exactly the one that was shown, down to the last parameter. {SEC:20.3}
 covers the technical side of confirmations.
 
 **Why it is needed.** "The agent wants to execute *update_record*. Allow?" No one can answer this
@@ -653,7 +653,7 @@ obvious from the circumstances. The information is given at the latest at the fi
 and accessibly. In practice: a name that does not sound like a colleague, a sentence at the
 beginning and a permanent sign. On the telephone, it is spoken. When a person takes over, this is
 said as well. The question "Are you a human?" always receives a true answer, ensured by a test.
-{AIG:14.3} of the *Enterprise AI Governance Handbook* describes the duty and {AIG:11.1} its legal
+{AIG:14.3} describes the duty and {AIG:11.1} its legal
 background.
 
 **Why it is needed.** Customers do not mind an assistant. They mind having been deceived. A name, a

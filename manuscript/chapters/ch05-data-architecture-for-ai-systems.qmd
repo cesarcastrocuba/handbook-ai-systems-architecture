@@ -79,7 +79,7 @@ sources contradict each other.
 **What it includes.** For each fact that the system needs: where is it created, who may change it,
 and which copies exist? Preference for the origin over the copy. A rule for contradictions, for
 example "the policy is above the manual, and the manual is above the training slide". Recognition of
-facts without an authoritative source. These belong on a list for the business. {SA:9.1} of the *Solutions Architecture Handbook* covers the
+facts without an authoritative source. These belong on a list for the business. {SA:9.1} covers the
 principles of data ownership in a solution.
 
 **Why it is needed.** A model that finds two return periods chooses one, and it does so
@@ -397,7 +397,7 @@ original data.
 **What it includes.** The same confidentiality level as the original. Embeddings are not anonymous:
 parts of the original text can be reconstructed from them under certain conditions. Deletion reaches
 all derivatives, by means of an identifier of the original. Caches with an expiry. Separation of
-tenants. No export of vectors to test environments without examination. {SEC:14.5} of the *Security Architecture Handbook* covers the
+tenants. No export of vectors to test environments without examination. {SEC:14.5} covers the
 protection of analytics and data products.
 
 **Why it is needed.** A personnel file is protected by three access rules. Its passages lie as
@@ -658,7 +658,7 @@ which form and for which purpose.
 without content. Confirmed cases without personal data for as long as the system lives. Access for
 few people, recorded. Deletion on request, across all copies. No use for a new purpose without
 examination. Information for users that their inputs are used for improvement, and an option to
-object where required. {SEC:16.4} of the *Security Architecture Handbook* covers retention and deletion.
+object where required. {SEC:16.4} covers retention and deletion.
 
 **Why it is needed.** Conversations contain what people would never enter in a form: illness,
 quarrels, worries about money. A complete archive is a treasure for improvement and a disaster after

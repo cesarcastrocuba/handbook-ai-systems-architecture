@@ -96,7 +96,7 @@ work at the same time.
 between necessary and helpful parts: if the ranking fails, the unranked order is used. Each helpful
 part has a time limit, after which work continues without it. The number of necessary parts is
 reduced before each of them is improved. The values are measured from one's own point of view and
-not copied from a contract. The path to the provider also belongs to them. {SA:14.2} of the *Solutions Architecture Handbook* explains the
+not copied from a contract. The path to the provider also belongs to them. {SA:14.2} explains the
 usual measures and their agreements.
 
 | Necessary parts | Each 99.5% available | Each 99.9% available |
@@ -283,7 +283,7 @@ switch, the alternative and the return.
 and with everything. Not only a model is switched off but also a region, a login or an index.
 Measures: time until recognition, time until the switch, errors, quality in the alternative, tasks
 in progress. The return is part of it, with a gradual increase, since the recovering provider is
-overloaded at first. A list of findings with owners. {SA:14.4} of the *Solutions Architecture Handbook* describes such experiments in
+overloaded at first. A list of findings with owners. {SA:14.4} describes such experiments in
 general. At least two per year for critical systems.
 
 **Why it is needed.** The first exercise always fails, and this is its value. An address is wrong, a
@@ -524,7 +524,7 @@ permits within a period.
 is about 3.6 hours a month. At 94% useful answers and 9,000 questions a day, the second is 540 a
 day. The speed of consumption triggers alarms. An agreement on what happens when a budget has been
 used up: no new functions, work on reliability only. Unused budget may be used for experiments, such
-as a new model for a small group. {SA:14.2} of the *Solutions Architecture Handbook* describes the method with its usual alarm values.
+as a new model for a small group. {SA:14.2} describes the method with its usual alarm values.
 
 **Why it is needed.** "540 useless answers a day" sounds alarming, and it is what was agreed. The
 number makes it possible to speak about it. Is this acceptable? What would 270 cost? Without a
@@ -669,7 +669,7 @@ found it on the same evening. It needs one line: accepted 1,204, completed 1,187
 order: usually from the last to the first. Actions without a counter-action, such as a sent letter,
 come as late as possible in the process. The decision between continuing and undoing is made
 according to rules. The execution is by code and not by the agent, since an agent in trouble should
-not improvise. A result that is handed to a person if the compensation fails as well. {SW:15.2} of the *Software Architecture Handbook*
+not improvise. A result that is handed to a person if the compensation fails as well. {SW:15.2}
 explains the pattern for ordinary services.
 
 **Why it is needed.** The replacement has been ordered, the old label has been cancelled, and the
@@ -690,7 +690,7 @@ of the tasks, memory, register of derived data. What can be created again: index
 the time needed. This time is measured, as for large collections it can be days. The order: state
 before agents, rights before search. A deletion list that is applied after restoring (Chapter 16). A
 check with the canary cases before users return. Targets for the permitted loss and the permitted
-duration. {SA:12.4} of the *Solutions Architecture Handbook* describes recovery in general.
+duration. {SA:12.4} describes recovery in general.
 
 **Why it is needed.** "The index can be rebuilt from the documents at any time." This is true. For
 two million passages, it takes 31 hours, if the provider for the vectors permits the quota and its

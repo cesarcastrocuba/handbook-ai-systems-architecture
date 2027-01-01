@@ -49,7 +49,7 @@ not by the structure of a template.
 **What it includes.** The readers in the table with their questions. For each question, a place
 where the answer is, and only one. The other places refer to it. A first page with the most
 important facts: purpose, users, limits, responsible people, current version, last evaluation.
-{SA:5.3} of the *Solutions Architecture Handbook* discusses scope and form in general. The special questions in AI systems concern the origin
+{SA:5.3} discusses scope and form in general. The special questions in AI systems concern the origin
 of the data, measured quality, limits of use and supervision by people.
 
 | Reader | Asks | Finds it in |
@@ -135,7 +135,7 @@ from one common set of facts.
 for the [AI Act]{source=eu-regulation-2024-1689}, data protection, information security, customers and works council. A table that
 shows which statement fulfils which requirement. The *Enterprise AI Governance Handbook* describes
 the common controls behind it in {AIG:10.5.3}. The view adds an order and wording but no facts. If a
-fact changes, all the views become new. {SA:4.9} of the *Solutions Architecture Handbook* describes the general principle of evidence that is
+fact changes, all the views become new. {SA:4.9} describes the general principle of evidence that is
 ready at any time.
 
 **Why it is needed.** The data protection assessment says that conversations are stored for 30 days.
@@ -257,7 +257,7 @@ Established formats for software have been extended for this purpose, such as th
 3.0 and the model descriptions in [CycloneDX ML-BOM]{source=cyclonedx-machine-learning-bill}. The list arises in the pipeline from the bundle. It is
 collected centrally, so that a query across all uses is possible. The typical questions: where is
 this model used? Which systems contain this library with its new weakness? What ends in March?
-{SEC:20.4} of the *Security Architecture Handbook*
+{SEC:20.4}
 names the frameworks that recommend such lists.
 
 **Why it is needed.** A provider announces the end of a model with 60 days' notice. In enterprise A,
@@ -600,7 +600,7 @@ from both sides.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers how AI questions enter the
 existing governance processes in {AIG:9.5}. It also covers the assurance case with claim, argument
-and evidence in {AIG:21.1} of the *Enterprise AI Governance Handbook*. Figure 22.5 shows that an answer to an authority is collected from the file of that day and compared with the running system by a second person.
+and evidence in {AIG:21.1}. Figure 22.5 shows that an answer to an authority is collected from the file of that day and compared with the running system by a second person.
 
 ![Figure 22.5 — From the question to the answer, with a check against the running system](../../assets/diagrams/rendered/ch22-handover.png){#fig-22-5 width="100%"}
 
@@ -673,7 +673,7 @@ are not responsible for its success.
 questions of the system. A sample chosen by the examiner. Comparison of the file with the running
 version. A conversation with users. Findings by severity, with a proposal and a date. For critical
 systems before the introduction and then every year, for others in the event of large changes. The
-examiner may come from another team of the enterprise. {SA:4.4} of the *Solutions Architecture Handbook* describes the organization of such
+examiner may come from another team of the enterprise. {SA:4.4} describes the organization of such
 reviews.
 
 **Why it is needed.** The builders know the questions to which the system responds well. They have

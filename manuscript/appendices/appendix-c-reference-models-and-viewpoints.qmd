@@ -194,6 +194,6 @@ diagram for everybody explains nothing to anybody.
 
 : Seams between the books of the AI trilogy
 
-The security view is deepened in {SEC:20} of the *Security Architecture Handbook*, delivery in {SSD:10} of the *Secure Software Delivery Handbook* and the response to incidents in
-{DIR:21} of the *Detection and Incident Response Handbook*. General solution architecture is described in the *Solutions Architecture Handbook*, with
+The security view is deepened in {SEC:20}, delivery in {SSD:10} and the response to incidents in
+{DIR:21}. General solution architecture is described in the *Solutions Architecture Handbook*, with
 {SA:19} as the bridge to this book.

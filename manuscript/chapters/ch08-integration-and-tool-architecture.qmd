@@ -153,7 +153,7 @@ answer.
 **What it includes.** In the usual way, each result travels through the model, even if it only sums
 up numbers. In a program, a loop asks 40 stores for their stock, and three lines come back. The
 program runs in an isolated environment with limits for time, memory and network. The *AI Software
-Engineering Handbook* describes it in {AIE:8.3} of the *AI Software Engineering Handbook*.
+Engineering Handbook* describes it in {AIE:8.3}.
 
 | Situation | Choice |
 | :--- | :--- |
@@ -279,7 +279,7 @@ does it demand? The descriptions of the tools are read by the model and can cont
 They are therefore untrusted. Fixing of the version and comparison with every change: a description
 may have been altered since the examination. Preference for servers operated by the supplier itself.
 Isolation of local servers. An approved list. Chapter 16 treats attacks through this path, and
-{SEC:20.3} of the *Security Architecture Handbook* describes the protection against them.
+{SEC:20.3} describes the protection against them.
 
 **Why it is needed.** Installing a server takes a line of configuration. It then runs with the
 rights of the user and speaks to the model in every conversation. In effect, it is a new supplier
@@ -442,7 +442,7 @@ to the system.
 **What it includes.** Two identities in each call: the application and the person. The effective
 right is the intersection of the two. Short-lived tokens issued for one target only. No passing on
 of the user's token to third parties. For processes without a person, a separate identity with
-narrow rights. The identity comes from the login and never from the model's parameters. {SEC:9.5} of the *Security Architecture Handbook*
+narrow rights. The identity comes from the login and never from the model's parameters. {SEC:9.5}
 covers identity for AI agents.
 
 **Why it is needed.** An assistant with a technical account sees all customers. Whether it shows
@@ -538,7 +538,7 @@ provides, instead of its database or screens.
 **What it includes.** Use of existing services, extended if necessary by the owner. For reading, a
 published copy or view if the load is too high. For writing, always the service with its checks. No
 direct access to tables. Where no interface exists: a small layer, as with other legacy systems.
-{SA:10.6} of the *Solutions Architecture Handbook* covers their connection. The operation of screens by a model is a last resort, slow and
+{SA:10.6} covers their connection. The operation of screens by a model is a last resort, slow and
 fragile, for systems without any alternative (Section 8.4.6).
 
 **Why it is needed.** Direct access to the database saves three weeks. It bypasses the check that a
@@ -718,7 +718,7 @@ carrying it out once.
 system stores it with the result and returns this result for a repetition. The identifier comes from
 the application, derived from case, action and object. It never comes from the model, which would
 invent a new one each time. A period of storage. In addition, business rules: never more units
-returned than delivered, and at most one open return per order line. {SA:10.3} of the *Solutions Architecture Handbook* explains the
+returned than delivered, and at most one open return per order line. {SA:10.3} explains the
 principle in distributed systems.
 
 **Why it is needed.** With AI, there are more repeaters than before: the network, the library, the
@@ -754,7 +754,7 @@ asks.
 absorbs peaks, since model calls are slow. Processing several times is possible and must do no harm.
 Order is not guaranteed. Failed messages go to a separate queue that somebody looks at. Limits for
 the number and cost per hour. Protection against circles: an event triggers an agent, whose action
-produces the same event. {SA:10.4} of the *Solutions Architecture Handbook* treats ordering and recovery.
+produces the same event. {SA:10.4} treats ordering and recovery.
 
 **Why it is needed.** Much of the retailer's AI work has no conversation. Models read delivery
 notes, summarize calls and forecast demand. For this, a queue is much better suited than an

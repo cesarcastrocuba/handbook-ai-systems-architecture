@@ -55,7 +55,7 @@ people who supervise, correct and maintain. A model is a file with parameters or
 provider. It becomes a system through its use for a purpose. The legal definition in the [AI Act]{source=eu-regulation-2024-1689}
 follows the same idea, and the *Enterprise AI Governance Handbook* explains its consequences in
 {AIG:1.2}.
-{SA:19.1} of the *Solutions Architecture Handbook* introduces the vocabulary at the level of a solution.
+{SA:19.1} introduces the vocabulary at the level of a solution.
 
 **Why it is needed.** Teams spend weeks on the choice of a model and an hour on what happens when it
 is wrong. In operation, the proportions are reversed. Most of the work, most of the cost and nearly
@@ -239,7 +239,7 @@ must have before the system may use it.
 **What it includes.** A structure with fields, types and permitted values. Checks of content: does
 the order number exist, is the date in the future, does the cited passage appear in the source? A
 defined reaction to a violation: repeat once, choose a simpler path, involve a person. A permitted
-way for the model to say that it does not know. Counting of violations as a measure. {SW:25.1} of the *Software Architecture Handbook* shows
+way for the model to say that it does not know. Counting of violations as a measure. {SW:25.1} shows
 how such contracts are implemented in a component.
 
 **Why it is needed.** The output of a model is text from an untrusted source, even if it usually
@@ -365,7 +365,7 @@ it and against improper use of personal data.
 **What it includes.** Safety: advice or actions that can harm people, even without any attacker.
 Security: inputs that contain instructions, stolen data, misuse of tools. Privacy: personal data in
 prompts, logs, indexes and feedback. The three overlap but have different owners and different
-measures. An answer can be secure and still unsafe. The threats are described in {SEC:20.1} of the *Security Architecture Handbook*, and
+measures. An answer can be secure and still unsafe. The threats are described in {SEC:20.1}, and
 Chapters 15 and 16 of this book turn them into design.
 
 **Why it is needed.** Averages do not help here. An assistant that answers 10,000 questions well and
@@ -441,7 +441,7 @@ section describes the stages and what connects them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the enterprise lifecycle from
 idea to funded use and retirement in {AIG:1.5}. It also covers experiments with stop criteria agreed
-before the start in {AIG:5.5} of the *Enterprise AI Governance Handbook*. Figure 1.4 shows that the evaluation cases are not a stage of their own: they grow at every stage and connect framing with retirement.
+before the start in {AIG:5.5}. Figure 1.4 shows that the evaluation cases are not a stage of their own: they grow at every stage and connect framing with retirement.
 
 ![Figure 1.4 — Evaluation cases connect all stages of the lifecycle](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-4 width="100%"}
 
@@ -575,7 +575,7 @@ that stays small enough to remain current.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the layers and building blocks
 of the enterprise reference architecture in {AIG:15.1}. It also covers architecture reviews of AI
-systems and the questions that matter in {AIG:20.2} of the *Enterprise AI Governance Handbook*. Figure 1.5 shows that each reader's question leads to one of six views, that decisions are recorded with their evidence, and that the system card summarizes them for everyone.
+systems and the questions that matter in {AIG:20.2}. Figure 1.5 shows that each reader's question leads to one of six views, that decisions are recorded with their evidence, and that the system card summarizes them for everyone.
 
 ![Figure 1.5 — Six views, decisions with evidence and one card for everyone](../../assets/diagrams/rendered/ch01-views.png){#fig-1-5 width="100%"}
 
@@ -706,7 +706,7 @@ Decide how much is documented.
 employees. Their operating rules fill 1,900 pages in four systems. Employees with a question call
 the regional office 5,200 times a month, with a median wait of eleven minutes. The portfolio had
 funded an assistant that answers such questions on the six shared handheld devices of a store. The
-introduction to the stores is told in {AIG:8.6} of the *Enterprise AI Governance Handbook*. This
+introduction to the stores is told in {AIG:8.6}. This
 book follows the design. The team consisted of five people and had twelve weeks until the pilot. No
 personal log of employees was permitted, and answers had to be available in many languages.
 

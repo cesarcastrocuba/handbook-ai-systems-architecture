@@ -50,7 +50,7 @@ can have an effect, including those who never use it.
 data, such as the neighbour who accepted a parcel. Groups that are affected more severely: children,
 people with illnesses, people with little command of the language. The enterprise itself. For each
 group, the question of whether it can notice an error and defend itself. Where an impact assessment
-exists, as described in {AIG:13.3} of the *Enterprise AI Governance Handbook*, its table of affected
+exists, as described in {AIG:13.3}, its table of affected
 parties is the starting point. Otherwise, half a day with three people from different departments is
 enough for a first list.
 
@@ -334,7 +334,7 @@ before the system concerned carries it out.
 **What it includes.** The request as structured data: who, for whom, what, how much, on what basis.
 A decision by code or a rule engine: permit, reject, require approval. The result with the rule and
 its version in the log. The place: in the system that performs the action, or in a gateway through
-which every call passes. No second path past it. {SEC:20.3} of the *Security Architecture Handbook* describes the enforcement of tool rights
+which every call passes. No second path past it. {SEC:20.3} describes the enforcement of tool rights
 from the point of view of security. In 2026, OWASP presented an open *[Agent Control Standard]{source=ogsp-2026-agent-control-standard}* for
 such control points.
 
