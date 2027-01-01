@@ -1,5 +1,5 @@
 {
-  "commit": "e650ef98aca455e7f12077bde2c1dece8632d70a",
+  "commit": "e8ab29da9aa766bd7542722acb6bc158b6d56f29",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -112,6 +112,7 @@
       "category": "integration-platforms",
       "licence": "commercial service",
       "name": "Boomi",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://boomi.com/"
     },
@@ -127,6 +128,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Cohere Embed",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cohere.com/embed"
     },
@@ -166,6 +168,7 @@
       "category": "llm-observability",
       "licence": "commercial service",
       "name": "Datadog LLM Observability",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.datadoghq.com/product/llm-observability/"
     },
@@ -221,6 +224,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Gemini Embedding",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ai.google.dev/gemini-api/docs/embeddings"
     },
@@ -240,6 +244,7 @@
       "category": "document-assistants",
       "licence": "commercial service",
       "name": "Glean",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.glean.com/"
     },
@@ -269,15 +274,21 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Google Document AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/document-ai"
     },
     "google-gen-ai-evaluation-service": {
+      "aliases": [
+        "Gen AI evaluation service",
+        "Vertex AI Gen AI evaluation service"
+      ],
       "category": "evaluation",
       "licence": "commercial service",
-      "name": "Gen AI evaluation service",
+      "name": "Agent Platform evaluations",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview"
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview"
     },
     "google-model-armor": {
       "category": "guardrails",
@@ -291,6 +302,7 @@
       "category": "content-provenance",
       "licence": "commercial service",
       "name": "Google SynthID",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://deepmind.google/models/synthid/"
     },
@@ -359,6 +371,7 @@
       "category": "llm-observability",
       "licence": "commercial service",
       "name": "LangSmith",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.langchain.com/langsmith"
     },
@@ -398,6 +411,7 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "LlamaParse",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.llamaindex.ai/llamaparse"
     },
@@ -405,6 +419,7 @@
       "category": "local-model-runtime",
       "licence": "proprietary, free for use at work",
       "name": "LM Studio",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://lmstudio.ai/"
     },
@@ -412,6 +427,7 @@
       "category": "visual-flow-platforms",
       "licence": "commercial service",
       "name": "Make",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.make.com/"
     },
@@ -513,9 +529,13 @@
       "url": "https://cloud.google.com/model-garden"
     },
     "mongodb-atlas-vector-search": {
+      "aliases": [
+        "MongoDB Vector Search"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
       "name": "MongoDB Atlas Vector Search",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
     },
@@ -523,6 +543,7 @@
       "category": "integration-platforms",
       "licence": "commercial",
       "name": "MuleSoft Anypoint Platform",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mulesoft.com/platform/enterprise-integration"
     },
@@ -598,6 +619,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "OpenAI embeddings",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://platform.openai.com/docs/guides/embeddings"
     },
@@ -620,6 +642,7 @@
       "category": "vector-search",
       "licence": "commercial",
       "name": "Oracle AI Vector Search",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.oracle.com/database/ai-vector-search/"
     },
@@ -646,6 +669,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Pinecone",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.pinecone.io/"
     },
@@ -725,6 +749,7 @@
       "category": "agent-framework",
       "licence": "Apache-2.0",
       "name": "Strands Agents",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://strandsagents.com/"
     },
@@ -788,6 +813,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Voyage AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.voyageai.com/"
     },
@@ -811,6 +837,7 @@
       "category": "integration-platforms",
       "licence": "commercial service",
       "name": "Workato",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.workato.com/"
     },
@@ -818,6 +845,7 @@
       "category": "visual-flow-platforms",
       "licence": "commercial service",
       "name": "Zapier",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://zapier.com/"
     },
@@ -825,6 +853,7 @@
       "category": "agent-memory",
       "licence": "commercial service",
       "name": "Zep",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.getzep.com/"
     }
