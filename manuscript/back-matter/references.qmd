@@ -161,7 +161,8 @@ in the version that was current in December
 - Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
   January 2026, version 1.5 of May 2026.
 - Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
   Factors*, 46(1), 2004.
 - Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11 February
@@ -186,7 +187,8 @@ in the version that was current in December
 - Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than
   Humans-in-the-Loop*. Data & Society, 2026.
 - Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish
-  Phone Negotiation". arXiv 2611.19118, 2026.
+  Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live". arXiv
+  2611.19118, 2026.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).

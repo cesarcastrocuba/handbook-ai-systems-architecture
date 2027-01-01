@@ -945,7 +945,8 @@ forgotten that deciding takes time.
   Services*. 2026.
 - OpenAI. "Voice agents". API documentation, consulted December 2026.
 - Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish
-  Phone Negotiation". arXiv 2611.19118, 2026.
+  Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live". arXiv
+  2611.19118, 2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
 - Model Context Protocol. "MCP Apps". Extension documentation, 2026.

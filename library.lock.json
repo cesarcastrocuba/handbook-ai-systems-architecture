@@ -1,5 +1,5 @@
 {
-  "commit": "618ea5cc6d7e0cbd1aee91d8d86ff14b0ed3a2fa",
+  "commit": "3be03d133582ef1fa68a2f8283db90d9e5a4a713",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -922,6 +922,7 @@
     "albada-2025-building-applications-ai": {
       "citation": "Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Applications with AI Agents",
       "year": 2025
     },
@@ -954,78 +955,91 @@
     "amershi-2019-guidelines-human-ai": {
       "citation": "Amershi, S. et al. \"Guidelines for Human-AI Interaction\". *CHI Conference on Human Factors in Computing Systems*, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Guidelines for Human-AI Interaction",
       "year": 2019
     },
     "ansari-2024-chronos-learning-language": {
       "citation": "Ansari, A. F. et al. \"Chronos: Learning the Language of Time Series\". *Transactions on Machine Learning Research*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Chronos: Learning the Language of Time Series",
       "year": 2024
     },
     "anthropic-2024-building-effective-agents": {
       "citation": "Anthropic. \"Building Effective Agents\". Anthropic Engineering, December 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Building Effective Agents",
       "year": 2024
     },
     "anthropic-2024-introducing-contextual-retrieval": {
       "citation": "Anthropic. \"Introducing Contextual Retrieval\". 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Introducing Contextual Retrieval",
       "year": 2024
     },
     "anthropic-2025-effective-context-engineering": {
       "citation": "Anthropic. \"Effective Context Engineering for AI Agents\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Effective Context Engineering for AI Agents",
       "year": 2025
     },
     "anthropic-2025-how-we-built": {
       "citation": "Anthropic. \"How We Built Our Multi-Agent Research System\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How We Built Our Multi-Agent Research System",
       "year": 2025
     },
     "anthropic-2025-introducing-advanced-tool": {
       "citation": "Anthropic. \"Introducing Advanced Tool Use on the Claude Developer Platform\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Introducing Advanced Tool Use on the Claude Developer Platform",
       "year": 2025
     },
     "anthropic-2025-postmortem-three-recent": {
       "citation": "Anthropic. \"A Postmortem of Three Recent Issues\". September 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Postmortem of Three Recent Issues",
       "year": 2025
     },
     "anthropic-2025-writing-effective-tools": {
       "citation": "Anthropic. \"Writing Effective Tools for Agents — with Agents\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Writing Effective Tools for Agents — with Agents",
       "year": 2025
     },
     "anthropic-2026-claude-code-auto": {
       "citation": "Anthropic. \"Claude Code Auto Mode\". March 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Claude Code Auto Mode",
       "year": 2026
     },
     "anthropic-2026-computer-use-tool": {
       "citation": "Anthropic. \"Computer use tool\". Claude documentation, consulted December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Computer use tool",
       "year": 2026
     },
     "anthropic-2026-demystifying-evals-ai": {
       "citation": "Anthropic. \"Demystifying Evals for AI Agents\". January 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Demystifying Evals for AI Agents",
       "year": 2026
     },
     "anthropic-2026-programmatic-tool-calling": {
       "citation": "Anthropic. \"Programmatic tool calling\". Claude Platform documentation, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Programmatic tool calling",
       "year": 2026
     },
@@ -1037,6 +1051,7 @@
     "athey-2024-machine-learning-who": {
       "citation": "Athey, S., Keleher, N. and Spiess, J. \"Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal\". arXiv 2310.08672, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal",
       "year": 2024
     },
@@ -1056,42 +1071,49 @@
     "bass-2025-engineering-ai-systems": {
       "citation": "Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps Essentials*. Addison-Wesley, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Engineering AI Systems: Architecture and DevOps Essentials",
       "year": 2025
     },
     "berryman-2025-prompt-engineering-llms": {
       "citation": "Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Prompt Engineering for LLMs",
       "year": 2025
     },
     "beurer-kellner-2025-design-patterns-securing": {
       "citation": "Beurer-Kellner, L. et al. \"Design Patterns for Securing LLM Agents against Prompt Injections\". arXiv 2506.08837, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
       "year": 2025
     },
     "beyer-2026-site-reliability-engineering": {
       "citation": "Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Site Reliability Engineering",
       "year": 2026
     },
     "bockeler-2026-harness-engineering-first": {
       "citation": "Böckeler, B. \"Harness Engineering — First Thoughts\". *Exploring Generative AI*, martinfowler.com, 17 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Harness Engineering — First Thoughts",
       "year": 2026
     },
     "breck-2017-ml-test-score": {
       "citation": "Breck, E. et al. \"The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction\". *IEEE International Conference on Big Data*, 2017.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction",
       "year": 2017
     },
     "bu-inca-2021-trust-or-think": {
       "citation": "Buçinca, Z., Malaya, M. B. and Gajos, K. Z. \"To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making\". *Proceedings of the ACM on Human-Computer Interaction*, 5(CSCW1), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
       "year": 2021
     },
@@ -1109,6 +1131,7 @@
     "cemri-2025-why-do-multi": {
       "citation": "Cemri, M. et al. \"Why Do Multi-Agent LLM Systems Fail?\". *Advances in Neural Information Processing Systems 38*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Why Do Multi-Agent LLM Systems Fail?",
       "year": 2025
     },
@@ -1137,24 +1160,28 @@
     "conway-1968-how-do-committees": {
       "citation": "Conway, M. \"How Do Committees Invent?\". *Datamation*, 14(4), 1968.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How Do Committees Invent?",
       "year": 1968
     },
     "cormack-2009-reciprocal-rank-fusion": {
       "citation": "Cormack, G., Clarke, C. and Büttcher, S. \"Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods\". *ACM SIGIR Conference*, 2009.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
       "year": 2009
     },
     "cottier-2025-llm-inference-prices": {
       "citation": "Cottier, B. et al. \"LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks\". Epoch AI, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks",
       "year": 2025
     },
     "covington-2016-deep-neural-networks": {
       "citation": "Covington, P., Adams, J. and Sargin, E. \"Deep Neural Networks for YouTube Recommendations\". *ACM Conference on Recommender Systems*, 2016.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Deep Neural Networks for YouTube Recommendations",
       "year": 2016
     },
@@ -1182,6 +1209,7 @@
     "dean-2013-tail-scale": {
       "citation": "Dean, J. and Barroso, L. A. \"The Tail at Scale\". *Communications of the ACM*, 56(2), 2013.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Tail at Scale",
       "year": 2013
     },
@@ -1195,12 +1223,14 @@
     "dettmers-2023-qlora-efficient-finetuning": {
       "citation": "Dettmers, T. et al. \"QLoRA: Efficient Finetuning of Quantized LLMs\". *Advances in Neural Information Processing Systems 36*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
       "year": 2023
     },
     "dissanayake-2026-looks-fine-me": {
       "citation": "Dissanayake, D. et al. \"Looks Fine to Me: Understanding Oversight in Agentic Interactions\". arXiv 2610.27801, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Looks Fine to Me: Understanding Oversight in Agentic Interactions",
       "year": 2026
     },
@@ -1253,6 +1283,7 @@
     "elish-2019-moral-crumple-zones": {
       "citation": "Elish, M. C. \"Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction\". *Engaging Science, Technology, and Society*, 5, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction",
       "year": 2019
     },
@@ -1276,6 +1307,7 @@
     "es-2024-ragas-automated-evaluation": {
       "citation": "Es, S. et al. \"RAGAs: Automated Evaluation of Retrieval Augmented Generation\". *EACL System Demonstrations*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
       "year": 2024
     },
@@ -1391,6 +1423,7 @@
     "gama-2014-survey-concept-drift": {
       "citation": "Gama, J. et al. \"A Survey on Concept Drift Adaptation\". *ACM Computing Surveys*, 46(4), 2014.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Survey on Concept Drift Adaptation",
       "year": 2014
     },
@@ -1432,6 +1465,7 @@
     "greshake-2023-not-what-you": {
       "citation": "Greshake, K. et al. \"Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". *AISec*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
       "year": 2023
     },
@@ -1445,6 +1479,7 @@
     "hashimoto-2026-my-ai-adoption": {
       "citation": "Hashimoto, M. \"My AI Adoption Journey\". mitchellh.com, 5 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "My AI Adoption Journey",
       "year": 2026
     },
@@ -1458,6 +1493,7 @@
     "hoang-2026-graph-engineering-ai": {
       "citation": "Hoang, N. \"Graph Engineering for AI Agents: From Prompts and Loops to Workflows\". *Towards Data Science*, 14 September 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Graph Engineering for AI Agents: From Prompts and Loops to Workflows",
       "year": 2026
     },
@@ -1470,18 +1506,21 @@
     "hong-2025-context-rot-how": {
       "citation": "Hong, K., Troynikov, A. and Huber, J. \"Context Rot: How Increasing Input Tokens Impacts LLM Performance\". Chroma Technical Report, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
       "year": 2025
     },
     "hsieh-2024-ruler-what-s": {
       "citation": "Hsieh, C.-P. et al. \"RULER: What's the Real Context Size of Your Long-Context Language Models?\". *Conference on Language Modeling*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
       "year": 2024
     },
     "hu-2022-lora-low-rank": {
       "citation": "Hu, E. et al. \"LoRA: Low-Rank Adaptation of Large Language Models\". *International Conference on Learning Representations (ICLR)*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "LoRA: Low-Rank Adaptation of Large Language Models",
       "year": 2022
     },
@@ -1568,6 +1607,7 @@
     "info-tech-research-group-2026-overlapping-ai-outages": {
       "citation": "Info-Tech Research Group. \"Overlapping AI Outages Expose an Enterprise Resilience Gap\". September 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Overlapping AI Outages Expose an Enterprise Resilience Gap",
       "year": 2026
     },
@@ -1790,6 +1830,7 @@
     "jones-2025-code-execution-mcp": {
       "citation": "Jones, A. and Kelly, C. \"Code Execution with MCP: Building More Efficient Agents\". Anthropic Engineering, 4 November 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Code Execution with MCP: Building More Efficient Agents",
       "year": 2025
     },
@@ -1810,36 +1851,42 @@
     "kapoor-2026-holistic-agent-leaderboard": {
       "citation": "Kapoor, S. et al. \"Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation\". *ICLR*, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
       "year": 2026
     },
     "karpukhin-2020-dense-passage-retrieval": {
       "citation": "Karpukhin, V. et al. \"Dense Passage Retrieval for Open-Domain Question Answering\". *Conference on Empirical Methods in Natural Language Processing*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Dense Passage Retrieval for Open-Domain Question Answering",
       "year": 2020
     },
     "kastner-2025-machine-learning-production": {
       "citation": "Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning in Production: From Models to Products",
       "year": 2025
     },
     "kim-2025-towards-science-scaling": {
       "citation": "Kim, Y. et al. \"Towards a Science of Scaling Agent Systems\". arXiv 2512.08296, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Towards a Science of Scaling Agent Systems",
       "year": 2025
     },
     "kim-2026-when-model-retires": {
       "citation": "Kim, H. L. \"When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications\". arXiv 2609.31288, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications",
       "year": 2026
     },
     "kleppmann-2026-designing-data-intensive": {
       "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Designing Data-Intensive Applications",
       "year": 2026
     },
@@ -1852,6 +1899,7 @@
     "kreuzberger-2023-machine-learning-operations": {
       "citation": "Kreuzberger, D., Kühl, N. and Hirschl, S. \"Machine Learning Operations (MLOps): Overview, Definition, and Architecture\". *IEEE Access*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Operations (MLOps): Overview, Definition, and Architecture",
       "year": 2023
     },
@@ -1863,14 +1911,16 @@
       "year": 2025
     },
     "kwa-2025-measuring-ai-ability": {
-      "citation": "Kwa, T. et al. \"Measuring AI Ability to Complete Long Tasks\". METR, 2025.",
+      "citation": "Kwa, T. et al. \"Measuring AI Ability to Complete Long Tasks\". METR, 2025. Published as \"Measuring AI Ability to Complete Long Software Tasks\", *NeurIPS*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Measuring AI Ability to Complete Long Tasks",
       "year": 2025
     },
     "kwon-2023-efficient-memory-management": {
       "citation": "Kwon, W. et al. \"Efficient Memory Management for Large Language Model Serving with PagedAttention\". *SOSP*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
       "year": 2023
     },
@@ -1883,12 +1933,14 @@
     "lakshmanan-2025-generative-ai-design": {
       "citation": "Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Generative AI Design Patterns",
       "year": 2025
     },
     "lee-2004-trust-automation-designing": {
       "citation": "Lee, J. D. and See, K. A. \"Trust in Automation: Designing for Appropriate Reliance\". *Human Factors*, 46(1), 2004.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Trust in Automation: Designing for Appropriate Reliance",
       "year": 2004
     },
@@ -1901,6 +1953,7 @@
     "leviathan-2023-fast-inference-transformers": {
       "citation": "Leviathan, Y., Kalman, M. and Matias, Y. \"Fast Inference from Transformers via Speculative Decoding\". *ICML*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Fast Inference from Transformers via Speculative Decoding",
       "year": 2023
     },
@@ -1914,36 +1967,42 @@
     "li-2026-decomposing-measuring-evaluation": {
       "citation": "Li, C. et al. \"Decomposing and Measuring Evaluation Awareness\". arXiv 2605.23055, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Decomposing and Measuring Evaluation Awareness",
       "year": 2026
     },
     "liang-2023-holistic-evaluation-language": {
       "citation": "Liang, P. et al. \"Holistic Evaluation of Language Models\". *Transactions on Machine Learning Research*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Holistic Evaluation of Language Models",
       "year": 2023
     },
     "liu-2024-lost-middle-how": {
       "citation": "Liu, N. F. et al. \"Lost in the Middle: How Language Models Use Long Contexts\". *Transactions of the Association for Computational Linguistics*, 12, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Lost in the Middle: How Language Models Use Long Contexts",
       "year": 2024
     },
     "lopopolo-2026-harness-engineering-leveraging": {
       "citation": "Lopopolo, R. \"Harness Engineering: Leveraging Codex in an Agent-First World\". OpenAI, 11 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Harness Engineering: Leveraging Codex in an Agent-First World",
       "year": 2026
     },
     "lundberg-2017-unified-approach-interpreting": {
       "citation": "Lundberg, S. and Lee, S.-I. \"A Unified Approach to Interpreting Model Predictions\". *Advances in Neural Information Processing Systems 30*, 2017.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Unified Approach to Interpreting Model Predictions",
       "year": 2017
     },
     "luo-2021-characteristics-challenges-low": {
       "citation": "Luo, Y. et al. \"Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective\". *ESEM*, 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective",
       "year": 2021
     },
@@ -1957,18 +2016,21 @@
     "majors-2026-observability-engineering": {
       "citation": "Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Observability Engineering",
       "year": 2026
     },
     "makridakis-2022-m5-accuracy-competition": {
       "citation": "Makridakis, S., Spiliotis, E. and Assimakopoulos, V. \"M5 Accuracy Competition: Results, Findings, and Conclusions\". *International Journal of Forecasting*, 38(4), 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "M5 Accuracy Competition: Results, Findings, and Conclusions",
       "year": 2022
     },
     "malkov-2020-efficient-robust-approximate": {
       "citation": "Malkov, Y. and Yashunin, D. \"Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs\". *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 42(4), 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
       "year": 2020
     },
@@ -2009,18 +2071,21 @@
     "meta-2025-agents-rule-two": {
       "citation": "Meta. \"Agents Rule of Two: A Practical Approach to AI Agent Security\". October 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Agents Rule of Two: A Practical Approach to AI Agent Security",
       "year": 2025
     },
     "metr-2026-ai-r-d": {
       "citation": "METR. \"AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure\". 20 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure",
       "year": 2026
     },
     "microsoft-2026-agentic-retrieval-azure": {
       "citation": "Microsoft. \"Agentic retrieval in Azure AI Search\". Microsoft Learn, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Agentic retrieval in Azure AI Search",
       "year": 2026
     },
@@ -2064,6 +2129,7 @@
     "morris-2023-text-embeddings-reveal": {
       "citation": "Morris, J. X. et al. \"Text Embeddings Reveal (Almost) As Much As Text\". *EMNLP*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Text Embeddings Reveal (Almost) As Much As Text",
       "year": 2023
     },
@@ -2107,6 +2173,7 @@
     "nist-2026-design-tenets-agent": {
       "citation": "National Institute of Standards and Technology. \"Design Tenets for Agent Identity Management Systems\". *Cybersecurity Insights*, October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Design Tenets for Agent Identity Management Systems",
       "year": 2026
     },
@@ -2168,6 +2235,7 @@
     "openai-2026-voice-agents": {
       "citation": "OpenAI. \"Voice agents\". API documentation, consulted December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Voice agents",
       "year": 2026
     },
@@ -2180,6 +2248,7 @@
     "opentelemetry-2026-semantic-conventions-genai": {
       "citation": "OpenTelemetry. \"Semantic Conventions for GenAI agent and framework spans\". Consulted December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Semantic Conventions for GenAI agent and framework spans",
       "year": 2026
     },
@@ -2214,18 +2283,21 @@
     "packer-2023-memgpt-towards-llms": {
       "citation": "Packer, C. et al. \"MemGPT: Towards LLMs as Operating Systems\". arXiv 2310.08560, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "MemGPT: Towards LLMs as Operating Systems",
       "year": 2023
     },
     "parasuraman-1997-humans-automation-use": {
       "citation": "Parasuraman, R. and Riley, V. \"Humans and Automation: Use, Misuse, Disuse, Abuse\". *Human Factors*, 39(2), 1997.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
       "year": 1997
     },
     "park-2023-generative-agents-interactive": {
       "citation": "Park, J. S. et al. \"Generative Agents: Interactive Simulacra of Human Behavior\". *ACM Symposium on User Interface Software and Technology*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Generative Agents: Interactive Simulacra of Human Behavior",
       "year": 2023
     },
@@ -2239,24 +2311,28 @@
     "petrov-2023-language-model-tokenizers": {
       "citation": "Petrov, A. et al. \"Language Model Tokenizers Introduce Unfairness Between Languages\". *Advances in Neural Information Processing Systems 36*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
       "year": 2023
     },
     "popoca-moran-2026-latency-speech-recognition": {
-      "citation": "Popoca Moran, J. et al. \"Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation\". arXiv 2611.19118, 2026.",
+      "citation": "Popoca Moran, J. et al. \"Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live\". arXiv 2611.19118, 2026.",
       "kind": "article",
-      "title": "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation",
+      "reviewed": "2027-01-01",
+      "title": "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live",
       "year": 2026
     },
     "reason-2000-human-error-models": {
       "citation": "Reason, J. \"Human Error: Models and Management\". *BMJ*, 320, 2000.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Human Error: Models and Management",
       "year": 2000
     },
     "rebedea-2023-nemo-guardrails-toolkit": {
       "citation": "Rebedea, T. et al. \"NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails\". *EMNLP: System Demonstrations*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails",
       "year": 2023
     },
@@ -2270,24 +2346,28 @@
     "ribeiro-2020-beyond-accuracy-behavioral": {
       "citation": "Ribeiro, M. T. et al. \"Beyond Accuracy: Behavioral Testing of NLP Models with CheckList\". *ACL*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
       "year": 2020
     },
     "rottger-2024-xstest-test-suite": {
       "citation": "Röttger, P. et al. \"XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models\". *NAACL*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
       "year": 2024
     },
     "sambasivan-2021-everyone-wants-do": {
       "citation": "Sambasivan, N. et al. \"'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI\". *CHI Conference on Human Factors in Computing Systems*, 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI",
       "year": 2021
     },
     "schick-2023-toolformer-language-models": {
       "citation": "Schick, T. et al. \"Toolformer: Language Models Can Teach Themselves to Use Tools\". *Advances in Neural Information Processing Systems 36*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
       "year": 2023
     },
@@ -2308,12 +2388,14 @@
     "shankar-2022-operationalizing-machine-learning": {
       "citation": "Shankar, S. et al. \"Operationalizing Machine Learning: An Interview Study\". 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Operationalizing Machine Learning: An Interview Study",
       "year": 2022
     },
     "shankar-2024-who-validates-validators": {
       "citation": "Shankar, S. et al. \"Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences\". *UIST*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
       "year": 2024
     },
@@ -2336,6 +2418,7 @@
     "stivers-2009-universals-cultural-variation": {
       "citation": "Stivers, T. et al. \"Universals and Cultural Variation in Turn-Taking in Conversation\". *PNAS* 106(26), 2009.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Universals and Cultural Variation in Turn-Taking in Conversation",
       "year": 2009
     },
@@ -2352,6 +2435,7 @@
     "tang-2026-characterizing-large-language": {
       "citation": "Tang, Y., Zhou, Y. and Chen, H. \"Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem\". arXiv 2606.29116, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem",
       "year": 2026
     },
@@ -2366,12 +2450,14 @@
     "thakur-2021-beir-heterogeneous-benchmark": {
       "citation": "Thakur, N. et al. \"BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models\". *NeurIPS Datasets and Benchmarks Track*, 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
       "year": 2021
     },
     "trail-of-bits-2025-weaponizing-image-scaling": {
       "citation": "Trail of Bits. \"Weaponizing Image Scaling Against Production AI Systems\". August 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Weaponizing Image Scaling Against Production AI Systems",
       "year": 2025
     },
@@ -2443,6 +2529,7 @@
     "willison-2025-lethal-trifecta-ai": {
       "citation": "Willison, S. \"The Lethal Trifecta for AI Agents\". June 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Lethal Trifecta for AI Agents",
       "year": 2025
     },
@@ -2470,18 +2557,21 @@
     "wu-2025-longmemeval-benchmarking-chat": {
       "citation": "Wu, D. et al. \"LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory\". *International Conference on Learning Representations*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
       "year": 2025
     },
     "yan-2024-what-we-learned": {
       "citation": "Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "What We Learned from a Year of Building with LLMs",
       "year": 2024
     },
     "yao-2023-react-synergizing-reasoning": {
       "citation": "Yao, S. et al. \"ReAct: Synergizing Reasoning and Acting in Language Models\". *International Conference on Learning Representations*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
       "year": 2023
     },
@@ -2495,12 +2585,14 @@
     "zetland-2025-microsoft-copilot-studio": {
       "citation": "Zetland, G. and Katz, K. \"Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip\". Tenable, 11 December 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip",
       "year": 2025
     },
     "zheng-2023-judging-llm-as": {
       "citation": "Zheng, L. et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena\". *NeurIPS*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
       "year": 2023
     }

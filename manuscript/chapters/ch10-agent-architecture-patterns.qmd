@@ -945,7 +945,8 @@ her department had been added up for 30 years.
 - Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
   Conference on Learning Representations*, 2023.
 - Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.

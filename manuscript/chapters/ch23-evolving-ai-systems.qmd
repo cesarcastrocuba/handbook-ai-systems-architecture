@@ -823,7 +823,8 @@ concerned politeness, and she was right.
   Information Processing Systems* 28, 2015.
 - Shankar, S. et al. "Operationalizing Machine Learning: An Interview Study". 2022.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
