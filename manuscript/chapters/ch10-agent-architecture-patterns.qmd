@@ -262,7 +262,7 @@ loop. At a checkpoint the state is stored, a rule is checked or a person approve
 
 The terms are recent, and each author uses them in their own way. Anthropic described context
 engineering in September 2025 as the natural progression of prompt engineering. Loop and graph
-engineering come from a debate on X in September 2026. Peter Steinberger asked whether people still
+engineering come from a debate on X in July 2026. Peter Steinberger asked whether people still
 talked about loops or had moved to graphs. Hamel Husain answered with an article titled "Loop
 Engineering Is Dead. Enter Graph Engineering", and others replied that loops are not dead. The
 graph adds no new idea to Section 10.1.1: a loop is an agent, and a graph is a workflow with free

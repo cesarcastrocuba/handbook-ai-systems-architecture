@@ -157,7 +157,7 @@ in the version that was current in December
 - Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.
 - Hoang, N. "Graph Engineering for AI Agents: From Prompts and Loops to Workflows". *Towards Data
   Science*, 14 September 2026.
-- Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, September 2026.
+- Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, July 2026.
 - Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
   January 2026, version 1.5 of May 2026.
 - Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
@@ -192,8 +192,7 @@ in the version that was current in December
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
-- Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, September
-  2026.
+- Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, July 2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
 - Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on

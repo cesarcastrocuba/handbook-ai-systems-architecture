@@ -1,5 +1,5 @@
 {
-  "commit": "3be03d133582ef1fa68a2f8283db90d9e5a4a713",
+  "commit": "05f1a22c6a7bad6771c2ca9b115825ef2cbc404f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -916,6 +916,7 @@
     "alammar-2024-hands-large-language": {
       "citation": "Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and Generation*. O'Reilly Media, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Hands-On Large Language Models: Language Understanding and Generation",
       "year": 2024
     },
@@ -1065,6 +1066,7 @@
     "bass-2021-software-architecture-practice": {
       "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Architecture in Practice",
       "year": 2021
     },
@@ -1500,6 +1502,7 @@
     "hohpe-2003-enterprise-integration-patterns": {
       "citation": "Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Integration Patterns",
       "year": 2003
     },
@@ -1525,14 +1528,16 @@
       "year": 2022
     },
     "husain-2026-loop-engineering-is": {
-      "citation": "Husain, H. \"Loop Engineering Is Dead. Enter Graph Engineering\". Article on X, September 2026.",
+      "citation": "Husain, H. \"Loop Engineering Is Dead. Enter Graph Engineering\". Article on X, July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Loop Engineering Is Dead. Enter Graph Engineering",
       "year": 2026
     },
     "huyen-2022-designing-machine-learning": {
       "citation": "Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Designing Machine Learning Systems",
       "year": 2022
     },
@@ -1546,6 +1551,7 @@
     "hyndman-2021-forecasting-principles-practice": {
       "citation": "Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Forecasting: Principles and Practice",
       "year": 2021
     },
@@ -1893,6 +1899,7 @@
     "kohavi-2020-trustworthy-online-controlled": {
       "citation": "Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments*. Cambridge University Press, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Trustworthy Online Controlled Experiments",
       "year": 2020
     },
@@ -1927,6 +1934,7 @@
     "lakshmanan-2020-machine-learning-design": {
       "citation": "Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Design Patterns",
       "year": 2020
     },
@@ -1947,6 +1955,7 @@
     "leveson-2011-engineering-safer-world": {
       "citation": "Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press, 2011.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Engineering a Safer World: Systems Thinking Applied to Safety",
       "year": 2011
     },
@@ -2143,12 +2152,14 @@
     "newman-2021-building-microservices": {
       "citation": "Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Microservices",
       "year": 2021
     },
     "nielsen-1993-usability-engineering": {
       "citation": "Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Usability Engineering",
       "year": 1993
     },
@@ -2410,8 +2421,9 @@
       "year": 2024
     },
     "steinberger-2026-are-we-still": {
-      "citation": "Steinberger, P. \"Are we still talking loops or did we shift to graphs yet?\" Post on X, September 2026.",
+      "citation": "Steinberger, P. \"Are we still talking loops or did we shift to graphs yet?\" Post on X, July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Are we still talking loops or did we shift to graphs yet?",
       "year": 2026
     },
@@ -2486,6 +2498,7 @@
     "vaswani-2017-attention-is-all": {
       "citation": "Vaswani, A. et al. \"Attention Is All You Need\". *Advances in Neural Information Processing Systems 30*, 2017.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Attention Is All You Need",
       "year": 2017
     },
@@ -2544,6 +2557,7 @@
     "wooldridge-2009-introduction-multiagent-systems": {
       "citation": "Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "An Introduction to MultiAgent Systems",
       "year": 2009
     },
