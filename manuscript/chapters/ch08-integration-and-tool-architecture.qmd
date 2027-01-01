@@ -345,7 +345,7 @@ them, and several overlapped. They are listed by the question they answer.
 | Which products, which basket, which checkout? | [Universal Commerce Protocol]{source=universal-commerce-protocol-2026} (UCP) | Google with retail partners, January 2026 |
 | What did the person permit? | [Agent Payments Protocol (AP2)]{source=agent-payments-protocol-ap2} | Google, September 2025; given to the FIDO Alliance in April 2026 |
 | Who is the calling agent? | [Trusted Agent Protocol]{source=visa-2025-trusted-agent-protocol}; Mastercard Agent Pay | Visa with Cloudflare, October 2025; Mastercard, April 2025 |
-| How is a machine paid? | [x402]{source=coinbase-2025-x402}; [Machine Payments Protocol]{source=tempo-2026-machine-payments-protocol} | Coinbase, May 2025; Tempo and Stripe, March 2026 |
+| How is a machine paid? | [x402]{source=coinbase-2025-x402}; [Machine Payments Protocol]{source=tempo-2026-machine-payments-protocol} | Coinbase, May 2025, governed by the x402 Foundation of the Linux Foundation since July 2026; Tempo and Stripe, March 2026 |
 
 : Market examples of protocols for agents of others (December 2026)
 
