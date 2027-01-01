@@ -291,9 +291,9 @@ result was a wrong topic in 17 cases and a wrong amount in two. None led to an a
 strangers. The team had previously tried to improve the filter for two months.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"We have told the model to ignore instructions in documents." This sentence helps against the clumsy
+Telling the model to ignore instructions in documents. This instruction helps against the clumsy
 attempts. It competes with the attack on the same level, and the attacker has the last word, since
-the text comes later. Keep the sentence, and design as if it were not there.
+the text comes later. Keep the instruction, and design as if it were not there.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}

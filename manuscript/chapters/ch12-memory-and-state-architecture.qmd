@@ -671,7 +671,7 @@ Contents of documents are excluded. The display shows the original sentence besi
 the repetition, nobody confirmed.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"It is only for personalization." With this purpose, everything appears harmless, and nobody defines
+Storing data only for personalization. With this purpose, everything appears harmless, and nobody defines
 what is stored. The purpose must name a decision: "proposes the delivery time". If no such sentence
 can be formulated for a field, the field does not exist.
 :::
