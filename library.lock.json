@@ -1,5 +1,5 @@
 {
-  "commit": "292ee6563286f2dd514fc7897a277ad9c60f18ed",
+  "commit": "618ea5cc6d7e0cbd1aee91d8d86ff14b0ed3a2fa",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -1115,12 +1115,14 @@
     "chen-2023-frugalgpt-how-use": {
       "citation": "Chen, L., Zaharia, M. and Zou, J. \"FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance\". arXiv 2305.05176, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
       "year": 2023
     },
     "chen-2023-how-is-chatgpt": {
       "citation": "Chen, L., Zaharia, M. and Zou, J. \"How Is ChatGPT's Behavior Changing over Time?\". arXiv 2307.09009, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How Is ChatGPT's Behavior Changing over Time?",
       "year": 2023
     },
@@ -1186,6 +1188,7 @@
     "debenedetti-2025-defeating-prompt-injections": {
       "citation": "Debenedetti, E. et al. \"Defeating Prompt Injections by Design\". arXiv 2503.18813, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Defeating Prompt Injections by Design",
       "year": 2025
     },
@@ -1224,12 +1227,14 @@
     "dong-2025-memory-injection-attacks": {
       "citation": "Dong, S. et al. \"Memory Injection Attacks on LLM Agents via Query-Only Interaction\". arXiv 2503.03704, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
       "year": 2025
     },
     "edge-2024-local-global-graph": {
       "citation": "Edge, D. et al. \"From Local to Global: A Graph RAG Approach to Query-Focused Summarization\". arXiv 2404.16130, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
       "year": 2024
     },
@@ -1433,6 +1438,7 @@
     "gu-2025-auditing-prompt-caching": {
       "citation": "Gu, C. et al. \"Auditing Prompt Caching in Language Model APIs\". arXiv 2502.07776, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Auditing Prompt Caching in Language Model APIs",
       "year": 2025
     },
@@ -1445,6 +1451,7 @@
     "hinton-2015-distilling-knowledge-neural": {
       "citation": "Hinton, G., Vinyals, O. and Dean, J. \"Distilling the Knowledge in a Neural Network\". arXiv 1503.02531, 2015.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Distilling the Knowledge in a Neural Network",
       "year": 2015
     },
@@ -1796,6 +1803,7 @@
     "kapoor-2024-ai-agents-that": {
       "citation": "Kapoor, S. et al. \"AI Agents That Matter\". arXiv 2407.01502, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "AI Agents That Matter",
       "year": 2024
     },
@@ -1850,6 +1858,7 @@
     "kuntz-2025-os-harm-benchmark": {
       "citation": "Kuntz, T. et al. \"OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents\". arXiv 2506.14866, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
       "year": 2025
     },
@@ -1941,6 +1950,7 @@
     "ma-2026-demystifying-lifecycle-failures": {
       "citation": "Ma, X. et al. \"Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows\". arXiv 2509.23735, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows",
       "year": 2026
     },
@@ -2023,6 +2033,7 @@
     "miller-2024-adding-error-bars": {
       "citation": "Miller, E. \"Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations\". arXiv 2411.00640, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
       "year": 2024
     },
@@ -2059,6 +2070,7 @@
     "nasr-2025-attacker-moves-second": {
       "citation": "Nasr, M. et al. \"The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections\". arXiv 2510.09023, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
       "year": 2025
     },
@@ -2149,6 +2161,7 @@
     "ong-2024-routellm-learning-route": {
       "citation": "Ong, I. et al. \"RouteLLM: Learning to Route LLMs with Preference Data\". arXiv 2406.18665, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "RouteLLM: Learning to Route LLMs with Preference Data",
       "year": 2024
     },
@@ -2250,6 +2263,7 @@
     "reddy-2025-echoleak-first-real": {
       "citation": "Reddy, P. and Gujral, A. S. \"EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System\". arXiv 2509.10540, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System",
       "year": 2025
     },
@@ -2280,6 +2294,7 @@
     "schroeder-2025-vcache-verified-semantic": {
       "citation": "Schroeder, L. G. et al. \"vCache: Verified Semantic Prompt Caching\". arXiv 2502.03771, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "vCache: Verified Semantic Prompt Caching",
       "year": 2025
     },
@@ -2448,6 +2463,7 @@
     "wu-2023-autogen-enabling-next": {
       "citation": "Wu, Q. et al. \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation\". arXiv 2308.08155, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
       "year": 2023
     },
@@ -2472,6 +2488,7 @@
     "yao-2024-bench-benchmark-tool": {
       "citation": "Yao, S. et al. \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains\". arXiv 2406.12045, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
       "year": 2024
     },
