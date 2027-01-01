@@ -494,7 +494,7 @@ constantly.
 **What it includes.** An event platform, windows over time and stored intermediate states. Treatment
 of late or duplicate events. Typical uses: fraud in payments, disruptions in delivery, stock on
 promotion days. Results themselves become events to which others react. High demands on operation,
-monitoring and knowledge. Tests by replaying recorded streams. {SA:9.4} treats the fundamentals of
+monitoring and knowledge. Tests by replaying recorded streams. {SA:9.4} of the *Solutions Architecture Handbook* treats the fundamentals of
 distributed data.
 
 **Why it is needed.** A stolen card is used five times within two minutes. The nightly run sees it

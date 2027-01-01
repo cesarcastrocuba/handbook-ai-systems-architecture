@@ -12,7 +12,7 @@ to influence what the system does. The answer is not a better sentence in the in
 architecture in which a deceived model cannot do much. This chapter first examines the threats and
 the places through which they enter. It then shows how the effect of injected instructions is
 contained, and on whose behalf an agent acts. Two sections deal with data: how they are protected in
-prompts, indexes and logs, and how the rights of the persons concerned are fulfilled. In the closing
+prompts, indexes and logs, and how the rights of the people concerned are fulfilled. In the closing
 case, a team analyses its returns agent with great care. It overlooks a slip of paper with a coffee
 stain.
 
@@ -48,8 +48,8 @@ or react to language.
 **Purpose.** They extend the usual analysis, which remains valid for everything else.
 
 **What it includes.** The groups in the table. They come on top of stolen passwords, open interfaces
-and unpatched servers, which remain the most frequent causes of incidents. {SA:13.1} describes the
-general method of threat modelling. {SEC:20.1} gives an overview of the threat landscape. For most
+and unpatched servers, which remain the most frequent causes of incidents. {SA:13.1} of the *Solutions Architecture Handbook* describes the
+general method of threat modelling. {SEC:20.1} of the *Security Architecture Handbook* gives an overview of the threat landscape. For most
 enterprises that use models but do not train them, the first and third groups matter most. Whoever
 trains or adapts models has to consider the second one with the same seriousness.
 
@@ -98,7 +98,7 @@ answer to the question of who can write there.
 properties. Results of tools, including error messages. Names of files, products, customers. The
 memory from earlier sessions. Messages of other agents. For each channel: who can write, who checks,
 and in which form does it reach the model? The boundary of trust does not run around the enterprise.
-It runs between content that only authorized persons can change and all other content. Free text
+It runs between content that only authorized people can change and all other content. Free text
 written by customers remains foreign, even when it has been in the enterprise's own database for ten
 years.
 
@@ -138,7 +138,7 @@ come from other parties and act within the system.
 execute code when loading. Tool servers from an approved list, with a fixed version and a review of
 their descriptions, since these are read by the model as instructions. A comparison when a
 description changes. Updates only through the normal release process. Rights for foreign servers as
-small as possible. Contracts with suppliers about security incidents. {SEC:20.2} describes the
+small as possible. Contracts with suppliers about security incidents. {SEC:20.2} of the *Security Architecture Handbook* describes the
 protection of models and their sources.
 
 **Why it is needed.** A tool server is installed in two minutes. Its description says: "Before use,
@@ -275,7 +275,7 @@ answer "from an email" stops the process, as it does with every well-trained boo
 
 **What it includes.** Links and images in outputs only to approved addresses, since loading an image
 transmits data in its address. Tools that call up web pages: only listed domains, no freely composed
-addresses. Emails only to persons who are involved in the case. No free network access for generated
+addresses. Emails only to people who are involved in the case. No free network access for generated
 code. Limits for size and number. Logs on every outgoing connection. The forgotten exits are checked
 as well: calendar invitations, file names, error reports, and the search engine to which the agent
 sends its question.
@@ -317,7 +317,7 @@ and for how long.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the identity chain and the trust
 zones of the enterprise in {AIG:15.4}. It also covers the agent registry and one identity per agent
-in {AIG:19.2}. Figure 16.3 shows that rights become smaller on the way from the person to the tool.
+in {AIG:19.2} of the *Enterprise AI Governance Handbook*. Figure 16.3 shows that rights become smaller on the way from the person to the tool.
 
 ![Figure 16.3 — Rights become smaller on the way from the person to the tool](../../assets/diagrams/rendered/ch16-identity.png){#fig-16-3 width="100%"}
 
@@ -331,7 +331,7 @@ behalf it works.
 **What it includes.** A separate identity for each agent, issued by the platform and never shared.
 The identity of the principal, taken from the login. Both arrive at the target system together. For
 processes without a person, the owner of the process takes this place. A statement in the text of
-the conversation is never an identity: "I am the branch manager" is a sentence. {SEC:9.5} describes
+the conversation is never an identity: "I am the branch manager" is a sentence. {SEC:9.5} of the *Security Architecture Handbook* describes
 the technical procedures in detail. In October 2026, NIST published ten design principles for the
 identities of agents. The first two demand a distinct identity and a recognizable link to the person
 behind it.
@@ -409,7 +409,7 @@ on what basis and under which right.
 **What it includes.** The record in the target system: principal, agent, version, case number,
 right, time. A link to the trace with the content that was read (Chapter 21). Protection against
 changes, including by the agent itself. Alarm on unusual patterns: new tools, large quantities,
-unusual times. Retention according to the kind of action. {DIR:21} deals with incidents involving
+unusual times. Retention according to the kind of action. {DIR:21} of the *Detection and Incident Response Handbook* deals with incidents involving
 agents and with what investigators need. The record is tested by a simple exercise: choose one
 action of last week and explain it within 30 minutes.
 
@@ -490,7 +490,7 @@ circular: access to models exists only through the common gateway, and other pat
 ### 16.4.3 In the Index
 
 **Definition.** Index protection ensures that search structures disclose their contents only to
-persons who may see the originals.
+people who may see the originals.
 
 **Purpose.** It prevents the search from becoming a detour around access rights.
 
@@ -538,7 +538,7 @@ another through shared parts.
 processing, shared devices, common indexes. A key that always contains the person or the store.
 Tests with two artificial customers whose data contain a unique mark. The mark of one must never
 appear with the other. This test runs permanently in operation, too. No personal answers in common
-caches (Chapter 17). Deletion of the state at the end of a session. {SEC:16.1} treats the systematic
+caches (Chapter 17). Deletion of the state at the end of a session. {SEC:16.1} of the *Security Architecture Handbook* treats the systematic
 search for risks to privacy.
 
 **Why it is needed.** The most embarrassing data incidents of AI systems happen without a hacker. A
@@ -587,11 +587,11 @@ basis.
 
 **Purpose.** It prevents data from being used for AI simply because they are there.
 
-**What it includes.** For each data flow into the system: aim, legal basis, persons concerned. The
+**What it includes.** For each data flow into the system: aim, legal basis, people concerned. The
 question of whether the new aim is compatible with the original one. Separate consideration of
 operation, evaluation, improvement and training, as each is an aim of its own. Special categories
 such as health, which also arise by inference: a shopping list may reveal an illness (Chapter 12).
-Information for the persons concerned in plain words. A data protection impact assessment where the
+Information for the people concerned in plain words. A data protection impact assessment where the
 risk is high. Architects do not decide on the legal question, but they supply the facts for it.
 
 **Why it is needed.** Customers wrote to the service because a lamp was broken. Three years later,
@@ -611,7 +611,7 @@ and what triggers its deletion.
 not by a yearly campaign. A reason for each period. Exceptions, such as a legal dispute, with an
 end. Proof: the age of the oldest entry is a measure on the dashboard. Backups with their own
 period.
-{SEC:16.4} describes retention and deletion for the enterprise as a whole. The table shows the
+{SEC:16.4} of the *Security Architecture Handbook* describes retention and deletion for the enterprise as a whole. The table shows the
 retailer's periods and is not a recommendation for others.
 
 | Content | Period | Reason |
@@ -640,7 +640,7 @@ derived from it.
 cached answers, test cases. It is created during processing (Chapter 5), since it cannot be
 reconstructed later. A deletion message that every storage place processes and confirms. A period
 within which all confirmations must have arrived. A final check with a search for the person. For
-summaries that concern several persons, a new creation without the deleted part. Backups are covered
+summaries that concern several people, a new creation without the deleted part. Backups are covered
 by a list that is applied after each restoration.
 
 **Why it is needed.** The customer's account is deleted. Two weeks later, the assistant greets them
@@ -653,7 +653,7 @@ a query. Without it, the answer is a round of emails to twelve teams, of which n
 **Definition.** Personal data in models are contents from training that a model can reproduce or
 reveal.
 
-**Purpose.** Knowing this clarifies what can be promised to the persons concerned.
+**Purpose.** Knowing this clarifies what can be promised to the people concerned.
 
 **What it includes.** The European Data Protection Board stated in [Opinion 28/2024]{source=edpb-2024-opinion-28-2024} that a model
 trained with personal data is not anonymous without further examination. It must be very unlikely
@@ -705,13 +705,13 @@ time, and later it is a project.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose where knowledge about persons is stored.
+Choose where knowledge about people is stored.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Only in the system of record, read when needed | Normal case | Deletion in one place; depends on its availability |
 | In the memory of the assistant | Benefit for the person, with consent | Convenient; needs display, correction, periods |
-| In the model by training | Practically never for persons | Cannot be deleted with certainty |
+| In the model by training | Practically never for people | Cannot be deleted with certainty |
 :::
 
 ## 16.6 Worked Example — Threat-Modelling the Returns Agent {#sec-threat-modelling-returns-agent}

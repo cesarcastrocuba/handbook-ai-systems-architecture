@@ -435,7 +435,7 @@ accepted, and on what basis.
 like any foreign content, and not instructions. An agent cannot pass on more rights than it has
 itself. The identity of the original user is carried along. An agent must not carry out requests
 that this user may not make. For partners: examination, contract, limits, list of approved agents.
-Checks of results against internal data. {SEC:20.3} covers the security of agent protocols.
+Checks of results against internal data. {SEC:20.3} of the *Security Architecture Handbook* covers the security of agent protocols.
 
 **Why it is needed.** In a group of agents, the weakest decides. If the one that reads e-mails is
 deceived, it sends its colleagues a friendly, false request. They trust it, for it belongs to the
@@ -521,7 +521,7 @@ the basis of an outdated state.
 the state when writing: "change, if the version is still 7". Separate working copies that are merged
 at the end by one place. Locks with an expiry. Effects in external systems only through one agent or
 through code. For parallel reading, no rules are needed. The principles are those of distributed
-systems ({SA:9.4}).
+systems ({SA:9.4} of the *Solutions Architecture Handbook*).
 
 **Why it is needed.** Agent A corrects the delivery date, agent B the quantity. Both read the
 record, and both write it back completely. The last one wins, and one correction has vanished. In

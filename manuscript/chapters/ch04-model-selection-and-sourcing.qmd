@@ -202,7 +202,7 @@ against each other.
 **What it includes.** The criteria in the table, always measured for the task at hand. The weight
 follows from the drivers of the requirements. Two criteria are frequently forgotten. Steerability
 means how reliably the model follows instructions and formats. Stability means how little the
-behaviour varies between runs and versions. {SA:19.4} treats the choice of model and platform for a
+behaviour varies between runs and versions. {SA:19.4} of the *Solutions Architecture Handbook* treats the choice of model and platform for a
 complete solution.
 
 | Criterion | How it is measured |
@@ -517,7 +517,7 @@ lack authentication, scaling and limits, and Docker Model Runner documents that 
 authentication at all. A model left reachable on the network is a service that anyone can use.
 Projects also end: a serving engine that many teams used was put into maintenance in 2026 and its
 makers now point to others. Chapter 17 treats latency, caching and batching; the *AI Software
-Engineering Handbook* describes in {AIE:20.1} the workstations on which developers run models and
+Engineering Handbook* describes in {AIE:20.1} of the *AI Software Engineering Handbook* the workstations on which developers run models and
 agents locally.
 
 **Why it is needed.** Reasons that carry weight are strict requirements for the location of data,
@@ -534,7 +534,7 @@ knowingly, and does not discover it in the first annual report.
 **What it includes.** Handheld devices, checkouts, cameras, store servers. Small models, often
 reduced in precision by quantization. Limits on memory, energy and heat. Distribution and update to
 hundreds of devices, with several versions at the same time. Monitoring without seeing the inputs. A
-central model for difficult cases. {SA:12.6} covers the architecture of edge systems.
+central model for difficult cases. {SA:12.6} of the *Solutions Architecture Handbook* covers the architecture of edge systems.
 
 **Why it is needed.** In a cold store without a network, the best cloud model is worth nothing. A
 camera that counts people locally and sends only a number raises fewer questions of data protection
@@ -785,7 +785,7 @@ twelve stores began on its new date with three topics. Food safety followed when
 repaired (Section 6.6).
 
 **Failure scenario.** After five weeks, the sample from the pilot showed 93% correct answers. In
-three stores, however, hardly anyone used the assistant any longer. The contact persons there
+three stores, however, hardly anyone used the assistant any longer. The contact people there
 reported politely that colleagues "preferred to call". An architect spent a day in one of the stores
 and listened. A woman from the bakery department asked a question in Romanian, received a fluent
 answer and read it twice. Then she called the regional office. "It writes nicely," she said, "but it

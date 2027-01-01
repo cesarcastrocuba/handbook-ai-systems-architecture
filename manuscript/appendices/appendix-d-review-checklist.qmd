@@ -14,7 +14,7 @@ second precedes real users. Later reviews follow a new effect, a new group of us
 and not the calendar alone.
 
 **Combined reviews.** Use the lists of the *Solutions Architecture Handbook* for integration and
-operation in general, and {SEC:20} for the protection of AI systems. The questions of governance are
+operation in general, and {SEC:20} of the *Security Architecture Handbook* for the protection of AI systems. The questions of governance are
 in {AIG:D} of the *Enterprise AI Governance Handbook*. A team should answer each question once.
 
 ## D.1 Depth of Review

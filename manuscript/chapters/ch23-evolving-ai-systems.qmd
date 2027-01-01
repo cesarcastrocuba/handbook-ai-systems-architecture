@@ -35,7 +35,7 @@ project into a procedure.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the multi-provider strategy and
 what is portable between providers in {AIG:16.4}. It also covers the calendar of model and platform
-change and the renewal procedure in {AIG:23.3}. At software level, the *AI Software Engineering
+change and the renewal procedure in {AIG:23.3} of the *Enterprise AI Governance Handbook*. At software level, the *AI Software Engineering
 Handbook* covers localizing what depends on the model and the course of a model change in {AIE:9.4}. Figure 23.1 shows that a replacement begins with the calendar and ends with the removal of old habits.
 
 ![Figure 23.1 — A replacement begins with the calendar and ends with the removal of old habits](../../assets/diagrams/rendered/ch23-replacement.png){#fig-23-1 width="100%"}
@@ -239,7 +239,7 @@ the occasion on which they are paid.
 costs per month or release, when it becomes dangerous. Measures that show the total: days per model
 change, time from proposal to release, share of failed releases, number of rules without a test. A
 look at it in each quarterly plan. New debts are permitted if they are entered. An entry without
-interest is deleted. {SA:18.3} describes how such work gets a place in the roadmap.
+interest is deleted. {SA:18.3} of the *Solutions Architecture Handbook* describes how such work gets a place in the roadmap.
 
 **Why it is needed.** "We have technical debt" has no effect in a budget meeting. "Each release
 costs four additional days, because 90 rules have no tests" has one. The register translates a
@@ -276,7 +276,7 @@ new construction.
 understands the whole. What is kept: evaluation cases, sources, tool contracts, records, experience
 from incidents. What is thrown away: instruction, framework, glue. The replacement takes place step
 by step, topic by topic, behind the same access. The old and the new system run through the same
-cases. {SA:18.1} describes the strategies for this. In AI systems, the change is easier than usual,
+cases. {SA:18.1} of the *Solutions Architecture Handbook* describes the strategies for this. In AI systems, the change is easier than usual,
 because the expected behaviour exists as a collection of cases.
 
 **Why it is needed.** The first generation of assistants was built with chains of steps that

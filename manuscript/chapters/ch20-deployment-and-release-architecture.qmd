@@ -326,7 +326,7 @@ version.
 few minutes, for each proposal. Then the complete evaluation for the bundle, with all topics and
 languages. Then attacks and load, for versions with changes to tools or models. Finally, the
 introduction in steps. Each station has a maximum duration. The same pipeline serves instructions,
-indexes, models and code. {SA:15.1} describes the general construction. What is new here are only
+indexes, models and code. {SA:15.1} of the *Solutions Architecture Handbook* describes the general construction. What is new here are only
 stations that give a share as their result and not a yes or no.
 
 **Why it is needed.** If the path takes two days, there will be a second one. It is called
@@ -363,7 +363,7 @@ the kind of change and the risk.
 automatically. For larger ones, a person decides with one page: what changes, results, open points,
 way back. The person who made the change does not approve it. For high-risk systems, it is checked
 in addition whether the change is substantial in the legal sense (Chapter 22). The approval is a
-click in the pipeline and is recorded there. {SA:15.4} discusses the general principles.
+click in the pipeline and is recorded there. {SA:15.4} of the *Solutions Architecture Handbook* discusses the general principles.
 
 | Change | Gate | Approval |
 | :--- | :--- | :--- |
@@ -544,7 +544,7 @@ decision before each increase.
 criteria fulfilled, quota sufficient, support informed. Automatic stop in the event of serious
 values, such as errors, costs per case or a safety rule. No steps on Fridays or before holidays. For
 systems by country or store, geography offers itself as a sequence, starting with the most patient
-and not with the largest. {SW:21.5} explains the technical means. The old version is maintained
+and not with the largest. {SW:21.5} of the *Software Architecture Handbook* explains the technical means. The old version is maintained
 until the end of the last step and a period beyond it.
 
 **Why it is needed.** At 5%, everything was good. At 50%, the quota of the vector service was
@@ -615,7 +615,7 @@ withdrawal.
 Entries in the memory, written by the new version in a new form. Caches with its answers. Data that
 other systems have taken over. For each of them, a means: correct, delete, inform or accept.
 Everything the version has written carries its number, so that it can be found. New forms of the
-state must also be readable by the old version. {SA:15.2} explains how changes of data are divided
+state must also be readable by the old version. {SA:15.2} of the *Solutions Architecture Handbook* explains how changes of data are divided
 into compatible steps.
 
 **Why it is needed.** The switch was turned back after 20 minutes, and everyone is relieved. In the

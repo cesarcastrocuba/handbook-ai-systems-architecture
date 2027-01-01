@@ -46,7 +46,7 @@ deliver useful results in the long term.
 **What it includes.** The groups in the table. The proportions differ: in a system with little use,
 the fixed part dominates, and in a large one, consumption does. Human work is often the largest item
 and stands in a different budget. The *Enterprise AI Governance Handbook* treats the economics of a
-use as a whole in {AIG:4.2}. {EA:17.4} describes total cost in general. This chapter concentrates on
+use as a whole in {AIG:4.2}. {EA:17.4} of the *Enterprise Architecture Handbook* describes total cost in general. This chapter concentrates on
 the part that is determined by the architecture.
 
 | Group | Examples | Grows with |
@@ -250,7 +250,7 @@ has for the enterprise or the customer.
 losses, measured with a comparison group. The value of one additional point of quality. This number
 is particularly useful for architects. If a person's handling costs 3.10 euros, one point more of
 cases solved is worth 3.1 cents per conversation. The threshold up to which a more expensive design
-is worthwhile follows directly from this. {SA:18.2} describes the general method of unit economics.
+is worthwhile follows directly from this. {SA:18.2} of the *Solutions Architecture Handbook* describes the general method of unit economics.
 
 **Why it is needed.** A conversation costs 7 cents, of which the team wants to save two. A better
 search would cost 1.5 cents more and solve two points more. The first saves 2 cents, the second

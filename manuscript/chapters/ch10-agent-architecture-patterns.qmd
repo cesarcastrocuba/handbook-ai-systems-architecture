@@ -623,7 +623,7 @@ components that the model cannot influence.
 in the system (Chapter 8). Formulation of the limit according to its purpose: not "20 euros per
 call" but "20 euros per case and 60 euros per customer in 30 days". Totals over all cases. Time and
 place: only during opening hours, only orders from the country in question. An isolated environment
-for the execution of code. {SEC:20.3} describes guardrails and isolation for agents.
+for the execution of code. {SEC:20.3} of the *Security Architecture Handbook* describes guardrails and isolation for agents.
 
 **Why it is needed.** The instruction expresses a wish, and the frame enforces a limit. The choice
 of the unit is as important as the enforcement. A limit per call can be complied with by making two
@@ -640,7 +640,7 @@ action with an identity.
 **What it includes.** An owner by name in the business. A separate identity for each agent, not a
 shared technical account. In every action, recording of both: which agent, on whose behalf? A
 mandate that fits on one page: purpose, actions with levels, limits, prohibited things, contact.
-Entry in the register. An end date, after which the mandate must be renewed. {SEC:9.5} covers
+Entry in the register. An end date, after which the mandate must be renewed. {SEC:9.5} of the *Security Architecture Handbook* covers
 identities for agents, and the *Enterprise AI Governance Handbook* covers the mandate in
 {AIG:19.3.1}.
 
@@ -677,7 +677,7 @@ of a task, an action or the entire system.
 
 **What it includes.** A switch per action, per agent and for all agents, in the gateway and not in
 the agent. Defined behaviour of running tasks: finish the step, store the state, inform. Authorized
-persons around the clock, also in the business. A substitute process for the time afterwards.
+people around the clock, also in the business. A substitute process for the time afterwards.
 Exercises twice a year with a measured time. Automatic stop when limits for quantity or errors are
 exceeded. After stopping: which effects have to be reversed?
 

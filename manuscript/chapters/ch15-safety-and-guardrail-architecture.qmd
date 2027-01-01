@@ -41,7 +41,7 @@ and its affected parties in {AIG:13.3}. Figure 15.1 shows the way from the harm 
 
 ### 15.1.1 Who Can Be Harmed
 
-**Definition.** Affected parties are all persons and organizations on whom an error of the system
+**Definition.** Affected parties are all people and organizations on whom an error of the system
 can have an effect, including those who never use it.
 
 **Purpose.** They widen the view beyond the user in front of the screen.
@@ -334,7 +334,7 @@ before the system concerned carries it out.
 **What it includes.** The request as structured data: who, for whom, what, how much, on what basis.
 A decision by code or a rule engine: permit, reject, require approval. The result with the rule and
 its version in the log. The place: in the system that performs the action, or in a gateway through
-which every call passes. No second path past it. {SEC:20.3} describes the enforcement of tool rights
+which every call passes. No second path past it. {SEC:20.3} of the *Security Architecture Handbook* describes the enforcement of tool rights
 from the point of view of security. In 2026, OWASP presented an open *[Agent Control Standard]{source=ogsp-2026-agent-control-standard}* for
 such control points.
 
@@ -346,7 +346,7 @@ one was allowed to do.
 
 ### 15.3.2 Limits That Count
 
-**Definition.** Cumulative limits restrict the sum of actions over time, persons and cases, and not
+**Definition.** Cumulative limits restrict the sum of actions over time, people and cases, and not
 only the single action.
 
 **Purpose.** They limit the damage of an error that repeats itself.
@@ -532,7 +532,7 @@ decision outside the system.
 **Purpose.** It gives people the last word when nothing else helps.
 
 **What it includes.** Several switches: for one action, one tool, one agent, one model, everything.
-Named persons who may use them at any hour, without approval. A place outside the affected system.
+Named people who may use them at any hour, without approval. A place outside the affected system.
 An effect within a known time, measured and not estimated, including on tasks that are already
 running. The withdrawal of access rights as a second path, in case the program does not obey. What
 happens to customers and open cases. An exercise at least twice a year, in operation. For high-risk

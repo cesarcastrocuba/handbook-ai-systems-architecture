@@ -292,7 +292,7 @@ for which a larger contract had already been requested.
 a hundred variants a day. A semantic cache was considered. A test with 500 pairs of similar
 questions showed 6% wrong hits. "Without nuts" and "with nuts" had been considered equal, as had
 "for two" and "for twelve". The team chose a different path. A small model extracts five fields:
-ingredients, exclusions, persons, time, diet. The key consists of these fields. In 41% of the cases,
+ingredients, exclusions, people, time, diet. The key consists of these fields. In 41% of the cases,
 there was a stored answer, and in the test no hit was wrong. Exclusions are additionally compared by
 code. The cache has understood nothing. It only compares fields that somebody had thought about.
 
@@ -777,7 +777,7 @@ been confused most often. After them came "with receipt" and "without receipt", 
 that differed in one digit. In 61 cases, a customer had received an answer that contained another
 person's order date. The rule that personal questions were not stored had looked for the word "my".
 "Has the parcel from Tuesday been sent?" does not contain it. These cases were reported to the data
-protection officer and to the persons concerned.
+protection officer and to the people concerned.
 
 The semantic cache was switched off and did not return. Two things took its place. Opening hours,
 returns, delivery costs and eight other topics receive prepared answers from the systems of record,

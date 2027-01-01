@@ -350,7 +350,7 @@ decision table and the worked example. Try each question before reading its answ
 
 ## I.16 Chapter 16. Security and Privacy by Design
 
-1. The boundary of trust runs between content that only authorized persons can change and all other
+1. The boundary of trust runs between content that only authorized people can change and all other
    content, not around the enterprise. Free text written by customers remains foreign even after ten
    years in the enterprise's own database, because the customer, not an authorized person, wrote it
    (Section 16.1).

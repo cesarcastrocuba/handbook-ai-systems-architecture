@@ -76,7 +76,7 @@ writing or by speaking.
 empty field that does not say what is possible, slow for frequent tasks, results that are hard to
 compare. A good middle way combines both. The conversation understands the wish, and the result
 appears as a table, a map or a form with buttons. Speech needs its own design: short answers, a
-repetition of numbers, an interruption at any time. {SA:19.5} places these choices within the
+repetition of numbers, an interruption at any time. {SA:19.5} of the *Solutions Architecture Handbook* places these choices within the
 governance of AI.
 
 **Why it is needed.** "Move my delivery to Thursday" is one sentence in a conversation and seven
@@ -410,7 +410,7 @@ well-founded decision in a short time.
 original evidence and not only the conclusion. What is unusual about this case. What cannot be
 reversed. Equal effort for consent and refusal, and no button selected in advance. Further
 possibilities: change, ask, pass on. A rule for silence: nothing happens, or a deputy takes over.
-The action carried out is exactly the one that was shown, down to the last parameter. {SEC:20.3}
+The action carried out is exactly the one that was shown, down to the last parameter. {SEC:20.3} of the *Security Architecture Handbook*
 covers the technical side of confirmations.
 
 **Why it is needed.** "The agent wants to execute *update_record*. Allow?" No one can answer this
@@ -457,7 +457,7 @@ nobody remembers how the work was done.
 
 ### 13.3.5 Proving Oversight
 
-**Definition.** Oversight evidence is measured proof that the persons responsible recognize errors
+**Definition.** Oversight evidence is measured proof that the people responsible recognize errors
 and intervene.
 
 **Purpose.** It distinguishes effective oversight from documented presence.
@@ -671,7 +671,7 @@ system.
 **What it includes.** Internally: a sign on proposals, summaries and automatically filled fields,
 which disappears only after a check. Externally: a notice on synthetic images, sound and video, and
 machine-readable marking by the provider. For decisions: that a system was involved, on which data,
-and how one can object. Article 86 of the [AI Act]{source=eu-regulation-2024-1689} gives persons affected by certain high-risk
+and how one can object. Article 86 of the [AI Act]{source=eu-regulation-2024-1689} gives people affected by certain high-risk
 decisions a right to an explanation. The information must be generated during operation, for it
 cannot be reconstructed afterwards.
 
@@ -884,7 +884,7 @@ forgotten that deciding takes time.
 - [ ] Reliance was measured with cases in which the system was wrong.
 - [ ] Each oversight point has a form that suits its number of cases.
 - [ ] Approval requests show evidence, and consent and refusal need the same effort.
-- [ ] Planted errors show whether the persons responsible find them.
+- [ ] Planted errors show whether the people responsible find them.
 - [ ] Every handover contains a package from stored state, and somebody accepts it.
 - [ ] People learn at the first contact that they are dealing with an AI.
 - [ ] People with disabilities tested the system, and another way exists.

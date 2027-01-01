@@ -46,7 +46,7 @@ together with its conditions, weaknesses and typical checks.
 
 **What it includes.** Name, task and form. The parts and their order. Conditions under which it
 works. Known failures. The measures that reveal them. Rough cost and speed. Neighbouring patterns,
-simpler and more powerful. {SA:19.2} introduces patterns from the viewpoint of a complete solution,
+simpler and more powerful. {SA:19.2} of the *Solutions Architecture Handbook* introduces patterns from the viewpoint of a complete solution,
 including hosting. This chapter goes into the inner structure. Collections such as *Machine Learning
 Design Patterns* and *Generative AI Design Patterns* offer more detail on single techniques.
 

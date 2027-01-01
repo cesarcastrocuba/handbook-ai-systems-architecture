@@ -49,7 +49,7 @@ with their order, duration and results.
 **What it includes.** One identifier for the whole, passed on through all services. A nested step
 for each action: search, model call, tool, check, handover. For each step, beginning, duration,
 status and the fields of the next section. For conversations, a second identifier connects the
-turns, and for agents a third one connects the runs of a case. {SA:14.1} describes the construction
+turns, and for agents a third one connects the runs of a case. {SA:14.1} of the *Solutions Architecture Handbook* describes the construction
 of telemetry in general. In AI systems, the trace is more important than the other two kinds.
 Metrics say that something is wrong, and logs report single events. Only the trace shows the path.
 
@@ -551,7 +551,7 @@ misuse.
 **What it includes.** Signals for the security department: attempts at manipulation, unusual tool
 calls, access to many customers, sudden costs, planted markers in outputs. Forwarding of selected
 events and not of all contents. Agreed responsibility: who switches an agent off at night? Common
-exercises. The same case number in both tools. {DIR:21} describes how a security department detects
+exercises. The same case number in both tools. {DIR:21} of the *Detection and Incident Response Handbook* describes how a security department detects
 and handles incidents with AI. For this chapter, it is enough that the data is supplied in a form in
 which it can be used there.
 
@@ -608,7 +608,7 @@ Wrong statements on which many people relied. Disadvantage for a group. Disclosu
 Actions without a mandate. Near misses are included, since they cost nothing. Certain incidents have
 to be reported by law. For high-risk systems, the [AI Act]{source=eu-regulation-2024-1689} provides for periods of between 2 and 15
 days, according to severity. The *Enterprise AI Governance Handbook* deals with these duties and
-their dates in {AIG:21.5.3}. The procedure is the same as for other incidents (compare {SA:14.3}),
+their dates in {AIG:21.5.3}. The procedure is the same as for other incidents (compare {SA:14.3} of the *Solutions Architecture Handbook*),
 and only the questions differ.
 
 **Why it is needed.** "The system was available the whole time, so this was not an incident",
@@ -664,7 +664,7 @@ was discovered at this time and not earlier.
 and not from memory. Three questions: why did it happen, why was it not noticed earlier, and why was
 the damage as large as it was? The model "hallucinated" is not an accepted cause. It describes a
 property that was known. The cause is the missing check. At most five measures, with names and
-dates. One of them improves discovery. A page that others can read. {SA:14.5} and the book
+dates. One of them improves discovery. A page that others can read. {SA:14.5} of the *Solutions Architecture Handbook* and the book
 *Detection and Incident Response* describe the method in detail.
 
 **Why it is needed.** After an incident with a model, there is a convenient culprit who cannot

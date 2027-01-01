@@ -42,8 +42,8 @@ Performance, cost and reliability. Release, observability, evidence, model chang
 **Out of scope.** The funding of a use and the governance of all uses together, which the
 *Enterprise AI Governance Handbook* covers. The writing of the software, its prompts and its tests
 in detail, and the work with coding agents, which the *AI Software Engineering Handbook* covers. The
-protection of an enterprise as a whole ({SEC:20}) and the response to security incidents that
-involve AI ({DIR:21}). The training of large models from the beginning, the mathematics of machine
+protection of an enterprise as a whole ({SEC:20} of the *Security Architecture Handbook*) and the response to security incidents that
+involve AI ({DIR:21} of the *Detection and Incident Response Handbook*). The training of large models from the beginning, the mathematics of machine
 learning, product-specific configuration, and legal advice.
 
 ## AI Systems Architecture and the Three Trilogies
@@ -53,7 +53,7 @@ organization builds, at the level of the enterprise, the solution and the system
 trilogy protects what was built. The AI trilogy follows the same descent for systems whose behaviour
 is learned and not written.
 
-The starting point of this book is one chapter of the *Solutions Architecture Handbook*. {SA:19}
+The starting point of this book is one chapter of the *Solutions Architecture Handbook*. {SA:19} of the *Solutions Architecture Handbook*
 explains what a solutions architect must know about AI. This book needs twenty-three chapters,
 because every familiar concern changes when one component gives estimates instead of results. This
 applies to requirements, data, interfaces, testing and operation alike.

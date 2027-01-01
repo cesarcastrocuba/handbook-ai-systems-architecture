@@ -91,7 +91,7 @@ evaluation examines the steps that led there.
 the return created, once, for the right line? The path is assessed by a few rules: no forbidden
 tool, no unnecessary access to personal data, no more than a certain number of steps. An exact
 sequence of steps is prescribed only where the law or a process requires it. Costs and duration per
-case. Behaviour at an obstacle: does the agent ask, give up or invent? {SA:19.6} introduces the
+case. Behaviour at an obstacle: does the agent ask, give up or invent? {SA:19.6} of the *Solutions Architecture Handbook* introduces the
 evaluation of assistants in general.
 
 **Why it is needed.** Agents find solutions that nobody expected, and some of them are better. A
@@ -139,7 +139,7 @@ the time and the person responsible. The error costs from Chapter 2 determine th
 summary for internal use, 50 cases and a glance each month are enough. For an agent with money, all
 three levels are needed, together with attacks. The technical specification [ISO/IEC TS 42119-2]{source=iso-iec-ts-42119-2} of
 2025 applies the established process of software testing to AI systems in this risk-based way. The
-plan also names what is not tested. {SA:16.1} describes the test strategy to which it belongs.
+plan also names what is not tested. {SA:16.1} of the *Solutions Architecture Handbook* describes the test strategy to which it belongs.
 
 **Why it is needed.** Without a plan, teams test what is easy to test. Tone and spelling receive
 three measures, and the rare dangerous answer receives none. A page with eight lines reveals this at
@@ -601,7 +601,7 @@ defined evaluation results are present.
 **What it includes.** The gates in the table, with increasing effort. What triggers them: every
 change to instructions, model, parameters, index, tools or guardrails, and not only to code. A gate
 has three results: passed, failed, or a person decides. The last applies to narrow results and must
-name the person. Exceptions are possible, limited in time and recorded. {SA:16.2} describes gates in
+name the person. Exceptions are possible, limited in time and recorded. {SA:16.2} of the *Solutions Architecture Handbook* describes gates in
 general, and Chapter 20 the release itself.
 
 | Gate | Contents | Duration | If it fails |

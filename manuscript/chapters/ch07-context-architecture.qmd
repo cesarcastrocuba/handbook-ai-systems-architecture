@@ -652,7 +652,7 @@ of rules and samples.
 **Purpose.** It moves the search for errors to the place where most of them arise.
 
 **What it includes.** Recording of the composition: versions, identifiers, lengths, time. A tool
-that restores the full context for authorized persons. Automatic checks: length per part, missing
+that restores the full context for authorized people. Automatic checks: length per part, missing
 values, double passages, mixed identifiers. A weekly reading of ten contexts by the team, together
 with an expert. A first question at each wrong answer: could it have been right with this context?
 The answer divides the errors into two very different groups.

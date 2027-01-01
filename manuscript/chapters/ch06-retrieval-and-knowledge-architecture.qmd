@@ -649,7 +649,7 @@ the source system.
 the user in every search, set by the application and not by the model. Filter before the search and
 not after the answer. Updating of rights within a defined time, for sensitive collections
 immediately. A check with test users: does a person without the right find anything? Behaviour in
-the event of a refusal: no hint that a document exists. {SEC:20.2} treats the security of models,
+the event of a refusal: no hint that a document exists. {SEC:20.2} of the *Security Architecture Handbook* treats the security of models,
 data and retrieval.
 
 **Why it is needed.** The instruction "Do not reveal salary data" is a request to a model that has
@@ -721,7 +721,7 @@ and a process for improvement.
 refusals, reported errors, age. A weekly list of the ten most frequent gaps. Writing rules that help
 people and machines: one topic per section, exceptions beside the rule, complete tables, dates.
 Feedback to authors on how their texts are used. A process for contradictions between areas.
-{SA:19.3} describes the authority of knowledge sources.
+{SA:19.3} of the *Solutions Architecture Handbook* describes the authority of knowledge sources.
 
 **Why it is needed.** After the introduction, the quality of a grounded system depends more on
 authors than on developers. Authors do not know this. In the retailer's stores, the owner of cash

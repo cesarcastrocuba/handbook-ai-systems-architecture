@@ -312,7 +312,7 @@ inputs.
 **What it includes.** A situation, an expected property and examples. "If the question concerns a
 product recall, the answer names the current instruction first and offers a call to the hotline."
 Behaviour in normal cases, in unclear cases, for missing knowledge, for excluded topics and for
-hostile input. Tone and language. Properties are described, not the exact wording. {SA:1.1} covers
+hostile input. Tone and language. Properties are described, not the exact wording. {SA:1.1} of the *Solutions Architecture Handbook* covers
 functional requirements in general.
 
 **Why it is needed.** Classic requirements describe functions: the system displays the order. With a
@@ -328,7 +328,7 @@ the reaction and a measure for it.
 **Purpose.** It makes qualities such as speed or robustness concrete enough for design decisions.
 
 **What it includes.** The established form from software architecture, extended by conditions that
-are typical for AI. {SA:1.3} explains the form in detail. Five to ten scenarios are enough. Each
+are typical for AI. {SA:1.3} of the *Solutions Architecture Handbook* explains the form in detail. Five to ten scenarios are enough. Each
 names the group of cases to which its measure applies.
 
 | Quality | Scenario | Measure |
@@ -567,7 +567,7 @@ accessible, is permitted for the purpose and has sufficient quality.
 **What it includes.** Four questions per source: does it exist, can we reach it, may we use it, is
 it good enough? A sample of 50 real records is read by people, not only counted by a script. For
 learning systems, there is a fifth question: do past data contain the right answer, or only what
-somebody did? {SA:9.3} covers trust in data, and Chapter 5 its architecture.
+somebody did? {SA:9.3} of the *Solutions Architecture Handbook* covers trust in data, and Chapter 5 its architecture.
 
 **Why it is needed.** "We have all the data" is usually meant honestly and is true in a technical
 sense. The sample then shows free-text fields with three spellings, a period without records and a
