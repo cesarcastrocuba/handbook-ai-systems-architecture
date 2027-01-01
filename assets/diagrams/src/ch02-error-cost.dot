@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  r [label="Result with\ncalibrated certainty"]; t [class="focal", label="Threshold from\nerror costs", shape=diamond];
  a [label="Automatic"]; p [label="Person reviews"]; x [label="Without the system"];
  l [label="Unacceptable errors:\nlimit outside the model"]; o [label="Operating data\nadjust the threshold"];

@@ -67,6 +67,10 @@ the state of December 2026, which includes:
 
 Appendix G lists every standard, framework and regulation with the chapters that use it.
 
+#### Authenticity of This Edition
+
+Every file of a released edition (PDF, Word, EPUB, Markdown, the HTML and source archives and their checksums) carries an origin seal: a build-provenance attestation that GitHub records when the release workflow builds the file from the repository's commit. The seal shows that the file came from the book's repository and has not been changed since. To check a downloaded file, run `gh attestation verify book.pdf --repo cesarcastrocuba/handbook-ai-systems-architecture` with the GitHub CLI; the checksums in `SHA256SUMS.txt` check the bytes without it. The seal proves origin and integrity; it is not a legal signature and does not restrict copying, which the licence below allows.
+
 #### License and Usage Notice
 
 © 2026 Franz César Castro Cuba. This work is licensed under the Creative Commons
