@@ -308,7 +308,7 @@ a service desk.
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Framework, open source | [Agent Development Kit]{product=google-agent-development-kit} (Google), [CrewAI]{product=crewai}, [LangGraph]{product=langgraph}, [LlamaIndex Workflows]{product=llamaindex-workflows}, [Microsoft Agent Framework]{product=microsoft-agent-framework} (successor of AutoGen and Semantic Kernel), [OpenAI Agents SDK]{product=openai-agents-sdk}, [Strands Agents]{product=strands-agents} (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
-| Agent platform of a cloud | [Agent Engine in Gemini Enterprise Agent Platform]{product=google-agent-engine}, [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore}, [Foundry Agent Service]{product=microsoft-foundry-agent-service} | Identity, memory, tracing and limits as a service |
+| Agent platform of a cloud | [Agent Runtime in Gemini Enterprise Agent Platform]{product=google-agent-engine} (formerly Agent Engine), [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore}, [Foundry Agent Service]{product=microsoft-foundry-agent-service} | Identity, memory, tracing and limits as a service |
 | Coordinator of agent teams | [Paperclip]{product=paperclip} (open source) and similar | Roles, reporting lines, budgets and approvals above agents from several suppliers |
 | Agents inside business software | Agents of service-desk, CRM and ERP suppliers | Strong inside the product, weak at its boundary |
 

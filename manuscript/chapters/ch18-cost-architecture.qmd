@@ -869,6 +869,7 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 - ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental
   sustainability aspects of AI systems*.
-- Green Software Foundation. *SCI for AI Specification*. 2026.
+- Green Software Foundation. *Software Carbon Intensity for Artificial Intelligence (SCI for AI)
+  Specification*. Ratified 17 December 2025.
 
 <!-- /library -->

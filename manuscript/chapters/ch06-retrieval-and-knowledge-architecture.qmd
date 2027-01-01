@@ -755,7 +755,7 @@ exported and how answers are evaluated.
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Open-source assistants run in house | [AnythingLLM]{product=anythingllm}, [Khoj]{product=khoj}, [Open WebUI]{product=open-webui}, [RAGFlow]{product=ragflow} | Installed in an hour, with local or hosted models; the enterprise operates them and checks their settings itself |
-| Commercial assistants over enterprise content | [Glean]{product=glean}, [NotebookLM Enterprise]{product=notebooklm-enterprise} (Google) | Connectors to many business systems, permissions taken from the sources, operation by the provider |
+| Commercial assistants over enterprise content | [Glean]{product=glean}, [Gemini Notebook for business]{product=notebooklm-enterprise} (Google, formerly NotebookLM Enterprise) | Connectors to many business systems, permissions taken from the sources, operation by the provider |
 
 : Market examples of ready-made assistants over documents (December 2026)
 

@@ -237,7 +237,8 @@ in the version that was current in December
 - FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
 - Google Cloud. *The Unit Economics of Agentic AI*. 2026.
-- Green Software Foundation. *SCI for AI Specification*. 2026.
+- Green Software Foundation. *Software Carbon Intensity for Artificial Intelligence (SCI for AI)
+  Specification*. Ratified 17 December 2025.
 - Greshake, K. et al. "Not What You've Signed Up For: Compromising Real-World LLM-Integrated
   Applications with Indirect Prompt Injection". *AISec*, 2023.
 - Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
