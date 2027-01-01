@@ -1,0 +1,142 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+- output: manuscript/appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  heading: Appendix E — Pattern and Anti-Pattern Catalog
+  prefix: E
+  intro: 'This catalogue collects the patterns and anti-patterns that the chapters describe. A pattern is a
+
+    solution to a recurring problem that has worked in a known context, with known consequences. An
+
+    anti-pattern looks reasonable at the beginning and leads to the same trouble again and again. The
+
+    entries are short on purpose. The cited section gives the reasons, the conditions and an example.
+
+
+    **Using the catalogue.** Start from the problem and not from the name. Each pattern has a price,
+
+    often in time or in an additional component, and the section states it. Use the anti-patterns as
+
+    questions in a review: "Are we doing this?" Almost every system does several of them, including
+
+    those that work well.'
+  blocks:
+  - patterns: publishing/pattern-catalog.yaml
+    columns:
+    - Pattern
+    - Problem it solves
+    - Solution in brief
+    - Section
+    caption: Patterns for {group}
+  - callout: Common Pitfall
+    entry: name-rest
+    group: part
+    title: Anti-Patterns in {part}
+    columns:
+    - Anti-pattern
+    - What goes wrong
+    - Section
+    caption: Anti-patterns from Chapters {first}–{last}
+    parts:
+    - title: Part I — Foundations and Framing
+      chapters:
+      - 1
+      - 4
+    - title: Part II — Knowledge, Data and Integration
+      chapters:
+      - 5
+      - 9
+    - title: Part III — Agentic Solutions
+      chapters:
+      - 10
+      - 13
+    - title: Part IV — Quality Attributes
+      chapters:
+      - 14
+      - 19
+    - title: Part V — Delivery and Operation
+      chapters:
+      - 20
+      - 23
+  outro: '## {next} Using the Catalogue in Practice
+
+
+    **Choose by failure.** Take the last ten failures of the system and look for the pattern that would
+
+    have prevented each. Usually, two or three patterns appear several times. These are the ones to
+
+    introduce. The rest can wait.
+
+
+    **Look for the place.** Many patterns of this catalogue say the same thing in different words: a
+
+    condition is moved from the text of an instruction to a place where it is enforced. If a pattern
+
+    seems not to work, check whether it was implemented as a sentence.
+
+
+    **Mind the combinations.** Several failures of the reference scenario arose between two good
+
+    patterns. A canary release and a central name for the index were both reasonable (Section 20.6). A
+
+    cache and personal answers were too (Section 17.6). Ask for each new pattern which assumption of an
+
+    existing one it breaks.
+
+
+    **Record the price.** Each protection costs time, money or comfort. Write down what it costs and how
+
+    one would notice that it is no longer needed. A pattern that compensates for a weakness of present
+
+    models should disappear with that weakness (Section 3.5.5).
+
+
+    **Extend it.** A team that keeps its own list with its own examples will use it. A list from a book
+
+    is only the beginning.
+
+    '
+- output: manuscript/appendices/appendix-f-decision-catalog.qmd
+  heading: Appendix F — Decision Catalog
+  prefix: F
+  intro: 'This catalogue lists the recurring decisions on AI systems from the Decision & Trade-off callouts of
+
+    each chapter, with the options that the chapter compares. It is a starting point for a decision
+
+    record. Find the decision and read the options and their consequences in the cited section. Then
+
+    record the choice with its context, its evidence and the event that would reopen it (Appendix B.3).
+
+
+    **Using the catalogue.** Go through the chapters that concern your system before the first design is
+
+    finished. Mark the decisions that you have already taken without noticing. These are the interesting
+
+    ones. A default setting of a framework is a decision as well, taken by somebody who did not know
+
+    your case. For each marked line, ask whether your own cases support the choice. If no evidence
+
+    exists, the smallest experiment is often a matter of hours.
+
+
+    **Which decisions are hard to reverse.** Most choices in this catalogue can be changed within days.
+
+    The condition is that interfaces, cases and sources are kept apart from models and products. A few
+
+    cannot. They concern what is stored about people and which effects a system may cause. They also
+
+    concern who holds the state of running tasks and what users have been told. Spend the time of the
+
+    review on these.
+
+
+    **Which decisions expire.** A comparison of models or prices is valid for months, and a decision on
+
+    limits or ownership for years. Write the expiry into the record (Sections 1.5.3 and 4.2.5).'
+  callout: Decision & Trade-off
+  entry: decision
+  columns:
+  - Decision
+  - Options compared
+  - Section
+  caption: Decisions from Chapter {number}
