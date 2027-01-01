@@ -39,7 +39,7 @@ one to the other. Surprisingly good results are a reason for checking the data.
 ## 5.1 Data Sources and Ownership {#sec-data-sources-ownership}
 
 AI systems depend on data that other people maintain for other reasons. This section shows how
-sources are selected and how an agreement with their owners becomes part of the design.
+sources are selected and how an agreement with their owners becomes part of the design. Figure 5.1 shows that a source becomes usable through an owner, a contract and a check.
 
 ![Figure 5.1 — A source becomes usable through an owner, a contract and a check](../../assets/diagrams/rendered/ch05-sources.png){#fig-5-1 width="100%"}
 
@@ -190,7 +190,7 @@ Between a source and its use lie steps that select, clean and transform. This se
 three pipelines that look similar and must remain separate.
 
 At software level, the *AI Software Engineering Handbook* covers test data for evaluations in code
-in {AIE:10.5.4}.
+in {AIE:10.5.4}. Figure 5.2 shows three pipelines with common sources and strict separation.
 
 ![Figure 5.2 — Three pipelines with common sources and strict separation](../../assets/diagrams/rendered/ch05-pipelines.png){#fig-5-2 width="100%"}
 
@@ -311,7 +311,7 @@ Decide how often a pipeline runs.
 ## 5.3 Feature and Embedding Stores {#sec-feature-embedding-stores}
 
 Some prepared data are used by several systems. Specialized stores keep them ready. This section
-explains what they do and when an ordinary database is sufficient.
+explains what they do and when an ordinary database is sufficient. Figure 5.3 shows that one definition serves training, operation and search.
 
 ![Figure 5.3 — One definition serves training, operation and search](../../assets/diagrams/rendered/ch05-stores.png){#fig-5-3 width="100%"}
 
@@ -435,7 +435,7 @@ The behaviour of an AI system can only be explained if its data can be explained
 describes how quality is checked, origin recorded and a state preserved.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers data products and the promises
-of a data contract in {AIG:17.2}.
+of a data contract in {AIG:17.2}. Figure 5.4 shows the way from an answer back to the original record.
 
 ![Figure 5.4 — From an answer back to the original record](../../assets/diagrams/rendered/ch05-lineage.png){#fig-5-4 width="100%"}
 
@@ -564,7 +564,7 @@ Decide what happens when a data check fails.
 ## 5.5 Feedback Data {#sec-feedback-data}
 
 In operation, a system produces new data about itself. They can improve it or deceive it. This
-section shows which signals are worth something and how they become usable.
+section shows which signals are worth something and how they become usable. Figure 5.5 shows that a signal becomes knowledge only after examination.
 
 ![Figure 5.5 — A signal becomes knowledge only after examination](../../assets/diagrams/rendered/ch05-feedback.png){#fig-5-5 width="100%"}
 
@@ -719,6 +719,8 @@ The table shows the two profiles.
 | Personal data | Yes, deleted after 90 days, and within 30 days of a request | None, totals per store |
 
 : Data profiles of the order assistant and the fresh-food forecast
+
+Figure 5.6 shows a common beginning, a separate last step and a wall in front of the evaluation.
 
 ![Figure 5.6 — Common beginning, separate last step and a wall in front of the evaluation](../../assets/diagrams/rendered/ch05-retailer-flows.png){#fig-5-6 width="100%"}
 

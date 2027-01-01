@@ -36,7 +36,7 @@ Before a text can be found, it has to be read and divided. This section treats t
 most knowledge is lost without anyone noticing.
 
 At software level, the *AI Software Engineering Handbook* covers documentation that agents can use
-in {AIE:13.2}.
+in {AIE:13.2}. Figure 6.1 shows the way from a document to passages that can stand alone.
 
 ![Figure 6.1 — From a document to passages that can stand alone](../../assets/diagrams/rendered/ch06-ingestion.png){#fig-6-1 width="100%"}
 
@@ -185,7 +185,7 @@ Choose the method of division.
 ## 6.2 Embeddings and Indexes {#sec-embeddings-indexes}
 
 Search by meaning translates texts into numbers. This section explains the principles to the extent
-that an architect needs them for decisions.
+that an architect needs them for decisions. Figure 6.2 shows questions and passages in the same space.
 
 ![Figure 6.2 — Questions and passages in the same space](../../assets/diagrams/rendered/ch06-embedding.png){#fig-6-2 width="100%"}
 
@@ -341,7 +341,7 @@ Decide how the search by meaning is operated.
 ## 6.3 Hybrid Search and Reranking {#sec-hybrid-reranking}
 
 No single search method masters all questions. This section combines methods and explains how five
-good passages emerge from a hundred candidates.
+good passages emerge from a hundred candidates. Figure 6.3 shows many candidates found cheaply and a few passages examined carefully.
 
 ![Figure 6.3 — Many candidates cheaply, a few passages carefully](../../assets/diagrams/rendered/ch06-hybrid.png){#fig-6-3 width="100%"}
 
@@ -501,7 +501,7 @@ Determine the depth of the search for a use.
 ## 6.4 Graphs and Structured Knowledge {#sec-graphs-structured}
 
 Not all knowledge consists of paragraphs. This section shows when tables, databases and graphs
-answer better than similar texts.
+answer better than similar texts. Figure 6.4 shows that the type of question decides on the type of memory.
 
 ![Figure 6.4 — The type of question decides on the type of memory](../../assets/diagrams/rendered/ch06-structures.png){#fig-6-4 width="100%"}
 
@@ -634,7 +634,7 @@ A search that finds everything is not finished. This section secures that users 
 may see, that it is still valid and that they can check it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers enterprise knowledge as an asset
-with owners in {AIG:17.3}.
+with owners in {AIG:17.3}. Figure 6.5 shows four conditions before a passage reaches the model.
 
 ![Figure 6.5 — Four conditions before a passage reaches the model](../../assets/diagrams/rendered/ch06-permission.png){#fig-6-5 width="100%"}
 
@@ -815,7 +815,7 @@ food safety was ready to change documents, but had only one day a week.
 **Outcome.** The 46 tables became 610 records. Each states product, process, value, unit, limit and
 source. A sentence is generated from each record by a template and not by a model: "Fresh poultry,
 storage in the cold room: at most 4 degrees Celsius." Search uses these sentences, and the answer
-shows the value from the record. Rules in prose remained passages along headings.
+shows the value from the record. Rules in prose remained passages along headings. Figure 6.6 shows two forms of knowledge behind one question.
 
 ![Figure 6.6 — Two forms of knowledge behind one question](../../assets/diagrams/rendered/ch06-retailer-retrieval.png){#fig-6-6 width="100%"}
 

@@ -33,7 +33,7 @@ errors. Oversight without this measurement is an assumption.
 ## 13.1 Interaction Patterns {#sec-interaction-patterns}
 
 The chat window has become the symbol of AI. It is one form among several, and often not the best
-one. This section compares the forms and their basic rules.
+one. This section compares the forms and their basic rules. Figure 13.1 shows that the task decides the form of interaction.
 
 ![Figure 13.1 — The task decides the form of interaction](../../assets/diagrams/rendered/ch13-patterns.png){#fig-13-1 width="100%"}
 
@@ -232,7 +232,7 @@ Choose where users meet the system.
 ## 13.2 Calibrating Trust {#sec-calibrating-trust}
 
 People should rely on a system exactly as much as it deserves. This section shows how design
-supports this balance and how it can be measured.
+supports this balance and how it can be measured. Figure 13.2 shows that trust should follow quality, not impression.
 
 ![Figure 13.2 — Trust should follow quality, not impression](../../assets/diagrams/rendered/ch13-trust.png){#fig-13-2 width="100%"}
 
@@ -366,7 +366,7 @@ person can actually fulfil.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the forms and conditions of
 human oversight that works in {AIG:14.4}. At software level, the *AI Software Engineering Handbook*
-covers the proposal-and-approval pattern in a component in {AIE:5.5.3}.
+covers the proposal-and-approval pattern in a component in {AIE:5.5.3}. Figure 13.3 shows four forms of oversight, chosen by consequence and number.
 
 ![Figure 13.3 — Four forms of oversight, chosen by consequence and number](../../assets/diagrams/rendered/ch13-oversight.png){#fig-13-3 width="100%"}
 
@@ -502,7 +502,7 @@ Choose the oversight for an action of an agent.
 ## 13.4 Handover Between People and Systems {#sec-handover-people-systems}
 
 No system solves everything. The quality of the transition decides how the whole is judged. This
-section describes the reasons, the content and the way back.
+section describes the reasons, the content and the way back. Figure 13.4 shows that a handover is complete when the receiver has accepted it.
 
 ![Figure 13.4 — A handover is complete when the receiver has accepted it](../../assets/diagrams/rendered/ch13-handover.png){#fig-13-4 width="100%"}
 
@@ -637,7 +637,7 @@ People have a right to know with whom they are dealing, and to be able to use wh
 section connects the legal duties with good design.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the duty to tell people that it
-is AI and to mark content in {AIG:14.3}.
+is AI and to mark content in {AIG:14.3}. Figure 13.5 shows that disclosure, access and an alternative belong together.
 
 ![Figure 13.5 — Disclosure, access and an alternative belong together](../../assets/diagrams/rendered/ch13-disclosure.png){#fig-13-5 width="100%"}
 
@@ -834,7 +834,7 @@ had six weeks and wanted to use the existing case system.
 **Outcome.** Each request showed the customer, the amount, a summary of three sentences and a line
 of green ticks: order found, photo checked, policy applied. One click on "Approve" was sufficient. A
 refusal required a reason with at least 20 characters. The queue displayed the number of open cases
-and the average time.
+and the average time. Figure 13.6 shows approvals before and after the redesign.
 
 ![Figure 13.6 — Approvals before and after the redesign](../../assets/diagrams/rendered/ch13-retailer-approvals.png){#fig-13-6 width="100%"}
 

@@ -35,7 +35,7 @@ Documentation is useful if a person who was not involved can understand, examine
 system. This section states what it contains and how it stays true.
 
 At software level, the *AI Software Engineering Handbook* covers diagrams and documentation produced
-with agents in {AIE:16.3}.
+with agents in {AIE:16.3}. Figure 22.1 shows that facts come from the pipeline, and reasons come from people.
 
 ![Figure 22.1 — Facts come from the pipeline, and reasons come from people](../../assets/diagrams/rendered/ch22-sources.png){#fig-22-1 width="100%"}
 
@@ -172,7 +172,7 @@ A card is the short form of the documentation, for people who have to decide on 
 describes the kinds and how they are read.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the minimum record of the AI
-inventory in {AIG:12.1}.
+inventory in {AIG:12.1}. Figure 22.2 shows that the cards of the suppliers flow into the card of the system.
 
 ![Figure 22.2 — The cards of the suppliers flow into the card of the system](../../assets/diagrams/rendered/ch22-cards.png){#fig-22-2 width="100%"}
 
@@ -313,7 +313,7 @@ The trace serves operation. The record serves proof. This section explains the d
 both can arise from the same source.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the control groups of ISO/IEC
-42001 and the statement of applicability in {AIG:10.3}.
+42001 and the statement of applicability in {AIG:10.3}. Figure 22.3 shows that one stream of events becomes a trace, a record and a statistic.
 
 ![Figure 22.3 — One stream of events becomes a trace, a record and a statistic](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
@@ -452,7 +452,7 @@ If a system counts as high-risk, requirements become design tasks. This section 
 the person who has to build. It does not replace legal advice.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the [AI Act]{source=eu-regulation-2024-1689}, its risk classes and
-its amended timetable in {AIG:11.1}.
+its amended timetable in {AIG:11.1}. Figure 22.4 shows that each legal requirement becomes a property of the design and a piece of evidence.
 
 ![Figure 22.4 — Each legal requirement becomes a property of the design and a piece of evidence](../../assets/diagrams/rendered/ch22-requirements.png){#fig-22-4 width="100%"}
 
@@ -600,7 +600,7 @@ from both sides.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers how AI questions enter the
 existing governance processes in {AIG:9.5}. It also covers the assurance case with claim, argument
-and evidence in {AIG:21.1}.
+and evidence in {AIG:21.1}. Figure 22.5 shows the way from the question to the answer, with a check against the running system.
 
 ![Figure 22.5 — From the question to the answer, with a check against the running system](../../assets/diagrams/rendered/ch22-handover.png){#fig-22-5 width="100%"}
 
@@ -746,7 +746,7 @@ it, with 84 pages. It had been praised by an external consultant.
 **Outcome.** The file was sent on the ninth day. It was well written. It described the purpose, the
 architecture with a drawing, the model, the 380 test cases, the two tools and the supervision by a
 weekly meeting. The legal department had checked each sentence for its wording. The covering letter
-stated that the file "describes the assistant in its current form".
+stated that the file "describes the assistant in its current form". Figure 22.6 shows the evidence file after the correction: created for a bundle, with statements that expire.
 
 ![Figure 22.6 — The evidence file after the correction: created for a bundle, with statements that expire](../../assets/diagrams/rendered/ch22-retailer-file.png){#fig-22-6 width="100%"}
 

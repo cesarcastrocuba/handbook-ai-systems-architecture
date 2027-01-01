@@ -36,7 +36,7 @@ follow from its construction. This section explains the terms that appear in eve
 models.
 
 At software level, the *AI Software Engineering Handbook* covers tokens, context and sampling from
-the view of the engineer in {AIE:2.1}.
+the view of the engineer in {AIE:2.1}. Figure 4.1 shows properties of a model that shape the design around it.
 
 ![Figure 4.1 — Properties of a model that shape the design around it](../../assets/diagrams/rendered/ch04-model-properties.png){#fig-4-1 width="100%"}
 
@@ -171,7 +171,7 @@ Models differ in more than quality. This section orders the criteria into those 
 those that weigh. It also shows how much public comparisons can contribute.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the range of sourcing options
-for models in {AIG:18.1}.
+for models in {AIG:18.1}. Figure 4.2 shows the order of choice: exclusion first, then comparison, then the smallest sufficient model.
 
 ![Figure 4.2 — Exclusion first, then comparison, then the smallest sufficient model](../../assets/diagrams/rendered/ch04-selection.png){#fig-4-2 width="100%"}
 
@@ -305,7 +305,7 @@ A comparison is an experiment. It can be done in a week or produce wrong conclus
 This section describes a procedure that is fair, quick and repeatable.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers due diligence on suppliers and
-models in {AIG:18.2}.
+models in {AIG:18.2}. Figure 4.3 shows a comparison that can be repeated with the next model.
 
 ![Figure 4.3 — A comparison that can be repeated with the next model](../../assets/diagrams/rendered/ch04-comparison.png){#fig-4-3 width="100%"}
 
@@ -434,7 +434,7 @@ or on a device. The place changes cost, control and responsibility. This section
 possibilities.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers sourcing by layer and when to
-build, buy, partner or wait in {AIG:2.4}.
+build, buy, partner or wait in {AIG:2.4}. Figure 4.4 shows that the place of the model shifts control and responsibility.
 
 ![Figure 4.4 — The place of the model shifts control and responsibility](../../assets/diagrams/rendered/ch04-hosting.png){#fig-4-4 width="100%"}
 
@@ -616,7 +616,7 @@ Choose where the model runs.
 ## 4.5 Fine-Tuning and Distillation {#sec-fine-tuning-distillation}
 
 Adapting a model has become technically easy. The decision about it has not. This section describes
-the methods, the conditions and the permanent obligations that arise from a model of one's own.
+the methods, the conditions and the permanent obligations that arise from a model of one's own. Figure 4.5 shows the way from confirmed examples to an adapted model and back.
 
 ![Figure 4.5 — From confirmed examples to an adapted model and back](../../assets/diagrams/rendered/ch04-tuning.png){#fig-4-5 width="100%"}
 
@@ -774,7 +774,7 @@ comparison thus measured the models and not the search.
 **Outcome.** The fourth option was chosen. A small classifier recognizes the topic. Questions about
 food safety go to the medium model, and all others to the small one. A specialized reranker sorts
 the passages. The large model remained in use as a judge for the evaluation, since it runs there
-only once a night.
+only once a night. Figure 4.6 shows three tasks, three sizes of model and one judge.
 
 ![Figure 4.6 — Three tasks, three sizes of model and one judge](../../assets/diagrams/rendered/ch04-retailer-models.png){#fig-4-6 width="100%"}
 

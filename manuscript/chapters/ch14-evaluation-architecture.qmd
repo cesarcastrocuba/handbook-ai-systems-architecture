@@ -32,7 +32,7 @@ only useful if it falls when users are served worse.
 ## 14.1 What to Evaluate and When {#sec-what-to-evaluate}
 
 "Is the system good?" is too large a question for one test. This section divides it by level, by
-moment and by risk.
+moment and by risk. Figure 14.1 shows three levels of evaluation before the release, and one loop back from operation.
 
 ![Figure 14.1 — Three levels of evaluation before the release, and one loop back from operation](../../assets/diagrams/rendered/ch14-levels.png){#fig-14-1 width="100%"}
 
@@ -173,7 +173,7 @@ Choose where the effort for evaluation goes first.
 ## 14.2 Reference Datasets {#sec-reference-datasets}
 
 The set of cases is the most valuable part of the evaluation. Models and instructions change, and
-the cases remain. This section shows how a set is created and kept alive.
+the cases remain. This section shows how a set is created and kept alive. Figure 14.2 shows that cases come from four sources and leave the set when they expire.
 
 ![Figure 14.2 — Cases come from four sources and leave the set when they expire](../../assets/diagrams/rendered/ch14-dataset.png){#fig-14-2 width="100%"}
 
@@ -313,6 +313,8 @@ the most reliable, and ends with the judge that needs a test itself.
 At software level, the *AI Software Engineering Handbook* covers evaluations written as tests in
 {AIE:10.3}.
 
+Figure 14.3 shows that the cheapest reliable instrument comes first.
+
 ![Figure 14.3 — The cheapest reliable instrument comes first](../../assets/diagrams/rendered/ch14-metrics.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Checks by Code
@@ -448,7 +450,7 @@ Choose the instrument for a criterion.
 ## 14.4 Human Evaluation {#sec-human-evaluation}
 
 People are the measure of the measures. Their work must be organized as carefully as that of the
-machine, because people also err, tire and disagree.
+machine, because people also err, tire and disagree. Figure 14.4 shows that human judgement calibrates the automated one.
 
 ![Figure 14.4 — Human judgement calibrates the automated one](../../assets/diagrams/rendered/ch14-human.png){#fig-14-4 width="100%"}
 
@@ -585,7 +587,7 @@ the path of a change into operation.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers stage gates from experiment to
 scale in {AIG:6.3}. At software level, the *AI Software Engineering Handbook* covers the evaluation
-gate in continuous integration in {AIE:10.4}.
+gate in continuous integration in {AIE:10.4}. Figure 14.5 shows that a change passes gates of increasing cost.
 
 ![Figure 14.5 — A change passes gates of increasing cost](../../assets/diagrams/rendered/ch14-gates.png){#fig-14-5 width="100%"}
 
@@ -744,7 +746,7 @@ contribute one day a week in total.
 no answer in the manual. Code checks source, language, allergens and format. A model judge gave each
 answer a mark from one to five for "helpful, correct and complete". Before its introduction, two
 specialists assessed 150 answers. In 91% of the cases, the judge had agreed with them on whether an
-answer was acceptable. Below an average of 3.8, a change was stopped.
+answer was acceptable. Below an average of 3.8, a change was stopped. Figure 14.6 shows the evaluation suite of the store assistant after the correction.
 
 ![Figure 14.6 — The evaluation suite of the store assistant after the correction](../../assets/diagrams/rendered/ch14-retailer-suite.png){#fig-14-6 width="100%"}
 

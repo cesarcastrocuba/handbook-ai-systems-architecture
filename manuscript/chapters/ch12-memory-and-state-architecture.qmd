@@ -33,7 +33,7 @@ Facts that are already in a leading system are never remembered but looked up.
 ## 12.1 Kinds of Memory {#sec-kinds-memory}
 
 The word "memory" covers very different things. This section arranges them by purpose, duration and
-owner.
+owner. Figure 12.1 shows four kinds of memory with different rules.
 
 ![Figure 12.1 — Four kinds of memory with different rules](../../assets/diagrams/rendered/ch12-kinds.png){#fig-12-1 width="100%"}
 
@@ -165,7 +165,7 @@ The state of the current work is the most frequent and least problematic kind of
 section shows how it is kept reliable.
 
 At software level, the *AI Software Engineering Handbook* covers state, checkpoints and resumption
-in the runtime in {AIE:8.2}.
+in the runtime in {AIE:8.2}. Figure 12.2 shows that state lives in the application and survives the call.
 
 ![Figure 12.2 — State lives in the application and survives the call](../../assets/diagrams/rendered/ch12-state.png){#fig-12-2 width="100%"}
 
@@ -286,7 +286,7 @@ Choose where the state of long tasks is kept.
 ## 12.3 Long-Term Memory Stores {#sec-long-term-stores}
 
 If something is to be remembered beyond a case, it needs a suitable place. This section compares the
-forms of storage.
+forms of storage. Figure 12.3 shows a memory service in front of the store.
 
 ![Figure 12.3 — A memory service in front of the store](../../assets/diagrams/rendered/ch12-store.png){#fig-12-3 width="100%"}
 
@@ -434,7 +434,7 @@ Choose the form in which lasting information is stored.
 
 ## 12.4 Writing, Recalling and Forgetting {#sec-writing-recalling-forgetting}
 
-Memory is not a store but an activity. This section describes the rules for its three movements.
+Memory is not a store but an activity. This section describes the rules for its three movements. Figure 12.4 shows that what is remembered must pass a gate and has an end.
 
 ![Figure 12.4 — What is remembered must pass a gate and has an end](../../assets/diagrams/rendered/ch12-lifecycle.png){#fig-12-4 width="100%"}
 
@@ -564,7 +564,7 @@ Determine who decides on what is remembered.
 
 ## 12.5 Privacy and Poisoning of Memory {#sec-memory-privacy-poisoning}
 
-A memory can violate people, and it can be misused against them. This section treats both dangers.
+A memory can violate people, and it can be misused against them. This section treats both dangers. Figure 12.5 shows what must not enter, and how harm is limited.
 
 ![Figure 12.5 — What must not enter, and how harm is limited](../../assets/diagrams/rendered/ch12-protection.png){#fig-12-5 width="100%"}
 
@@ -719,7 +719,7 @@ and "substitute wanted or not" were proposed later by the service centre, and pr
 types of product by the team for substitutes. Each passed the check of Section 12.1.2. The assistant
 asks before it writes the first time. Language and form of address became fields of the customer
 account, so the assistant reads them there. A page in the account shows all fields with their
-origin.
+origin. Figure 12.6 shows six fields, a question before writing and one place to see them all.
 
 ![Figure 12.6 — Six fields, a question before writing and one place to see them all](../../assets/diagrams/rendered/ch12-retailer-memory.png){#fig-12-6 width="100%"}
 

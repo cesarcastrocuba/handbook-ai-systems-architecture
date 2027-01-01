@@ -38,6 +38,8 @@ so that a model uses it correctly.
 At software level, the *AI Software Engineering Handbook* covers designing tools for models in
 {AIE:7.3}.
 
+Figure 8.1 shows that the model proposes and the application checks and executes.
+
 ![Figure 8.1 — The model proposes, the application checks and executes](../../assets/diagrams/rendered/ch08-tool-call.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 How a Tool Call Works
@@ -205,7 +207,7 @@ If each application connects each system in its own way, many connections arise.
 describes the standard that has established itself for this purpose, and its limits.
 
 At software level, the *AI Software Engineering Handbook* covers the structure, identity and
-operation of an MCP server in {AIE:7.4}.
+operation of an MCP server in {AIE:7.4}. Figure 8.2 shows one protocol between many applications and many systems.
 
 ![Figure 8.2 — One protocol between many applications and many systems](../../assets/diagrams/rendered/ch08-mcp.png){#fig-8-2 width="100%"}
 
@@ -389,7 +391,7 @@ As soon as several assistants use several servers, somebody needs an overview. T
 describes the central place for access, rules and knowledge about tools.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the model gateway, the model
-catalogue and routing as a platform service in {AIG:16.2}.
+catalogue and routing as a platform service in {AIG:16.2}. Figure 8.3 shows that a gateway knows who is calling, what is allowed and what happened.
 
 ![Figure 8.3 — A gateway knows who is calling, what is allowed and what happened](../../assets/diagrams/rendered/ch08-gateway.png){#fig-8-3 width="100%"}
 
@@ -522,7 +524,7 @@ The most important data lie in systems that are older than the AI application an
 This section shows how they are used without endangering them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the integration of AI with the
-enterprise landscape in {AIG:15.3}.
+enterprise landscape in {AIG:15.3}. Figure 8.4 shows protection for the system and reliability for the assistant.
 
 ![Figure 8.4 — Protection for the system, reliability for the assistant](../../assets/diagrams/rendered/ch08-records.png){#fig-8-4 width="100%"}
 
@@ -683,7 +685,7 @@ Not everything happens within a conversation. This section treats actions that t
 repeated or fail halfway.
 
 At software level, the *AI Software Engineering Handbook* covers idempotency keys, limited
-repetition and compensation in code in {AIE:8.4}.
+repetition and compensation in code in {AIE:8.4}. Figure 8.5 shows that a repeated request finds the first result.
 
 ![Figure 8.5 — A repeated request finds the first result](../../assets/diagrams/rendered/ch08-idempotency.png){#fig-8-5 width="100%"}
 
@@ -841,6 +843,8 @@ offers one reading tool. The table shows the tools with their protection.
 | Refund up to 20 euros | Irreversible | Limit per payment, totals per day and hour |
 
 : Tools of the order assistant with their effect and protection
+
+Figure 8.6 shows seven tools, two servers and one place for control.
 
 ![Figure 8.6 — Seven tools, two servers and one place for control](../../assets/diagrams/rendered/ch08-retailer-connection.png){#fig-8-6 width="100%"}
 

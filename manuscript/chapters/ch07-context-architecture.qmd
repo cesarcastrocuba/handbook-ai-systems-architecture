@@ -33,7 +33,7 @@ parts. What is not needed for this step does not belong in it.
 ## 7.1 The Context Window as a Budget {#sec-context-budget}
 
 Windows have become very large. This section shows why space is nevertheless scarce, and how it is
-divided.
+divided. Figure 7.1 shows that every part of the context has a source, a limit and an owner.
 
 ![Figure 7.1 — Every part of the context has a source, a limit and an owner](../../assets/diagrams/rendered/ch07-budget.png){#fig-7-1 width="100%"}
 
@@ -165,7 +165,7 @@ The fixed part of the context describes the desired behaviour. This section trea
 software, with structure, versions and owners.
 
 At software level, the *AI Software Engineering Handbook* covers the structure and modularity of
-prompts as code in {AIE:6.2}.
+prompts as code in {AIE:6.2}. Figure 7.2 shows that instructions are built from parts with different owners.
 
 ![Figure 7.2 — Instructions are built from parts with different owners](../../assets/diagrams/rendered/ch07-instructions.png){#fig-7-2 width="100%"}
 
@@ -298,7 +298,7 @@ The variable part decides whether the model can answer this question. This secti
 information is loaded, in which order it stands and how it is marked.
 
 At software level, the *AI Software Engineering Handbook* covers assembling context in code with a
-typed builder in {AIE:6.3}.
+typed builder in {AIE:6.3}. Figure 7.3 shows stable parts first and the question last.
 
 ![Figure 7.3 — Stable parts first, the question last](../../assets/diagrams/rendered/ch07-order.png){#fig-7-3 width="100%"}
 
@@ -454,7 +454,7 @@ Decide who selects the context.
 ## 7.4 Compaction and Long Tasks {#sec-compaction-long-tasks}
 
 Conversations and tasks grow beyond any budget. This section shows how a system forgets the right
-things.
+things. Figure 7.4 shows that the working context stays small while the record stays complete.
 
 ![Figure 7.4 — The working context stays small, the record stays complete](../../assets/diagrams/rendered/ch07-compaction.png){#fig-7-4 width="100%"}
 
@@ -571,7 +571,7 @@ Choose how a long history is handled.
 ## 7.5 Context Quality and Failure Modes {#sec-context-failure-modes}
 
 A context can be complete and still wrong. This section names the typical defects and shows how they
-are found.
+are found. Figure 7.5 shows five defects of a context and their remedy.
 
 ![Figure 7.5 — Five defects of a context and their remedy](../../assets/diagrams/rendered/ch07-failures.png){#fig-7-5 width="100%"}
 
@@ -718,6 +718,8 @@ rejects contexts that exceed a limit.
 | Answer | 500 | Store operations |
 
 : Context budget of the assistant by part
+
+Figure 7.6 shows the budget and the boundary between two employees.
 
 ![Figure 7.6 — The budget and the boundary between two employees](../../assets/diagrams/rendered/ch07-retailer-context.png){#fig-7-6 width="100%"}
 

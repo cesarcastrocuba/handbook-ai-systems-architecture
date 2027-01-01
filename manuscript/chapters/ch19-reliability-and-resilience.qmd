@@ -32,7 +32,7 @@ been tested for actions. Keep the state of every task in your own hands.
 ## 19.1 Failure Modes of AI Systems {#sec-failure-modes}
 
 Before protection comes the list of what can go wrong. This section extends the usual list by the
-failures that are typical of models.
+failures that are typical of models. Figure 19.1 shows that loud failures stop the system, and silent ones let it continue.
 
 ![Figure 19.1 — Loud failures stop the system, and silent ones let it continue](../../assets/diagrams/rendered/ch19-modes.png){#fig-19-1 width="100%"}
 
@@ -183,7 +183,7 @@ and continues to work.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the criticality of a use and the
 levels of fallback in {AIG:7.5}. At software level, the *AI Software Engineering Handbook* covers
-circuit breakers and fallback in the component in {AIE:9.3.3}.
+circuit breakers and fallback in the component in {AIE:9.3.3}. Figure 19.2 shows three ways to continue, of which one needs no model.
 
 ![Figure 19.2 — Three ways to continue, of which one needs no model](../../assets/diagrams/rendered/ch19-fallback.png){#fig-19-2 width="100%"}
 
@@ -319,7 +319,7 @@ Choose how a second model is kept ready.
 ## 19.3 Drift and Silent Degradation {#sec-drift-silent-degradation}
 
 Systems with models age even if nobody touches them. This section names the causes and shows how the
-decline is noticed early.
+decline is noticed early. Figure 19.3 shows that fixed questions show changes in the system, and samples show changes in the world.
 
 ![Figure 19.3 — Fixed questions show changes in the system, and samples show changes in the world](../../assets/diagrams/rendered/ch19-drift.png){#fig-19-3 width="100%"}
 
@@ -456,7 +456,7 @@ Choose how a changed model version is handled.
 ## 19.4 Service Levels for Probabilistic Systems {#sec-service-levels-probabilistic}
 
 What can be promised if results are right in 94% of cases? This section transfers the established
-method of service levels to quality.
+method of service levels to quality. Figure 19.4 shows two budgets for errors: one for failures and one for wrong results.
 
 ![Figure 19.4 — Two budgets for errors: one for failures and one for wrong results](../../assets/diagrams/rendered/ch19-levels.png){#fig-19-4 width="100%"}
 
@@ -597,7 +597,7 @@ Choose what is agreed with the users of a system.
 ## 19.5 Recovery of Long-Running Tasks {#sec-recovery-long-tasks}
 
 An agent that works for an hour will be interrupted at some time. This section ensures that work
-continues, once and only once.
+continues, once and only once. Figure 19.5 shows that after an interruption, the state decides what is repeated.
 
 ![Figure 19.5 — After an interruption, the state decides what is repeated](../../assets/diagrams/rendered/ch19-recovery.png){#fig-19-5 width="100%"}
 
@@ -746,7 +746,7 @@ before. The team had seven weeks.
 was exceeded twice, it switched to the second provider within 40 seconds. The instruction was
 adapted to the second model. The evaluation with 600 cases showed 92%, compared with 94% for the
 first. The exercise in June went smoothly: the first provider was blocked for 15 minutes, and the
-answers continued.
+answers continued. Figure 19.6 shows the path of the returns agent during an outage, after the correction.
 
 ![Figure 19.6 — The path of the returns agent during an outage, after the correction](../../assets/diagrams/rendered/ch19-retailer-outage.png){#fig-19-6 width="100%"}
 

@@ -34,7 +34,7 @@ earned step by step, with evidence, and can be withdrawn at any time.
 ## 10.1 Workflows and Agents {#sec-workflows-agents}
 
 The two words are often mixed. This section separates them, since they lead to different systems
-with different properties.
+with different properties. Figure 10.1 shows the question of who decides on the next step.
 
 ![Figure 10.1 — Who decides on the next step?](../../assets/diagrams/rendered/ch10-spectrum.png){#fig-10-1 width="100%"}
 
@@ -277,7 +277,7 @@ describes a harness as guides and sensors. This handbook treats the harness as t
 
 The layers add up. A graph node still needs a good prompt and the right context, and a loop can sit
 inside a graph. The sequence is not a ladder on which the last step is always best. Many tasks end at
-the prompt or at the context, and each further layer adds cost, latency and things that can fail.
+the prompt or at the context, and each further layer adds cost, latency and things that can fail. Figure 10.2 shows that each layer keeps the ones before, and that the harness frames loops and graphs.
 
 ![Figure 10.2 — Each layer keeps the ones before; the harness frames loops and graphs](../../assets/diagrams/rendered/ch10-prompt-to-graph.png){#fig-10-2 width="100%"}
 
@@ -328,6 +328,8 @@ how it copes with errors.
 
 At software level, the *AI Software Engineering Handbook* covers the agent loop in code in
 {AIE:8.1}.
+
+Figure 10.3 shows that the model proposes and the frame decides whether to continue.
 
 ![Figure 10.3 — The model proposes, the frame decides whether to continue](../../assets/diagrams/rendered/ch10-loop.png){#fig-10-3 width="100%"}
 
@@ -459,7 +461,7 @@ Determine how the end of a task is recognized.
 ## 10.3 Planning and Decomposition {#sec-planning-decomposition}
 
 Longer tasks need more than a look at the next step. This section describes how agents plan and how
-a plan becomes a means of control.
+a plan becomes a means of control. Figure 10.4 shows a plan that is checked before and adapted during the work.
 
 ![Figure 10.4 — A plan that is checked before and adapted during the work](../../assets/diagrams/rendered/ch10-planning.png){#fig-10-4 width="100%"}
 
@@ -580,7 +582,7 @@ How much may an agent do alone? This section turns the question into levels, lim
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the levels of machine authority
 and the criteria for assigning them in {AIG:7.2}. At software level, the *AI Software Engineering
-Handbook* covers least privilege per step and isolated execution in the runtime in {AIE:8.3}.
+Handbook* covers least privilege per step and isolated execution in the runtime in {AIE:8.3}. Figure 10.5 shows that autonomy rises with evidence and falls with an incident.
 
 ![Figure 10.5 — Autonomy rises with evidence and falls with an incident](../../assets/diagrams/rendered/ch10-autonomy.png){#fig-10-5 width="100%"}
 
@@ -712,7 +714,7 @@ Choose how an action is released to the agent.
 ## 10.5 When Not to Use an Agent {#sec-when-not-agent}
 
 The best decision about an agent is sometimes to do without one. This section provides criteria and
-simpler alternatives.
+simpler alternatives. Figure 10.6 shows five questions before building an agent.
 
 ![Figure 10.6 — Five questions before building an agent](../../assets/diagrams/rendered/ch10-questions.png){#fig-10-6 width="100%"}
 
@@ -866,6 +868,8 @@ that prepare an action. The table shows its mandate.
 | Block account, change address | None | Not available as a tool |
 
 : Mandate of the returns agent: actions, levels and limits
+
+Figure 10.7 shows the free step within a fixed process.
 
 ![Figure 10.7 — The free step within a fixed process](../../assets/diagrams/rendered/ch10-retailer-agent.png){#fig-10-7 width="100%"}
 
