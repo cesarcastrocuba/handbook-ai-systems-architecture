@@ -6,12 +6,12 @@
 | Subtitle | From Use Case to Operation |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.9.2 |
+| Version | 1.10.0 |
 | Status | Released |
-| Date | December 2026 |
+| Date | January 2027 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The AI Systems Architect Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The AI Systems Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture trilogy, the security trilogy and the sibling AI books, *Enterprise AI Governance Handbook* and *AI Software Engineering Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least every six months, and whenever a referenced law, standard or framework publishes a new version |
 
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.10.0 | January 2027 | Figures and study edition: the 139 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text), 72 wide figures are laid out top to bottom, and Figures 7.6, 10.7, 13.6, 20.2 and 20.6 show only numbers that their text gives. Every chapter table is numbered and titled, and the tables of market examples are dated in their titles. Appendix E (patterns and anti-patterns) is generated from the chapters. Each chapter's reference card fills a full page. Learning inside the book: Appendix I, Answers to the Review Questions (one short answer per review question, each restating the section it cites), a "Practice this chapter" box after each chapter's Review Questions and a "Study this book" section. Every release file carries a GitHub attestation of its origin (see Authenticity of This Edition) (toolkit 0.54.0). |
 | 1.9.2 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. Section 16.6 states the effort plainly and Section 9.6 says the 40 acquired stores came in the last rollout step. |
 | 1.9.1 | December 2026 | Corrections after the review of December 2026: Chapter 22 adds the fundamental rights impact assessment (Article 27, ISO/IEC 42005), the presumption of conformity of EN 18286 and the limit of Article 43(4); Chapter 12 adds state kept at the model provider and a store for statements with time; Chapter 1 limits the legal duty of documentation to high-risk use. The retailer has 220 stores (180 own and 40 acquired) throughout, and six figures now match their text. |
 | 1.9.0 | December 2026 | Shared library: the references, the further reading and the glossary are generated from the shared records of the handbook library, and the standards, laws and market products named in the text are linked to those records. Every chapter was reviewed: Chapter 2 states the share as three fifths (71 of 120), the example in Section 12.1 is reworded so that its numbers agree, Appendix A covers all 23 chapters and Appendix G names standards by their full names (toolkit 0.53.0). |
