@@ -32,7 +32,7 @@ overall result one owner, and check it against something outside the group.
 
 ## 11.1 Reasons to Use Several Agents {#sec-reasons-several-agents}
 
-Dividing costs coordination. This section examines which reasons justify this price. Figure 11.1 shows good reasons for dividing, and the price.
+Dividing costs coordination. This section examines which reasons justify this price. Figure 11.1 shows that one measured agent comes first, that four good reasons can justify dividing it, and that every division has a price in tokens, transitions and coordination.
 
 ![Figure 11.1 — Good reasons for dividing and the price](../../assets/diagrams/rendered/ch11-reasons.png){#fig-11-1 width="100%"}
 
@@ -164,7 +164,7 @@ Decide whether a task is divided among several agents.
 Whoever divides has to decide who talks to whom. This section compares the usual arrangements.
 
 At software level, the *AI Software Engineering Handbook* covers specialized agent roles in
-development workflows in {AIE:20.2}. Figure 11.2 shows four arrangements, one of them recommended as the beginning.
+development workflows in {AIE:20.2}. Figure 11.2 shows the four arrangements with the case each suits, and that an orchestrator with workers is the recommended start.
 
 ![Figure 11.2 — Four arrangements, one of them recommended as the beginning](../../assets/diagrams/rendered/ch11-topologies.png){#fig-11-2 width="100%"}
 
@@ -357,7 +357,7 @@ When agents of different origin cooperate, they need a common language. This sec
 messages, protocols and the trust between the parties.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the interoperability standards
-for agents in {AIG:19.4}. Figure 11.3 shows an agent as a service with a card, tasks and results.
+for agents in {AIG:19.4}. Figure 11.3 shows that the own agent treats the other agent as an opaque service, and checks its result against internal data within a mandate and a contract.
 
 ![Figure 11.3 — An agent as a service with a card, tasks and results](../../assets/diagrams/rendered/ch11-a2a.png){#fig-11-3 width="100%"}
 
@@ -488,7 +488,7 @@ Determine how two agents are connected.
 ## 11.4 Shared State and Coordination {#sec-shared-state}
 
 Several agents working on the same matter need a common view. This section shows how it is created
-without them disturbing each other. Figure 11.4 shows a common record instead of many conversations.
+without them disturbing each other. Figure 11.4 shows the agents writing to one common record that code checks, so a person sees one page instead of many conversations.
 
 ![Figure 11.4 — A common record instead of many conversations](../../assets/diagrams/rendered/ch11-state.png){#fig-11-4 width="100%"}
 
@@ -610,7 +610,7 @@ Groups fail differently from individuals. This section names the typical ways an
 countermeasures.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the supervision of a population
-of agents in {AIG:19.5}. Figure 11.5 shows three origins of failure and one common remedy.
+of agents in {AIG:19.5}. Figure 11.5 shows that failures come from design, cooperation or verification and grow at each transition, and that the remedy is fewer transitions with evidence and one owner.
 
 ![Figure 11.5 — Three origins of failure and one common remedy](../../assets/diagrams/rendered/ch11-failures.png){#fig-11-5 width="100%"}
 
@@ -759,7 +759,7 @@ coordinator. The architect had this variant compared with two others, with 400 r
 **Outcome.** The third variant was chosen. A small model assigns the query to one of four areas. The
 agent then receives the instruction and the tools of this area. For the 12% of queries that concern
 several areas, code starts two or three in parallel. An agent then writes the common answer from
-their structured results. Each area owns its instruction, tools and cases. Figure 11.6 shows routing for the normal case, parallel work for the exception.
+their structured results. Each area owns its instruction, tools and cases. Figure 11.6 shows that 88% of the 1,400 weekly queries go to one agent, while 12% are split by code between agents, with money matters released by an employee.
 
 ![Figure 11.6 — Routing for the normal case, parallel work for the exception](../../assets/diagrams/rendered/ch11-retailer-suppliers.png){#fig-11-6 width="100%"}
 

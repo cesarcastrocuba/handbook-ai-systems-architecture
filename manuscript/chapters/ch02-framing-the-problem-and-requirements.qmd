@@ -36,7 +36,7 @@ The portfolio decides that a use is worth trying. It does not decide what the sy
 section turns the intention into a goal that limits the work and connects it with a result.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the one-page description of a
-use and the cost of its errors in {AIG:5.2}. Figure 2.1 shows the way from the business goal down to the measure of a model.
+use and the cost of its errors in {AIG:5.2}. Figure 2.1 shows that each level needs the one below, from fewer calls to regional offices down to finding the right passage, and that each step is a hypothesis tested with real use.
 
 ![Figure 2.1 — From the business goal down to the measure of a model](../../assets/diagrams/rendered/ch02-goal-chain.png){#fig-2-1 width="100%"}
 
@@ -166,7 +166,7 @@ Choose how the goal is limited at the beginning.
 
 Two systems with the same accuracy can be excellent and unacceptable. The difference lies in who
 uses them, under which conditions, and in what an error costs. This section examines these three
-questions. Figure 2.2 shows that the cost of each error determines the threshold and the path.
+questions. Figure 2.2 shows that the cost of each error sets the threshold, which sends a result to automatic action, to a person or away from the system, while unacceptable errors are blocked outside the model.
 
 ![Figure 2.2 — The cost of each error determines the threshold and the path](../../assets/diagrams/rendered/ch02-error-cost.png){#fig-2-2 width="100%"}
 
@@ -298,7 +298,7 @@ form. This section shows how behaviour, qualities, limits and evidence are descr
 design can answer them.
 
 At software level, the *AI Software Engineering Handbook* covers specifications that agents can use
-in {AIE:12.3}. Figure 2.3 shows four types of requirements and where each one is tested.
+in {AIE:12.3}. Figure 2.3 shows that each of the four types of requirement has its own test, from evaluation cases for behaviour to attempts to break the limits.
 
 ![Figure 2.3 — Four types of requirements and where each one is tested](../../assets/diagrams/rendered/ch02-requirements.png){#fig-2-3 width="100%"}
 
@@ -426,7 +426,7 @@ Choose how detailed the requirements are before the first experiment.
 
 When is a system that sometimes errs good enough? The answer cannot be left to the mood on the day
 of release. This section shows how acceptance criteria are written that business, developers and
-assurance can apply in the same way. Figure 2.4 shows the way from cases and thresholds to a decision agreed in advance.
+assurance can apply in the same way. Figure 2.4 shows that the release rule is signed before the test, and that one weak group leads to a smaller scope rather than to a failed release.
 
 ![Figure 2.4 — From cases and thresholds to a decision agreed in advance](../../assets/diagrams/rendered/ch02-acceptance.png){#fig-2-4 width="100%"}
 
@@ -553,7 +553,7 @@ lies the question of whether the task can be solved at all. This section shows h
 early and cheaply.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers data, platform, skill and
-control readiness across the enterprise in {AIG:3.3}. Figure 2.5 shows that constraints and assumptions are tested before the design is fixed.
+control readiness across the enterprise in {AIG:3.3}. Figure 2.5 shows the two tests of the most doubtful step, first with ideal context and then with real context, before any money goes into the design.
 
 ![Figure 2.5 — Constraints and assumptions are tested before the design is fixed](../../assets/diagrams/rendered/ch02-feasibility.png){#fig-2-5 width="100%"}
 
@@ -699,7 +699,7 @@ The error costs were estimated with managers from the stores, food safety and fi
 Three limits were set in addition. Allergens are answered only from the product database. An answer
 without a source is not shown. A blocked topic disappears from all devices within ten minutes. Six
 quality scenarios followed, the most important being the freshness of 60 minutes after a change in
-the manual. Figure 2.6 shows requirements of the store assistant, derived from the task and its errors.
+the manual. Figure 2.6 shows that four days in stores produced 240 cases and a 91% baseline, and that the thresholds differ by topic, with food safety at 97%.
 
 ![Figure 2.6 — Requirements of the store assistant, derived from the task and its errors](../../assets/diagrams/rendered/ch02-retailer-requirements.png){#fig-2-6 width="100%"}
 

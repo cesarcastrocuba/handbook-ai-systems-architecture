@@ -32,7 +32,7 @@ the same, and prove it.
 ## 17.1 Latency Budgets for AI Systems {#sec-latency-budgets}
 
 How fast is fast enough? This section translates the expectation of users into limits for each
-component. Figure 17.1 shows that the time budget is divided among the steps before the first word.
+component. Figure 17.1 shows how the two seconds before the first word are divided among the steps, and that the check of the first sentence runs while the person starts reading.
 
 ![Figure 17.1 — The time budget is divided among the steps before the first word](../../assets/diagrams/rendered/ch17-budget.png){#fig-17-1 width="100%"}
 
@@ -179,7 +179,7 @@ Three old means against waiting work with models as well, though each has a trap
 explains the means and the traps.
 
 At software level, the *AI Software Engineering Handbook* covers latency and streaming tactics in
-code in {AIE:9.1}. Figure 17.2 shows that a stored answer is used only if everything that determines it is the same.
+code in {AIE:9.1}. Figure 17.2 shows that a stored answer is used only when all six fields are known and equal, that personal answers are never stored, and that hits are sampled.
 
 ![Figure 17.2 — A stored answer is used only if everything that determines it is the same](../../assets/diagrams/rendered/ch17-cache.png){#fig-17-2 width="100%"}
 
@@ -315,7 +315,7 @@ Choose how repeated questions are answered.
 ## 17.3 Routing and Model Cascades {#sec-routing-cascades}
 
 Not every question needs the best model. This section shows how requests find a suitable one, and
-what it costs to be wrong. Figure 17.3 shows the choice between routing before the call and examining after it.
+what it costs to be wrong. Figure 17.3 shows the router that sends a request to a template, a small model or a large model, and the 1% processed by both paths to check the routing.
 
 ![Figure 17.3 — Route before the call, or examine after it](../../assets/diagrams/rendered/ch17-routing.png){#fig-17-3 width="100%"}
 
@@ -450,7 +450,7 @@ Choose how requests are distributed among models.
 ## 17.4 Capacity, Quotas and Rate Limits {#sec-capacity-quotas}
 
 Behind every model interface stands limited hardware, shared with others. This section plans for the
-day when everybody comes at once. Figure 17.4 shows that under load, priority decides, and not the order of arrival.
+day when everybody comes at once. Figure 17.4 shows four classes of demand, with critical work keeping its own share and accompanying work switched off first when the queue is full.
 
 ![Figure 17.4 — Under load, priority decides, and not the order of arrival](../../assets/diagrams/rendered/ch17-capacity.png){#fig-17-4 width="100%"}
 
@@ -582,7 +582,7 @@ Choose how capacity is obtained from a provider.
 ## 17.5 Serving Your Own Models {#sec-serving-own-models}
 
 Some enterprises operate models themselves. This section explains what then becomes their task, and
-when it is worthwhile. Figure 17.5 shows that own operation has four parts, and the model is only one of them.
+when it is worthwhile. Figure 17.5 shows that the model is one of four parts of own operation, and that a week of measured use decides between own operation and a provider.
 
 ![Figure 17.5 — Own operation has four parts, and the model is only one of them](../../assets/diagrams/rendered/ch17-serving.png){#fig-17-5 width="100%"}
 
@@ -745,7 +745,7 @@ no more than 10%.
 : Time budget per step for the first response
 
 The shares come from requests near the 95% value, since percentiles of single steps cannot simply be
-added. Figure 17.6 shows the path to the first word after the revision, with the corrected cache.
+added. Figure 17.6 shows the revised path, in which 11 topics are answered from systems of record and the exact cache is used only when all fields are known.
 
 ![Figure 17.6 — The path to the first word after the revision, with the corrected cache](../../assets/diagrams/rendered/ch17-retailer-response.png){#fig-17-6 width="100%"}
 

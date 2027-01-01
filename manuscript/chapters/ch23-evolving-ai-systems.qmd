@@ -36,7 +36,7 @@ project into a procedure.
 At enterprise level, the *Enterprise AI Governance Handbook* covers the multi-provider strategy and
 what is portable between providers in {AIG:16.4}. It also covers the calendar of model and platform
 change and the renewal procedure in {AIG:23.3} of the *Enterprise AI Governance Handbook*. At software level, the *AI Software Engineering
-Handbook* covers localizing what depends on the model and the course of a model change in {AIE:9.4}. Figure 23.1 shows that a replacement begins with the calendar and ends with the removal of old habits.
+Handbook* covers localizing what depends on the model and the course of a model change in {AIE:9.4}. Figure 23.1 shows a replacement starting 180 days before the end date, comparing models in pairs by segment, and ending with a clean-up of old habits.
 
 ![Figure 23.1 — A replacement begins with the calendar and ends with the removal of old habits](../../assets/diagrams/rendered/ch23-replacement.png){#fig-23-1 width="100%"}
 
@@ -178,7 +178,7 @@ shows its forms in AI systems, where it often does not lie in the code.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers exceptions, waivers and AI debt
 in {AIG:20.4}. At software level, the *AI Software Engineering Handbook* covers duplication, dead
-code and debt from generated code in {AIE:17.3}. Figure 23.2 shows that debt collects around the model, in places without an owner.
+code and debt from generated code in {AIE:17.3}. Figure 23.2 shows the five places where debt collects around the model, how it slows every change, and the fifth of capacity reserved to pay it down.
 
 ![Figure 23.2 — Debt collects around the model, in places without an owner](../../assets/diagrams/rendered/ch23-debt.png){#fig-23-2 width="100%"}
 
@@ -313,7 +313,7 @@ Choose how to deal with a debt that has been found.
 ## 23.3 Continuous Improvement Loops {#sec-continuous-improvement}
 
 Operation supplies more ideas than any workshop. This section describes how observations become
-improvements that can be proved. Figure 23.3 shows one loop with four stations and one common measure.
+improvements that can be proved. Figure 23.3 shows the loop of observing, choosing, changing one thing and checking, and that it stops when little is gained.
 
 ![Figure 23.3 — One loop with four stations and one common measure](../../assets/diagrams/rendered/ch23-loop.png){#fig-23-3 width="100%"}
 
@@ -451,7 +451,7 @@ Systems are introduced with a celebration and forgotten in silence. This section
 that frees people, data and money.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers stop signals and the retirement
-of uses in the portfolio in {AIG:6.5}. Figure 23.4 shows that retirement is a process with an order, and people come first.
+of uses in the portfolio in {AIG:6.5}. Figure 23.4 shows retirement in order: find the users and hand over their work first, then withdraw rights, delete copies and keep the records for their period.
 
 ![Figure 23.4 — Retirement is a process with an order, and people come first](../../assets/diagrams/rendered/ch23-retirement.png){#fig-23-4 width="100%"}
 
@@ -592,7 +592,7 @@ and asks in each case what a design made today should do.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers emerging directions for the
 enterprise and for regulation in {AIG:23.5}. At software level, the *AI Software Engineering
-Handbook* covers emerging directions in engineering with agents in {AIE:23.5}. Figure 23.5 shows that what changes quickly is encapsulated, and what remains is cultivated.
+Handbook* covers emerging directions in engineering with agents in {AIE:23.5}. Figure 23.5 shows models, frameworks and protocols changing in months or a few years behind one boundary, while sources, cases, contracts and people keep their value.
 
 ![Figure 23.5 — What changes quickly is encapsulated, and what remains is cultivated](../../assets/diagrams/rendered/ch23-directions.png){#fig-23-5 width="100%"}
 
@@ -735,7 +735,7 @@ evaluation with 1,100 cases, a pipeline and experience from two earlier changes.
 green. The shadow run found no errors in format or tools. The introduction followed the new path,
 with bundle, fixed groups and comparison with the previous week. After 16 days, all customers were
 on the new model. The change had been completed in 18 days, six weeks before the end date. Costs per
-conversation fell from 7.4 to 5.9 cents. Figure 23.6 shows the decision about a new model after the correction: by segment and by lost cases.
+conversation fell from 7.4 to 5.9 cents. Figure 23.6 shows that every segment needs at least 40 cases, that its owner decides on the list of lost cases, and that the old model stays until the end date.
 
 ![Figure 23.6 — The decision about a new model after the correction: by segment and by lost cases](../../assets/diagrams/rendered/ch23-retailer-change.png){#fig-23-6 width="100%"}
 

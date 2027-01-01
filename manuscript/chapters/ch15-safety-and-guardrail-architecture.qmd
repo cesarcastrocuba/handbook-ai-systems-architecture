@@ -35,7 +35,7 @@ A guardrail without a harm in mind is a habit. This section derives requirements
 happen to whom.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the AI system impact assessment
-and its affected parties in {AIG:13.3}. Figure 15.1 shows the way from the harm to a requirement, a place and a proof.
+and its affected parties in {AIG:13.3}. Figure 15.1 shows that each harm becomes a requirement, that an ability that is not needed is removed, and that the rest is placed outside the model and proven.
 
 ![Figure 15.1 — From the harm to a requirement, a place and a proof](../../assets/diagrams/rendered/ch15-harms.png){#fig-15-1 width="100%"}
 
@@ -175,7 +175,7 @@ Guardrails around the text are the best-known kind. This section shows what they
 why their errors must be calculated beforehand.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the options for treating risk
-and the conditions for accepting it in {AIG:13.5}. Figure 15.2 shows checks around the model, from cheap to expensive.
+and the conditions for accepting it in {AIG:13.5}. Figure 15.2 shows cheap checks on input and output on either side of the model, and the five ways to treat a finding, from repair to block.
 
 ![Figure 15.2 — Checks around the model, from cheap to expensive](../../assets/diagrams/rendered/ch15-io.png){#fig-15-2 width="100%"}
 
@@ -320,7 +320,7 @@ Words can be corrected. Actions have effects. This section treats the most relia
 protection: the check immediately before the effect.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the written mandate of an agent
-and its off switch in {AIG:19.3}. Figure 15.3 shows that the model proposes and a check outside it decides.
+and its off switch in {AIG:19.3}. Figure 15.3 shows that a check outside the model permits, sends for approval or rejects every proposed action, and logs the rule and its version.
 
 ![Figure 15.3 — The model proposes, and a check outside it decides](../../assets/diagrams/rendered/ch15-action.png){#fig-15-3 width="100%"}
 
@@ -455,7 +455,7 @@ A safe system knows how to do less. This section describes the retreat in steps,
 return to work.
 
 At software level, the *AI Software Engineering Handbook* covers timeouts, circuit breakers and
-graceful degradation in code in {AIE:9.3}. Figure 15.4 shows levels of operation between full function and stop.
+graceful degradation in code in {AIE:9.3}. Figure 15.4 shows the five levels of operation from full to off, the event that lowers each one, and that the way back up goes in steps once the cause is known.
 
 ![Figure 15.4 — Levels of operation between full function and stop](../../assets/diagrams/rendered/ch15-degradation.png){#fig-15-4 width="100%"}
 
@@ -589,7 +589,7 @@ Choose what happens if a guardrail does not answer.
 ## 15.5 Testing Guardrails {#sec-testing-guardrails}
 
 A guardrail is a detector, and a detector has to be tested with things it should find and with
-things it should leave alone. This section covers both, together with the opponent who learns. Figure 15.5 shows two test sets, a silent start and a daily look at the blocked cases.
+things it should leave alone. This section covers both, together with the opponent who learns. Figure 15.5 shows that a guardrail is measured on dangerous and harmless look-alike cases, starts silently on real traffic and is enforced in steps.
 
 ![Figure 15.5 — Two test sets, a silent start and a daily look at the blocked cases](../../assets/diagrams/rendered/ch15-testing.png){#fig-15-5 width="100%"}
 
@@ -764,7 +764,7 @@ the previous months, the team had found around 40 of them that were clear attemp
 found something, the conversation ended with the sentence: "I'm sorry, I can't help with this
 request." In the test, the filter recognized 288 of 300 attacks, which is 96%. The supplier stated a
 false alarm rate of about 2%. There was no time for a silent start. The rule in the payment service
-remained in force. Figure 15.6 shows guardrails for refunds after the revision.
+remained in force. Figure 15.6 shows that a safety message goes to a person within 15 minutes, that the filter is only a signal, and that the payment service enforces the limits.
 
 ![Figure 15.6 — Guardrails for refunds after the revision](../../assets/diagrams/rendered/ch15-retailer-guardrails.png){#fig-15-6 width="100%"}
 

@@ -36,7 +36,7 @@ purchased part with unusual properties. This section draws the system around it,
 decides where its boundary lies.
 
 At software level, the *AI Software Engineering Handbook* covers software with models and software
-written by agents in {AIE:1.1}. Figure 1.1 shows the parts of an AI system and the people who use it.
+written by agents in {AIE:1.1}. Figure 1.1 shows that the people and their work sit inside the boundary of the system, and that controls run across all five parts rather than sitting in one of them.
 
 ![Figure 1.1 — The parts of an AI system and the people who use it](../../assets/diagrams/rendered/ch01-parts.png){#fig-1-1 width="100%"}
 
@@ -182,7 +182,7 @@ unreliable in a new way. It rarely fails visibly, and its errors look like corre
 section describes what follows for the design.
 
 At software level, the *AI Software Engineering Handbook* covers sources of variation and designing
-code for it in {AIE:2.2}. Figure 1.2 shows that three causes of variation lead to a distribution of answers.
+code for it in {AIE:2.2}. Figure 1.2 shows that sampling, retrieved context and changed versions each vary the answer, so the system checks every answer against a contract instead of trusting one run.
 
 ![Figure 1.2 — Three causes of variation lead to a distribution of answers](../../assets/diagrams/rendered/ch01-variation.png){#fig-1-2 width="100%"}
 
@@ -312,7 +312,7 @@ Choose what happens when an output violates its contract.
 
 An architecture is judged by qualities such as speed, security and changeability. All of them remain
 valid for AI systems, and several are added. This section orders them, so that a team can choose the
-few that will decide its design. Figure 1.3 shows that four groups of qualities decide whether the system is acceptable.
+few that will decide its design. Figure 1.3 shows that a system is acceptable only when all four groups hold at once, so high task quality cannot make up for a leak or a missing way to stop it.
 
 ![Figure 1.3 — Four groups of qualities decide whether the system is acceptable](../../assets/diagrams/rendered/ch01-qualities.png){#fig-1-3 width="100%"}
 
@@ -441,7 +441,7 @@ section describes the stages and what connects them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the enterprise lifecycle from
 idea to funded use and retirement in {AIG:1.5}. It also covers experiments with stop criteria agreed
-before the start in {AIG:5.5} of the *Enterprise AI Governance Handbook*. Figure 1.4 shows that evaluation cases connect all stages of the lifecycle.
+before the start in {AIG:5.5} of the *Enterprise AI Governance Handbook*. Figure 1.4 shows that the evaluation cases are not a stage of their own: they grow at every stage and connect framing with retirement.
 
 ![Figure 1.4 — Evaluation cases connect all stages of the lifecycle](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-4 width="100%"}
 
@@ -575,7 +575,7 @@ that stays small enough to remain current.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the layers and building blocks
 of the enterprise reference architecture in {AIG:15.1}. It also covers architecture reviews of AI
-systems and the questions that matter in {AIG:20.2} of the *Enterprise AI Governance Handbook*. Figure 1.5 shows six views, decisions with evidence and one card for everyone.
+systems and the questions that matter in {AIG:20.2} of the *Enterprise AI Governance Handbook*. Figure 1.5 shows that each reader's question leads to one of six views, that decisions are recorded with their evidence, and that the system card summarizes them for everyone.
 
 ![Figure 1.5 — Six views, decisions with evidence and one card for everyone](../../assets/diagrams/rendered/ch01-views.png){#fig-1-5 width="100%"}
 
@@ -737,7 +737,7 @@ the scope.
 : Scope decisions for the store knowledge assistant
 
 The leading qualities were chosen in the same workshop: no dangerous statement on food safety, a
-visible source for each answer, and a first reaction within three seconds. Figure 1.6 shows that the boundary of the store assistant includes people.
+visible source for each answer, and a first reaction within three seconds. Figure 1.6 shows that the boundary drawn around the store assistant includes employees, rule owners and the regional office, and not only the software.
 
 ![Figure 1.6 — The boundary of the store assistant includes people](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 

@@ -35,7 +35,7 @@ so that it explains and does not only prove that something happened.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers a shared evaluation service and
 observation in operation in {AIG:16.3}. At software level, the *AI Software Engineering Handbook*
-covers what each call records and traces across steps in code in {AIE:9.5}. Figure 21.1 shows one trace with nested steps, from the question to the effect.
+covers what each call records and traces across steps in code in {AIE:9.5}. Figure 21.1 shows one trace from request to effect, in which every step records what it received, what it passed on and what was cut.
 
 ![Figure 21.1 — One trace with nested steps, from the question to the effect](../../assets/diagrams/rendered/ch21-trace.png){#fig-21-1 width="100%"}
 
@@ -172,7 +172,7 @@ Choose what is recorded of the contents.
 ## 21.2 Telemetry Standards {#sec-telemetry-standards}
 
 If each system records in its own way, an incident across three systems cannot be followed. This
-section describes the common language and its present state. Figure 21.2 shows that systems speak one language and the evaluation tools can be replaced.
+section describes the common language and its present state. Figure 21.2 shows own and purchased systems reporting 25 stable fields in an open format, so operation, evaluation, costs and security can change their tools.
 
 ![Figure 21.2 — Systems speak one language, and the evaluation tools can be replaced](../../assets/diagrams/rendered/ch21-standard.png){#fig-21-2 width="100%"}
 
@@ -319,7 +319,7 @@ The evaluation before the release examines yesterday's questions. This section d
 quality of today's answers is determined.
 
 At software level, the *AI Software Engineering Handbook* covers turning an error into a test case
-in code in {AIE:9.5.4}. Figure 21.3 shows four sources of judgement about running operation.
+in code in {AIE:9.5.4}. Figure 21.3 shows four sources of judgement, rules on all cases, a judge on a sample, 60 cases a week read by people and behaviour on all cases, written onto the trace.
 
 ![Figure 21.3 — Four sources of judgement about running operation](../../assets/diagrams/rendered/ch21-online.png){#fig-21-3 width="100%"}
 
@@ -455,7 +455,7 @@ Data becomes useful when somebody reacts. This section describes who sees what, 
 woken, and how the search begins.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers risk and control indicators for
-the board in {AIG:22.3}. Figure 21.4 shows that six questions lead from the symptom to the component.
+the board in {AIG:22.3}. Figure 21.4 shows the six questions in the order that isolates the failing component, starting with whether the passage exists at all.
 
 ![Figure 21.4 — Six questions lead from the symptom to the component](../../assets/diagrams/rendered/ch21-triage.png){#fig-21-4 width="100%"}
 
@@ -592,7 +592,7 @@ An incident costs money in any case. This section describes how the enterprise g
 it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers AI incidents and their reporting
-to authorities in {AIG:21.5}. Figure 21.5 shows the way from the report to the change that prevents the next incident.
+to authorities in {AIG:21.5}. Figure 21.5 shows that an incident is first limited and its affected cases found, and that the review ends in a change to other systems and the standard.
 
 ![Figure 21.5 — From the report to the change that prevents the next incident](../../assets/diagrams/rendered/ch21-learning.png){#fig-21-5 width="100%"}
 
@@ -738,7 +738,7 @@ team checked: the version was fixed and unchanged. On Tuesday, the instruction w
 made stricter, and the answers became shorter and remained wrong. On Wednesday, somebody claimed
 that the store employees were using the wrong terms. On Thursday, a fifth store reported, and the
 topic was switched off. By then, seven values on the dashboard were green, and two were slightly
-lower than usual. Figure 21.6 shows the search after the correction: the first question is whether the passage exists.
+lower than usual. Figure 21.6 shows that every rebuild of the 5,200 passages counts what was added and skipped, and that a difference of more than 1% keeps the old index.
 
 ![Figure 21.6 — The search after the correction: the first question is whether the passage exists](../../assets/diagrams/rendered/ch21-retailer-cause.png){#fig-21-6 width="100%"}
 
