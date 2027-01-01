@@ -220,7 +220,7 @@ those that work well.
 | Hours saved that nobody saves | The assistant frees 4,000 hours a year, multiplied by 45 euros. | 18.2 |
 | Saving by a circular | Every team is to reduce its AI costs by 20%. | 18.3 |
 | The budget as an alarm at the end of the month. 80% of the monthly amount triggers a message | In a normal month, it comes on the 24th, when nothing can be done any more. | 18.4 |
-| "The agent stops when it is finished." | It stops when it considers itself finished, and with a defective tool this may never happen. | 18.5 |
+| Trusting the agent to stop when it is finished | It stops when it considers itself finished, and with a defective tool this may never happen. | 18.5 |
 | Silent helpfulness in the code | An error is caught, a default value is used, and everything continues. | 19.1 |
 | Switching off as the test | The first model is blocked, the second one answers, and the exercise has been passed. | 19.2 |
 | Availability as the only measure of reliability | The dashboard shows 99.98%, and this means that something was returned. | 19.3 |
