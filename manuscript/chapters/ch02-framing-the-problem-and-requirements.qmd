@@ -79,6 +79,8 @@ calls?
 | System | How good is the result? | Correct answers in a weekly sample |
 | Model and parts | Which part limits the result? | Correct passage among the first five |
 
+: Chain of measures from business to model, with the assistant's measures
+
 **Why it is needed.** Teams like to optimize the lowest level, because it can be measured quickly
 and alone. A gain of three points in retrieval feels like progress. If employees do not use the
 assistant because the handheld is locked in the office, it changes nothing. The chain makes such
@@ -221,6 +223,8 @@ collects examples of each. For every kind, it notes who would notice the error a
 | Unsuitable form | Correct, but too long to read | The user, immediately |
 | Answer without a basis | A rule that does not exist | Nobody, until harm occurs |
 
+: Kinds of errors, examples in the store and who notices them
+
 **Why it is needed.** The table shows an uncomfortable pattern: the errors that users notice
 immediately are the harmless ones. User feedback therefore gives a distorted picture. It reports
 refusals and long texts, and it is silent about invented rules. Only a sample examined by experts
@@ -334,6 +338,8 @@ names the group of cases to which its measure applies.
 | Robustness | A question contains typing errors and two languages | At most 3 points worse than clean questions |
 | Changeability | The provider retires the model | Replacement tested and released within 4 weeks |
 | Controllability | A wrong answer is reported | Topic can be blocked within 10 minutes |
+
+: Quality scenarios with their measures
 
 **Why it is needed.** "Fast, robust and flexible" produces agreement and no design. "Within 60
 minutes after a change" immediately raises a question: how does the index learn about it? Each
@@ -459,6 +465,8 @@ about three divided by *n*.
 | 50 | 90% | 79% to 96% |
 | 200 | 90% | 85% to 93% |
 | 1,000 | 90% | 88% to 92% |
+
+: Measured rates and their plausible true range by number of cases
 
 **Why it is needed.** Version A reaches 91% and version B 93%, on 100 cases. The team celebrates B,
 and the difference is two cases. Such decisions are made weekly. Whoever knows the range asks for
@@ -673,6 +681,8 @@ excluded personal logs. The pilot was to start in twelve stores. The first confi
 | Target per topic according to error costs | Reflects the real risk | Chosen after the first run |
 | No target, decision by experience in the pilot | Fast | Rejected: stores would bear the uncertainty |
 
+: Ways of demanding quality compared for the knowledge assistant
+
 **Outcome.** Two architects spent four days in stores and regional offices and collected 240 cases.
 The baseline was measured in the same way: regional offices answered 91% of the questions correctly.
 The error costs were estimated with managers from the stores, food safety and finance.
@@ -683,6 +693,8 @@ The error costs were estimated with managers from the stores, food safety and fi
 | Promotions | 27% | About 5 euros at the till | 88% correct |
 | Cash handling | 18% | Difference in the till, extra work | 90% correct |
 | Food safety | 11% | Possible harm to health | 97% correct, none dangerous |
+
+: Error thresholds by topic for the knowledge assistant
 
 Three limits were set in addition. Allergens are answered only from the product database. An answer
 without a source is not shown. A blocked topic disappears from all devices within ten minutes. Six

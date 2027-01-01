@@ -118,6 +118,8 @@ voice can identify a person.
 | Text to speech | Telephone, accessibility | Numbers, abbreviations, tone |
 | Generated images | Drafts, campaigns | Text in images, rights, disclosure |
 
+: Modalities beyond text: typical uses and weak points
+
 **Why it is needed.** In stores, warehouses and calls, most information does not exist as text. A
 system that expects typed questions excludes people who are holding a box. On the other hand, each
 modality adds its own errors. They multiply with those of the language model, so they must be
@@ -212,6 +214,8 @@ complete solution.
 | Stability | Different results for identical input |
 | Behaviour at the limits | Unnecessary refusals, invented answers |
 | Dependence | Effort of changing to the second-best model |
+
+: Criteria weighed in choosing a model and how each is measured
 
 **Why it is needed.** A price list compares tokens, and an enterprise pays for solved cases. A model
 with half the price per token that needs two attempts and longer instructions is not cheaper. The
@@ -377,6 +381,8 @@ example in which the average would have misled.
 | Food safety | 98% | 88% | B misses the threshold |
 | Dangerous errors | 0 | 2 | Decides against B |
 
+: Two models compared by group of cases
+
 **Why it is needed.** The total line of a comparison is read first and often read alone. In the
 example, it leads to the wrong model. A team that begins with the lowest line and works its way
 upwards decides differently. The order in which numbers are presented is part of the procedure.
@@ -448,8 +454,6 @@ Handbook* describes.
 The three large cloud platforms offer the same building blocks under different names. The table
 helps to translate a design between them. It does not compare quality or price.
 
-**Market examples (as of December 2026).**
-
 | Building block | Amazon Web Services | Google Cloud | Microsoft Azure | Open source to run yourself |
 | :--- | :--- | :--- | :--- | :--- |
 | Catalogue of hosted models | [Amazon Bedrock]{product=amazon-bedrock} | [Model Garden in Gemini Enterprise Agent Platform]{product=model-garden} (formerly Vertex AI) | [Microsoft Foundry Models]{product=microsoft-foundry-models} | Serving software for open-weight models, such as SGLang and [vLLM]{product=vllm} (Section 4.4.2) |
@@ -457,6 +461,8 @@ helps to translate a design between them. It does not compare quality or price.
 | Filters for input and output | [Amazon Bedrock Guardrails]{product=amazon-bedrock-guardrails} | [Model Armor]{product=google-model-armor} | [Azure AI Content Safety]{product=azure-ai-content-safety} | [Llama Guard]{product=llama-guard}, [NeMo Guardrails]{product=nemo-guardrails} |
 | Evaluation | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations} | [Gen AI evaluation service]{product=google-gen-ai-evaluation-service} | [Foundry evaluations]{product=microsoft-foundry-evaluations} | [DeepEval]{product=deepeval}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} |
 | Search over embeddings | [Amazon OpenSearch Service]{product=amazon-opensearch-service}, [Amazon S3 Vectors]{product=amazon-s3-vectors} | [Vector Search]{product=google-vector-search} | [Azure AI Search]{product=azure-ai-search} | See Section 6.2.3 |
+
+: Market examples of models as a service (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -492,13 +498,13 @@ is a quick start: download a model, run it on the available processor and offer 
 For many users in production, the goal is throughput and control: many requests at the same time,
 efficient use of expensive accelerators, scaling, versions and metrics.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it is built for |
 | :--- | :--- | :--- |
 | Running a model on one computer or in a test | [Docker Model Runner]{product=docker-model-runner}, [llama.cpp]{product=llama-cpp}, [LM Studio]{product=lm-studio}, [Ollama]{product=ollama}, [RamaLama]{product=ramalama} | A model downloaded and started with one command or one window, on a laptop or workstation, often reduced in precision; a local interface compatible with common model APIs |
 | Serving a model to many users | [SGLang]{product=sglang}, [TensorRT-LLM]{product=tensorrt-llm}, [vLLM]{product=vllm} | Many requests at the same time on server accelerators, with batching, reuse of the beginning of prompts and splitting of large models across devices |
 | Platforms for serving on a cluster | [KServe]{product=kserve} | Models deployed, scaled and versioned on Kubernetes, with an engine of the row above inside |
+
+: Market examples of tools for running models yourself (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -557,6 +563,8 @@ to about 460,000.
 | Peaks | Quota, sometimes delay | Own reserve or waiting time |
 | New model | Test and switch | Test, licence, installation, tuning |
 | Personnel | Little | Permanent |
+
+: Cost types of hosted and self-hosted models
 
 **Why it is needed.** Calculations of this kind are often made with full utilization. Real systems
 of an enterprise are busy for ten hours on working days, which is about 30% of the month. A server
@@ -760,6 +768,8 @@ comparison thus measured the models and not the search.
 | Medium model | 94% | 97% | 1.4 s | 1.6 cents |
 | Small model | 91% | 91% | 0.7 s | 0.3 cents |
 | Small model, medium for food safety | 93% | 97% | 0.9 s | 0.5 cents |
+
+: Options for writing the assistant's answers compared
 
 **Outcome.** The fourth option was chosen. A small classifier recognizes the topic. Questions about
 food safety go to the medium model, and all others to the small one. A specialized reranker sorts

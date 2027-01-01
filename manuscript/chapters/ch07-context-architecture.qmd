@@ -93,6 +93,8 @@ part wants more: what does it bring in the evaluation?
 | History | 10–20% | Compact older parts |
 | Answer | 5–15% | Limit form and length |
 
+: Shares of the context budget by part
+
 **Why it is needed.** Without a budget, each part grows for good reasons. After every complaint,
 somebody adds a sentence, and nobody ever removes one. After a year, the instruction has 4,000 words
 and contradicts itself in three places. A budget forces the question that otherwise nobody asks:
@@ -205,6 +207,8 @@ content belongs instead.
 | Password, key | Secret store, never in the context |
 | "Calculate the total" | Function in code |
 | "Do not show data of other customers" | Filter with the user's identity |
+
+: Content that does not belong in the instruction and its correct place
 
 **Why it is needed.** An instruction is influence and not enforcement. It works in 98 of 100 cases,
 which feels like "always" in the test. For tone and form, this is enough. For money, privacy and
@@ -335,6 +339,8 @@ The table compares them.
 | Volume in the context | Fixed, partly unused | Grows with the task |
 | Risk | Necessary item missing | Wrong path, endless search |
 | Suited for | Questions and forms | Research, long tasks |
+
+: Context loaded in advance or on demand
 
 **Why it is needed.** An assistant for customers has two seconds and knows its questions. An agent
 that investigates a supplier dispute does not know at the beginning which of 300 documents matters.
@@ -697,6 +703,8 @@ over without logging off.
 | Generous selection, full conversation | 19,000 | Rejected: over budget at full extension |
 | Strict budget with fixed parts | 6,000 | Chosen |
 
+: Context designs compared for the assistant
+
 **Outcome.** The budget was fixed as shown in the table. Each part has an owner, and the assembly
 rejects contexts that exceed a limit.
 
@@ -708,6 +716,8 @@ rejects contexts that exceed a limit.
 | State: store, country, language, date | 100 | Application |
 | Last two questions and answers | 800 | Application |
 | Answer | 500 | Store operations |
+
+: Context budget of the assistant by part
 
 ![Figure 7.6 — The budget and the boundary between two employees](../../assets/diagrams/rendered/ch07-retailer-context.png){#fig-7-6 width="100%"}
 

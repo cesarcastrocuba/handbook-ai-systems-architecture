@@ -79,6 +79,8 @@ not know the case explains a wrong answer from the trace alone within ten minute
 | Tool | Parameters, result, identifier, rights | Difference between empty and failed |
 | Check | Rule, value, decision | Cases in which the check did not run |
 
+: Trace fields that explain each step
+
 **Why it is needed.** Tracing tools record what is easy to record. The result is thousands of lines
 with times and token counts. After the first incident, it becomes clear that the only field needed
 is missing. The right-hand column of the table was created in this way, one line per incident. It is
@@ -264,14 +266,14 @@ the data, the same rules apply as for the model (Chapter 4). A trial with ten re
 more than a list of functions. Charity Majors and others have described the criterion: can new
 questions be asked without new code?
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | Note |
 | :--- | :--- | :--- |
 | Common format | [OpenTelemetry semantic conventions for generative AI]{source=opentelemetry-semantic-conventions-generative} | Status Development; names may still change (Section 21.2.2) |
 | Specialized, open source | [Arize Phoenix]{product=arize-phoenix}, [Langfuse]{product=langfuse}, [MLflow]{product=mlflow}, [OpenLIT]{product=openlit} | Can run in your own environment |
 | Specialized, as a service | [Datadog LLM Observability]{product=datadog-llm-observability}, [LangSmith]{product=langsmith}, [Weights & Biases Weave]{product=weights-biases-weave} | Search, comparison and assessment of cases |
 | Of a cloud platform | Evaluation and tracing in Amazon Bedrock, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform} and Microsoft Foundry | Close to the models of that cloud |
+
+: Market examples of tools for tracing and evaluation (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -340,6 +342,8 @@ percent of the operation.
 | Judge, for a sample | Close to quality | Preferences of its own |
 | People, for a few | Reliable, notice new things | Expensive, slow |
 | Behaviour of users, for all | Real effect | Ambiguous |
+
+: Sources of assessment for real cases
 
 **Why it is needed.** Before the release, the value was 93%. After four months, the report still
 contains 93%, as nobody has measured since. The questions have changed, the prices, two suppliers.
@@ -512,6 +516,8 @@ ones. Assumptions are written down as assumptions.
 | Was the passage found and given to the model? | No: search, filter, order, space |
 | Did the model use it correctly? | No: instruction, model, contradictions |
 | Did the result reach the user unchanged? | No: guardrails, display, cache |
+
+: Questions for the first ten minutes of an incident
 
 **Why it is needed.** Without an order, everyone begins with their own speciality. The specialist
 for instructions changes the instruction, the one for models tests another model, and both find
@@ -724,6 +730,8 @@ answers sounded right and quoted a page. It was the page for another group of de
 | Follow the first suspicion | Quick if correct | Chosen on Monday, and regretted |
 | Switch off the topic and search in peace | Ends the damage | Only done on Thursday |
 | Questions in a fixed order | Reliable | Introduced afterwards |
+
+: Ways of searching for the cause of wrong answers compared
 
 **Outcome.** On Monday, the model was suspected, as the provider had announced a new version. The
 team checked: the version was fixed and unchanged. On Tuesday, the instruction was suspected. It was

@@ -58,6 +58,8 @@ within the familiar screen is used more than a brilliant assistant in a separate
 | Queue of cases | Works through proposals | Review, approval, exceptions |
 | Work in the background | Receives results or reports | Long tasks, monitoring |
 
+: Forms of interaction and what each suits
+
 **Why it is needed.** The form is usually chosen by the product that was bought. The assistant can
 converse, so employees must converse. A store employee with a crate in both hands does not want to
 write a sentence. The person wants to scan a label and see a number. The table takes five minutes,
@@ -151,6 +153,8 @@ second one answers, and a third one speaks. In a *direct* design, one model hear
 | Record of the conversation | Arises on the way | Must be created separately |
 | Tone and interruptions | Are partly lost | Are heard better |
 | Changing one part | Simple | Only as a whole |
+
+: Chained and direct speech models compared
 
 If rights or obligations are concerned, the chain has one advantage: its answer can be examined
 before it is spoken. This does not protect against a misheard amount. For amounts, both designs need
@@ -322,6 +326,8 @@ before it begins, and results are evaluated by group.
 | Person followed | Good cooperation | Too much reliance |
 | Person did not follow | Too little reliance | Good supervision |
 
+: Reliance measured against the system's correctness
+
 **Why it is needed.** It is commonly assumed that person plus system is better than either. This is
 often not the case. People overrule correct proposals and accept wrong ones, and the result may be
 worse than the system alone. Only the table reveals this. The two fields that nobody reports, too
@@ -385,6 +391,8 @@ explicitly.
 | Delay with objection | Happens unless somebody stops it | Medium consequences, reversible for a time |
 | Sample afterwards | A share is examined later | Many small, reversible cases |
 | Alarm on measures | A person comes when values change | Large numbers, statistical errors |
+
+: Points of human involvement and what each suits
 
 **Why it is needed.** Approval is the most expensive form and is chosen most often, because it feels
 safe. With ten cases a day it works. With 600, it becomes a ritual. The other three forms are not
@@ -518,6 +526,8 @@ early costs time, and handing over too late costs customers.
 | Limit | Mandate does not suffice | Refund above the limit |
 | Doubt | Contradictory or missing data | Two orders fit the description |
 | No progress | Repetition, two attempts | Same question a third time |
+
+: Reasons and signals for handing over to a person
 
 **Why it is needed.** Without criteria, the model decides whether it gives up. Models rarely give
 up. They try again politely, a fourth and a fifth time. What looks like patience is the most
@@ -759,14 +769,14 @@ in each application, and it is tested after the usual processing steps. Incoming
 proves nothing, because marks are lost or never applied. A present mark is a clue, and a
 suspicious case still goes to a person.
 
-**Market examples (as of December 2026).**
-
 | Technique | Examples | What to check |
 | :--- | :--- | :--- |
 | Signed metadata | C2PA Content Credentials; IPTC digital source type | Whether the publishing chain keeps the manifest |
 | Watermark for images and video | [Google SynthID]{product=google-synthid}; [Meta Video Seal]{product=meta-video-seal} (open source); [TrustMark]{product=trustmark} (open source) | Robustness after cropping and compression |
 | Watermark for text | [SynthID Text]{product=synthid-text} (open source) | Strength falls with short or edited text |
 | Detection services | Offers of the model providers and of specialized firms | Error rates on your own material |
+
+: Market examples of marking generated content (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -818,6 +828,8 @@ had six weeks and wanted to use the existing case system.
 | Employee examines the case from the beginning | Independent judgement | Rejected: 8 minutes per case, no relief |
 | Second model approves | Fast, any number | Rejected: no person decides |
 | Summary with approval button | About one minute per case | Chosen |
+
+: Forms of approval compared for the returns agent
 
 **Outcome.** Each request showed the customer, the amount, a summary of three sentences and a line
 of green ticks: order found, photo checked, policy applied. One click on "Approve" was sufficient. A

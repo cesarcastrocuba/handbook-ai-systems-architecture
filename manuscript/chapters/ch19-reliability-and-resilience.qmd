@@ -78,6 +78,8 @@ manual.
 | Guardrails | Block everything | Find nothing any more |
 | Evaluation | Run breaks off | Measures an old version |
 
+: Loud and silent failures by component
+
 **Why it is needed.** The right-hand column is empty in most operating manuals. The authors were
 asked what can fail, and they thought of red lamps. The question "How could this be wrong without
 anyone noticing?" fills the column within half an hour. The resulting lines are the ones that later
@@ -102,6 +104,8 @@ usual measures and their agreements.
 | 1 | 99.5% | 99.9% |
 | 4 | 98.0% | 99.6% |
 | 6 | 97.0% | 99.4% |
+
+: Availability of a chain by number of necessary parts
 
 **Why it is needed.** An assistant needs login, search, model, two tools and a safety check. Each
 part has excellent values. The whole is unavailable for almost 22 hours a month at 97%. Nobody
@@ -242,6 +246,8 @@ same gates as for the main path. A sufficient quota, requested in advance, for t
 | History | Roles, identifiers, stored reflection | Change in the middle of a conversation |
 | Limits | Context length, quota, speed | Load test with the full volume |
 
+: Layers in which a second model differs and their tests
+
 **Why it is needed.** In the configuration, the second model is one line. This line is the reason
 why the risk register says "solved". A model that is never used is a claim. It has a quota for
 tests, an instruction from last year and a colleague who had access. Whoever sends it 3% of the work
@@ -338,6 +344,8 @@ approximate speed are noted.
 | Knowledge | Policy changed, page is old | Age and contradictions of sources |
 | Model | Provider changes behaviour | Fixed questions, every hour |
 | Environment | Tool returns a new field | Contract tests, share of errors |
+
+: Kinds of change in operation and how they are recognized
 
 **Why it is needed.** "The model has become worse" is the usual suspicion. At the retailer, it was
 right in one of five cases. The wrong diagnosis leads to weeks of work on instructions, while the
@@ -472,6 +480,8 @@ but is an incident. Each promise names its measurement, its period and the perso
 | Answers usefully | 94% per month, weakest topic 90% | Sample of 300 a week |
 | Hands over properly | 98% accepted within 10 minutes | Every handover |
 
+: Promises of service and how they are measured
+
 **Why it is needed.** If only availability is promised, the operator has fulfilled the contract with
 wrong answers. If "correct" answers are promised, nobody can fulfil it. The middle is a promise
 about shares with a method of measurement. Business departments understand this at once. They know
@@ -495,6 +505,8 @@ the range beside the value.
 | 2% (normal) | 6 | 2% |
 | 4% | 12 | 54% |
 | 6% | 18 | 95% |
+
+: Alarms from weekly samples of 300 answers
 
 **Why it is needed.** A sample of 30 finds nothing smaller than a catastrophe. The team looks at its
 30 answers every week, finds one or two errors and is reassured. The table shows what an instrument
@@ -727,6 +739,8 @@ before. The team had seven weeks.
 | No alternative, handover to people | No new risks | Rejected: 900 cases in four hours, 60 employees |
 | Same agent with the second model | Full function | Chosen |
 | Simplified process without an agent | Independent of all models | Retained as the last level |
+
+: Ways compared to survive a provider outage
 
 **Outcome.** The gateway observed error rates and times in windows of one minute. If the threshold
 was exceeded twice, it switched to the second provider within 40 seconds. The instruction was

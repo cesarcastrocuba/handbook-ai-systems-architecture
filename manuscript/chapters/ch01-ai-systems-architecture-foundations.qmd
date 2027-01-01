@@ -83,6 +83,8 @@ decision and not an oversight.
 | Tools and core systems | Execute actions and return authoritative values | Which action can be undone? |
 | Controls | Identity, evaluation, guardrails, traces, limits | Which rule holds even if the model fails? |
 
+: Five kinds of parts of an AI system and the architect's question for each
+
 **Why it is needed.** Without a shared division, each specialist draws a different picture. Data
 scientists draw a pipeline, developers draw services and suppliers draw their product. The gaps lie
 between the pictures. A common map with six fields takes ten minutes and finds most of these gaps.
@@ -106,6 +108,8 @@ gives a first assignment for common tasks.
 | Answer about an operating rule | Permissions, version of the rule | Finding and explaining the passage |
 | Order proposal for fresh food | Pack sizes, budget, order deadline | Expected demand |
 | Reading an invoice | Addition, tax rules, duplicates | Recognizing fields in any layout |
+
+: First assignment of common tasks to deterministic and probabilistic parts
 
 **Why it is needed.** A model that can do everything a little invites teams to give it everything.
 It then adds up columns of an invoice, and in one of three hundred cases the sum is wrong. Code
@@ -217,6 +221,8 @@ noticing.
 | Sampling | Two wordings of the same answer | Low randomness, fixed output structure |
 | Context | A new document changes the retrieved passages | Versioned index, tests after changes |
 | Configuration | A provider updates a model behind the same name | Fixed versions, comparison runs |
+
+: Three causes of variation in answers and their measures
 
 **Why it is needed.** "The AI is unpredictable" is a common complaint and a poor diagnosis. If
 answers differ because an index was rebuilt during the night, no change to the model will help.
@@ -461,6 +467,8 @@ important change begins again with framing on a small scale.
 | Change | What must be adapted? | New configuration with comparison |
 | Retire | Is it still worth it? | Orderly end, data removed |
 
+: Stages of an AI system's life: central question and result
+
 **Why it is needed.** Many plans know two stages, the project and the operation. Exploration then
 happens under the name of implementation and is late from the first day. Operation has a budget for
 servers, but none for new cases, new models or changed rules. A lifecycle with named stages gives
@@ -592,6 +600,8 @@ new is only the selection.
 | Evaluation | Cases, measures, thresholds | Product owner, assurance |
 | Operation | Environments, versions, alarms, fallback | Operations |
 
+: Six views of an AI system and their first readers
+
 **Why it is needed.** A single large diagram tries to answer all questions and answers none. The
 data protection officer searches for personal data between load balancers. A reader who finds their
 question on the first page will read the second. The others can stay closed, and no one has missed
@@ -709,6 +719,8 @@ manuals to a large model and answered remarkably well. The team compared three s
 | Buy a search product with AI | Little own work | Rejected: no route to the product database, no control of languages |
 | Own system on the shared platform | Gateway, evaluation and identity available | Chosen, with the rule owners inside the design |
 
+: System boundaries compared for the store knowledge assistant
+
 **Outcome.** The architect drew the five kinds of parts on a wall and asked for an owner of each.
 After two hours, eleven cards had a name and six did not. The discussion about these six determined
 the scope.
@@ -721,6 +733,8 @@ the scope.
 | What if no rule exists? | Say so and offer the regional office | A list of missing rules every week |
 | Which languages? | Answer in the language of the question | Rule also shown in the official language |
 | What is recorded? | Question, sources, versions, store; no person | Deletion after 30 days |
+
+: Scope decisions for the store knowledge assistant
 
 The leading qualities were chosen in the same workshop: no dangerous statement on food safety, a
 visible source for each answer, and a first reaction within three seconds.

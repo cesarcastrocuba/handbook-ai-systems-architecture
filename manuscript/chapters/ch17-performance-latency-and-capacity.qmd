@@ -58,6 +58,8 @@ and with their connection.
 | Agent with several steps | Sign of progress within two seconds | Minutes, with interim results |
 | Report in the background | Confirmation of receipt | At the agreed time |
 
+: Response times people perceive by situation
+
 **Why it is needed.** Without a target, each team optimizes as long as it enjoys doing so. With a
 wrong one, it saves 200 milliseconds in a nightly report. The most important insight is often that
 only the first reaction has to be fast. A person who can read already waits quite differently from a
@@ -83,6 +85,8 @@ search, tools, checks. Each step is measured in the trace with its beginning and
 | Reading | Length of the input | Shorter context, stable beginning |
 | Writing | Length of the output | Shorter answer, smaller model |
 | Checks at the end | Number and kind | Code first, in parallel |
+
+: Components of a response time and their levers
 
 **Why it is needed.** "The model is slow" is the usual diagnosis, and in half of the cases it is
 wrong. A measurement often shows that the model works for 1.2 seconds of 4.5. The rest is a search
@@ -239,6 +243,8 @@ Personal answers do not belong in a common cache.
 | Semantic, with threshold | High | Wrong answers that look perfect |
 | Prepared answers for frequent questions | Medium | Small: written and checked by people |
 
+: Kinds of answer reuse: hit rate and risk
+
 **Why it is needed.** "Can I return opened headphones?" and "Can I return unopened headphones?"
 differ in two letters. In any vector space, they are neighbours. The answers are opposites. A wrong
 hit does not look like an error. It is a well-formulated, checked and supported answer, to a
@@ -372,6 +378,8 @@ well into dialogues.
 | 40% | 0.7 | 60% |
 | 10% | 1.0 | 90% |
 
+: Deciding after the small model's call: cost and waiting
+
 **Why it is needed.** The calculation is simple and is often not done. Below a certain share, the
 cascade is more expensive and slower than the large model alone. Above it, it is among the most
 effective levers of all. Between the two lies a measurement with 500 cases, which takes a day. The
@@ -501,6 +509,8 @@ per user, so that a single one with a script does not occupy the capacity of a t
 | Interactive | Question from a customer or a store | Short queue, then a simpler answer |
 | Accompanying | Suggestions, automatic summaries | Switched off first |
 | Background | Evaluation, enrichment of data | Waits until night |
+
+: Priority classes under load
 
 **Why it is needed.** Without classes, the order of arrival decides. Then the enrichment of 80,000
 product texts competes with a customer who is standing in front of a wrong shelf. Computers consider
@@ -633,6 +643,8 @@ time. Background tasks fill the gaps and improve the calculation.
 | 40% | 4,000 | 1.00 euro |
 | 10% | 1,000 | 4.00 euros |
 
+: Sizing self-hosted capacity by average use
+
 **Why it is needed.** An internal assistant is used from eight to six, on five days. This is less
 than a third of the week, and within these hours the use varies as well. Hardware for the peak is
 then idle for most of its life. The degree of use is the most important number in the whole
@@ -717,6 +729,8 @@ no more than 10%.
 | Restructured process with a budget | 1.9 seconds | Chosen |
 | Semantic cache for frequent questions | 0.2 seconds for hits | Added in week eight as a supplement |
 
+: Ways compared to reach a two-second first response
+
 **Outcome.** The process was drawn as a time axis, and each step received a share.
 
 | Step | Before | Budget |
@@ -727,6 +741,8 @@ no more than 10%.
 | Search and ranking | 1,150 ms | 450 ms |
 | Reading by the model until the first word | 1,240 ms | 800 ms |
 | Check of the first sentence | 640 ms | 250 ms |
+
+: Time budget per step for the first response
 
 The shares come from requests near the 95% value, since percentiles of single steps cannot simply be
 added.

@@ -74,6 +74,8 @@ architecture.
 | Ranking and recommendation | Order options by suitability | Substitute for an unavailable product |
 | Anomaly detection | Find what deviates from normal | Refrigerator with a creeping defect |
 
+: Patterns that decide or estimate
+
 **Why it is needed.** Attention goes to systems that speak. Those that estimate a number often have
 the greater economic effect, since they influence thousands of decisions every night. Fresh-food
 forecasting at the retailer has no user interface at all. It is worth more than three assistants
@@ -170,6 +172,8 @@ explains this timetable in {AIG:11.1.4}.
 | Who stops it | The person who reads it | An independent safety function |
 | Evidence | Accuracy on own data | Safety case, standards, conformity assessment |
 | Updates of the model | Through evaluation (Chapter 14) | Also through a new safety assessment |
+
+: Seeing or guiding compared with moving in the physical world
 
 **Why it is needed.** Teams that come from chat systems carry over their habits. They test with a
 reference dataset and release when the average is good. A robot that is right 99.9% of the time
@@ -289,6 +293,8 @@ the numbers.
 | Explanation | Complete | Partial | Weak |
 | Time to first version | Days | Weeks | Hours |
 | Typical weakness | Variety | Changes of the world | Exactness, reliability |
+
+: Rules, classical models and generative models compared
 
 **Why it is needed.** Teams choose the family that they know. Data scientists train, developers
 write rules, and everyone else asks a language model. A comparison on the same cases is quick and
@@ -437,6 +443,8 @@ because the distribution changes.
 | Number calculated wrongly | Exactness | Tool or code |
 | Question has several meanings | Task | Ask back, limit the scope |
 | Experts disagree | Rule | Clarify in the business |
+
+: Observations, causes and remedies when answers fail
 
 **Why it is needed.** Teams tend to apply the remedy that they were already planning to use. Often,
 the diagnosis shows something else. The last two lines in particular are not technical problems at
@@ -612,6 +620,8 @@ may stand on different stages.
 | 4 | Agent within limits | Parallel, separate fields of work |
 | 5 | Several agents | None |
 
+: Stages of the pattern staircase and reasons to go further
+
 **Why it is needed.** Teams usually enter at stage three or four, because that is where the articles
 begin. The way down is rare, for nobody removes what works. Whoever starts at the bottom reaches the
 right stage with two or three measurements. On the way, the cases, the baseline and the fallback
@@ -724,6 +734,8 @@ each.
 | Delivery notes | Matching by number: 58% | One call reads and compares: 91% | Read, then rules compare: 96% | 92%, 14 seconds |
 | Call summaries | None possible | One call: 90% useful | Two steps with check: 95% | Not tested |
 | Substitutes | Fixed list: 61% accepted | Generative model: 66% | Classical ranking with rules: 78% | 69%, too slow |
+
+: Results of each stage for three use cases
 
 **Outcome.** Three uses received three different patterns, and none needed an agent.
 

@@ -80,6 +80,8 @@ possible to say why. Severity and reversibility are noted, as in Chapter 2.
 | Privacy | Data of another customer | Access rights before retrieval |
 | Reputation and law | Statement about competitors, false claim | Limited subject, output check |
 
+: Classes of harm with a first line of defence
+
 **Why it is needed.** Teams quickly think of insults and politics, since these appear in the news.
 The expensive harms of an enterprise are duller: a wrong period of notice, a missing warning, a
 price that does not exist. A catalogue with concrete sentences directs the effort there. It also
@@ -235,6 +237,8 @@ person takes over.
 | Pass on | Sensitive or serious matters | Injury: to a person within minutes |
 | Block | Certain and harmful | Request for another person's address |
 
+: Reactions of a guardrail and what each suits
+
 **Why it is needed.** Most products know only two states, green and red. "Sorry, I can't help with
 that" is the most frequent sentence of cautious systems, and the most useless. The person still has
 the problem and now also has the feeling of having done something wrong. A guardrail without a
@@ -259,6 +263,8 @@ precise one examines them. The strictness is chosen per topic and per possible a
 | 5% | 19 | 499 | 96% |
 | 1% | 19 | 100 | 84% |
 | 0.1% | 19 | 10 | 34% |
+
+: False alarms among rare harmful messages
 
 **Why it is needed.** "Detects 95% of the attacks with only 1% errors" is a sentence from many
 brochures. In operation, it means that five of six customers stopped by the guardrail are innocent.
@@ -357,6 +363,8 @@ circumvent is a signal of its own (Chapter 10).
 | Case | Division into small parts | One refund per order line |
 | Customer and period | Repeated exploitation | 60 euros in 30 days without review; 200 euros for delayed refunds |
 | System and hour | Error in series, attack | 500 refunds, then stop |
+
+: Limits that count and what they prevent
 
 **Why it is needed.** A single wrong refund is a mistake of 20 euros. The same mistake runs through
 a new release and hits 3,000 customers before breakfast. People err individually, and software errs
@@ -490,6 +498,8 @@ condition and not only time.
 | Read only | Answers, does not act | Doubt about a tool or an attack |
 | Fixed answers | Shows prepared texts and forms | Model fails or behaves strangely |
 | Off | Refers to people | Serious harm possible |
+
+: Levels of operation and their triggers
 
 **Why it is needed.** If there are only on and off, off is chosen too late. Everybody knows what it
 will cost and hopes for one more hour. "Read only for the topic of refunds" is decided by the person
@@ -747,6 +757,8 @@ the previous months, the team had found around 40 of them that were clear attemp
 | Only limits in the payment service | No false alarms | Considered insufficient by management |
 | Filter product at the input, with standard profile | Available in days | Chosen, under time pressure |
 | Own detection with a silent start | Fits the customers | Postponed: ten weeks |
+
+: Guardrail proposals compared for refunds
 
 **Outcome.** The filter examined each message for manipulation, threats and dangerous content. If it
 found something, the conversation ended with the sentence: "I'm sorry, I can't help with this

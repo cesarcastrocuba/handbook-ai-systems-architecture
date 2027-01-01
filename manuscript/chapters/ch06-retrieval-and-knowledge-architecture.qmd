@@ -57,12 +57,12 @@ Extraction tools fall into two kinds. Libraries run on the enterprise's own mach
 small models for layout and tables. Services of cloud and model providers do the same behind an
 interface and are billed per page.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Libraries run in house | [Docling]{product=docling}, [Marker]{product=marker}, [MinerU]{product=mineru}, [Unstructured]{product=unstructured} | Documents stay inside; layout, tables and formulas as Markdown or JSON; quality depends on the hardware and the models chosen |
 | Extraction services | [Amazon Textract]{product=amazon-textract}, [Azure Document Intelligence]{product=azure-document-intelligence}, [Google Document AI]{product=google-document-ai}, [LlamaParse]{product=llamaparse} | Nothing to operate; forms, handwriting and many languages; pages leave the enterprise and are paid per page |
+
+: Market examples of document readers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -98,6 +98,8 @@ evaluation cases.
 | Frequent questions | One pair per passage | Question and answer stay together |
 | Product data | By product and property | Identifier in every passage |
 | Minutes, e-mails | By topic or message | Date, author, validity |
+
+: Division into passages by document type
 
 **Why it is needed.** The rule is in one passage, and "This does not apply to opened packages" in
 the next. The search finds the first, and the assistant gives a wrong answer with a correct
@@ -218,12 +220,12 @@ test with 200 pairs of question and passage from your own users. Criteria: langu
 question in one language and a passage in another; maximum length; size of the vector; location;
 price; possibility of self-hosting. Two or three candidates are enough.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Embedding models as a service | [Cohere Embed]{product=cohere-embed}, [Gemini Embedding]{product=gemini-embedding} (Google), [OpenAI embeddings]{product=openai-embeddings}, [Voyage AI]{product=voyage-ai} (MongoDB) | Called through an interface and paid per token; passages leave the enterprise; the provider can retire a version |
 | Open-weight embedding models | [BGE-M3]{product=bge-m3}, [Multilingual E5]{product=multilingual-e5}, [Nomic Embed]{product=nomic-embed}, [Qwen3 Embedding]{product=qwen3-embedding} | Run in house on modest hardware; many languages; the enterprise keeps the version as long as it likes |
+
+: Market examples of embedding models (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -253,14 +255,14 @@ miss them. For up to about 50,000 passages, exact search is often fast enough.
 The algorithms are available in four kinds of product. Which kind fits depends less on speed than
 on where the data already lives and who operates it.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | Fits when |
 | :--- | :--- | :--- |
 | Extension of an existing database | [MongoDB Atlas Vector Search]{product=mongodb-atlas-vector-search}, [Oracle AI Vector Search]{product=oracle-ai-vector-search}, [pgvector for PostgreSQL]{product=pgvector} | Passages and attributes already live there; filters with joins |
 | Search engine with vectors | [Elasticsearch]{product=elasticsearch}, [OpenSearch]{product=opensearch}, [Vespa]{product=vespa} | Words and meaning in one query (Section 6.3) |
 | Dedicated vector database | [LanceDB]{product=lancedb}, [Milvus]{product=milvus}, [Pinecone]{product=pinecone}, [Qdrant]{product=qdrant}, [Weaviate]{product=weaviate} | Very large indexes, many collections |
 | Service of a cloud platform | [Amazon S3 Vectors]{product=amazon-s3-vectors}, [Azure AI Search]{product=azure-ai-search}, [Vector Search in Google Cloud]{product=google-vector-search} | Little operation, data in that cloud |
+
+: Market examples of vector search (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -437,6 +439,8 @@ must be checked against people (Chapter 14).
 | Not found | "I do not know" | Search, or knowledge is missing |
 | Not found | Wrong | Both: search and the rule for refusing |
 
+: Search and answer measured separately: where to work
+
 **Why it is needed.** Without this measurement, every improvement is an experiment in the dark. The
 table divides failures into four groups, and each has a different repair. In the retailer's grounded
 assistants, about 70% of the wrong answers came from the lower half. Teams that only looked at the
@@ -521,6 +525,8 @@ honest refusal for those without a path.
 | Which ones, completely? | Database with attributes | Filter, not similarity |
 | What depends on what? | Graph | Follow relationships |
 | What is it about overall? | Summaries | Prepared at several levels |
+
+: Question types and the memory that suits them
 
 **Why it is needed.** The search returns the five most similar passages. If 23 products contain
 nuts, the answer names five and sounds complete. This is not a weakness of the method but a wrong
@@ -746,12 +752,12 @@ mail and tickets and respect their permissions. Choosing one means asking whethe
 checked at query time (Section 6.5.1), which parts can be configured, whether the index can be
 exported and how answers are evaluated.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Open-source assistants run in house | [AnythingLLM]{product=anythingllm}, [Khoj]{product=khoj}, [Open WebUI]{product=open-webui}, [RAGFlow]{product=ragflow} | Installed in an hour, with local or hosted models; the enterprise operates them and checks their settings itself |
 | Commercial assistants over enterprise content | [Glean]{product=glean}, [NotebookLM Enterprise]{product=notebooklm-enterprise} (Google) | Connectors to many business systems, permissions taken from the sources, operation by the provider |
+
+: Market examples of ready-made assistants over documents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -803,6 +809,8 @@ food safety was ready to change documents, but had only one day a week.
 | Larger model, more passages | 74% | Rejected: does not solve the lost headings, 6× cost |
 | Tables as images for a model that can see | 88% | Rejected: slow, citations imprecise |
 | Tables as records with complete statements | 98% | Chosen |
+
+: Ways of retrieving store procedures compared
 
 **Outcome.** The 46 tables became 610 records. Each states product, process, value, unit, limit and
 source. A sentence is generated from each record by a template and not by a model: "Fresh poultry,

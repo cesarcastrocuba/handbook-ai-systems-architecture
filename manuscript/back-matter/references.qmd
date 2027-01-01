@@ -364,7 +364,7 @@ These works are listed in Appendix G and complete the sources of the chapters.
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products as examples, not as
+The tables titled "Market examples of …" name products as examples, not as
 recommendations. Their documentation is updated continuously and is cited without a date.
 
 <!-- library:references documentation-for-the-market-examples -->

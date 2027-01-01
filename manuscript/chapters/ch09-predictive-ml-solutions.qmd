@@ -95,6 +95,8 @@ only the knowledge of that time.
 | Neural networks | Complex patterns, very many series | Large volumes with an experienced team |
 | Foundation models for time series | No training of their own | New series, quick start |
 
+: Families of predictive models and what each suits
+
 **Why it is needed.** The choice is often discussed for months and explains only a small part of the
 result. In the retailer's experiments, the difference between the best two families was 0.6 points.
 Correct data on promotions brought 2.4 points. The recommendation is therefore boring: a proven
@@ -372,6 +374,8 @@ of them, and gives a false alarm in 1% of the honest cases.
 | 100 cases of fraud | 90 | 10 |
 | 99,900 honest returns | 999 | 98,901 |
 
+: Alarms for a rare case: fraud among honest cases
+
 **Why it is needed.** This model is right in 99% of cases, and nevertheless eleven out of twelve
 alarms concern honest people. Whoever only hears "99%" will block accounts. Whoever sees the table
 uses the alarm as a reason for a friendly question. The arithmetic is simple and is forgotten in
@@ -517,6 +521,8 @@ value applies if the two disagree. Separate monitoring of both parts. The table 
 | Streaming | Seconds after the event | Continuous | High, runs permanently |
 | Hybrid | Like online | Minutes to the moment | Low to medium |
 
+: Ways of serving predictions compared
+
 **Why it is needed.** The decision between "nightly" and "real time" is often presented as a
 question of principle. Most good systems do both. The retailer's correction at noon uses only two
 numbers: sales until eleven o'clock and the forecast of the night. This small calculation brought a
@@ -588,6 +594,8 @@ retailer.
 | Complaint by e-mail | Priority by value and history | Reads the reason and drafts a reply |
 | Supplier selection | Expected reliability | Summarizes contracts |
 | Product search | Orders the hits | Understands the question |
+
+: Tasks for predictive and generative models in retail
 
 **Why it is needed.** "We now do this with the language model" sometimes replaces a system that
 works. For the priority of complaints, a team replaced a small model with a large one. The result
@@ -705,6 +713,8 @@ to build its own model on bought infrastructure, because fresh food is part of i
 | Same weekday, corrected for promotions | 21% | Kept as benchmark and substitute |
 | Foundation model for time series, no training | 18% | Rejected for now: weak on promotions, used for new products |
 | Decision trees over all stores and products | 15% | Chosen |
+
+: Forecasting approaches compared for fresh food
 
 **Outcome.** Each night, the system calculates 1.3 million quantities, with three quantiles each.
 The run takes 70 minutes. A rule layer turns them into orders with package sizes and shelf space.

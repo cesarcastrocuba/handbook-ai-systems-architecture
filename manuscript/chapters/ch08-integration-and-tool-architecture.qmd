@@ -78,6 +78,8 @@ well. No universal tool with a parameter "action".
 | Task-oriented | `find_customer_orders(period)` | One decision, one result |
 | Writing, narrow | `create_return(order_line, reason)` | Effect and limit are obvious |
 
+: Cuts of tools and their assessment
+
 **Why it is needed.** The simplest path converts all 120 operations of an interface into 120 tools.
 The model then reads 60,000 tokens of descriptions before it answers "Good morning". In tests by
 Anthropic, loading tools through a search instead of all at once saved about 85% of these tokens.
@@ -157,6 +159,8 @@ Engineering Handbook* describes it in {AIE:8.3}.
 | Each step depends on a judgement about the last one | Single calls |
 | One call with a small result | Single call |
 | Actions that need approval | Single call, with the approval in the tool |
+
+: When tools are called from a program
 
 The saving depends on the task and must be measured. One provider reports 38% fewer input tokens in
 a test with 75 tools, with the same accuracy. For traffic with 10 to 49 tools, it names 20 to 40%.
@@ -300,6 +304,8 @@ sufficient. Later conversion is easy if the tool has a clear scope. The table sh
 | Additional time | None | Usually 10–50 milliseconds |
 | Control | In the application | Common, through a gateway |
 
+: Direct function and MCP server compared
+
 **Why it is needed.** A standard tempts people to use it everywhere. For a function that rounds a
 price, it means a network connection, a login and a deployment. The question "Who else needs this?"
 is enough for the decision. If the answer is "perhaps, some day", the function stays where it is.
@@ -331,8 +337,6 @@ not an identity. The *Enterprise AI Governance Handbook* covers purchases by suc
 Several protocols describe parts of a purchase by an agent. In December 2026, none covered all of
 them, and several overlapped. They are listed by the question they answer.
 
-**Market examples (as of December 2026).**
-
 | Question | Protocol | Sponsor and state |
 | :--- | :--- | :--- |
 | Which products, which basket, which checkout? | [Agentic Commerce Protocol]{source=agentic-commerce-protocol} (ACP) | OpenAI and Stripe, September 2025 |
@@ -340,6 +344,8 @@ them, and several overlapped. They are listed by the question they answer.
 | What did the person permit? | [Agent Payments Protocol (AP2)]{source=agent-payments-protocol-ap2} | Google, September 2025; given to the FIDO Alliance in April 2026 |
 | Who is the calling agent? | [Trusted Agent Protocol]{source=visa-2025-trusted-agent-protocol}; Mastercard Agent Pay | Visa with Cloudflare, October 2025; Mastercard, April 2025 |
 | How is a machine paid? | [x402]{source=coinbase-2025-x402}; [Machine Payments Protocol]{source=tempo-2026-machine-payments-protocol} | Coinbase, May 2025; Tempo and Stripe, March 2026 |
+
+: Market examples of protocols for agents of others (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -460,6 +466,8 @@ system itself and not only in the gateway. Chapter 13 treats approvals.
 | Prepare | Draft of a return | None beyond the identity |
 | Reversible change | Change of a delivery slot | Limit per case, message to the user |
 | Irreversible change | Payment, dispatch, e-mail outside | Amount limit, approval, total limit |
+
+: Effects of tools and their typical protection
 
 **Why it is needed.** A person who errs does so once and notices it. An assistant errs with the same
 calm 400 times in an hour. The limit per case does not help, as each case is small. Only the limit
@@ -633,6 +641,8 @@ therefore lies in the environment:
 | Confirmation outside the page | Purchases, payments and consent stay with people |
 | Check of the result in the target system | A click is not yet a booking |
 
+: Measures for an agent that operates a screen
+
 Recordings of the screen help in the analysis, and they contain personal data. They receive the same
 protection as logs (Section 16.4). The terms of use of other people's websites are examined
 beforehand.
@@ -769,6 +779,8 @@ execution of the reversal belongs to a reliable process. The table shows the div
 | Reverse in the event of an error | No | Yes |
 | Explain the result | Yes | No |
 
+: Division of a compensation between model and code
+
 **Why it is needed.** The return is registered, the label is printed, and the credit fails. A model
 that is supposed to "sort this out" improvises, each time in a different way. In this situation,
 nobody wants creativity. Process engines have solved this task for 20 years. The model is the
@@ -815,6 +827,8 @@ the usual number of returns.
 | Assistant only prepares, employees execute | Very safe | Rejected: no relief during the peak |
 | Two servers with seven tools behind the gateway | Limited effects, reusable | Chosen |
 
+: Forms of connection compared for order and stock systems
+
 **Outcome.** The order server offers three reading and three writing tools, and the stock server
 offers one reading tool. The table shows the tools with their protection.
 
@@ -825,6 +839,8 @@ offers one reading tool. The table shows the tools with their protection.
 | Change delivery slot | Reversible | Only before loading, status is checked again |
 | Create return with label | Reversible | One open return per order line |
 | Refund up to 20 euros | Irreversible | Limit per payment, totals per day and hour |
+
+: Tools of the order assistant with their effect and protection
 
 ![Figure 8.6 — Seven tools, two servers and one place for control](../../assets/diagrams/rendered/ch08-retailer-connection.png){#fig-8-6 width="100%"}
 

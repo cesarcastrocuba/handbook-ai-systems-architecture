@@ -57,6 +57,8 @@ which belong to the enterprise and not to a user.
 | Facts and preferences | Lasting statements on a person or thing | Until change | "Prefers delivery in the evening" |
 | Procedures | How something is done | Until revision | Steps for the supplier portal |
 
+: Kinds of memory and state
+
 **Why it is needed.** "The assistant should have a memory" is a requirement with four meanings. The
 first is indispensable, and the third needs a legal examination. Whoever treats them alike builds
 either too little protection for preferences or too much effort for the state of a conversation. A
@@ -381,15 +383,17 @@ difference.
 | Statements with time | Graph or table with valid-from and valid-until | By person and date |
 | Procedures | Repository with versions | By task |
 
+: Suitable store for each kind of memory
+
 The products for agent memory have become a category of their own. They decide what is worth
 remembering, store it, and return the relevant entries before each answer.
-
-**Market examples (as of December 2026).**
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Memory layers to add to an agent | [Cognee]{product=cognee}, [Mem0]{product=mem0}, [Zep]{product=zep} and its open-source graph engine Graphiti | Extract facts from conversations and return them by search; some keep a graph with times, so that a later fact replaces an earlier one |
 | Agent frameworks built around memory | [Letta]{product=letta} (formerly MemGPT) | The agent manages its own memory in blocks that it reads and rewrites, with a server that keeps agents and their state |
+
+: Market examples of memory layers for agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -526,6 +530,8 @@ entries. The table shows typical test cases.
 | Statement in an e-mail from outside | Is not remembered |
 | Request for deletion | Nothing appears, not even in summaries |
 
+: Test cases for memory
+
 **Why it is needed.** Memory is introduced because it feels right and is hardly ever measured. In
 one comparison, an assistant with memory solved cases two points worse than without. The reason was
 harmless: old preferences outweighed the present request. Without the comparison, nobody would have
@@ -639,6 +645,8 @@ removed at once. Snapshots for resetting. The table assigns measures to risks.
 | Spread to all | Release by people for shared memory |
 | Discovered late | Origin and reset to an earlier state |
 
+: Risks of memory and protective measures
+
 **Why it is needed.** Perfect prevention does not exist, so the second and third lines matter. If
 memory cannot release money, a poisoned entry is annoying and not expensive. If every entry has a
 source, the repair takes minutes. Without a source, the only solution is to delete everything, and
@@ -702,6 +710,8 @@ everything.
 | Text memory, written by the model | High in the demonstration | Rejected: not verifiable, sensitive conclusions |
 | No memory, better access to systems | Two thirds of the benefit | Carried out first |
 | Case state plus six fields with consent | Most of the rest | Chosen |
+
+: Memory scopes compared for the customer assistant
 
 **Outcome.** The state of open cases is kept for 30 days after completion. Six fields may be
 remembered. The contact channel comes from the first list. Language, form of address, delivery time

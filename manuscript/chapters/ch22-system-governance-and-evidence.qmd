@@ -60,6 +60,8 @@ of the data, measured quality, limits of use and supervision by people.
 | Auditor and authority | How do you prove it? | Evidence file |
 | Affected person | What was decided about me? | Record of the case |
 
+: Readers of the system documentation and what they ask
+
 **Why it is needed.** A template with 60 headings is filled in with 60 paragraphs. Under
 "robustness", it says that the system is robust. Nobody has asked this question, and no reader
 learns anything. If, on the other hand, the heading is "What happens if the search finds nothing?",
@@ -218,6 +220,8 @@ harmless in one and risky in another.
 | Data | What is stored, for how long | Register |
 | Contact and version | Owner, reporting path, number | Pipeline |
 
+: Sections of the system card and their source
+
 **Why it is needed.** Users form their own idea of what a system can do. It arises from the first
 three attempts. A card that says "Do not ask about allergens, use the product database" prevents
 more damage than a guardrail. It has to be short, since nobody reads a long one. It has to be
@@ -333,6 +337,8 @@ checked. Subsequent additions are visible as additions, with a new date.
 | Period | Weeks to months | Months to years, by rule |
 | Changes | Can be deleted | Unalterable, additions visible |
 | Access | Team, recorded | Few people, with a reason |
+
+: Trace and record compared
 
 **Why it is needed.** If the trace is also used as proof, both suffer. It would have to be kept for
 years, with all personal data, and nobody would be allowed to change its format. If there is only a
@@ -496,6 +502,8 @@ demanding requirement is usually data and not technology. It is therefore examin
 | Information (13) | Instructions for use with limits | System card, manual for deployers |
 | Human oversight (14) | Views that help, a button that stops | Planted errors, share of deviations |
 | Accuracy, robustness, security (15) | Gates by segment, alternatives, defence in depth | Evaluation, exercises, attacks |
+
+: High-risk requirements of the AI Act (article) mapped to design properties and evidence
 
 **Why it is needed.** Read as a legal text, the requirements seem foreign and endless. Read as a
 table, they are familiar. Two thirds of them are found in this book under other names, since they
@@ -732,6 +740,8 @@ it, with 84 pages. It had been praised by an external consultant.
 | Send the file with a covering letter | Ready, looks professional | Chosen, and regretted |
 | Answer the four questions one by one | Precise | Considered too much effort for August |
 | Ask for a conversation first | Clarifies the purpose | Adopted later as a rule |
+
+: Ways of answering the request for evidence compared
 
 **Outcome.** The file was sent on the ninth day. It was well written. It described the purpose, the
 architecture with a drawing, the model, the 380 test cases, the two tools and the supervision by a

@@ -129,6 +129,8 @@ agent with the same total budget against the group. Many groups lose this compar
 | Smaller context | Comparison with a tidied context | Medium |
 | Roles and debates | Comparison with equal budget | Usually weak |
 
+: Reasons for several agents and their assessment
+
 **Why it is needed.** Demonstrations of discussing agents are entertaining. One proposes, another
 criticizes, a third mediates. The result is often what the first would have written after a second
 look, for a sixth of the cost. A group of people contributes different experiences. A group of the
@@ -241,6 +243,8 @@ messages, control becomes simpler (Section 11.4). The table compares the topolog
 | Hierarchy | Very large tasks | Detail is lost between levels |
 | Network | Open exploration | No end, no responsibility |
 
+: Topologies of agent groups compared
+
 **Why it is needed.** Frameworks offer networks as easily as chains. In a trial, six agents
 exchanged 900 messages in one night on the subject of delivery times. The conversation was polite
 and factual, and the task had been solved after the 14th message. Nobody had been given the right to
@@ -285,6 +289,8 @@ hand over complete tasks (Section 11.3.2).
 | Change of an agent | Within the offer | By adapter and evaluation |
 | Failure | If the product fails, everything stands still | If an agent fails, one part is missing; if your layer fails, everything stands still |
 
+: Agents within one product or an own layer above several
+
 Your own layer needs the same availability and on-call service as the process that it directs. A few
 decisions keep the way open. The state of a business process never lies only in an agent product. It
 lies in a process engine or a record of its own (Section 11.4.1). Assignments and results have a
@@ -299,14 +305,14 @@ Frameworks and platforms for orchestration fall into three groups. A framework i
 your own code. A platform runs agents as a service. A product contains agents for one area, such as
 a service desk.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Framework, open source | [Agent Development Kit]{product=google-agent-development-kit} (Google), [CrewAI]{product=crewai}, [LangGraph]{product=langgraph}, [LlamaIndex Workflows]{product=llamaindex-workflows}, [Microsoft Agent Framework]{product=microsoft-agent-framework} (successor of AutoGen and Semantic Kernel), [OpenAI Agents SDK]{product=openai-agents-sdk}, [Strands Agents]{product=strands-agents} (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
 | Agent platform of a cloud | [Agent Engine in Gemini Enterprise Agent Platform]{product=google-agent-engine}, [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore}, [Foundry Agent Service]{product=microsoft-foundry-agent-service} | Identity, memory, tracing and limits as a service |
 | Coordinator of agent teams | [Paperclip]{product=paperclip} (open source) and similar | Roles, reporting lines, budgets and approvals above agents from several suppliers |
 | Agents inside business software | Agents of service-desk, CRM and ERP suppliers | Strong inside the product, weak at its boundary |
+
+: Market examples of agent frameworks and platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -374,6 +380,8 @@ that must not be confused.
 | Derived result | "The difference is 12 cartons" with calculation | Decisions, after a check |
 | Assumption | "Probably a partial delivery" | Further search only |
 | Statement of a third party | "The supplier says it was delivered" | Mention, not proof |
+
+: Kinds of statements in messages between agents
 
 **Why it is needed.** In a conversation between people, a tone of voice signals doubt. In a text
 from a model, everything sounds equally certain. The next agent reads "The delivery was partial" and
@@ -699,6 +707,8 @@ a compact set of measures.
 | Transition | Share of statements with evidence |
 | Robustness | Share of planted errors that were noticed |
 
+: Measures for evaluating agent groups
+
 **Why it is needed.** Every agent has its test, all are green, and the system fails. The errors lie
 in between, where no team is responsible. The measure for transitions is the least usual and the
 most useful. If only 60% of the statements in handover records have evidence, one need not search
@@ -743,6 +753,8 @@ coordinator. The architect had this variant compared with two others, with 400 r
 | One agent with 14 tools | 79% | 9 cents | 40 seconds |
 | Four specialists and a coordinator | 83% | 41 cents | 95 seconds |
 | Routing, then one agent with 4–5 tools | 88% | 7 cents | 22 seconds |
+
+: One agent or four compared for supplier queries
 
 **Outcome.** The third variant was chosen. A small model assigns the query to one of four areas. The
 agent then receives the instruction and the tools of this area. For the 12% of queries that concern

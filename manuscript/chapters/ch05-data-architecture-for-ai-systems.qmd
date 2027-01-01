@@ -62,6 +62,8 @@ that was meant for testing.
 | Evaluation | How do we know that it works? | Independent, confirmed, protected from leaks |
 | Operating record | What did it do? | Complete, minimal, limited in time |
 
+: Four roles of data and their particular requirements
+
 **Why it is needed.** A folder named "data_final_v3" serves all four roles in many projects. Each of
 them suffers. Knowledge becomes outdated, tests lose their independence, and personal data remain
 because somebody might need them for training. Four names cost nothing and prevent the most common
@@ -139,12 +141,12 @@ Content from the web needs tools of its own, and permission comes before techniq
 of use, the robots.txt file, copyright and the rules on text and data mining decide whether a page
 may be read and stored; a tool that can get round blocks does not change that.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it does |
 | :--- | :--- | :--- |
 | Crawling frameworks | [Crawlee]{product=crawlee}, [Scrapy]{product=scrapy} | Visit many pages under the team's control, with queues, limits per site, retries and a real browser where needed |
 | Extraction for models | [Crawl4AI]{product=crawl4ai}, [Firecrawl]{product=firecrawl}, [Trafilatura]{product=trafilatura} | Turn a page into clean Markdown or text without menus and advertising, ready for an index or a prompt |
+
+: Market examples of tools for collecting data from outside (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -475,6 +477,8 @@ systematic ones, which are learned. The table shows defects and their typical ef
 | Duplicates | Too much weight for some cases | Several contradictory passages |
 | Changed meaning of a field | Severe and hard to find | Depends on the use of the field |
 
+: Data defects and their effect on a forecast and a grounded answer
+
 **Why it is needed.** Data quality programmes try to improve everything, and they end when the
 budget ends. The question of the effect reverses the approach. For the forecast of fresh food, the
 spelling of supplier names was irrelevant, and the time of the last delivery decisive. Nobody had
@@ -582,6 +586,8 @@ the actual sale or a complaint. The table compares them.
 | Repeated question, call | Many | Medium, needs interpretation |
 | Correction by an expert | Medium | High, if time was available |
 | Actual outcome | Complete, but delayed | Very high for estimates |
+
+: Kinds of feedback signals: quantity and reliability
 
 **Why it is needed.** The thumb is built first, as it is easy. It is pressed by the very satisfied
 and the very annoyed. The correction, by contrast, contains the right answer. A design that captures
@@ -698,6 +704,8 @@ approach but not two. Personal data had to be deleted within 30 days of a reques
 | One common pipeline for everything | One procedure | Rejected: seconds and nights do not fit together |
 | Common sources, checks and lineage, separate last step | Reuse without coupling | Chosen |
 
+: Divisions of labour compared for the data flows of two systems
+
 **Outcome.** Sources, contracts, checks and lineage became common. Only the last step is separate.
 The table shows the two profiles.
 
@@ -709,6 +717,8 @@ The table shows the two profiles.
 | Evaluation | 1,100 cases, by contact reason | Comparison with actual sales, by product group |
 | Feedback | Hand-overs, repeated contacts, samples | Waste and sold-out times |
 | Personal data | Yes, deleted after 90 days, and within 30 days of a request | None, totals per store |
+
+: Data profiles of the order assistant and the fresh-food forecast
 
 ![Figure 5.6 — Common beginning, separate last step and a wall in front of the evaluation](../../assets/diagrams/rendered/ch05-retailer-flows.png){#fig-5-6 width="100%"}
 

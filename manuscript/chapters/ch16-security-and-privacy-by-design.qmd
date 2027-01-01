@@ -61,6 +61,8 @@ trains or adapts models has to consider the second one with the same seriousness
 | Resources | Expensive requests in large numbers | Endless questions on Black Friday |
 | Actions | Agent uses its rights against its owner | Refund to a foreign account |
 
+: Groups of attacks on AI systems with retail examples
+
 **Why it is needed.** Two opposite errors are common. Some teams treat an AI system like any other
 application and overlook that its data can give orders. Others are so fascinated by clever prompts
 that they forget the open test server beside it. An analysis with both views takes no longer. It
@@ -218,6 +220,8 @@ and not to the product, since abilities can be withdrawn during the work.
 | Reads foreign content | Emails, reviews, web pages | Only fixed fields from a separate reader |
 | Sees sensitive data | Customer file, contracts | Rights only for this case |
 | Acts externally | Sends, pays, calls up addresses | Approval, or a list of permitted targets |
+
+: Three risky abilities of an agent and how to take each away
 
 **Why it is needed.** An assistant for the mailbox is requested by every department. It reads
 foreign mails, knows confidential matters and can answer. With the rule, it becomes clear in the
@@ -618,6 +622,8 @@ retailer's periods and is not a recommendation for others.
 | Record of an action | As the business transaction | Proof |
 | Evaluation case from operation | 24 months, without names | Comparison of versions |
 
+: Retention periods of the retailer by content
+
 **Why it is needed.** The answer "We keep it for the time being" is a decision to keep it forever.
 Storage is cheap, and deletion needs an initiative. Yet every record that no longer exists can no
 longer be stolen, demanded or misunderstood. The oldest entry tells the truth about a retention
@@ -723,6 +729,8 @@ had nine calendar days for the analysis.
 | Penetration test by an external company | Fresh eyes | Later: finds errors, not missing design |
 | Checklist from the OWASP catalogues | Complete, comparable | Used at the end as a cross-check |
 | Data flow with channels and worst cases | Close to this system | Chosen |
+
+: Approaches compared for threat-modelling the returns agent
 
 **Outcome.** The data flow showed the customer, the agent, seven systems and the employees. The team
 found 41 threats and agreed on 12 measures. The agent received its own identity with delegated

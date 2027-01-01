@@ -57,6 +57,8 @@ rebuilding it.
 | Rehearsal | Copy of real questions, protected | Test systems | Business department, before large releases |
 | Production | Real | Real, with limits | Users |
 
+: Environments of an AI system
+
 **Why it is needed.** Teams that have only one environment test on their customers. This is
 sometimes said jokingly, and it is a precise description. Teams with six environments have a
 different problem. In each of them, something is out of date. The error that appears in production
@@ -192,6 +194,8 @@ to 50 questions are compared.
 | Tools | Description in another team's server | Version of the contract |
 | Settings and thresholds | Environment variables | Repository |
 | Evaluation cases and judge | Folder of one person | Repository or data store |
+
+: Parts that change the answer, where they hide and how to version them
 
 **Why it is needed.** After an incident, the first question is what has changed. "Nothing" is the
 usual answer, and it is meant honestly. The code has indeed remained unchanged for two weeks. The
@@ -368,6 +372,8 @@ click in the pipeline and is recorded there. {SA:15.4} discusses the general pri
 | New model, new vector model | Complete, load, attacks | Product owner and architect |
 | New tool with an effect, new group of users | Complete, threat model | Product owner and risk department |
 
+: Gates and approvals by kind of change
+
 **Why it is needed.** A committee that approves every change to an instruction reads the first five
 attentively. From then on, it approves. The approval becomes a delay with a signature. If only four
 decisions a month remain, people will read them. The rest is examined better by several hundred
@@ -500,6 +506,8 @@ if the days differ. Time and costs are recognized faster than quality.
 | 10 points (90 to 80%) | about 200 | 3 days |
 | 5 points (90 to 85%) | about 690 | 10 days |
 | 2 points (90 to 88%) | about 3,840 | 52 days |
+
+: Size and duration of a comparison in operation
 
 **Why it is needed.** After one afternoon, 20 conversations have been assessed, and 19 are good. The
 new version is released for everyone. With a real quality of 80%, there would still have been a
@@ -708,6 +716,8 @@ customers.
 | All at once at night | Simple, no parallel operation | Rejected: nine countries, no comparison |
 | One country first | Clear separation | Rejected: smallest country has 40 conversations a day |
 | 5% of requests, then 25, 50, 100% | Fast, with comparison | Chosen, and later corrected |
+
+: Ways of introducing a new assistant version compared
 
 **Outcome.** The gateway had a ready function for distributing requests by share. The team set 5%
 for version 5. The new index was built at night, and in the morning, the name "customer-knowledge"

@@ -120,6 +120,8 @@ decision on accepted losses is made by the owner of the business and not by the 
 | Both bad | 25 | 5 |
 | Good before and after | 93% | 93% |
 
+: Two changes compared case by case
+
 **Why it is needed.** Both changes have "no difference in quality". In change A, users notice
 nothing. In change B, about one in seventeen receives an answer that is worse than yesterday, and
 just as many a better one. Those who win do not write. Those who lose call. The average is the
@@ -200,6 +202,8 @@ slowness. Each change needs more tests, more people and more courage.
 | Glue between frameworks | Three versions of the same adapter | One building block |
 | Outdated cases | High marks, dissatisfied users | New cases from operation, removal of old ones |
 | Forgotten variants | Switches and experiments without an end | Expiry dates |
+
+: Forms of accumulated debt in AI systems and how to reduce them
 
 **Why it is needed.** A team was asked why a small change to the text took nine days. The answer
 listed no single reason but seven small ones. Nobody had made a bad decision. There had only never
@@ -352,6 +356,8 @@ model stands at the end. The remaining cases are kept for the next round.
 | Improve search or tool | Days to weeks | Right source exists and is not used |
 | Change the process or the interface | Weeks | Wrong question, missing information |
 | Other model or own training | Weeks to months | Ability is missing altogether |
+
+: Interventions by effort and what they help with
 
 **Why it is needed.** The team wanted a larger model. The count of 100 failures showed: 41 concerned
 outdated pages, 23 concerned questions without the article number, and nine concerned the ability of
@@ -527,6 +533,8 @@ continues to run.
 | Records and evidence file | Kept for the period, readable | Legal duty, later complaints |
 | Evaluation cases | Handed over, without personal data | Value for the successor |
 | Own model | Deleted or handed over, also at the provider | May contain training data |
+
+: What is deleted and what is kept when a system is retired
 
 **Why it is needed.** An assistant from the pilot phase was switched off. Its index with 12,000
 customer emails remained in a test environment for two years, reachable with a key from the first
@@ -720,6 +728,8 @@ evaluation with 1,100 cases, a pipeline and experience from two earlier changes.
 | Successor from the same provider | Same interface, 30% cheaper | Chosen |
 | Small model from the same provider | A quarter of the price | Rejected: 6 points worse with tools |
 | Model of the second provider | Independent of the first | Retained as the alternative for outages |
+
+: Successor models compared for the assistant
 
 **Outcome.** The average before the change was 92.4%, and afterwards it was 92.6%. All gates were
 green. The shadow run found no errors in format or tools. The introduction followed the new path,
