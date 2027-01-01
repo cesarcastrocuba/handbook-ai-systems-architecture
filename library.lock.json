@@ -1,5 +1,5 @@
 {
-  "commit": "e8ab29da9aa766bd7542722acb6bc158b6d56f29",
+  "commit": "292ee6563286f2dd514fc7897a277ad9c60f18ed",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -939,6 +939,7 @@
     "amazon-web-services-2026-customize-model-reinforcement": {
       "citation": "Amazon Web Services. \"Customize a model with reinforcement fine-tuning in Amazon Bedrock\". Documentation, 2026.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Customize a model with reinforcement fine-tuning in Amazon Bedrock",
       "year": 2026
     },
@@ -1029,8 +1030,9 @@
       "year": 2026
     },
     "assistants-over-documents": {
-      "citation": "Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.",
-      "kind": "documentation"
+      "citation": "Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, Gemini Notebook for business (formerly NotebookLM Enterprise), Open WebUI, RAGFlow; LanceDB for vector search.",
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "athey-2024-machine-learning-who": {
       "citation": "Athey, S., Keleher, N. and Spiess, J. \"Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal\". arXiv 2310.08672, 2024.",
@@ -1201,19 +1203,23 @@
     },
     "documentation-aws-ai-services": {
       "citation": "Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock Guardrails, Amazon OpenSearch Service and Amazon S3 Vectors.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "documentation-google-ai-services": {
       "citation": "Google. Documentation of Gemini Enterprise Agent Platform (formerly Vertex AI), Agent Development Kit, Model Armor and SynthID.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "documentation-microsoft-ai-services": {
       "citation": "Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety, Azure AI Search and Microsoft Agent Framework.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "documentation-open-source-ai-projects": {
       "citation": "Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch, Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM, Weaviate.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "dong-2025-memory-injection-attacks": {
       "citation": "Dong, S. et al. \"Memory Injection Attacks on LLM Agents via Query-Only Interaction\". arXiv 2503.03704, 2025.",
@@ -1247,7 +1253,8 @@
     },
     "embedding-models": {
       "citation": "Embedding models, from their documentation and model cards: BGE-M3 (BAAI), Cohere Embed, Gemini Embedding, Multilingual E5, Nomic Embed, OpenAI embeddings, Qwen3 Embedding, Voyage AI.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "en-18286": {
       "aliases": [
@@ -1357,7 +1364,8 @@
     },
     "extraction-of-documents": {
       "citation": "Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence, Docling, Google Document AI, LlamaParse (LlamaIndex), Marker (Datalab), MinerU, Unstructured.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "finops-foundation-2026-ai-finops-overview": {
       "citation": "FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.",
@@ -1559,6 +1567,7 @@
     "iptc-digital-source-type": {
       "citation": "IPTC. *Digital Source Type* vocabulary.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Digital Source Type"
     },
     "iso-3691-4": {
@@ -1955,29 +1964,35 @@
     },
     "market-model-serving-software": {
       "citation": "Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp, LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-visual-flow-agent-platforms": {
       "citation": "Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n, Power Automate (Microsoft), Workato, Zapier.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-web-crawling-extraction": {
       "citation": "Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl, Scrapy, Trafilatura.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "mastercard-2025-agent-pay": {
       "citation": "Mastercard. *Agent Pay*. 2025.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Agent Pay",
       "year": 2025
     },
     "memory-for-agents": {
       "citation": "Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "meta-2024-video-seal": {
       "citation": "Meta. *Video Seal* (open source). 2024.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Video Seal",
       "year": 2024
     },
@@ -2146,6 +2161,7 @@
     "openai-agents-sdk": {
       "citation": "OpenAI. *Agents SDK* documentation.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Agents SDK"
     },
     "opentelemetry-2026-semantic-conventions-genai": {
@@ -2374,7 +2390,8 @@
     },
     "vendors-of-services": {
       "citation": "Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "visa-2025-trusted-agent-protocol": {
       "citation": "Visa. *Trusted Agent Protocol*. 2025.",

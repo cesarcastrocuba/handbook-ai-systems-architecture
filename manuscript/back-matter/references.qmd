@@ -396,8 +396,8 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl,
   Scrapy, Trafilatura.
 - Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.
-- Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
-  Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.
+- Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, Gemini Notebook for
+  business (formerly NotebookLM Enterprise), Open WebUI, RAGFlow; LanceDB for vector search.
 - Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp, LM
   Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.
 - Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio
