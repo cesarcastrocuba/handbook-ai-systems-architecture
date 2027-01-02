@@ -286,7 +286,7 @@ Choose where the state of long tasks is kept.
 ## 12.3 Long-Term Memory Stores {#sec-long-term-stores}
 
 If something is to be remembered beyond a case, it needs a suitable place. This section compares the
-forms of storage. Figure 12.3 shows the memory service between model and store, which applies rules, origin and expiry, and the page where users recall or delete entries.
+forms of storage. Figure 12.3 shows the memory service between model and store, which applies rules, origin and expiry, and the page from which users recall, correct or delete entries through the service.
 
 ![Figure 12.3 — A memory service in front of the store](../../assets/diagrams/rendered/ch12-store.png){#fig-12-3 width="100%"}
 
@@ -404,7 +404,7 @@ swallow the other four. Before choosing one, the team checks that it can delete 
 person, export them in a format of its own and run without the product's cloud.
 
 **Why it is needed.** There are now many products for "agent memory", and most combine all six rows
-in one store. This makes the start easy and the first request for deletion difficult. The table
+in one store. This makes the start easy and the first request for deletion difficult. Table 12.2
 shows that the enterprise already has four of the six places. Only the rows for text memories and
 statements with time are new, and they are needed least often.
 
@@ -564,7 +564,7 @@ Determine who decides on what is remembered.
 
 ## 12.5 Privacy and Poisoning of Memory {#sec-memory-privacy-poisoning}
 
-A memory can violate people, and it can be misused against them. This section treats both dangers. Figure 12.5 shows the three kinds of content that must not enter memory, and that stored memory is treated as data and never as a right.
+A memory can violate people, and it can be misused against them. This section treats both dangers. Figure 12.5 shows the three kinds of content that must not enter memory, and that stored memory is treated as data and never as an instruction.
 
 ![Figure 12.5 — What must not enter, and how harm is limited](../../assets/diagrams/rendered/ch12-protection.png){#fig-12-5 width="100%"}
 
@@ -713,15 +713,14 @@ everything.
 
 : Memory scopes compared for the customer assistant
 
-**Outcome.** The state of open cases is kept for 30 days after completion. Six fields may be
-remembered. The contact channel comes from the first list. Language, form of address, delivery time
+**Outcome.** The state of open cases is kept for 30 days after completion. Six fields were approved. The contact channel comes from the first list. Language, form of address, delivery time
 and "substitute wanted or not" were proposed later by the service centre, and preferred brands or
 types of product by the team for substitutes. Each passed the check of Section 12.1.2. The assistant
 asks before it writes the first time. Language and form of address became fields of the customer
-account, so the assistant reads them there. A page in the account shows all fields with their
-origin. Figure 12.6 shows the household's six fields, the question the assistant asks before writing, and the protected setting for allergies.
+account, so the assistant reads them there, and four fields remain in its memory. A page in the account shows all fields with their
+origin. Figure 12.6 shows the design after the correction described below: the four remembered fields, the two read from the account, the question the assistant asks before writing, and the protected setting for allergies.
 
-![Figure 12.6 — Six fields, a question before writing and one place to see them all](../../assets/diagrams/rendered/ch12-retailer-memory.png){#fig-12-6 width="100%"}
+![Figure 12.6 — Four remembered fields, a question before writing and one place to see them all, after the correction](../../assets/diagrams/rendered/ch12-retailer-memory.png){#fig-12-6 width="100%"}
 
 **Costs and measures.** Introduction took ten weeks. After three months, 410,000 customers had
 consented. The share of conversations in which customers had to repeat something fell from 31% to

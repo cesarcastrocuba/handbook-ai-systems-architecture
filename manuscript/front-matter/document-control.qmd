@@ -6,7 +6,7 @@
 | Subtitle | From Use Case to Operation |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.10.0 |
+| Version | 1.10.1 |
 | Status | Released |
 | Date | January 2027 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.10.1 | January 2027 | Corrections after the review of January 2027: Section 22.4.5 adds post-market monitoring (Article 72) and the reporting of serious incidents (Article 73), Section 22.2.1 the model documentation form of the General-Purpose AI Code of Practice, and Chapter 22 says that only an unplanned change that affects compliance or the purpose needs a new assessment. Section 22.6 says when the letter reached the team. Figures 1.1, 5.1, 12.3, 12.5, 12.6 and 22.4 are redrawn to match their text (Figures 1.1, 12.3 and 12.6 now top to bottom), the text of Figures 5.6 and 12.6 says they show the design after the correction, and Section 12.3.5 names Table 12.2. The references cite the verified AAIF article on agentic commerce protocols in place of a protocol map that could not be found at its origin. |
 | 1.10.0 | January 2027 | Figures and study edition: the 139 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text), 72 wide figures are laid out top to bottom, the text cites every figure, and Figures 7.6, 10.7, 13.6, 20.2 and 20.6 show only numbers that their text gives. Every chapter table is numbered and titled, and the tables of market examples are dated in their titles. Appendix E (patterns and anti-patterns) is generated from the chapters. Each chapter's reference card fills a full page. Learning inside the book: Appendix I, Answers to the Review Questions (one short answer per review question, each restating the section it cites), a "Practice this chapter" box after each chapter's Review Questions and a "Study this book" section. The products, standards, documentation and terms the book names were checked at their origin in January 2027: Google's Agent Engine is now Agent Runtime, NotebookLM Enterprise is now Gemini Notebook for business, the Gen AI evaluation service is now Agent Platform evaluations, and x402 is governed by the x402 Foundation. A reference to another book of the library names that book. Every release file carries a GitHub attestation of its origin (see Authenticity of This Edition) (toolkit 0.54.2). |
 | 1.9.2 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. Section 16.6 states the effort plainly and Section 9.6 says the 40 acquired stores came in the last rollout step. |
 | 1.9.1 | December 2026 | Corrections after the review of December 2026: Chapter 22 adds the fundamental rights impact assessment (Article 27, ISO/IEC 42005), the presumption of conformity of EN 18286 and the limit of Article 43(4); Chapter 12 adds state kept at the model provider and a store for statements with time; Chapter 1 limits the legal duty of documentation to high-risk use. The retailer has 220 stores (180 own and 40 acquired) throughout, and six figures now match their text. |

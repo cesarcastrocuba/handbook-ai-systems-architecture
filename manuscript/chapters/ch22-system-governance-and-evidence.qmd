@@ -188,7 +188,9 @@ statement of results for different groups and conditions and not only on average
 models, the provider supplies the card. It is read with three questions: what was tested that
 resembles our use? What is expressly excluded? What is missing? For models of one's own, the
 enterprise writes it. Under the [AI Act]{source=eu-regulation-2024-1689}, providers of general-purpose models have to give information
-to those who build systems with them. It covers capabilities, limits and technical conditions. This
+to those who build systems with them. It covers capabilities, limits and technical conditions.
+Providers that have signed the Commission's [General-Purpose AI Code of Practice]{source=european-commission-2025-general-purpose-ai}
+hand it over in the code's model documentation form, so that form is the first thing to ask for. This
 information belongs in the file.
 
 **Why it is needed.** The cards of large models are now over 100 pages long and are read by very few
@@ -452,7 +454,7 @@ If a system counts as high-risk, requirements become design tasks. This section 
 the person who has to build. It does not replace legal advice.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the [AI Act]{source=eu-regulation-2024-1689}, its risk classes and
-its amended timetable in {AIG:11.1}. Figure 22.4 shows Articles 9 to 15 turned into design properties whose evidence is produced by operation, and that an unplanned change needs a new assessment.
+its amended timetable in {AIG:11.1}. Figure 22.4 shows Articles 9 to 15 turned into design properties whose evidence is produced by operation, and that only a change that was not planned and affects compliance or the purpose needs a new assessment.
 
 ![Figure 22.4 — Each legal requirement becomes a property of the design and a piece of evidence](../../assets/diagrams/rendered/ch22-requirements.png){#fig-22-4 width="100%"}
 
@@ -560,7 +562,9 @@ deployer and suppliers so that each can fulfil its duties.
 **What it includes.** From suppliers of models: information on capabilities and limits, versions,
 end dates. From suppliers of tools: contracts, incidents. To deployers: instructions for use, access
 to the logs, description of supervision, requirements for input data, a contact for incidents. From
-deployers back: serious incidents and unexpected behaviour. Technically, this means an export of the
+deployers back: serious incidents and unexpected behaviour. With these reports, the provider runs
+its post-market monitoring (Article 72) and reports serious incidents within the deadlines of
+Article 73; Chapter 21 shows how the signals are collected. Technically, this means an export of the
 logs, a page for each version and a reporting path. In contracts, it is one page as an annex. For
 systems that are not high-risk, a small form of it is also worthwhile.
 
@@ -743,14 +747,14 @@ it, with 84 pages. It had been praised by an external consultant.
 
 : Ways of answering the request for evidence compared
 
-**Outcome.** The file was sent on the ninth day. It was well written. It described the purpose, the
+**Outcome.** The letter reached the team on the fifth working day, and the file was sent on the ninth. It was well written. It described the purpose, the
 architecture with a drawing, the model, the 380 test cases, the two tools and the supervision by a
 weekly meeting. The legal department had checked each sentence for its wording. The covering letter
 stated that the file "describes the assistant in its current form". Figure 22.6 shows that each bundle gets its own file of 33 generated and 13 human statements, and that the release stops if an affected statement is not confirmed.
 
 ![Figure 22.6 — The evidence file after the correction: created for a bundle, with statements that expire](../../assets/diagrams/rendered/ch22-retailer-file.png){#fig-22-6 width="100%"}
 
-**Costs and measures.** The file had originally cost 27 days of work. The answer took four days. No
+**Costs and measures.** The file had originally cost 27 days of work. The answer took the team four days. No
 other request had been answered as fast.
 
 **Failure scenario.** Three weeks later, the authority replied with a friendly question. According
@@ -827,7 +831,8 @@ done that, since her own authority was just introducing an assistant.
 <!-- library:further-reading ch22 -->
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 9 to
-  19, 25, 26, 43 and 53 and Annexes IV and XII.
+  19, 25, 26, 43, 53, 72 and 73 and Annexes IV and XII.
+- European Commission. *The General-Purpose AI Code of Practice*. July 2025.
 - EN 18286:2026. *Artificial Intelligence — Quality Management System for EU AI Act Regulatory
   Purposes*. CEN and CENELEC.
 - ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication in

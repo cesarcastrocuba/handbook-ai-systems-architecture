@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
- c [label="Household\naccount"]; q [label="Assistant asks\nbefore writing"]; f [label="Six fields,\neasy to change"]; a [class="focal", label="Allergies: protected\nsetting, confirmed"]; s [label="Substitutes"]; p [label="Page with all\nentries"]; k [label="Open cases, 30 days\nafter completion"];
- c -> q; q -> f; c -> k; c -> a; f -> s [label="ranks"]; a -> s [label="filters"]; f -> p; a -> p;
+digraph G { rankdir=TB;
+ c [label="Household\naccount"]; q [label="Assistant asks\nbefore writing"]; f [label="Four fields in memory,\neasy to change"]; r [label="Language, form of address:\nread from the account"]; a [class="focal", label="Allergies: protected\nsetting, confirmed"]; s [label="Substitutes"]; p [label="Page with all\nentries"]; k [label="Open cases, 30 days\nafter completion"];
+ c -> q; q -> f; c -> r; c -> k; c -> a; f -> s [label="ranks"]; a -> s [label="filters"]; f -> p; a -> p;
 }

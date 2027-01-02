@@ -208,6 +208,7 @@ references:
     - ii-2025-robotics-safety-requirements
     - eu-regulation-2023-1230
     - eu-regulation-2023-2854
+    - european-commission-2025-general-purpose-ai
     documentation-for-the-market-examples:
     - agentic-commerce-protocol
     - agent-payments-protocol-ap2
@@ -231,7 +232,7 @@ references:
     - market-model-serving-software
     - market-visual-flow-agent-platforms
     - vendors-of-services
-    - acp-2026-agentic-commerce-map
+    - salkever-2026-there-is-no
 glossary:
   groups:
     terms:
@@ -680,7 +681,8 @@ further_reading:
     - eu-regulation-2024-1689: Article 73.
     - ogsp-2025-owasp-top-10
     ch22:
-    - eu-regulation-2024-1689: Articles 9 to 19, 25, 26, 43 and 53 and Annexes IV and XII.
+    - eu-regulation-2024-1689: Articles 9 to 19, 25, 26, 43, 53, 72 and 73 and Annexes IV and XII.
+    - european-commission-2025-general-purpose-ai
     - en-18286
     - iso-iec-24970
     - mitchell-2019-model-cards-model

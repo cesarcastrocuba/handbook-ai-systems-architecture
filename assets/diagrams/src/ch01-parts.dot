@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  u [label="People and\ntheir work"];
  subgraph cluster_s { label="AI system"; i [label="Interaction"]; o [class="focal", label="Orchestration"]; k [label="Knowledge\nand data"]; m [label="Models"]; t [label="Tools and\ncore systems"];
   c [label="Controls across all parts: identity,\nevaluation, guardrails, traces, limits"]; }

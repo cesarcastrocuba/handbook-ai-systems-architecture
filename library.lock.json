@@ -1,5 +1,5 @@
 {
-  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
+  "commit": "a652a24e2ce8493401d09cdd0dbd0b1864c77655",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -873,12 +873,6 @@
   },
   "schema_version": "1.0",
   "sources": {
-    "acp-2026-agentic-commerce-map": {
-      "citation": "Agentic Commerce Protocol information site. \"Agentic Commerce: A Map of Protocols, 2024-2026\". 2026.",
-      "kind": "article",
-      "title": "Agentic Commerce: A Map of Protocols, 2024-2026",
-      "year": 2026
-    },
     "agent-payments-protocol-ap2": {
       "aliases": [
         "AP2"
@@ -1416,6 +1410,13 @@
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
+    },
+    "european-commission-2025-general-purpose-ai": {
+      "citation": "European Commission. *The General-Purpose AI Code of Practice*. July 2025.",
+      "kind": "guideline",
+      "reviewed": "2027-01-01",
+      "title": "The General-Purpose AI Code of Practice",
+      "year": 2025
     },
     "extraction-of-documents": {
       "citation": "Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence, Docling, Google Document AI, LlamaParse (LlamaIndex), Marker (Datalab), MinerU, Unstructured.",
@@ -2394,6 +2395,14 @@
       "reviewed": "2027-01-01",
       "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
       "year": 2024
+    },
+    "salkever-2026-there-is-no": {
+      "citation": "Salkever, A. \"There Is No One Agentic Commerce Protocol\". Agentic AI Foundation (AAIF) blog, 6 October 2026.",
+      "kind": "article",
+      "reviewed": "2027-01-02",
+      "title": "There Is No One Agentic Commerce Protocol",
+      "url": "https://aaif.io/blog/there-is-no-one-agentic-commerce-protocol",
+      "year": 2026
     },
     "sambasivan-2021-everyone-wants-do": {
       "citation": "Sambasivan, N. et al. \"'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI\". *CHI Conference on Human Factors in Computing Systems*, 2021.",
