@@ -19,30 +19,30 @@
       "title": "Enterprise AI Governance Handbook"
     },
     "DA": {
-      "edition": "1.1.2",
+      "edition": "1.2.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
       "slug": "data-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.1.2/book-source.zip",
-      "source_sha256": "911ea3eec38a06175990e97bf64ead168df5a987af17fbc7146824e97e170e38",
-      "tag": "v1.1.2",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "403869a9d9b83655d291f893f7c61f0ec6dfd8382b45a95ea61c49e09acc8530",
+      "tag": "v1.2.0",
       "title": "Data Architecture Handbook"
     },
     "DE": {
-      "edition": "1.1.1",
+      "edition": "1.2.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-data-engineering/",
       "slug": "data-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.1.1/book-source.zip",
-      "source_sha256": "8bd3c56a7bfe11b7e1e601e677252119242b216d687aa24ba6eb3e3872d8445a",
-      "tag": "v1.1.1",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "009d4b9fc70fbbe25b90f0d3e42abf078ea232a0534776c776fd5e86232ac078",
+      "tag": "v1.2.0",
       "title": "Data Engineering Handbook"
     },
     "DG": {
-      "edition": "1.1.4",
+      "edition": "1.2.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-data-governance/",
       "slug": "data-governance-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.1.4/book-source.zip",
-      "source_sha256": "282b5b62d1786b1fd5d60e5e09e6957d181810ead64665f0cbd3044000dc0a09",
-      "tag": "v1.1.4",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.2.0/book-source.zip",
+      "source_sha256": "4b887e70a2a21f1590e5eca9f63a3f79318a52b43b0cdf20e96dab0c54c1b94e",
+      "tag": "v1.2.0",
       "title": "Data Governance Handbook"
     },
     "DIR": {
@@ -55,12 +55,12 @@
       "title": "Detection and Incident Response Handbook"
     },
     "EA": {
-      "edition": "1.11.1",
+      "edition": "1.12.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.11.1/book-source.zip",
-      "source_sha256": "56c64f6639afc90f644755accd643f0860806d08531f730d9f11b9b39d2247ea",
-      "tag": "v1.11.1",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.12.0/book-source.zip",
+      "source_sha256": "b75375fbf8fc8bc95f70645b1e8e0de0cf3ff6f96e9ee5085b5d4988302fc0b5",
+      "tag": "v1.12.0",
       "title": "Enterprise Architecture Handbook"
     },
     "SA": {
@@ -73,12 +73,12 @@
       "title": "Solutions Architecture Handbook"
     },
     "SEC": {
-      "edition": "1.15.0",
+      "edition": "1.16.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.15.0/book-source.zip",
-      "source_sha256": "1b99609f34b4a15e478668a25276ca22da2b93aea24dde1c5f9b56c0f9f5b7e5",
-      "tag": "v1.15.0",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.16.0/book-source.zip",
+      "source_sha256": "4e39a3065abb235e122f5f69a77b848b883e897995c4e3d39d754b60666a52ba",
+      "tag": "v1.16.0",
       "title": "Security Architecture Handbook"
     },
     "SSD": {
@@ -180,8 +180,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/latest/download/cases-index.json",
-      "index_sha256": "3678429e4a4751bd10c13c60d33100a4f9468f8670e19a7791680f713de4af96",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/download/v1.1.4/",
+      "index_sha256": "2b9d2a5e67f415dceacc22f8f3982ef7fe1ec8e749373499b21e8e7c0c90e756",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture/releases/download/v1.2.0/",
       "repository": "https://github.com/cesarcastrocuba/docforge-ai-systems-architecture",
       "site": "https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/",
       "title": "AI systems architecture cases"

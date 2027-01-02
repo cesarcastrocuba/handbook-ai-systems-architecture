@@ -1,5 +1,5 @@
 {
-  "commit": "05f1a22c6a7bad6771c2ca9b115825ef2cbc404f",
+  "commit": "3ffd638968296512f5606442f08ad69ef3313661",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -86,9 +86,14 @@
       "url": "https://learn.microsoft.com/azure/ai-services/content-safety/"
     },
     "azure-ai-search": {
+      "aliases": [
+        "Foundry IQ"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Azure AI Search",
+      "notes": "Documentation titled \"Foundry IQ (Azure AI Search)\" in 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/search/"
     },
@@ -261,7 +266,10 @@
     },
     "google-agent-engine": {
       "aliases": [
-        "Agent Engine in Gemini Enterprise Agent Platform"
+        "Agent Engine",
+        "Vertex AI Agent Engine",
+        "Agent Engine in Gemini Enterprise Agent Platform",
+        "Agent Runtime in Gemini Enterprise Agent Platform"
       ],
       "category": "agent-runtime",
       "licence": "commercial service",
@@ -315,9 +323,10 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Vector Search (Google Cloud)",
+      "notes": "Vector Search 2.0 is the current generation (docs.cloud.google.com, vector-search-2).",
       "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview"
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/vector-search-2/overview"
     },
     "khoj": {
       "category": "document-assistants",
@@ -530,11 +539,12 @@
     },
     "mongodb-atlas-vector-search": {
       "aliases": [
-        "MongoDB Vector Search"
+        "MongoDB Atlas Vector Search"
       ],
       "category": "vector-search",
       "licence": "commercial service",
-      "name": "MongoDB Atlas Vector Search",
+      "name": "MongoDB Vector Search",
+      "notes": "Generally available in Atlas, Enterprise Advanced and Community Edition by 2026.",
       "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
@@ -587,9 +597,10 @@
       "category": "document-assistants",
       "licence": "commercial service",
       "name": "Gemini Notebook for business",
+      "notes": "NotebookLM Enterprise was renamed Gemini Notebook Enterprise, then Gemini Notebook for business (Google docs, December 2026); sold alone or within Gemini Enterprise.",
       "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs"
+      "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
     },
     "ollama": {
       "category": "local-model-runtime",
@@ -635,6 +646,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "OpenSearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opensearch.org/"
     },
@@ -1574,6 +1586,7 @@
       "citation": "IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.",
       "kind": "standard",
       "label": "RFC 6749",
+      "reviewed": "2026-12-30",
       "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
       "year": 2012
     },
@@ -1654,6 +1667,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -1711,6 +1725,7 @@
       "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
       "kind": "standard",
       "label": "ISO/IEC 25010:2023",
+      "reviewed": "2027-01-01",
       "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
       "url": "https://www.iso.org/standard/78176.html",
       "year": 2023
@@ -1793,6 +1808,7 @@
       "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42010",
+      "reviewed": "2027-01-01",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
       "year": 2022
@@ -1844,6 +1860,7 @@
       "citation": "JSON Schema. *JSON Schema Specification*, Draft 2020-12.",
       "kind": "specification",
       "label": "JSON Schema",
+      "reviewed": "2027-01-01",
       "title": "JSON Schema Specification",
       "year": 2020
     },
@@ -2845,6 +2862,7 @@
       },
       "definition": "Approximate nearest neighbour search",
       "full_name": "Approximate nearest neighbour search",
+      "reviewed": "2027-01-01",
       "term": "ANN"
     },
     "answer-cache": {
@@ -3000,6 +3018,7 @@
       },
       "definition": "A formula for ranking texts by the terms of a question",
       "full_name": "A formula for ranking texts by the terms of a question",
+      "reviewed": "2027-01-01",
       "term": "BM25"
     },
     "bounded-authority": {
@@ -3678,6 +3697,7 @@
       "not_confused_with": [
         "service-level"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:CNA:15.5.5",
       "term": "Error budget"
     },
@@ -3881,6 +3901,7 @@
       },
       "definition": "FinOps Open Cost and Usage Specification",
       "full_name": "FinOps Open Cost and Usage Specification",
+      "reviewed": "2027-01-01",
       "term": "FOCUS"
     },
     "freshness": {
@@ -4078,6 +4099,7 @@
       },
       "definition": "Hierarchical navigable small world, a graph structure for approximate search",
       "full_name": "Hierarchical navigable small world, a graph structure for approximate search",
+      "reviewed": "2027-01-01",
       "term": "HNSW"
     },
     "hybrid-search": {
@@ -4255,6 +4277,7 @@
       "not_confused_with": [
         "tail-latency"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.3.2",
       "term": "Latency budget"
     },
@@ -4349,6 +4372,7 @@
       ],
       "definition": "Model Context Protocol",
       "full_name": "Model Context Protocol",
+      "reviewed": "2027-01-01",
       "term": "MCP"
     },
     "memory": {
@@ -4401,6 +4425,7 @@
       },
       "definition": "Machine learning",
       "full_name": "Machine learning",
+      "reviewed": "2027-01-01",
       "term": "ML"
     },
     "mlops-acronym": {
@@ -4412,6 +4437,7 @@
       },
       "definition": "Machine learning operations",
       "full_name": "Machine learning operations",
+      "reviewed": "2027-01-01",
       "term": "MLOps"
     },
     "model-card": {
@@ -5634,6 +5660,7 @@
       },
       "definition": "Web Content Accessibility Guidelines",
       "full_name": "Web Content Accessibility Guidelines",
+      "reviewed": "2027-01-01",
       "term": "WCAG"
     },
     "workflow": {
