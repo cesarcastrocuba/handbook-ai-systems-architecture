@@ -1,4 +1,7 @@
-digraph G { rankdir=LR;
- q1 [class="focal", label="Path unknown\nin advance?"]; q2 [label="Result verifiable,\nerror tolerable?"]; q3 [label="Worth the cost,\ntools available?"]; a [label="Agent with\nframe"]; w [label="Workflow"]; p [label="Prepare for\npeople"]; n [label="Not yet"];
- q1 -> q2 [label="yes"]; q2 -> q3 [label="yes"]; q3 -> a [label="yes"]; q1 -> w [label="no", style=dashed]; q2 -> p [label="no", style=dashed]; q3 -> n [label="no", style=dashed];
+digraph G { rankdir=TB;
+ q1 [class="focal", label="1 Path unknown\nin advance?"]; q2 [label="2 Result checkable\nat reasonable cost?"]; q3 [label="3 Error tolerable\nor reversible?"]; q4 [label="4 Value per case\nabove variable cost?"]; q5 [label="5 Systems reachable\nthrough tools?"];
+ a [label="Agent with\nframe"]; w [label="Workflow"]; p [label="At most preparation\nfor people"]; n [label="Not yet"];
+ q1 -> q2 [label="yes"]; q2 -> q3 [label="yes"]; q3 -> q4 [label="yes"]; q4 -> q5 [label="yes"]; q5 -> a [label="yes"];
+ q1 -> w [label="no", style=dashed]; q2 -> p [label="no", style=dashed]; q3 -> p [label="no", style=dashed]; q4 -> n [label="no", style=dashed]; q5 -> n [label="no", style=dashed];
+ { rank=same; q1; w; } { rank=same; q3; p; } { rank=same; q5; n; }
 }

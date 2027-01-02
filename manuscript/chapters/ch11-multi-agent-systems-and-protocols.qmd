@@ -32,7 +32,7 @@ overall result one owner, and check it against something outside the group.
 
 ## 11.1 Reasons to Use Several Agents {#sec-reasons-several-agents}
 
-Dividing costs coordination. This section examines which reasons justify this price.
+Dividing costs coordination. This section examines which reasons justify this price. Figure 11.1 shows that one measured agent comes first, that four good reasons can justify dividing it, and that every division has a price in tokens, transitions and coordination.
 
 ![Figure 11.1 — Good reasons for dividing and the price](../../assets/diagrams/rendered/ch11-reasons.png){#fig-11-1 width="100%"}
 
@@ -129,6 +129,8 @@ agent with the same total budget against the group. Many groups lose this compar
 | Smaller context | Comparison with a tidied context | Medium |
 | Roles and debates | Comparison with equal budget | Usually weak |
 
+: Reasons for several agents and their assessment
+
 **Why it is needed.** Demonstrations of discussing agents are entertaining. One proposes, another
 criticizes, a third mediates. The result is often what the first would have written after a second
 look, for a sixth of the cost. A group of people contributes different experiences. A group of the
@@ -162,7 +164,7 @@ Decide whether a task is divided among several agents.
 Whoever divides has to decide who talks to whom. This section compares the usual arrangements.
 
 At software level, the *AI Software Engineering Handbook* covers specialized agent roles in
-development workflows in {AIE:20.2}.
+development workflows in {AIE:20.2}. Figure 11.2 shows the four arrangements with the case each suits, and that an orchestrator with workers is the recommended start.
 
 ![Figure 11.2 — Four arrangements, one of them recommended as the beginning](../../assets/diagrams/rendered/ch11-topologies.png){#fig-11-2 width="100%"}
 
@@ -241,6 +243,8 @@ messages, control becomes simpler (Section 11.4). The table compares the topolog
 | Hierarchy | Very large tasks | Detail is lost between levels |
 | Network | Open exploration | No end, no responsibility |
 
+: Topologies of agent groups compared
+
 **Why it is needed.** Frameworks offer networks as easily as chains. In a trial, six agents
 exchanged 900 messages in one night on the subject of delivery times. The conversation was polite
 and factual, and the task had been solved after the 14th message. Nobody had been given the right to
@@ -285,6 +289,8 @@ hand over complete tasks (Section 11.3.2).
 | Change of an agent | Within the offer | By adapter and evaluation |
 | Failure | If the product fails, everything stands still | If an agent fails, one part is missing; if your layer fails, everything stands still |
 
+: Agents within one product or an own layer above several
+
 Your own layer needs the same availability and on-call service as the process that it directs. A few
 decisions keep the way open. The state of a business process never lies only in an agent product. It
 lies in a process engine or a record of its own (Section 11.4.1). Assignments and results have a
@@ -299,14 +305,14 @@ Frameworks and platforms for orchestration fall into three groups. A framework i
 your own code. A platform runs agents as a service. A product contains agents for one area, such as
 a service desk.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Framework, open source | [Agent Development Kit]{product=google-agent-development-kit} (Google), [CrewAI]{product=crewai}, [LangGraph]{product=langgraph}, [LlamaIndex Workflows]{product=llamaindex-workflows}, [Microsoft Agent Framework]{product=microsoft-agent-framework} (successor of AutoGen and Semantic Kernel), [OpenAI Agents SDK]{product=openai-agents-sdk}, [Strands Agents]{product=strands-agents} (AWS) | Model of the flow (graph, roles, handover), state, support for MCP and A2A |
-| Agent platform of a cloud | [Agent Engine in Gemini Enterprise Agent Platform]{product=google-agent-engine}, [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore}, [Foundry Agent Service]{product=microsoft-foundry-agent-service} | Identity, memory, tracing and limits as a service |
+| Agent platform of a cloud | [Agent Runtime in Gemini Enterprise Agent Platform]{product=google-agent-engine} (formerly Agent Engine), [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore}, [Foundry Agent Service]{product=microsoft-foundry-agent-service} | Identity, memory, tracing and limits as a service |
 | Coordinator of agent teams | [Paperclip]{product=paperclip} (open source) and similar | Roles, reporting lines, budgets and approvals above agents from several suppliers |
 | Agents inside business software | Agents of service-desk, CRM and ERP suppliers | Strong inside the product, weak at its boundary |
+
+: Market examples of agent frameworks and platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -351,7 +357,7 @@ When agents of different origin cooperate, they need a common language. This sec
 messages, protocols and the trust between the parties.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the interoperability standards
-for agents in {AIG:19.4}.
+for agents in {AIG:19.4}. Figure 11.3 shows that the own agent treats the other agent as an opaque service, and checks its result against internal data within a mandate and a contract.
 
 ![Figure 11.3 — An agent as a service with a card, tasks and results](../../assets/diagrams/rendered/ch11-a2a.png){#fig-11-3 width="100%"}
 
@@ -374,6 +380,8 @@ that must not be confused.
 | Derived result | "The difference is 12 cartons" with calculation | Decisions, after a check |
 | Assumption | "Probably a partial delivery" | Further search only |
 | Statement of a third party | "The supplier says it was delivered" | Mention, not proof |
+
+: Kinds of statements in messages between agents
 
 **Why it is needed.** In a conversation between people, a tone of voice signals doubt. In a text
 from a model, everything sounds equally certain. The next agent reads "The delivery was partial" and
@@ -480,7 +488,7 @@ Determine how two agents are connected.
 ## 11.4 Shared State and Coordination {#sec-shared-state}
 
 Several agents working on the same matter need a common view. This section shows how it is created
-without them disturbing each other.
+without them disturbing each other. Figure 11.4 shows the agents writing to one common record that code checks, so a person sees one page instead of many conversations.
 
 ![Figure 11.4 — A common record instead of many conversations](../../assets/diagrams/rendered/ch11-state.png){#fig-11-4 width="100%"}
 
@@ -602,7 +610,7 @@ Groups fail differently from individuals. This section names the typical ways an
 countermeasures.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the supervision of a population
-of agents in {AIG:19.5}.
+of agents in {AIG:19.5}. Figure 11.5 shows that failures come from design, cooperation or verification and grow at each transition, and that the remedy is fewer transitions with evidence and one owner.
 
 ![Figure 11.5 — Three origins of failure and one common remedy](../../assets/diagrams/rendered/ch11-failures.png){#fig-11-5 width="100%"}
 
@@ -699,6 +707,8 @@ a compact set of measures.
 | Transition | Share of statements with evidence |
 | Robustness | Share of planted errors that were noticed |
 
+: Measures for evaluating agent groups
+
 **Why it is needed.** Every agent has its test, all are green, and the system fails. The errors lie
 in between, where no team is responsible. The measure for transitions is the least usual and the
 most useful. If only 60% of the statements in handover records have evidence, one need not search
@@ -744,10 +754,12 @@ coordinator. The architect had this variant compared with two others, with 400 r
 | Four specialists and a coordinator | 83% | 41 cents | 95 seconds |
 | Routing, then one agent with 4–5 tools | 88% | 7 cents | 22 seconds |
 
+: One agent or four compared for supplier queries
+
 **Outcome.** The third variant was chosen. A small model assigns the query to one of four areas. The
 agent then receives the instruction and the tools of this area. For the 12% of queries that concern
 several areas, code starts two or three in parallel. An agent then writes the common answer from
-their structured results. Each area owns its instruction, tools and cases.
+their structured results. Each area owns its instruction, tools and cases. Figure 11.6 shows that 88% of the 1,400 weekly queries go to one agent, while 12% are split by code between agents, with money matters released by an employee.
 
 ![Figure 11.6 — Routing for the normal case, parallel work for the exception](../../assets/diagrams/rendered/ch11-retailer-suppliers.png){#fig-11-6 width="100%"}
 

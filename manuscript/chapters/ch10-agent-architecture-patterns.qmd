@@ -34,7 +34,7 @@ earned step by step, with evidence, and can be withdrawn at any time.
 ## 10.1 Workflows and Agents {#sec-workflows-agents}
 
 The two words are often mixed. This section separates them, since they lead to different systems
-with different properties.
+with different properties. Figure 10.1 shows the four designs between a single call and an agent, and the trade-off between predictability and flexibility as the model decides more.
 
 ![Figure 10.1 — Who decides on the next step?](../../assets/diagrams/rendered/ch10-spectrum.png){#fig-10-1 width="100%"}
 
@@ -57,6 +57,8 @@ more modern than the other. Most productive systems are workflows with some free
 | Tests | Every path | Results, samples of paths |
 | Cost per case | Almost constant | Varies by a factor of ten and more |
 | Suited for | Known processes | Open tasks with a recognizable goal |
+
+: Workflow and agent compared
 
 **Why it is needed.** "We are building an agent" is said today about everything from a form to a
 research system. The board imagines independence, the auditor a risk, and the developer a loop. If
@@ -159,6 +161,8 @@ flow becomes important.
 | How is a flow changed? | Versions, a test environment, a second person, a way back |
 | What happens when the model step fails? | A check of the output, a limit for repetition, a path to a person |
 
+: Questions for a visual platform for flows and agents
+
 Practice lags behind. Tang and colleagues examined 6,003 published flows with model components in
 2026. Of these, 1,829 had some error handling, and in only 684 could it be traced to the output of
 the model. In 167, or 3%, a step for human control was found between the model and an action on the
@@ -173,13 +177,13 @@ certain conditions, whoever could edit a flow could run code on the server. Quic
 and few editors are the minimum. The editing interface cannot be reached from the internet, and a
 gateway stands in front of the triggers.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it is built for |
 | :--- | :--- | :--- |
 | General automation with model and agent steps | [Make]{product=make}, [n8n]{product=n8n}, [Power Automate]{product=power-automate}, [Zapier]{product=zapier} | Flows between business applications, with thousands of connectors, to which model steps and agent nodes were added |
 | Builders of AI applications and agents | [Copilot Studio]{product=copilot-studio}, [Dify]{product=dify}, [Langflow]{product=langflow} | Assistants, agents and retrieval pipelines drawn on a canvas and published as a chat, an interface or a tool server |
 | Integration platforms as a service | [Boomi]{product=boomi}, [MuleSoft Anypoint Platform]{product=mulesoft-anypoint-platform}, [Workato]{product=workato} | Integration between enterprise systems, with mappings, a managed runtime and operation by an integration team |
+
+: Market examples of visual platforms for flows and agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -258,7 +262,7 @@ loop. At a checkpoint the state is stored, a rule is checked or a person approve
 
 The terms are recent, and each author uses them in their own way. Anthropic described context
 engineering in September 2025 as the natural progression of prompt engineering. Loop and graph
-engineering come from a debate on X in September 2026. Peter Steinberger asked whether people still
+engineering come from a debate on X in July 2026. Peter Steinberger asked whether people still
 talked about loops or had moved to graphs. Hamel Husain answered with an article titled "Loop
 Engineering Is Dead. Enter Graph Engineering", and others replied that loops are not dead. The
 graph adds no new idea to Section 10.1.1: a loop is an agent, and a graph is a workflow with free
@@ -273,7 +277,7 @@ describes a harness as guides and sensors. This handbook treats the harness as t
 
 The layers add up. A graph node still needs a good prompt and the right context, and a loop can sit
 inside a graph. The sequence is not a ladder on which the last step is always best. Many tasks end at
-the prompt or at the context, and each further layer adds cost, latency and things that can fail.
+the prompt or at the context, and each further layer adds cost, latency and things that can fail. Figure 10.2 shows that each layer adds to the one before, and that the harness of tools, limits and checks frames both loops and graphs.
 
 ![Figure 10.2 — Each layer keeps the ones before; the harness frames loops and graphs](../../assets/diagrams/rendered/ch10-prompt-to-graph.png){#fig-10-2 width="100%"}
 
@@ -283,6 +287,8 @@ the prompt or at the context, and each further layer adds cost, latency and thin
 | Context | Selection, order and size of what the model sees | The answer depends on knowledge outside the request | Chapter 7 |
 | Loop | Tools, state, stop condition, budget | The path is unknown and the result can be checked | Section 10.2 |
 | Graph | Nodes, routes, checkpoints, resumable state | The steps are known, some need judgment, the process must be audited | Sections 10.1.2, 10.1.4, 12.2.3 |
+
+: Layers from prompt to graph and when each is enough
 
 In the *AI Software Engineering Handbook*, the same layers are treated for code: prompts in
 {AIE:6.1}, context in {AIE:13.1}, the loop in {AIE:8.1}, and goals and loops in {AIE:20.4}.
@@ -322,6 +328,8 @@ how it copes with errors.
 
 At software level, the *AI Software Engineering Handbook* covers the agent loop in code in
 {AIE:8.1}.
+
+Figure 10.3 shows the loop in which the model only proposes the next step, while the frame checks rights, budget and approval and decides how the loop ends.
 
 ![Figure 10.3 — The model proposes, the frame decides whether to continue](../../assets/diagrams/rendered/ch10-loop.png){#fig-10-3 width="100%"}
 
@@ -383,6 +391,8 @@ The table assigns the errors.
 | No permission | Code | End this path, inform |
 | Contradictory data | Model, then person | Name it, do not choose silently |
 | No progress | Code | Stop and hand over |
+
+: Errors in an agent and who handles them
 
 **Why it is needed.** Agents are inventive at overcoming obstacles. This is desired if a document
 has a different name, and undesired if a right is missing. For the model, both look like "It does
@@ -451,7 +461,7 @@ Determine how the end of a task is recognized.
 ## 10.3 Planning and Decomposition {#sec-planning-decomposition}
 
 Longer tasks need more than a look at the next step. This section describes how agents plan and how
-a plan becomes a means of control.
+a plan becomes a means of control. Figure 10.4 shows that the plan is checked as data before the work starts, and that a change of plan needs a new approval.
 
 ![Figure 10.4 — A plan that is checked before and adapted during the work](../../assets/diagrams/rendered/ch10-planning.png){#fig-10-4 width="100%"}
 
@@ -572,7 +582,7 @@ How much may an agent do alone? This section turns the question into levels, lim
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the levels of machine authority
 and the criteria for assigning them in {AIG:7.2}. At software level, the *AI Software Engineering
-Handbook* covers least privilege per step and isolated execution in the runtime in {AIE:8.3}.
+Handbook* covers least privilege per step and isolated execution in the runtime in {AIE:8.3}. Figure 10.5 shows the four levels of autonomy, each reached with evidence, and the single step back to the start after an incident or a new model.
 
 ![Figure 10.5 — Autonomy rises with evidence and falls with an incident](../../assets/diagrams/rendered/ch10-autonomy.png){#fig-10-5 width="100%"}
 
@@ -595,6 +605,8 @@ configuration in the frame. The user sees it. Every change is a decision with an
 | 3 Acts after approval | Prepares everything | Approves each case |
 | 4 Acts within limits | Decides below a limit | Handles the rest, checks samples |
 | 5 Acts alone | Decides everything of this kind | Observes measures, intervenes |
+
+: Levels of autonomy per action
 
 **Why it is needed.** "The agent works autonomously" frightens some and delights others, and it says
 nothing. A table with twelve actions and their levels can be discussed in half an hour. Usually,
@@ -665,7 +677,7 @@ of a task, an action or the entire system.
 
 **What it includes.** A switch per action, per agent and for all agents, in the gateway and not in
 the agent. Defined behaviour of running tasks: finish the step, store the state, inform. Authorized
-persons around the clock, also in the business. A substitute process for the time afterwards.
+people around the clock, also in the business. A substitute process for the time afterwards.
 Exercises twice a year with a measured time. Automatic stop when limits for quantity or errors are
 exceeded. After stopping: which effects have to be reversed?
 
@@ -702,7 +714,7 @@ Choose how an action is released to the agent.
 ## 10.5 When Not to Use an Agent {#sec-when-not-agent}
 
 The best decision about an agent is sometimes to do without one. This section provides criteria and
-simpler alternatives.
+simpler alternatives. Figure 10.6 shows that an agent is chosen only when all five questions are answered yes: a no to the first leads to a workflow, a no to the second or third to preparation for people, and a no to the fourth or fifth to waiting.
 
 ![Figure 10.6 — Five questions before building an agent](../../assets/diagrams/rendered/ch10-questions.png){#fig-10-6 width="100%"}
 
@@ -742,6 +754,8 @@ includes the cost of operation over a year.
 | Answer a question from documents | Grounded assistant |
 | Coordinate appointments between systems | Classical automation |
 | Investigate an unknown cause | Agent with reading tools |
+
+: Simpler alternatives to an agent
 
 **Why it is needed.** The cheapest component is the one that does not exist. For the reordering of
 labels, an agent had been proposed that checks stock levels, compares prices and orders. A minimum
@@ -840,6 +854,8 @@ euros without an employee. The payment service enforced this for each payment.
 | Agent for everything, including simple cases | 57% | Rejected: 4× cost, simple cases slower |
 | Workflow first, agent for the rest | 61% | Chosen |
 
+: Designs compared for the returns agent
+
 **Outcome.** The agent works in the free step of a fixed process. It has six reading tools and two
 that prepare an action. The table shows its mandate.
 
@@ -850,6 +866,10 @@ that prepare an action. The table shows its mandate.
 | Refund without return | 4 | 20 euros |
 | Refund above 20 euros | 3 | Employee approves |
 | Block account, change address | None | Not available as a tool |
+
+: Mandate of the returns agent: actions, levels and limits
+
+Figure 10.7 shows that the workflow handles the frequent cases, that the agent takes the remaining 18%, and that the payment service enforces its limits of 20 and 60 euros.
 
 ![Figure 10.7 — The free step within a fixed process](../../assets/diagrams/rendered/ch10-retailer-agent.png){#fig-10-7 width="100%"}
 
@@ -925,7 +945,8 @@ her department had been added up for 30 years.
 - Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
   Conference on Learning Representations*, 2023.
 - Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
 - OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.

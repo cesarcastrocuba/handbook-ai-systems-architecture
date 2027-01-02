@@ -157,11 +157,12 @@ in the version that was current in December
 - Hashimoto, M. "My AI Adoption Journey". mitchellh.com, 5 February 2026.
 - Hoang, N. "Graph Engineering for AI Agents: From Prompts and Loops to Workflows". *Towards Data
   Science*, 14 September 2026.
-- Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, September 2026.
+- Husain, H. "Loop Engineering Is Dead. Enter Graph Engineering". Article on X, July 2026.
 - Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*.
   January 2026, version 1.5 of May 2026.
 - Kim, Y. et al. "Towards a Science of Scaling Agent Systems". arXiv 2512.08296, 2025.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - Lee, J. D. and See, K. A. "Trust in Automation: Designing for Appropriate Reliance". *Human
   Factors*, 46(1), 2004.
 - Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11 February
@@ -186,12 +187,12 @@ in the version that was current in December
 - Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than
   Humans-in-the-Loop*. Data & Society, 2026.
 - Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish
-  Phone Negotiation". arXiv 2611.19118, 2026.
+  Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live". arXiv
+  2611.19118, 2026.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
   Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
-- Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, September
-  2026.
+- Steinberger, P. "Are we still talking loops or did we shift to graphs yet?" Post on X, July 2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
 - Tang, Y., Zhou, Y. and Chen, H. "Characterizing Large Language Model Agentic Workflows: A Study on
@@ -237,7 +238,8 @@ in the version that was current in December
 - FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.
 - Gama, J. et al. "A Survey on Concept Drift Adaptation". *ACM Computing Surveys*, 46(4), 2014.
 - Google Cloud. *The Unit Economics of Agentic AI*. 2026.
-- Green Software Foundation. *SCI for AI Specification*. 2026.
+- Green Software Foundation. *Software Carbon Intensity for Artificial Intelligence (SCI for AI)
+  Specification*. Ratified 17 December 2025.
 - Greshake, K. et al. "Not What You've Signed Up For: Compromising Real-World LLM-Integrated
   Applications with Indirect Prompt Injection". *AISec*, 2023.
 - Gu, C. et al. "Auditing Prompt Caching in Language Model APIs". arXiv 2502.07776, 2025.
@@ -364,7 +366,7 @@ These works are listed in Appendix G and complete the sources of the chapters.
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products as examples, not as
+The tables titled "Market examples of …" name products as examples, not as
 recommendations. Their documentation is updated continuously and is cited without a date.
 
 <!-- library:references documentation-for-the-market-examples -->
@@ -395,8 +397,8 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl,
   Scrapy, Trafilatura.
 - Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.
-- Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM
-  Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.
+- Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, Gemini Notebook for
+  business (formerly NotebookLM Enterprise), Open WebUI, RAGFlow; LanceDB for vector search.
 - Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp, LM
   Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.
 - Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio

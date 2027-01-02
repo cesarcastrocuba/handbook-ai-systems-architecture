@@ -32,7 +32,7 @@ the same, and prove it.
 ## 17.1 Latency Budgets for AI Systems {#sec-latency-budgets}
 
 How fast is fast enough? This section translates the expectation of users into limits for each
-component.
+component. Figure 17.1 shows how the two seconds before the first word are divided among the steps, and that the check of the first sentence runs while the person starts reading.
 
 ![Figure 17.1 — The time budget is divided among the steps before the first word](../../assets/diagrams/rendered/ch17-budget.png){#fig-17-1 width="100%"}
 
@@ -57,6 +57,8 @@ and with their connection.
 | Chat with a customer | Under two seconds | Under ten seconds |
 | Agent with several steps | Sign of progress within two seconds | Minutes, with interim results |
 | Report in the background | Confirmation of receipt | At the agreed time |
+
+: Response times people perceive by situation
 
 **Why it is needed.** Without a target, each team optimizes as long as it enjoys doing so. With a
 wrong one, it saves 200 milliseconds in a nightly report. The most important insight is often that
@@ -83,6 +85,8 @@ search, tools, checks. Each step is measured in the trace with its beginning and
 | Reading | Length of the input | Shorter context, stable beginning |
 | Writing | Length of the output | Shorter answer, smaller model |
 | Checks at the end | Number and kind | Code first, in parallel |
+
+: Components of a response time and their levers
 
 **Why it is needed.** "The model is slow" is the usual diagnosis, and in half of the cases it is
 wrong. A measurement often shows that the model works for 1.2 seconds of 4.5. The rest is a search
@@ -175,7 +179,7 @@ Three old means against waiting work with models as well, though each has a trap
 explains the means and the traps.
 
 At software level, the *AI Software Engineering Handbook* covers latency and streaming tactics in
-code in {AIE:9.1}.
+code in {AIE:9.1}. Figure 17.2 shows that a stored answer is used only when all six fields are known and equal, that personal answers are never stored, and that hits are sampled.
 
 ![Figure 17.2 — A stored answer is used only if everything that determines it is the same](../../assets/diagrams/rendered/ch17-cache.png){#fig-17-2 width="100%"}
 
@@ -239,6 +243,8 @@ Personal answers do not belong in a common cache.
 | Semantic, with threshold | High | Wrong answers that look perfect |
 | Prepared answers for frequent questions | Medium | Small: written and checked by people |
 
+: Kinds of answer reuse: hit rate and risk
+
 **Why it is needed.** "Can I return opened headphones?" and "Can I return unopened headphones?"
 differ in two letters. In any vector space, they are neighbours. The answers are opposites. A wrong
 hit does not look like an error. It is a well-formulated, checked and supported answer, to a
@@ -286,7 +292,7 @@ for which a larger contract had already been requested.
 a hundred variants a day. A semantic cache was considered. A test with 500 pairs of similar
 questions showed 6% wrong hits. "Without nuts" and "with nuts" had been considered equal, as had
 "for two" and "for twelve". The team chose a different path. A small model extracts five fields:
-ingredients, exclusions, persons, time, diet. The key consists of these fields. In 41% of the cases,
+ingredients, exclusions, people, time, diet. The key consists of these fields. In 41% of the cases,
 there was a stored answer, and in the test no hit was wrong. Exclusions are additionally compared by
 code. The cache has understood nothing. It only compares fields that somebody had thought about.
 
@@ -309,7 +315,7 @@ Choose how repeated questions are answered.
 ## 17.3 Routing and Model Cascades {#sec-routing-cascades}
 
 Not every question needs the best model. This section shows how requests find a suitable one, and
-what it costs to be wrong.
+what it costs to be wrong. Figure 17.3 shows the router that sends a request to a template, a small model or a large model, and the 1% processed by both paths to check the routing.
 
 ![Figure 17.3 — Route before the call, or examine after it](../../assets/diagrams/rendered/ch17-routing.png){#fig-17-3 width="100%"}
 
@@ -371,6 +377,8 @@ well into dialogues.
 | 70% | 0.4 | 30% |
 | 40% | 0.7 | 60% |
 | 10% | 1.0 | 90% |
+
+: Deciding after the small model's call: cost and waiting
 
 **Why it is needed.** The calculation is simple and is often not done. Below a certain share, the
 cascade is more expensive and slower than the large model alone. Above it, it is among the most
@@ -442,7 +450,7 @@ Choose how requests are distributed among models.
 ## 17.4 Capacity, Quotas and Rate Limits {#sec-capacity-quotas}
 
 Behind every model interface stands limited hardware, shared with others. This section plans for the
-day when everybody comes at once.
+day when everybody comes at once. Figure 17.4 shows four classes of demand, with critical work keeping its own share and accompanying work switched off first when the queue is full.
 
 ![Figure 17.4 — Under load, priority decides, and not the order of arrival](../../assets/diagrams/rendered/ch17-capacity.png){#fig-17-4 width="100%"}
 
@@ -501,6 +509,8 @@ per user, so that a single one with a script does not occupy the capacity of a t
 | Interactive | Question from a customer or a store | Short queue, then a simpler answer |
 | Accompanying | Suggestions, automatic summaries | Switched off first |
 | Background | Evaluation, enrichment of data | Waits until night |
+
+: Priority classes under load
 
 **Why it is needed.** Without classes, the order of arrival decides. Then the enrichment of 80,000
 product texts competes with a customer who is standing in front of a wrong shelf. Computers consider
@@ -572,7 +582,7 @@ Choose how capacity is obtained from a provider.
 ## 17.5 Serving Your Own Models {#sec-serving-own-models}
 
 Some enterprises operate models themselves. This section explains what then becomes their task, and
-when it is worthwhile.
+when it is worthwhile. Figure 17.5 shows that the model is one of four parts of own operation, and that a week of measured use decides between own operation and a provider.
 
 ![Figure 17.5 — Own operation has four parts, and the model is only one of them](../../assets/diagrams/rendered/ch17-serving.png){#fig-17-5 width="100%"}
 
@@ -632,6 +642,8 @@ time. Background tasks fill the gaps and improve the calculation.
 | 80% | 8,000 | 0.50 euros |
 | 40% | 4,000 | 1.00 euro |
 | 10% | 1,000 | 4.00 euros |
+
+: Sizing self-hosted capacity by average use
 
 **Why it is needed.** An internal assistant is used from eight to six, on five days. This is less
 than a third of the week, and within these hours the use varies as well. Hardware for the peak is
@@ -717,6 +729,8 @@ no more than 10%.
 | Restructured process with a budget | 1.9 seconds | Chosen |
 | Semantic cache for frequent questions | 0.2 seconds for hits | Added in week eight as a supplement |
 
+: Ways compared to reach a two-second first response
+
 **Outcome.** The process was drawn as a time axis, and each step received a share.
 
 | Step | Before | Budget |
@@ -728,8 +742,10 @@ no more than 10%.
 | Reading by the model until the first word | 1,240 ms | 800 ms |
 | Check of the first sentence | 640 ms | 250 ms |
 
+: Time budget per step for the first response
+
 The shares come from requests near the 95% value, since percentiles of single steps cannot simply be
-added.
+added. Figure 17.6 shows the revised path, in which 11 topics are answered from systems of record and the exact cache is used only when all fields are known.
 
 ![Figure 17.6 — The path to the first word after the revision, with the corrected cache](../../assets/diagrams/rendered/ch17-retailer-response.png){#fig-17-6 width="100%"}
 
@@ -761,7 +777,7 @@ been confused most often. After them came "with receipt" and "without receipt", 
 that differed in one digit. In 61 cases, a customer had received an answer that contained another
 person's order date. The rule that personal questions were not stored had looked for the word "my".
 "Has the parcel from Tuesday been sent?" does not contain it. These cases were reported to the data
-protection officer and to the persons concerned.
+protection officer and to the people concerned.
 
 The semantic cache was switched off and did not return. Two things took its place. Opening hours,
 returns, delivery costs and eight other topics receive prepared answers from the systems of record,

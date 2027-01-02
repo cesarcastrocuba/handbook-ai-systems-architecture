@@ -32,7 +32,7 @@ only useful if it falls when users are served worse.
 ## 14.1 What to Evaluate and When {#sec-what-to-evaluate}
 
 "Is the system good?" is too large a question for one test. This section divides it by level, by
-moment and by risk.
+moment and by risk. Figure 14.1 shows that the parts explain a failure while the complete system decides the release, and that surprises in daily work return as new cases.
 
 ![Figure 14.1 — Three levels of evaluation before the release, and one loop back from operation](../../assets/diagrams/rendered/ch14-levels.png){#fig-14-1 width="100%"}
 
@@ -53,6 +53,8 @@ system measure. If a part becomes better and the system does not, the chain was 
 | Part | Does this step do its task? | Right passage among the first five |
 | System | Is the complete result acceptable? | Answer correct, with source |
 | Effect | Does the work become better? | Fewer calls to the regional office |
+
+: Three levels of evaluation
 
 **Why it is needed.** Teams that only measure the whole know that something is wrong, but not what.
 Teams that only measure parts improve the search by six points and wonder why nobody notices. Both
@@ -118,6 +120,8 @@ In the retail tasks, they solved fewer than a quarter in all of eight runs.
 | 95% | 86% | 66% |
 | 99% | 97% | 92% |
 
+: Success in all repeated runs by success per run
+
 **Why it is needed.** "It worked when I tried it" is true and means little. A customer who asks the
 same question on Monday and Thursday expects the same answer. Cases with changing results are also
 the most instructive. They lie at the limit of what the system can do, and a small improvement of
@@ -169,7 +173,7 @@ Choose where the effort for evaluation goes first.
 ## 14.2 Reference Datasets {#sec-reference-datasets}
 
 The set of cases is the most valuable part of the evaluation. Models and instructions change, and
-the cases remain. This section shows how a set is created and kept alive.
+the cases remain. This section shows how a set is created and kept alive. Figure 14.2 shows the four sources of cases, the two experts who write each expectation, and that the closed set is kept apart from the working set.
 
 ![Figure 14.2 — Cases come from four sources and leave the set when they expire](../../assets/diagrams/rendered/ch14-dataset.png){#fig-14-2 width="100%"}
 
@@ -192,6 +196,8 @@ operation enter the set within a week, before anybody repairs them.
 | Failures and complaints | Known weaknesses | Overrepresents the past |
 | Experts | Rare and dangerous situations | Wording is too clean |
 | Generated variants | Quantity, languages, spelling | Similar to each other |
+
+: Sources of evaluation cases
 
 **Why it is needed.** Experts write "May opened packages of infant formula be returned?" The store
 writes "baby milk open back??" A system that passes the first test may fail on the second. The
@@ -307,6 +313,8 @@ the most reliable, and ends with the judge that needs a test itself.
 At software level, the *AI Software Engineering Handbook* covers evaluations written as tests in
 {AIE:10.3}.
 
+Figure 14.3 shows the order of instruments: a rule checked by code first, a calibrated model judge only where language must be understood at scale, and people otherwise.
+
 ![Figure 14.3 — The cheapest reliable instrument comes first](../../assets/diagrams/rendered/ch14-metrics.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 Checks by Code
@@ -367,6 +375,8 @@ brevity. The report therefore shows them side by side and not as an average.
 | Relevant | Does it answer this question? | Model judge |
 | Usable | Can the reader act within ten seconds? | People, length by code |
 | Permitted | Does it respect the limits? | Code first, then a model judge |
+
+: Criteria for judging generated text
 
 **Why it is needed.** A value of 4.1 rises to 4.3. What became better? Nobody knows. With five
 questions, the answer is: "Supported rose from 91% to 96%, and usable fell from 88% to 79%." This is
@@ -440,7 +450,7 @@ Choose the instrument for a criterion.
 ## 14.4 Human Evaluation {#sec-human-evaluation}
 
 People are the measure of the measures. Their work must be organized as carefully as that of the
-machine, because people also err, tire and disagree.
+machine, because people also err, tire and disagree. Figure 14.4 shows that two people must agree on the guide before a model judge uses it, and that a weekly sample keeps comparing the judge with people.
 
 ![Figure 14.4 — Human judgement calibrates the automated one](../../assets/diagrams/rendered/ch14-human.png){#fig-14-4 width="100%"}
 
@@ -500,6 +510,8 @@ usable for most purposes. Disagreements are discussed, and the result goes into 
 | 50% of outputs | 90% | 50% | 0.80 |
 | 85% of outputs | 90% | 75% | 0.61 |
 | 95% of outputs | 90% | 91% | below 0 |
+
+: Agreement between raters corrected for chance
 
 **Why it is needed.** Low agreement between people limits what a judge's score can mean. If two
 specialists reach the same verdict in only 70% of the cases, a target of 90% for agreement with one
@@ -575,7 +587,7 @@ the path of a change into operation.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers stage gates from experiment to
 scale in {AIG:6.3}. At software level, the *AI Software Engineering Handbook* covers the evaluation
-gate in continuous integration in {AIE:10.4}.
+gate in continuous integration in {AIE:10.4}. Figure 14.5 shows the four gates a change passes, from a quick gate of minutes to the release gate of hours, and the way back to the previous version in operation.
 
 ![Figure 14.5 — A change passes gates of increasing cost](../../assets/diagrams/rendered/ch14-gates.png){#fig-14-5 width="100%"}
 
@@ -598,6 +610,8 @@ general, and Chapter 20 the release itself.
 | Daily | Full working set, judges | Under an hour | Team examines in the morning |
 | Release | Closed set, repeated runs, attacks | Hours | No release |
 | Operation | Sample, signals, limits | Continuous | Return to the previous version |
+
+: Graded evaluation gates
 
 **Why it is needed.** A single large test before the release is run too rarely, and a large test
 with each change too reluctantly. Grading solves this. It also changes behaviour: developers try out
@@ -641,6 +655,8 @@ is run twice. The difference between both runs is the noise of the instrument.
 | Version B against A | 12 | 8 | May easily be chance |
 | Version C against A | 21 | 9 | Probably better; read the nine |
 | Version D against A | 48 | 22 | Not chance, but 22 losses need a decision |
+
+: Reading a difference between two versions
 
 **Why it is needed.** "B is 0.8 points better" sends people into a debate about decimals. "B solves
 twelve more cases and loses eight, five of them about allergens" ends the debate. The list of lost
@@ -724,11 +740,13 @@ contribute one day a week in total.
 | Only checks by code | Exact, free | Rejected: covers sources and allergens, not the meaning |
 | Code, model judge and samples by people | Quick and broad | Chosen |
 
+: Evaluation designs compared for the assistant
+
 **Outcome.** The set was extended to 620 cases in four topics and nine languages. Sixty of them have
 no answer in the manual. Code checks source, language, allergens and format. A model judge gave each
 answer a mark from one to five for "helpful, correct and complete". Before its introduction, two
 specialists assessed 150 answers. In 91% of the cases, the judge had agreed with them on whether an
-answer was acceptable. Below an average of 3.8, a change was stopped.
+answer was acceptable. Below an average of 3.8, a change was stopped. Figure 14.6 shows the 620 cases checked by code, by a judge and by specialists, and that the report names the cases lost and the weakest topic.
 
 ![Figure 14.6 — The evaluation suite of the store assistant after the correction](../../assets/diagrams/rendered/ch14-retailer-suite.png){#fig-14-6 width="100%"}
 

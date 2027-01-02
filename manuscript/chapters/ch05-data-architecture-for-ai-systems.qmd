@@ -39,7 +39,7 @@ one to the other. Surprisingly good results are a reason for checking the data.
 ## 5.1 Data Sources and Ownership {#sec-data-sources-ownership}
 
 AI systems depend on data that other people maintain for other reasons. This section shows how
-sources are selected and how an agreement with their owners becomes part of the design.
+sources are selected and how an agreement with their owners becomes part of the design. Figure 5.1 shows the steps before a source may be used, and that a source without an owner or permission is not connected at all.
 
 ![Figure 5.1 — A source becomes usable through an owner, a contract and a check](../../assets/diagrams/rendered/ch05-sources.png){#fig-5-1 width="100%"}
 
@@ -61,6 +61,8 @@ that was meant for testing.
 | Training | What has the model learned from? | Representative, correct, rights clarified |
 | Evaluation | How do we know that it works? | Independent, confirmed, protected from leaks |
 | Operating record | What did it do? | Complete, minimal, limited in time |
+
+: Four roles of data and their particular requirements
 
 **Why it is needed.** A folder named "data_final_v3" serves all four roles in many projects. Each of
 them suffers. Knowledge becomes outdated, tests lose their independence, and personal data remain
@@ -139,12 +141,12 @@ Content from the web needs tools of its own, and permission comes before techniq
 of use, the robots.txt file, copyright and the rules on text and data mining decide whether a page
 may be read and stored; a tool that can get round blocks does not change that.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it does |
 | :--- | :--- | :--- |
 | Crawling frameworks | [Crawlee]{product=crawlee}, [Scrapy]{product=scrapy} | Visit many pages under the team's control, with queues, limits per site, retries and a real browser where needed |
 | Extraction for models | [Crawl4AI]{product=crawl4ai}, [Firecrawl]{product=firecrawl}, [Trafilatura]{product=trafilatura} | Turn a page into clean Markdown or text without menus and advertising, ready for an index or a prompt |
+
+: Market examples of tools for collecting data from outside (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -188,7 +190,7 @@ Between a source and its use lie steps that select, clean and transform. This se
 three pipelines that look similar and must remain separate.
 
 At software level, the *AI Software Engineering Handbook* covers test data for evaluations in code
-in {AIE:10.5.4}.
+in {AIE:10.5.4}. Figure 5.2 shows three pipelines that share sources and checks, while the evaluation cases are kept apart from training and retrieval.
 
 ![Figure 5.2 — Three pipelines with common sources and strict separation](../../assets/diagrams/rendered/ch05-pipelines.png){#fig-5-2 width="100%"}
 
@@ -309,7 +311,7 @@ Decide how often a pipeline runs.
 ## 5.3 Feature and Embedding Stores {#sec-feature-embedding-stores}
 
 Some prepared data are used by several systems. Specialized stores keep them ready. This section
-explains what they do and when an ordinary database is sufficient.
+explains what they do and when an ordinary database is sufficient. Figure 5.3 shows that one definition in code produces the history for training, the current values for operation and the vectors for search, so the three cannot drift apart.
 
 ![Figure 5.3 — One definition serves training, operation and search](../../assets/diagrams/rendered/ch05-stores.png){#fig-5-3 width="100%"}
 
@@ -322,7 +324,7 @@ such as sales of the last seven days.
 
 **What it includes.** Name, meaning, calculation, unit, owner, freshness and permitted purposes. A
 single definition in code. A catalogue in which others can find it. Statistics on its distribution,
-so that changes are noticed. A list of the models that use it. For features on persons, the
+so that changes are noticed. A list of the models that use it. For features on people, the
 permission from Section 5.1.4 applies to every new use.
 
 **Why it is needed.** In the third forecasting project, somebody computes the average temperature of
@@ -433,7 +435,7 @@ The behaviour of an AI system can only be explained if its data can be explained
 describes how quality is checked, origin recorded and a state preserved.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers data products and the promises
-of a data contract in {AIG:17.2}.
+of a data contract in {AIG:17.2}. Figure 5.4 shows the chain of records that leads from an answer back to the owner of the document, which answers who was affected by a withdrawal.
 
 ![Figure 5.4 — From an answer back to the original record](../../assets/diagrams/rendered/ch05-lineage.png){#fig-5-4 width="100%"}
 
@@ -474,6 +476,8 @@ systematic ones, which are learned. The table shows defects and their typical ef
 | Missing values in one region | Weak results there | Refusals or inventions |
 | Duplicates | Too much weight for some cases | Several contradictory passages |
 | Changed meaning of a field | Severe and hard to find | Depends on the use of the field |
+
+: Data defects and their effect on a forecast and a grounded answer
 
 **Why it is needed.** Data quality programmes try to improve everything, and they end when the
 budget ends. The question of the effect reverses the approach. For the forecast of fresh food, the
@@ -560,7 +564,7 @@ Decide what happens when a data check fails.
 ## 5.5 Feedback Data {#sec-feedback-data}
 
 In operation, a system produces new data about itself. They can improve it or deceive it. This
-section shows which signals are worth something and how they become usable.
+section shows which signals are worth something and how they become usable. Figure 5.5 shows that an expert examines each signal before it changes a source, a case or a training example, and that sometimes the right answer is to change nothing.
 
 ![Figure 5.5 — A signal becomes knowledge only after examination](../../assets/diagrams/rendered/ch05-feedback.png){#fig-5-5 width="100%"}
 
@@ -583,6 +587,8 @@ the actual sale or a complaint. The table compares them.
 | Correction by an expert | Medium | High, if time was available |
 | Actual outcome | Complete, but delayed | Very high for estimates |
 
+: Kinds of feedback signals: quantity and reliability
+
 **Why it is needed.** The thumb is built first, as it is easy. It is pressed by the very satisfied
 and the very annoyed. The correction, by contrast, contains the right answer. A design that captures
 what employees change in a draft receives several hundred lessons a day without asking anybody for
@@ -599,7 +605,7 @@ original result and its context.
 reason: wrong, incomplete, tone, not needed. No additional work for employees beyond one tap. A
 distinction between correction and taste, for instance through comparison of several people.
 Agreement with employee representatives, because corrections also reveal something about those who
-make them. Evaluation without reference to persons.
+make them. Evaluation without reference to people.
 
 **Why it is needed.** Employees correct the same error every day and consider it normal. Without
 recording, the team never learns of it. In the service copilot, employees had changed "Dear
@@ -698,6 +704,8 @@ approach but not two. Personal data had to be deleted within 30 days of a reques
 | One common pipeline for everything | One procedure | Rejected: seconds and nights do not fit together |
 | Common sources, checks and lineage, separate last step | Reuse without coupling | Chosen |
 
+: Divisions of labour compared for the data flows of two systems
+
 **Outcome.** Sources, contracts, checks and lineage became common. Only the last step is separate.
 The table shows the two profiles.
 
@@ -709,6 +717,10 @@ The table shows the two profiles.
 | Evaluation | 1,100 cases, by contact reason | Comparison with actual sales, by product group |
 | Feedback | Hand-overs, repeated contacts, samples | Waste and sold-out times |
 | Personal data | Yes, deleted after 90 days, and within 30 days of a request | None, totals per store |
+
+: Data profiles of the order assistant and the fresh-food forecast
+
+Figure 5.6 shows that the order assistant and the fresh-food forecast share 11 of the 17 data contracts and the checks, while a wall keeps the 1,100 evaluation cases out of the index.
 
 ![Figure 5.6 — Common beginning, separate last step and a wall in front of the evaluation](../../assets/diagrams/rendered/ch05-retailer-flows.png){#fig-5-6 width="100%"}
 

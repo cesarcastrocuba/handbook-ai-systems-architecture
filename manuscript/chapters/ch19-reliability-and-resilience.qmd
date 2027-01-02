@@ -32,7 +32,7 @@ been tested for actions. Keep the state of every task in your own hands.
 ## 19.1 Failure Modes of AI Systems {#sec-failure-modes}
 
 Before protection comes the list of what can go wrong. This section extends the usual list by the
-failures that are typical of models.
+failures that are typical of models. Figure 19.1 shows that loud failures raise an alarm in minutes, while silent ones are found only after days, unless checks of age, count and plausibility make them loud.
 
 ![Figure 19.1 — Loud failures stop the system, and silent ones let it continue](../../assets/diagrams/rendered/ch19-modes.png){#fig-19-1 width="100%"}
 
@@ -78,6 +78,8 @@ manual.
 | Guardrails | Block everything | Find nothing any more |
 | Evaluation | Run breaks off | Measures an old version |
 
+: Loud and silent failures by component
+
 **Why it is needed.** The right-hand column is empty in most operating manuals. The authors were
 asked what can fail, and they thought of red lamps. The question "How could this be wrong without
 anyone noticing?" fills the column within half an hour. The resulting lines are the ones that later
@@ -102,6 +104,8 @@ usual measures and their agreements.
 | 1 | 99.5% | 99.9% |
 | 4 | 98.0% | 99.6% |
 | 6 | 97.0% | 99.4% |
+
+: Availability of a chain by number of necessary parts
 
 **Why it is needed.** An assistant needs login, search, model, two tools and a safety check. Each
 part has excellent values. The whole is unavailable for almost 22 hours a month at 97%. Nobody
@@ -179,7 +183,7 @@ and continues to work.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the criticality of a use and the
 levels of fallback in {AIG:7.5}. At software level, the *AI Software Engineering Handbook* covers
-circuit breakers and fallback in the component in {AIE:9.3.3}.
+circuit breakers and fallback in the component in {AIE:9.3.3}. Figure 19.2 shows the three ways to continue after a failure, with the second model kept warm by 3% of traffic every day, and a way that needs no model at all.
 
 ![Figure 19.2 — Three ways to continue, of which one needs no model](../../assets/diagrams/rendered/ch19-fallback.png){#fig-19-2 width="100%"}
 
@@ -241,6 +245,8 @@ same gates as for the main path. A sufficient quota, requested in advance, for t
 | Tools | Parallel calls, order, end signal | Tool cases in a test environment |
 | History | Roles, identifiers, stored reflection | Change in the middle of a conversation |
 | Limits | Context length, quota, speed | Load test with the full volume |
+
+: Layers in which a second model differs and their tests
 
 **Why it is needed.** In the configuration, the second model is one line. This line is the reason
 why the risk register says "solved". A model that is never used is a claim. It has a quota for
@@ -313,7 +319,7 @@ Choose how a second model is kept ready.
 ## 19.3 Drift and Silent Degradation {#sec-drift-silent-degradation}
 
 Systems with models age even if nobody touches them. This section names the causes and shows how the
-decline is noticed early.
+decline is noticed early. Figure 19.3 shows that the hourly fixed questions tell a change in the system from a change in the world, and that each leads to a different response.
 
 ![Figure 19.3 — Fixed questions show changes in the system, and samples show changes in the world](../../assets/diagrams/rendered/ch19-drift.png){#fig-19-3 width="100%"}
 
@@ -338,6 +344,8 @@ approximate speed are noted.
 | Knowledge | Policy changed, page is old | Age and contradictions of sources |
 | Model | Provider changes behaviour | Fixed questions, every hour |
 | Environment | Tool returns a new field | Contract tests, share of errors |
+
+: Kinds of change in operation and how they are recognized
 
 **Why it is needed.** "The model has become worse" is the usual suspicion. At the retailer, it was
 right in one of five cases. The wrong diagnosis leads to weeks of work on instructions, while the
@@ -448,7 +456,7 @@ Choose how a changed model version is handled.
 ## 19.4 Service Levels for Probabilistic Systems {#sec-service-levels-probabilistic}
 
 What can be promised if results are right in 94% of cases? This section transfers the established
-method of service levels to quality.
+method of service levels to quality. Figure 19.4 shows the two error budgets, one for failures measured on all requests and one for wrong results measured on a sample, and what happens when a budget is used up.
 
 ![Figure 19.4 — Two budgets for errors: one for failures and one for wrong results](../../assets/diagrams/rendered/ch19-levels.png){#fig-19-4 width="100%"}
 
@@ -471,6 +479,8 @@ but is an incident. Each promise names its measurement, its period and the perso
 | Answers in time | 95% with the first word in 2 seconds | Every request |
 | Answers usefully | 94% per month, weakest topic 90% | Sample of 300 a week |
 | Hands over properly | 98% accepted within 10 minutes | Every handover |
+
+: Promises of service and how they are measured
 
 **Why it is needed.** If only availability is promised, the operator has fulfilled the contract with
 wrong answers. If "correct" answers are promised, nobody can fulfil it. The middle is a promise
@@ -495,6 +505,8 @@ the range beside the value.
 | 2% (normal) | 6 | 2% |
 | 4% | 12 | 54% |
 | 6% | 18 | 95% |
+
+: Alarms from weekly samples of 300 answers
 
 **Why it is needed.** A sample of 30 finds nothing smaller than a catastrophe. The team looks at its
 30 answers every week, finds one or two errors and is reassured. The table shows what an instrument
@@ -585,7 +597,7 @@ Choose what is agreed with the users of a system.
 ## 19.5 Recovery of Long-Running Tasks {#sec-recovery-long-tasks}
 
 An agent that works for an hour will be interrupted at some time. This section ensures that work
-continues, once and only once.
+continues, once and only once. Figure 19.5 shows that the stored state decides after an interruption whether to continue, repeat with the same identifier or undo the completed steps.
 
 ![Figure 19.5 — After an interruption, the state decides what is repeated](../../assets/diagrams/rendered/ch19-recovery.png){#fig-19-5 width="100%"}
 
@@ -728,11 +740,13 @@ before. The team had seven weeks.
 | Same agent with the second model | Full function | Chosen |
 | Simplified process without an agent | Independent of all models | Retained as the last level |
 
+: Ways compared to survive a provider outage
+
 **Outcome.** The gateway observed error rates and times in windows of one minute. If the threshold
 was exceeded twice, it switched to the second provider within 40 seconds. The instruction was
 adapted to the second model. The evaluation with 600 cases showed 92%, compared with 94% for the
 first. The exercise in June went smoothly: the first provider was blocked for 15 minutes, and the
-answers continued.
+answers continued. Figure 19.6 shows the gateway switching models in 40 seconds, with the history in a neutral format and the message to the customer created only from confirmed state.
 
 ![Figure 19.6 — The path of the returns agent during an outage, after the correction](../../assets/diagrams/rendered/ch19-retailer-outage.png){#fig-19-6 width="100%"}
 

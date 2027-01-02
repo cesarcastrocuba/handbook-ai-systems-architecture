@@ -36,7 +36,7 @@ purchased part with unusual properties. This section draws the system around it,
 decides where its boundary lies.
 
 At software level, the *AI Software Engineering Handbook* covers software with models and software
-written by agents in {AIE:1.1}.
+written by agents in {AIE:1.1}. Figure 1.1 shows the five parts inside the boundary of the AI system, the people and their work outside it but reaching it through interaction, and controls that run across all five parts rather than sitting in one of them. Section 1.1.5 explains why those people still belong inside the boundary of the design.
 
 ![Figure 1.1 — The parts of an AI system and the people who use it](../../assets/diagrams/rendered/ch01-parts.png){#fig-1-1 width="100%"}
 
@@ -83,6 +83,8 @@ decision and not an oversight.
 | Tools and core systems | Execute actions and return authoritative values | Which action can be undone? |
 | Controls | Identity, evaluation, guardrails, traces, limits | Which rule holds even if the model fails? |
 
+: Five kinds of parts of an AI system and the architect's question for each
+
 **Why it is needed.** Without a shared division, each specialist draws a different picture. Data
 scientists draw a pipeline, developers draw services and suppliers draw their product. The gaps lie
 between the pictures. A common map with six fields takes ten minutes and finds most of these gaps.
@@ -106,6 +108,8 @@ gives a first assignment for common tasks.
 | Answer about an operating rule | Permissions, version of the rule | Finding and explaining the passage |
 | Order proposal for fresh food | Pack sizes, budget, order deadline | Expected demand |
 | Reading an invoice | Addition, tax rules, duplicates | Recognizing fields in any layout |
+
+: First assignment of common tasks to deterministic and probabilistic parts
 
 **Why it is needed.** A model that can do everything a little invites teams to give it everything.
 It then adds up columns of an invoice, and in one of three hundred cases the sum is wrong. Code
@@ -178,7 +182,7 @@ unreliable in a new way. It rarely fails visibly, and its errors look like corre
 section describes what follows for the design.
 
 At software level, the *AI Software Engineering Handbook* covers sources of variation and designing
-code for it in {AIE:2.2}.
+code for it in {AIE:2.2}. Figure 1.2 shows that sampling, retrieved context and changed versions each vary the answer, so the system checks every answer against a contract instead of trusting one run.
 
 ![Figure 1.2 — Three causes of variation lead to a distribution of answers](../../assets/diagrams/rendered/ch01-variation.png){#fig-1-2 width="100%"}
 
@@ -217,6 +221,8 @@ noticing.
 | Sampling | Two wordings of the same answer | Low randomness, fixed output structure |
 | Context | A new document changes the retrieved passages | Versioned index, tests after changes |
 | Configuration | A provider updates a model behind the same name | Fixed versions, comparison runs |
+
+: Three causes of variation in answers and their measures
 
 **Why it is needed.** "The AI is unpredictable" is a common complaint and a poor diagnosis. If
 answers differ because an index was rebuilt during the night, no change to the model will help.
@@ -306,7 +312,7 @@ Choose what happens when an output violates its contract.
 
 An architecture is judged by qualities such as speed, security and changeability. All of them remain
 valid for AI systems, and several are added. This section orders them, so that a team can choose the
-few that will decide its design.
+few that will decide its design. Figure 1.3 shows that a system is acceptable only when all four groups hold at once, so high task quality cannot make up for a leak or a missing way to stop it.
 
 ![Figure 1.3 — Four groups of qualities decide whether the system is acceptable](../../assets/diagrams/rendered/ch01-qualities.png){#fig-1-3 width="100%"}
 
@@ -435,7 +441,7 @@ section describes the stages and what connects them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the enterprise lifecycle from
 idea to funded use and retirement in {AIG:1.5}. It also covers experiments with stop criteria agreed
-before the start in {AIG:5.5}.
+before the start in {AIG:5.5}. Figure 1.4 shows that the evaluation cases are not a stage of their own: they grow at every stage and connect framing with retirement.
 
 ![Figure 1.4 — Evaluation cases connect all stages of the lifecycle](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-4 width="100%"}
 
@@ -460,6 +466,8 @@ important change begins again with framing on a small scale.
 | Operate | Does it stay good? | Measures, confirmed errors |
 | Change | What must be adapted? | New configuration with comparison |
 | Retire | Is it still worth it? | Orderly end, data removed |
+
+: Stages of an AI system's life: central question and result
 
 **Why it is needed.** Many plans know two stages, the project and the operation. Exploration then
 happens under the name of implementation and is late from the first day. Operation has a budget for
@@ -567,7 +575,7 @@ that stays small enough to remain current.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the layers and building blocks
 of the enterprise reference architecture in {AIG:15.1}. It also covers architecture reviews of AI
-systems and the questions that matter in {AIG:20.2}.
+systems and the questions that matter in {AIG:20.2}. Figure 1.5 shows that each reader's question leads to one of six views, that decisions are recorded with their evidence, and that the system card summarizes them for everyone.
 
 ![Figure 1.5 — Six views, decisions with evidence and one card for everyone](../../assets/diagrams/rendered/ch01-views.png){#fig-1-5 width="100%"}
 
@@ -591,6 +599,8 @@ new is only the selection.
 | Behaviour | Steps of one request, limits, exceptions | Security, testers |
 | Evaluation | Cases, measures, thresholds | Product owner, assurance |
 | Operation | Environments, versions, alarms, fallback | Operations |
+
+: Six views of an AI system and their first readers
 
 **Why it is needed.** A single large diagram tries to answer all questions and answers none. The
 data protection officer searches for personal data between load balancers. A reader who finds their
@@ -696,7 +706,7 @@ Decide how much is documented.
 employees. Their operating rules fill 1,900 pages in four systems. Employees with a question call
 the regional office 5,200 times a month, with a median wait of eleven minutes. The portfolio had
 funded an assistant that answers such questions on the six shared handheld devices of a store. The
-introduction to the stores is told in {AIG:8.6} of the *Enterprise AI Governance Handbook*. This
+introduction to the stores is told in {AIG:8.6}. This
 book follows the design. The team consisted of five people and had twelve weeks until the pilot. No
 personal log of employees was permitted, and answers had to be available in many languages.
 
@@ -708,6 +718,8 @@ manuals to a large model and answered remarkably well. The team compared three s
 | Extend the prototype | Ready in three weeks | Rejected: no versions, no owners, 0.40 euros per question |
 | Buy a search product with AI | Little own work | Rejected: no route to the product database, no control of languages |
 | Own system on the shared platform | Gateway, evaluation and identity available | Chosen, with the rule owners inside the design |
+
+: System boundaries compared for the store knowledge assistant
 
 **Outcome.** The architect drew the five kinds of parts on a wall and asked for an owner of each.
 After two hours, eleven cards had a name and six did not. The discussion about these six determined
@@ -722,10 +734,12 @@ the scope.
 | Which languages? | Answer in the language of the question | Rule also shown in the official language |
 | What is recorded? | Question, sources, versions, store; no person | Deletion after 30 days |
 
-The leading qualities were chosen in the same workshop: no dangerous statement on food safety, a
-visible source for each answer, and a first reaction within three seconds.
+: Scope decisions for the store knowledge assistant
 
-![Figure 1.6 — The boundary of the store assistant includes people](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
+The leading qualities were chosen in the same workshop: no dangerous statement on food safety, a
+visible source for each answer, and a first reaction within three seconds. Figure 1.6 shows that the boundary of the design drawn around the store assistant includes employees, rule owners and the regional office, and not only the software.
+
+![Figure 1.6 — The design boundary of the store assistant includes people](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 
 **Costs and measures.** Scoping took nine working days. The first configuration consisted of one
 model, two instructions, one index, one tool and 60 evaluation cases from recorded phone notes. It

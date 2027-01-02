@@ -1,0 +1,289 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Patterns for Framing and Choice:
+- name: Goal without technology
+  match: goal statement
+  problem: Projects deliver a chatbot and no benefit
+  solution: One sentence on the user, the task and the measure
+  section: 2.1.1
+- name: Written non-goals
+  match: non-goals
+  problem: Every wish enters the first version
+  solution: A list of tasks and users that are not served
+  section: 2.1.4
+- name: Threshold per group
+  problem: An average hides the weakest topic
+  solution: Separate rates and samples for topics and languages
+  section: 2.4.3
+- name: Hard limit
+  match: violation is unacceptable in every single case
+  problem: Severe errors are averaged away
+  solution: Conditions that hold in each single case, checked in code
+  section: 2.3.3
+- name: Random feasibility cases
+  match: feasibility test
+  problem: Clean examples promise too much
+  solution: Fifty cases of last month, drawn at random
+  section: 2.5.4
+- name: Simplest candidate
+  match: baseline forecast
+  problem: Nobody knows what the model adds
+  solution: A rule, a search or last week's value in each comparison
+  section: 3.5.1, 9.1.2
+- name: Diagnosis before treatment
+  match: failure diagnosis
+  problem: Remedies are added one on top of the other
+  solution: Sort failed cases by cause, then choose one remedy
+  section: 3.3.5
+- name: Way down
+  problem: Old stages remain when models improve
+  solution: Switch off one part and measure
+  section: 3.5.5
+- name: Smallest sufficient model
+  problem: The best model is used for everything
+  solution: Decide per step, with a margin above the threshold
+  section: 4.2.4
+- name: Repeatable comparison
+  problem: Each new model starts a new project
+  solution: Fixed cases, conditions and criteria, ready to run again
+  section: 4.3.5
+Patterns for Knowledge, Context and Tools:
+- name: One role per copy
+  match: four roles
+  problem: Test cases appear among the sources
+  solution: Separate stores for knowledge, training, evaluation and operation
+  section: 5.1.1
+- name: One calculation for two ways
+  match: single implementation of each transformation
+  problem: Learning and operation see different values
+  solution: The same function, or one reads what the other has calculated
+  section: 5.2.5
+- name: Passage with its context
+  match: contextual enrichment
+  problem: A passage is meaningless on its own
+  solution: Title, heading, table header and validity travel with it
+  section: 6.1.3
+- name: Hybrid search with reranking
+  match: hybrid search and reranking
+  problem: Names or meanings are missed
+  solution: Search by words and by meaning, then order the candidates
+  section: '6.3'
+- name: Rights in the search
+  match: permission-aware retrieval
+  problem: Confidential text reaches the prompt
+  solution: Filter by the identity of the asking person
+  section: 6.5.1
+- name: Honest "not found"
+  match: justified refusal
+  problem: Gaps are filled with inventions
+  solution: Refusal with a hint on where to ask
+  section: 6.5.4
+- name: Context budget
+  problem: Everything that might help is included
+  solution: Maximum length and overflow rule for each part
+  section: 7.1.3
+- name: State from code
+  problem: The model guesses date, store and progress
+  solution: The application supplies certain facts
+  section: 7.3.5
+- name: Notes outside the context
+  problem: Long tasks forget decisions
+  solution: Structured records that are read again
+  section: 7.4.3
+- name: Tool per task
+  match: tools along tasks
+  problem: Models are lost in general interfaces
+  solution: Few tools, cut along the work of the assistant
+  section: 8.1.2
+- name: Result "unknown"
+  match: timeout
+  problem: A timeout is taken for a failure
+  solution: 'Four results: done, accepted, refused, unknown'
+  section: 8.5.1
+- name: Action identifier
+  match: idempotent
+  problem: Repetition causes a second effect
+  solution: The system recognizes the same action
+  section: 8.5.2
+- name: Number from a tool
+  match: predictive model as a tool
+  problem: A language model invents a forecast
+  solution: The predictive model calculates, the assistant explains
+  section: 9.5.4
+Patterns for Agents and People:
+- name: Agent within a workflow
+  problem: Freedom where none is needed
+  solution: A fixed process with one free step
+  section: 10.1.4
+- name: Level per action
+  match: autonomy level
+  problem: '"Autonomous" describes nothing'
+  solution: One of five levels for each action
+  section: 10.4.1
+- name: Limit on the sum
+  match: cumulative limits
+  problem: Actions are divided into small ones
+  solution: Sums over case, customer and period
+  section: 10.4.2, 15.3.2
+- name: Success from outside
+  match: verifiable criterion
+  problem: An agent praises its own work
+  solution: A state in the system of record confirms it
+  section: 10.2.2
+- name: Division where it hurts
+  match: divide at
+  problem: Teams of agents imitate an organization chart
+  solution: Begin with one, divide at the measured limit
+  section: '11.1'
+- name: Assertion with evidence
+  match: structured message
+  problem: Assumptions turn into facts
+  solution: Each statement names a document or is marked as open
+  section: 11.3.1
+- name: Reference, not copy
+  match: leading system
+  problem: Memory holds outdated values
+  solution: Store the link to the leading system
+  section: 12.1.2
+- name: Ask before remembering
+  match: a question costs two seconds
+  problem: Guesses become preferences
+  solution: A question, a visible entry and a way to delete it
+  section: 12.4.1
+- name: Reason first
+  match: cognitive forcing
+  problem: People follow a proposal without thinking
+  solution: The person notes a judgement before seeing it
+  section: 13.2.4
+- name: Planted errors in approvals
+  match: planted errors
+  problem: Nobody knows whether people still look
+  solution: Known errors at a fixed rate, with feedback
+  section: 13.3.5
+- name: Delay with objection
+  match: unless somebody objects
+  problem: Too many approvals for one team
+  solution: The action is announced and carried out after hours
+  section: '13.6'
+- name: Handover package
+  problem: People begin again from the start
+  solution: Facts, sources, open question, steps taken
+  section: 13.4.2
+Patterns for Quality, Protection and Resilience:
+- name: Yes-or-no criteria
+  match: yes or no
+  problem: A judge rewards length and style
+  solution: Several separate questions with a clear answer
+  section: 14.3.3
+- name: Protected cases
+  match: dataset maintenance
+  problem: The system learns the test
+  solution: A share that developers never see
+  section: 14.2.5
+- name: Paired reading
+  match: paired comparison
+  problem: Two averages are compared
+  solution: Only cases with different results are counted and read
+  section: 14.5.3
+- name: Limit in the owning service
+  match: if the service itself knows the limit
+  problem: Limits depend on the behaviour of a model
+  solution: The service that causes the effect refuses
+  section: '15.3'
+- name: Silent start
+  problem: A new filter blocks the wrong people
+  solution: It records for two weeks before it acts
+  section: 15.5.4
+- name: Reader without hands
+  match: a model without tools reads
+  problem: A text in a photograph gives orders
+  solution: One model reads and has no tools, another part acts
+  section: 16.2.3
+- name: Rights on loan
+  match: temporary authorization
+  problem: An agent collects permissions
+  solution: Rights of the principal, for one task and a short time
+  section: 16.3.3
+- name: Stable beginning
+  match: stable parts first
+  problem: Each call pays for the same text
+  solution: Unchanged parts first, so that they are reused
+  section: 17.2.2
+- name: Complete cache key
+  match: everything that determines the answer
+  problem: A stored answer reaches the wrong person
+  solution: Store, language, date and version are part of the key
+  section: 17.2.3
+- name: Price of a solved case
+  match: unit calculation
+  problem: Cheap calls produce expensive errors
+  solution: All costs divided by the solved cases
+  section: '18.2'
+- name: Budget for the case
+  match: task budget
+  problem: Repeated runs escape the limit
+  solution: One amount for all runs, subagents and repetitions
+  section: 18.5.2
+- name: Second model in daily use
+  match: model fallback
+  problem: The alternative fails when it is needed
+  solution: A small share of real traffic, including tool calls
+  section: 19.2.3
+- name: Fixed questions every hour
+  match: canary cases
+  problem: Decline is discovered by customers
+  solution: Known questions run against the live system
+  section: 19.3.3
+Patterns for Release, Observation and Change:
+- name: Release bundle
+  problem: Parts are combined that never met
+  solution: One number for everything that was tested together
+  section: 20.2.2
+- name: Index beside index
+  match: index version
+  problem: A new index damages the old version
+  solution: Build, count and test the new one, then switch
+  section: 20.2.4, 20.3.4
+- name: Third column
+  match: a third value
+  problem: New is compared with a damaged old
+  solution: The old version is compared with its own past
+  section: 20.4.4
+- name: Practised return
+  match: rollback drill
+  problem: The way back exists on paper
+  solution: A drill in production, at a harmless time
+  section: 20.5.5
+- name: Trace from the first day
+  match: what a trace is
+  problem: The cause cannot be found later
+  solution: Bundle, sources, tools and identity in each record
+  section: '21.1'
+- name: Absence monitoring
+  problem: Nothing reports what did not happen
+  solution: Counts of runs, passages, tasks and checks
+  section: 21.4.4
+- name: From failure to case
+  match: evaluation loop
+  problem: The same error returns
+  solution: Each confirmed failure enters the regression set
+  section: 21.3.5
+- name: Generated evidence
+  problem: Files describe a system of last year
+  solution: The pipeline writes the facts at each release
+  section: 22.1.3
+- name: Same behaviour first
+  match: same behaviour
+  problem: A new model and new wishes arrive together
+  solution: Change the model alone, improve afterwards
+  section: 23.1.5
+- name: List of lost cases
+  match: permitted loss
+  problem: An equal average is taken as equal
+  solution: The segment owner signs for each loss
+  section: 23.1.4
+- name: Agreed end
+  match: retirement criteria
+  problem: Systems live on without an owner
+  solution: Criteria for switching off, set at the beginning
+  section: 23.4.1

@@ -35,7 +35,7 @@ so that it explains and does not only prove that something happened.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers a shared evaluation service and
 observation in operation in {AIG:16.3}. At software level, the *AI Software Engineering Handbook*
-covers what each call records and traces across steps in code in {AIE:9.5}.
+covers what each call records and traces across steps in code in {AIE:9.5}. Figure 21.1 shows one trace from request to effect, in which every step records what it received, what it passed on and what was cut.
 
 ![Figure 21.1 — One trace with nested steps, from the question to the effect](../../assets/diagrams/rendered/ch21-trace.png){#fig-21-1 width="100%"}
 
@@ -78,6 +78,8 @@ not know the case explains a wrong answer from the trace alone within ten minute
 | Model call | Bundle, tokens, reason for the end | What was cut off for lack of space |
 | Tool | Parameters, result, identifier, rights | Difference between empty and failed |
 | Check | Rule, value, decision | Cases in which the check did not run |
+
+: Trace fields that explain each step
 
 **Why it is needed.** Tracing tools record what is easy to record. The result is thousands of lines
 with times and token counts. After the first incident, it becomes clear that the only field needed
@@ -170,7 +172,7 @@ Choose what is recorded of the contents.
 ## 21.2 Telemetry Standards {#sec-telemetry-standards}
 
 If each system records in its own way, an incident across three systems cannot be followed. This
-section describes the common language and its present state.
+section describes the common language and its present state. Figure 21.2 shows own and purchased systems reporting 25 stable fields in an open format, so operation, evaluation, costs and security can change their tools.
 
 ![Figure 21.2 — Systems speak one language, and the evaluation tools can be replaced](../../assets/diagrams/rendered/ch21-standard.png){#fig-21-2 width="100%"}
 
@@ -264,14 +266,14 @@ the data, the same rules apply as for the model (Chapter 4). A trial with ten re
 more than a list of functions. Charity Majors and others have described the criterion: can new
 questions be asked without new code?
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | Note |
 | :--- | :--- | :--- |
 | Common format | [OpenTelemetry semantic conventions for generative AI]{source=opentelemetry-semantic-conventions-generative} | Status Development; names may still change (Section 21.2.2) |
 | Specialized, open source | [Arize Phoenix]{product=arize-phoenix}, [Langfuse]{product=langfuse}, [MLflow]{product=mlflow}, [OpenLIT]{product=openlit} | Can run in your own environment |
 | Specialized, as a service | [Datadog LLM Observability]{product=datadog-llm-observability}, [LangSmith]{product=langsmith}, [Weights & Biases Weave]{product=weights-biases-weave} | Search, comparison and assessment of cases |
 | Of a cloud platform | Evaluation and tracing in Amazon Bedrock, [Gemini Enterprise Agent Platform]{product=gemini-enterprise-agent-platform} and Microsoft Foundry | Close to the models of that cloud |
+
+: Market examples of tools for tracing and evaluation (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -317,7 +319,7 @@ The evaluation before the release examines yesterday's questions. This section d
 quality of today's answers is determined.
 
 At software level, the *AI Software Engineering Handbook* covers turning an error into a test case
-in code in {AIE:9.5.4}.
+in code in {AIE:9.5.4}. Figure 21.3 shows four sources of judgement, rules on all cases, a judge on a sample, 60 cases a week read by people and behaviour on all cases, written onto the trace.
 
 ![Figure 21.3 — Four sources of judgement about running operation](../../assets/diagrams/rendered/ch21-online.png){#fig-21-3 width="100%"}
 
@@ -340,6 +342,8 @@ percent of the operation.
 | Judge, for a sample | Close to quality | Preferences of its own |
 | People, for a few | Reliable, notice new things | Expensive, slow |
 | Behaviour of users, for all | Real effect | Ambiguous |
+
+: Sources of assessment for real cases
 
 **Why it is needed.** Before the release, the value was 93%. After four months, the report still
 contains 93%, as nobody has measured since. The questions have changed, the prices, two suppliers.
@@ -451,7 +455,7 @@ Data becomes useful when somebody reacts. This section describes who sees what, 
 woken, and how the search begins.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers risk and control indicators for
-the board in {AIG:22.3}.
+the board in {AIG:22.3}. Figure 21.4 shows the six questions in the order that isolates the failing component, starting with whether the passage exists at all.
 
 ![Figure 21.4 — Six questions lead from the symptom to the component](../../assets/diagrams/rendered/ch21-triage.png){#fig-21-4 width="100%"}
 
@@ -512,6 +516,8 @@ ones. Assumptions are written down as assumptions.
 | Was the passage found and given to the model? | No: search, filter, order, space |
 | Did the model use it correctly? | No: instruction, model, contradictions |
 | Did the result reach the user unchanged? | No: guardrails, display, cache |
+
+: Questions for the first ten minutes of an incident
 
 **Why it is needed.** Without an order, everyone begins with their own speciality. The specialist
 for instructions changes the instruction, the one for models tests another model, and both find
@@ -586,7 +592,7 @@ An incident costs money in any case. This section describes how the enterprise g
 it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers AI incidents and their reporting
-to authorities in {AIG:21.5}.
+to authorities in {AIG:21.5}. Figure 21.5 shows that an incident is first limited and its affected cases found, and that the review ends in a change to other systems and the standard.
 
 ![Figure 21.5 — From the report to the change that prevents the next incident](../../assets/diagrams/rendered/ch21-learning.png){#fig-21-5 width="100%"}
 
@@ -725,12 +731,14 @@ answers sounded right and quoted a page. It was the page for another group of de
 | Switch off the topic and search in peace | Ends the damage | Only done on Thursday |
 | Questions in a fixed order | Reliable | Introduced afterwards |
 
+: Ways of searching for the cause of wrong answers compared
+
 **Outcome.** On Monday, the model was suspected, as the provider had announced a new version. The
 team checked: the version was fixed and unchanged. On Tuesday, the instruction was suspected. It was
 made stricter, and the answers became shorter and remained wrong. On Wednesday, somebody claimed
 that the store employees were using the wrong terms. On Thursday, a fifth store reported, and the
 topic was switched off. By then, seven values on the dashboard were green, and two were slightly
-lower than usual.
+lower than usual. Figure 21.6 shows that every rebuild of the 5,200 passages counts what was added and skipped, and that a difference of more than 1% keeps the old index.
 
 ![Figure 21.6 — The search after the correction: the first question is whether the passage exists](../../assets/diagrams/rendered/ch21-retailer-cause.png){#fig-21-6 width="100%"}
 

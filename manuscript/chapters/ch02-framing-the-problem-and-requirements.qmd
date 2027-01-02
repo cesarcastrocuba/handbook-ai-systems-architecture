@@ -36,7 +36,7 @@ The portfolio decides that a use is worth trying. It does not decide what the sy
 section turns the intention into a goal that limits the work and connects it with a result.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the one-page description of a
-use and the cost of its errors in {AIG:5.2}.
+use and the cost of its errors in {AIG:5.2}. Figure 2.1 shows that each level needs the one below, from fewer calls to regional offices down to finding the right passage, and that each step is a hypothesis tested with real use.
 
 ![Figure 2.1 — From the business goal down to the measure of a model](../../assets/diagrams/rendered/ch02-goal-chain.png){#fig-2-1 width="100%"}
 
@@ -78,6 +78,8 @@ calls?
 | User | What do people do differently? | Employees using it in most weeks |
 | System | How good is the result? | Correct answers in a weekly sample |
 | Model and parts | Which part limits the result? | Correct passage among the first five |
+
+: Chain of measures from business to model, with the assistant's measures
 
 **Why it is needed.** Teams like to optimize the lowest level, because it can be measured quickly
 and alone. A gain of three points in retrieval feels like progress. If employees do not use the
@@ -164,7 +166,7 @@ Choose how the goal is limited at the beginning.
 
 Two systems with the same accuracy can be excellent and unacceptable. The difference lies in who
 uses them, under which conditions, and in what an error costs. This section examines these three
-questions.
+questions. Figure 2.2 shows that the cost of each error sets the threshold, which sends a result to automatic action, to a person or away from the system, while unacceptable errors are blocked outside the model.
 
 ![Figure 2.2 — The cost of each error determines the threshold and the path](../../assets/diagrams/rendered/ch02-error-cost.png){#fig-2-2 width="100%"}
 
@@ -220,6 +222,8 @@ collects examples of each. For every kind, it notes who would notice the error a
 | Unnecessary refusal | "I cannot answer this" although the rule exists | The user, immediately |
 | Unsuitable form | Correct, but too long to read | The user, immediately |
 | Answer without a basis | A rule that does not exist | Nobody, until harm occurs |
+
+: Kinds of errors, examples in the store and who notices them
 
 **Why it is needed.** The table shows an uncomfortable pattern: the errors that users notice
 immediately are the harmless ones. User feedback therefore gives a distorted picture. It reports
@@ -294,7 +298,7 @@ form. This section shows how behaviour, qualities, limits and evidence are descr
 design can answer them.
 
 At software level, the *AI Software Engineering Handbook* covers specifications that agents can use
-in {AIE:12.3}.
+in {AIE:12.3}. Figure 2.3 shows that each of the four types of requirement has its own test, from evaluation cases for behaviour to attempts to break the limits.
 
 ![Figure 2.3 — Four types of requirements and where each one is tested](../../assets/diagrams/rendered/ch02-requirements.png){#fig-2-3 width="100%"}
 
@@ -334,6 +338,8 @@ names the group of cases to which its measure applies.
 | Robustness | A question contains typing errors and two languages | At most 3 points worse than clean questions |
 | Changeability | The provider retires the model | Replacement tested and released within 4 weeks |
 | Controllability | A wrong answer is reported | Topic can be blocked within 10 minutes |
+
+: Quality scenarios with their measures
 
 **Why it is needed.** "Fast, robust and flexible" produces agreement and no design. "Within 60
 minutes after a change" immediately raises a question: how does the index learn about it? Each
@@ -420,7 +426,7 @@ Choose how detailed the requirements are before the first experiment.
 
 When is a system that sometimes errs good enough? The answer cannot be left to the mood on the day
 of release. This section shows how acceptance criteria are written that business, developers and
-assurance can apply in the same way.
+assurance can apply in the same way. Figure 2.4 shows that the release rule is signed before the test, and that one weak group leads to a smaller scope rather than to a failed release.
 
 ![Figure 2.4 — From cases and thresholds to a decision agreed in advance](../../assets/diagrams/rendered/ch02-acceptance.png){#fig-2-4 width="100%"}
 
@@ -459,6 +465,8 @@ about three divided by *n*.
 | 50 | 90% | 79% to 96% |
 | 200 | 90% | 85% to 93% |
 | 1,000 | 90% | 88% to 92% |
+
+: Measured rates and their plausible true range by number of cases
 
 **Why it is needed.** Version A reaches 91% and version B 93%, on 100 cases. The team celebrates B,
 and the difference is two cases. Such decisions are made weekly. Whoever knows the range asks for
@@ -545,7 +553,7 @@ lies the question of whether the task can be solved at all. This section shows h
 early and cheaply.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers data, platform, skill and
-control readiness across the enterprise in {AIG:3.3}.
+control readiness across the enterprise in {AIG:3.3}. Figure 2.5 shows the two tests of the most doubtful step, first with ideal context and then with real context, before any money goes into the design.
 
 ![Figure 2.5 — Constraints and assumptions are tested before the design is fixed](../../assets/diagrams/rendered/ch02-feasibility.png){#fig-2-5 width="100%"}
 
@@ -673,6 +681,8 @@ excluded personal logs. The pilot was to start in twelve stores. The first confi
 | Target per topic according to error costs | Reflects the real risk | Chosen after the first run |
 | No target, decision by experience in the pilot | Fast | Rejected: stores would bear the uncertainty |
 
+: Ways of demanding quality compared for the knowledge assistant
+
 **Outcome.** Two architects spent four days in stores and regional offices and collected 240 cases.
 The baseline was measured in the same way: regional offices answered 91% of the questions correctly.
 The error costs were estimated with managers from the stores, food safety and finance.
@@ -684,10 +694,12 @@ The error costs were estimated with managers from the stores, food safety and fi
 | Cash handling | 18% | Difference in the till, extra work | 90% correct |
 | Food safety | 11% | Possible harm to health | 97% correct, none dangerous |
 
+: Error thresholds by topic for the knowledge assistant
+
 Three limits were set in addition. Allergens are answered only from the product database. An answer
 without a source is not shown. A blocked topic disappears from all devices within ten minutes. Six
 quality scenarios followed, the most important being the freshness of 60 minutes after a change in
-the manual.
+the manual. Figure 2.6 shows that four days in stores produced 240 cases and a 91% baseline, and that the thresholds differ by topic, with food safety at 97%.
 
 ![Figure 2.6 — Requirements of the store assistant, derived from the task and its errors](../../assets/diagrams/rendered/ch02-retailer-requirements.png){#fig-2-6 width="100%"}
 

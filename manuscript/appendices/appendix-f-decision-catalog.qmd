@@ -208,7 +208,7 @@ limits or ownership for years. Write the expiry into the record (Sections 1.5.3 
 | Choose how the effect of injection is contained. | Remove one of the three abilities; Separate reader and actor; Person confirms the critical step | 16.2 |
 | Choose with whose rights an agent works. | Delegated rights of the person; Own narrow rights; Both, the smaller set applies | 16.3 |
 | Choose how much content is stored in traces. | No content, only technical data; Content with personal data removed; Full content, few readers, short period | 16.4 |
-| Choose where knowledge about persons is stored. | Only in the system of record, read when needed; In the memory of the assistant; In the model by training | 16.5 |
+| Choose where knowledge about people is stored. | Only in the system of record, read when needed; In the memory of the assistant; In the model by training | 16.5 |
 
 : Decisions from Chapter 16
 

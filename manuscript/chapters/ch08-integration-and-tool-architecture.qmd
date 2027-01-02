@@ -38,6 +38,8 @@ so that a model uses it correctly.
 At software level, the *AI Software Engineering Handbook* covers designing tools for models in
 {AIE:7.3}.
 
+Figure 8.1 shows that the model only proposes a call, and that the application checks tool, values, rights and approval before anything is executed.
+
 ![Figure 8.1 — The model proposes, the application checks and executes](../../assets/diagrams/rendered/ch08-tool-call.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 How a Tool Call Works
@@ -77,6 +79,8 @@ well. No universal tool with a parameter "action".
 | Too coarse | `order_service(action, data)` | Effects unclear, rights hard to limit |
 | Task-oriented | `find_customer_orders(period)` | One decision, one result |
 | Writing, narrow | `create_return(order_line, reason)` | Effect and limit are obvious |
+
+: Cuts of tools and their assessment
 
 **Why it is needed.** The simplest path converts all 120 operations of an interface into 120 tools.
 The model then reads 60,000 tokens of descriptions before it answers "Good morning". In tests by
@@ -158,6 +162,8 @@ Engineering Handbook* describes it in {AIE:8.3}.
 | One call with a small result | Single call |
 | Actions that need approval | Single call, with the approval in the tool |
 
+: When tools are called from a program
+
 The saving depends on the task and must be measured. One provider reports 38% fewer input tokens in
 a test with 75 tools, with the same accuracy. For traffic with 10 to 49 tools, it names 20 to 40%.
 These are its own figures.
@@ -201,7 +207,7 @@ If each application connects each system in its own way, many connections arise.
 describes the standard that has established itself for this purpose, and its limits.
 
 At software level, the *AI Software Engineering Handbook* covers the structure, identity and
-operation of an MCP server in {AIE:7.4}.
+operation of an MCP server in {AIE:7.4}. Figure 8.2 shows three assistants reaching three servers through one protocol, with each server owned by the function that owns its system.
 
 ![Figure 8.2 — One protocol between many applications and many systems](../../assets/diagrams/rendered/ch08-mcp.png){#fig-8-2 width="100%"}
 
@@ -300,6 +306,8 @@ sufficient. Later conversion is easy if the tool has a clear scope. The table sh
 | Additional time | None | Usually 10–50 milliseconds |
 | Control | In the application | Common, through a gateway |
 
+: Direct function and MCP server compared
+
 **Why it is needed.** A standard tempts people to use it everywhere. For a function that rounds a
 price, it means a network connection, a login and a deployment. The question "Who else needs this?"
 is enough for the decision. If the answer is "perhaps, some day", the function stays where it is.
@@ -331,15 +339,15 @@ not an identity. The *Enterprise AI Governance Handbook* covers purchases by suc
 Several protocols describe parts of a purchase by an agent. In December 2026, none covered all of
 them, and several overlapped. They are listed by the question they answer.
 
-**Market examples (as of December 2026).**
-
 | Question | Protocol | Sponsor and state |
 | :--- | :--- | :--- |
 | Which products, which basket, which checkout? | [Agentic Commerce Protocol]{source=agentic-commerce-protocol} (ACP) | OpenAI and Stripe, September 2025 |
 | Which products, which basket, which checkout? | [Universal Commerce Protocol]{source=universal-commerce-protocol-2026} (UCP) | Google with retail partners, January 2026 |
 | What did the person permit? | [Agent Payments Protocol (AP2)]{source=agent-payments-protocol-ap2} | Google, September 2025; given to the FIDO Alliance in April 2026 |
 | Who is the calling agent? | [Trusted Agent Protocol]{source=visa-2025-trusted-agent-protocol}; Mastercard Agent Pay | Visa with Cloudflare, October 2025; Mastercard, April 2025 |
-| How is a machine paid? | [x402]{source=coinbase-2025-x402}; [Machine Payments Protocol]{source=tempo-2026-machine-payments-protocol} | Coinbase, May 2025; Tempo and Stripe, March 2026 |
+| How is a machine paid? | [x402]{source=coinbase-2025-x402}; [Machine Payments Protocol]{source=tempo-2026-machine-payments-protocol} | Coinbase, May 2025, governed by the x402 Foundation of the Linux Foundation since July 2026; Tempo and Stripe, March 2026 |
+
+: Market examples of protocols for agents of others (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -383,7 +391,7 @@ As soon as several assistants use several servers, somebody needs an overview. T
 describes the central place for access, rules and knowledge about tools.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the model gateway, the model
-catalogue and routing as a platform service in {AIG:16.2}.
+catalogue and routing as a platform service in {AIG:16.2}. Figure 8.3 shows the tool gateway between applications and servers, which checks identity, permission and quantity and writes one log entry with one identifier.
 
 ![Figure 8.3 — A gateway knows who is calling, what is allowed and what happened](../../assets/diagrams/rendered/ch08-gateway.png){#fig-8-3 width="100%"}
 
@@ -461,6 +469,8 @@ system itself and not only in the gateway. Chapter 13 treats approvals.
 | Reversible change | Change of a delivery slot | Limit per case, message to the user |
 | Irreversible change | Payment, dispatch, e-mail outside | Amount limit, approval, total limit |
 
+: Effects of tools and their typical protection
+
 **Why it is needed.** A person who errs does so once and notices it. An assistant errs with the same
 calm 400 times in an hour. The limit per case does not help, as each case is small. Only the limit
 on the total notices that something is happening that has never happened before.
@@ -514,7 +524,7 @@ The most important data lie in systems that are older than the AI application an
 This section shows how they are used without endangering them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the integration of AI with the
-enterprise landscape in {AIG:15.3}.
+enterprise landscape in {AIG:15.3}. Figure 8.4 shows that reads come from a copy or a cache with a time stamp, while writes pass through the official service in four steps.
 
 ![Figure 8.4 — Protection for the system, reliability for the assistant](../../assets/diagrams/rendered/ch08-records.png){#fig-8-4 width="100%"}
 
@@ -633,6 +643,8 @@ therefore lies in the environment:
 | Confirmation outside the page | Purchases, payments and consent stay with people |
 | Check of the result in the target system | A click is not yet a booking |
 
+: Measures for an agent that operates a screen
+
 Recordings of the screen help in the analysis, and they contain personal data. They receive the same
 protection as logs (Section 16.4). The terms of use of other people's websites are examined
 beforehand.
@@ -673,7 +685,7 @@ Not everything happens within a conversation. This section treats actions that t
 repeated or fail halfway.
 
 At software level, the *AI Software Engineering Handbook* covers idempotency keys, limited
-repetition and compensation in code in {AIE:8.4}.
+repetition and compensation in code in {AIE:8.4}. Figure 8.5 shows that every intention gets one identifier, so a repeated request returns the stored result instead of acting twice.
 
 ![Figure 8.5 — A repeated request finds the first result](../../assets/diagrams/rendered/ch08-idempotency.png){#fig-8-5 width="100%"}
 
@@ -769,6 +781,8 @@ execution of the reversal belongs to a reliable process. The table shows the div
 | Reverse in the event of an error | No | Yes |
 | Explain the result | Yes | No |
 
+: Division of a compensation between model and code
+
 **Why it is needed.** The return is registered, the label is printed, and the credit fails. A model
 that is supposed to "sort this out" improvises, each time in a different way. In this situation,
 nobody wants creativity. Process engines have solved this task for 20 years. The model is the
@@ -815,6 +829,8 @@ the usual number of returns.
 | Assistant only prepares, employees execute | Very safe | Rejected: no relief during the peak |
 | Two servers with seven tools behind the gateway | Limited effects, reusable | Chosen |
 
+: Forms of connection compared for order and stock systems
+
 **Outcome.** The order server offers three reading and three writing tools, and the stock server
 offers one reading tool. The table shows the tools with their protection.
 
@@ -825,6 +841,10 @@ offers one reading tool. The table shows the tools with their protection.
 | Change delivery slot | Reversible | Only before loading, status is checked again |
 | Create return with label | Reversible | One open return per order line |
 | Refund up to 20 euros | Irreversible | Limit per payment, totals per day and hour |
+
+: Tools of the order assistant with their effect and protection
+
+Figure 8.6 shows the seven tools split between two servers behind one gateway, and that any refund above 20 euros goes to an employee.
 
 ![Figure 8.6 — Seven tools, two servers and one place for control](../../assets/diagrams/rendered/ch08-retailer-connection.png){#fig-8-6 width="100%"}
 

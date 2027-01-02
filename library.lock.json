@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "3ffd638968296512f5606442f08ad69ef3313661",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -17,6 +17,7 @@
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Amazon Bedrock AgentCore Runtime",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/agentcore/"
     },
@@ -24,6 +25,7 @@
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Amazon Bedrock Evaluations",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/evaluations/"
     },
@@ -31,6 +33,7 @@
       "category": "guardrails",
       "licence": "commercial service",
       "name": "Amazon Bedrock Guardrails",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/guardrails/"
     },
@@ -38,6 +41,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Amazon OpenSearch Service",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/opensearch-service/"
     },
@@ -45,6 +49,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Amazon S3 Vectors",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/s3/features/vectors/"
     },
@@ -52,6 +57,7 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Amazon Textract",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/textract/"
     },
@@ -59,6 +65,7 @@
       "category": "document-assistants",
       "licence": "MIT",
       "name": "AnythingLLM",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://anythingllm.com/"
     },
@@ -66,6 +73,7 @@
       "category": "llm-observability",
       "licence": "Elastic License 2.0",
       "name": "Arize Phoenix",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://phoenix.arize.com/"
     },
@@ -73,13 +81,19 @@
       "category": "guardrails",
       "licence": "commercial service",
       "name": "Azure AI Content Safety",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/ai-services/content-safety/"
     },
     "azure-ai-search": {
+      "aliases": [
+        "Foundry IQ"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Azure AI Search",
+      "notes": "Documentation titled \"Foundry IQ (Azure AI Search)\" in 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/search/"
     },
@@ -87,6 +101,7 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Azure Document Intelligence",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/ai-services/document-intelligence/"
     },
@@ -94,6 +109,7 @@
       "category": "embedding-models",
       "licence": "MIT",
       "name": "BGE-M3",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://huggingface.co/BAAI/bge-m3"
     },
@@ -101,6 +117,7 @@
       "category": "integration-platforms",
       "licence": "commercial service",
       "name": "Boomi",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://boomi.com/"
     },
@@ -108,6 +125,7 @@
       "category": "agent-memory",
       "licence": "Apache-2.0",
       "name": "Cognee",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cognee.ai/"
     },
@@ -115,6 +133,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Cohere Embed",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cohere.com/embed"
     },
@@ -122,6 +141,7 @@
       "category": "visual-flow-platforms",
       "licence": "commercial service",
       "name": "Copilot Studio",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio"
     },
@@ -129,6 +149,7 @@
       "category": "web-extraction",
       "licence": "Apache-2.0",
       "name": "Crawl4AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/unclecode/crawl4ai"
     },
@@ -136,6 +157,7 @@
       "category": "web-crawling",
       "licence": "Apache-2.0",
       "name": "Crawlee",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://crawlee.dev/"
     },
@@ -143,6 +165,7 @@
       "category": "agent-framework",
       "licence": "MIT",
       "name": "CrewAI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.crewai.com/"
     },
@@ -150,6 +173,7 @@
       "category": "llm-observability",
       "licence": "commercial service",
       "name": "Datadog LLM Observability",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.datadoghq.com/product/llm-observability/"
     },
@@ -157,6 +181,7 @@
       "category": "evaluation",
       "licence": "Apache-2.0",
       "name": "DeepEval",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/confident-ai/deepeval"
     },
@@ -164,6 +189,7 @@
       "category": "visual-flow-platforms",
       "licence": "Dify Open Source License (Apache-2.0 with additional conditions)",
       "name": "Dify",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://dify.ai/"
     },
@@ -171,6 +197,7 @@
       "category": "local-model-runtime",
       "licence": "Apache-2.0",
       "name": "Docker Model Runner",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.docker.com/ai/model-runner/"
     },
@@ -178,15 +205,15 @@
       "category": "document-extraction",
       "licence": "MIT",
       "name": "Docling",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/docling-project/docling"
     },
     "elasticsearch": {
-      "SSPL or Elastic License 2.0": null,
-      "at the user's choice; service is commercial": null,
       "category": "search-engine",
-      "licence": "AGPL-3.0",
+      "licence": "AGPL-3.0, SSPL 1.0 or Elastic License 2.0, at the user's choice; service is commercial",
       "name": "Elasticsearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.elastic.co/elasticsearch"
     },
@@ -194,6 +221,7 @@
       "category": "web-extraction",
       "licence": "AGPL-3.0 (server); hosted service is commercial",
       "name": "Firecrawl",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.firecrawl.dev/"
     },
@@ -201,6 +229,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Gemini Embedding",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ai.google.dev/gemini-api/docs/embeddings"
     },
@@ -220,6 +249,7 @@
       "category": "document-assistants",
       "licence": "commercial service",
       "name": "Glean",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.glean.com/"
     },
@@ -230,37 +260,49 @@
       "category": "agent-framework",
       "licence": "Apache-2.0",
       "name": "Agent Development Kit",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://google.github.io/adk-docs/"
     },
     "google-agent-engine": {
       "aliases": [
-        "Agent Engine in Gemini Enterprise Agent Platform"
+        "Agent Engine",
+        "Vertex AI Agent Engine",
+        "Agent Engine in Gemini Enterprise Agent Platform",
+        "Agent Runtime in Gemini Enterprise Agent Platform"
       ],
       "category": "agent-runtime",
       "licence": "commercial service",
-      "name": "Agent Engine",
+      "name": "Agent Runtime",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview"
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/runtime"
     },
     "google-document-ai": {
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Google Document AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/document-ai"
     },
     "google-gen-ai-evaluation-service": {
+      "aliases": [
+        "Gen AI evaluation service",
+        "Vertex AI Gen AI evaluation service"
+      ],
       "category": "evaluation",
       "licence": "commercial service",
-      "name": "Gen AI evaluation service",
+      "name": "Agent Platform evaluations",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview"
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/evaluation-overview"
     },
     "google-model-armor": {
       "category": "guardrails",
       "licence": "commercial service",
       "name": "Model Armor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/security/products/model-armor"
     },
@@ -268,6 +310,7 @@
       "category": "content-provenance",
       "licence": "commercial service",
       "name": "Google SynthID",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://deepmind.google/models/synthid/"
     },
@@ -280,13 +323,16 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Vector Search (Google Cloud)",
+      "notes": "Vector Search 2.0 is the current generation (docs.cloud.google.com, vector-search-2).",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/vertex-ai/docs/vector-search/overview"
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/vector-search-2/overview"
     },
     "khoj": {
       "category": "document-assistants",
       "licence": "AGPL-3.0",
       "name": "Khoj",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://khoj.dev/"
     },
@@ -294,6 +340,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "KServe",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://kserve.github.io/website/"
     },
@@ -301,6 +348,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "LanceDB",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://lancedb.com/"
     },
@@ -308,14 +356,15 @@
       "category": "visual-flow-platforms",
       "licence": "MIT",
       "name": "Langflow",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.langflow.org/"
     },
     "langfuse": {
       "category": "llm-observability",
-      "except the enterprise directories": null,
-      "licence": "MIT",
+      "licence": "MIT, except the enterprise directories",
       "name": "Langfuse",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://langfuse.com/"
     },
@@ -323,6 +372,7 @@
       "category": "agent-framework",
       "licence": "MIT",
       "name": "LangGraph",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.langchain.com/langgraph"
     },
@@ -330,6 +380,7 @@
       "category": "llm-observability",
       "licence": "commercial service",
       "name": "LangSmith",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.langchain.com/langsmith"
     },
@@ -337,6 +388,7 @@
       "category": "agent-memory",
       "licence": "Apache-2.0",
       "name": "Letta",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.letta.com/"
     },
@@ -344,6 +396,7 @@
       "category": "local-model-runtime",
       "licence": "MIT",
       "name": "llama.cpp",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/ggml-org/llama.cpp"
     },
@@ -351,6 +404,7 @@
       "category": "guardrails",
       "licence": "Llama community licence (model weights)",
       "name": "Llama Guard",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/meta-llama/PurpleLlama"
     },
@@ -358,6 +412,7 @@
       "category": "agent-framework",
       "licence": "MIT",
       "name": "LlamaIndex Workflows",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.llamaindex.ai/en/stable/module_guides/workflow/"
     },
@@ -365,14 +420,15 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "LlamaParse",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.llamaindex.ai/llamaparse"
     },
     "lm-studio": {
       "category": "local-model-runtime",
-      "free for use at work": null,
-      "licence": "proprietary",
+      "licence": "proprietary, free for use at work",
       "name": "LM Studio",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://lmstudio.ai/"
     },
@@ -380,6 +436,7 @@
       "category": "visual-flow-platforms",
       "licence": "commercial service",
       "name": "Make",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.make.com/"
     },
@@ -387,6 +444,7 @@
       "category": "document-extraction",
       "licence": "Apache-2.0 (code); model weights under separate terms",
       "name": "Marker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/datalab-to/marker"
     },
@@ -394,6 +452,7 @@
       "category": "agent-memory",
       "licence": "Apache-2.0",
       "name": "Mem0",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://mem0.ai/"
     },
@@ -401,6 +460,7 @@
       "category": "content-provenance",
       "licence": "MIT",
       "name": "Meta Video Seal",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/facebookresearch/videoseal"
     },
@@ -408,6 +468,7 @@
       "category": "agent-framework",
       "licence": "MIT",
       "name": "Microsoft Agent Framework",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://learn.microsoft.com/agent-framework/"
     },
@@ -418,8 +479,9 @@
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Microsoft Foundry Agent Service",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://learn.microsoft.com/azure/ai-foundry/agents/overview"
+      "url": "https://learn.microsoft.com/azure/foundry/agents/overview"
     },
     "microsoft-foundry-evaluations": {
       "aliases": [
@@ -428,8 +490,9 @@
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Foundry evaluations",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/observability"
+      "url": "https://learn.microsoft.com/azure/foundry/concepts/observability"
     },
     "microsoft-foundry-models": {
       "category": "model-catalogue",
@@ -443,6 +506,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "Milvus",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://milvus.io/"
     },
@@ -450,6 +514,7 @@
       "category": "document-extraction",
       "licence": "MinerU Open Source License (Apache-2.0 with additional terms)",
       "name": "MinerU",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/opendatalab/MinerU"
     },
@@ -457,6 +522,7 @@
       "category": "llm-observability",
       "licence": "Apache-2.0",
       "name": "MLflow",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://mlflow.org/"
     },
@@ -467,13 +533,19 @@
       "category": "model-catalogue",
       "licence": "commercial service",
       "name": "Model Garden",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/model-garden"
     },
     "mongodb-atlas-vector-search": {
+      "aliases": [
+        "MongoDB Atlas Vector Search"
+      ],
       "category": "vector-search",
       "licence": "commercial service",
-      "name": "MongoDB Atlas Vector Search",
+      "name": "MongoDB Vector Search",
+      "notes": "Generally available in Atlas, Enterprise Advanced and Community Edition by 2026.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
     },
@@ -481,6 +553,7 @@
       "category": "integration-platforms",
       "licence": "commercial",
       "name": "MuleSoft Anypoint Platform",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mulesoft.com/platform/enterprise-integration"
     },
@@ -488,6 +561,7 @@
       "category": "embedding-models",
       "licence": "MIT",
       "name": "Multilingual E5",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://huggingface.co/intfloat/multilingual-e5-large"
     },
@@ -495,6 +569,7 @@
       "category": "visual-flow-platforms",
       "licence": "Sustainable Use License (source available) and n8n Enterprise License",
       "name": "n8n",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://n8n.io/"
     },
@@ -502,6 +577,7 @@
       "category": "guardrails",
       "licence": "Apache-2.0",
       "name": "NeMo Guardrails",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/NVIDIA/NeMo-Guardrails"
     },
@@ -509,20 +585,28 @@
       "category": "embedding-models",
       "licence": "Apache-2.0",
       "name": "Nomic Embed",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5"
     },
     "notebooklm-enterprise": {
+      "aliases": [
+        "NotebookLM Enterprise",
+        "Gemini Notebook Enterprise"
+      ],
       "category": "document-assistants",
       "licence": "commercial service",
-      "name": "NotebookLM Enterprise",
+      "name": "Gemini Notebook for business",
+      "notes": "NotebookLM Enterprise was renamed Gemini Notebook Enterprise, then Gemini Notebook for business (Google docs, December 2026); sold alone or within Gemini Enterprise.",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview"
+      "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
     },
     "ollama": {
       "category": "local-model-runtime",
       "licence": "MIT",
       "name": "Ollama",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ollama.com/"
     },
@@ -530,6 +614,7 @@
       "category": "document-assistants",
       "licence": "Open WebUI License (BSD-3-Clause with a branding clause)",
       "name": "Open WebUI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openwebui.com/"
     },
@@ -537,6 +622,7 @@
       "category": "agent-framework",
       "licence": "MIT",
       "name": "OpenAI Agents SDK",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openai.github.io/openai-agents-python/"
     },
@@ -544,6 +630,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "OpenAI embeddings",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://platform.openai.com/docs/guides/embeddings"
     },
@@ -551,6 +638,7 @@
       "category": "llm-observability",
       "licence": "Apache-2.0",
       "name": "OpenLIT",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openlit.io/"
     },
@@ -558,6 +646,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "OpenSearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opensearch.org/"
     },
@@ -565,6 +654,7 @@
       "category": "vector-search",
       "licence": "commercial",
       "name": "Oracle AI Vector Search",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.oracle.com/database/ai-vector-search/"
     },
@@ -572,6 +662,7 @@
       "category": "agent-coordination",
       "licence": "MIT",
       "name": "Paperclip",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/paperclipai/paperclip"
     },
@@ -582,6 +673,7 @@
       "category": "vector-search",
       "licence": "PostgreSQL License",
       "name": "pgvector",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/pgvector/pgvector"
     },
@@ -589,6 +681,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Pinecone",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.pinecone.io/"
     },
@@ -596,6 +689,7 @@
       "category": "visual-flow-platforms",
       "licence": "commercial service",
       "name": "Power Automate",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/power-platform/products/power-automate"
     },
@@ -603,6 +697,7 @@
       "category": "evaluation",
       "licence": "MIT",
       "name": "promptfoo",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.promptfoo.dev/"
     },
@@ -610,6 +705,7 @@
       "category": "vector-search",
       "licence": "Apache-2.0",
       "name": "Qdrant",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://qdrant.tech/"
     },
@@ -617,6 +713,7 @@
       "category": "embedding-models",
       "licence": "Apache-2.0",
       "name": "Qwen3 Embedding",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B"
     },
@@ -624,6 +721,7 @@
       "category": "evaluation",
       "licence": "Apache-2.0",
       "name": "Ragas",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/explodinggradients/ragas"
     },
@@ -631,6 +729,7 @@
       "category": "document-assistants",
       "licence": "Apache-2.0",
       "name": "RAGFlow",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ragflow.io/"
     },
@@ -638,6 +737,7 @@
       "category": "local-model-runtime",
       "licence": "MIT",
       "name": "RamaLama",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/containers/ramalama"
     },
@@ -645,6 +745,7 @@
       "category": "web-crawling",
       "licence": "BSD-3-Clause",
       "name": "Scrapy",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://scrapy.org/"
     },
@@ -652,6 +753,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "SGLang",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.sglang.ai/"
     },
@@ -659,6 +761,7 @@
       "category": "agent-framework",
       "licence": "Apache-2.0",
       "name": "Strands Agents",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://strandsagents.com/"
     },
@@ -666,21 +769,23 @@
       "category": "content-provenance",
       "licence": "Apache-2.0",
       "name": "SynthID Text",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/google-deepmind/synthid-text"
     },
     "tensorrt-llm": {
       "category": "model-serving",
-      "licence": "Apache-2.0",
+      "licence": "Apache-2.0, with NVIDIA components under their own terms",
       "name": "TensorRT-LLM",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM",
-      "with NVIDIA components under their own terms": null
+      "url": "https://github.com/NVIDIA/TensorRT-LLM"
     },
     "trafilatura": {
       "category": "web-extraction",
       "licence": "Apache-2.0",
       "name": "Trafilatura",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://trafilatura.readthedocs.io/"
     },
@@ -688,6 +793,7 @@
       "category": "content-provenance",
       "licence": "MIT",
       "name": "TrustMark",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/adobe/trustmark"
     },
@@ -695,6 +801,7 @@
       "category": "document-extraction",
       "licence": "Apache-2.0",
       "name": "Unstructured",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/Unstructured-IO/unstructured"
     },
@@ -702,6 +809,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "Vespa",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://vespa.ai/"
     },
@@ -709,6 +817,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "vLLM",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.vllm.ai/"
     },
@@ -716,6 +825,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Voyage AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.voyageai.com/"
     },
@@ -723,6 +833,7 @@
       "category": "vector-search",
       "licence": "BSD-3-Clause",
       "name": "Weaviate",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://weaviate.io/"
     },
@@ -730,6 +841,7 @@
       "category": "llm-observability",
       "licence": "Apache-2.0 (SDK); hosted service is commercial",
       "name": "Weights & Biases Weave",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://wandb.ai/site/weave/"
     },
@@ -737,6 +849,7 @@
       "category": "integration-platforms",
       "licence": "commercial service",
       "name": "Workato",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.workato.com/"
     },
@@ -744,6 +857,7 @@
       "category": "visual-flow-platforms",
       "licence": "commercial service",
       "name": "Zapier",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://zapier.com/"
     },
@@ -751,6 +865,7 @@
       "category": "agent-memory",
       "licence": "commercial service",
       "name": "Zep",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.getzep.com/"
     }
@@ -769,12 +884,14 @@
       ],
       "citation": "Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).",
       "kind": "specification",
-      "label": "Agent Payments Protocol (AP2)"
+      "label": "Agent Payments Protocol (AP2)",
+      "reviewed": "2027-01-01"
     },
     "agent-skills-2026-specification": {
       "citation": "Agent Skills. *Specification*. agentskills.io, consulted December 2026.",
       "kind": "specification",
       "label": "Agent Skills specification",
+      "reviewed": "2027-01-01",
       "title": "Specification",
       "year": 2026
     },
@@ -787,6 +904,7 @@
       "citation": "Agentic AI Foundation. *Agent2Agent (A2A) Protocol*, version 1.0. 2026.",
       "kind": "specification",
       "label": "Agent2Agent (A2A) Protocol",
+      "reviewed": "2027-01-01",
       "title": "Agent2Agent (A2A) Protocol",
       "year": 2026
     },
@@ -797,23 +915,27 @@
       "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
       "kind": "specification",
       "label": "Model Context Protocol",
+      "reviewed": "2027-01-01",
       "title": "Model Context Protocol Specification",
       "year": 2026
     },
     "agentic-commerce-protocol": {
       "citation": "Agentic Commerce Protocol. Specification, OpenAI and Stripe.",
       "kind": "specification",
-      "label": "Agentic Commerce Protocol"
+      "label": "Agentic Commerce Protocol",
+      "reviewed": "2027-01-01"
     },
     "alammar-2024-hands-large-language": {
       "citation": "Alammar, J. and Grootendorst, M. *Hands-On Large Language Models: Language Understanding and Generation*. O'Reilly Media, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Hands-On Large Language Models: Language Understanding and Generation",
       "year": 2024
     },
     "albada-2025-building-applications-ai": {
       "citation": "Albada, M. *Building Applications with AI Agents*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Applications with AI Agents",
       "year": 2025
     },
@@ -824,12 +946,14 @@
       "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
       "kind": "framework",
       "label": "AWS Well-Architected Generative AI Lens",
+      "reviewed": "2027-01-01",
       "title": "AWS Well-Architected Framework: Generative AI Lens",
       "year": 2025
     },
     "amazon-web-services-2026-customize-model-reinforcement": {
       "citation": "Amazon Web Services. \"Customize a model with reinforcement fine-tuning in Amazon Bedrock\". Documentation, 2026.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Customize a model with reinforcement fine-tuning in Amazon Bedrock",
       "year": 2026
     },
@@ -837,148 +961,173 @@
       "citation": "Amazon Web Services. *Well-Architected Framework: Agentic AI Lens*, practice AGENTPERF03-BP05. 2026.",
       "kind": "framework",
       "label": "AWS Well-Architected Agentic AI Lens",
+      "reviewed": "2027-01-01",
       "title": "Well-Architected Framework: Agentic AI Lens",
       "year": 2026
     },
     "amershi-2019-guidelines-human-ai": {
       "citation": "Amershi, S. et al. \"Guidelines for Human-AI Interaction\". *CHI Conference on Human Factors in Computing Systems*, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Guidelines for Human-AI Interaction",
       "year": 2019
     },
     "ansari-2024-chronos-learning-language": {
       "citation": "Ansari, A. F. et al. \"Chronos: Learning the Language of Time Series\". *Transactions on Machine Learning Research*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Chronos: Learning the Language of Time Series",
       "year": 2024
     },
     "anthropic-2024-building-effective-agents": {
       "citation": "Anthropic. \"Building Effective Agents\". Anthropic Engineering, December 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Building Effective Agents",
       "year": 2024
     },
     "anthropic-2024-introducing-contextual-retrieval": {
       "citation": "Anthropic. \"Introducing Contextual Retrieval\". 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Introducing Contextual Retrieval",
       "year": 2024
     },
     "anthropic-2025-effective-context-engineering": {
       "citation": "Anthropic. \"Effective Context Engineering for AI Agents\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Effective Context Engineering for AI Agents",
       "year": 2025
     },
     "anthropic-2025-how-we-built": {
       "citation": "Anthropic. \"How We Built Our Multi-Agent Research System\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How We Built Our Multi-Agent Research System",
       "year": 2025
     },
     "anthropic-2025-introducing-advanced-tool": {
       "citation": "Anthropic. \"Introducing Advanced Tool Use on the Claude Developer Platform\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Introducing Advanced Tool Use on the Claude Developer Platform",
       "year": 2025
     },
     "anthropic-2025-postmortem-three-recent": {
       "citation": "Anthropic. \"A Postmortem of Three Recent Issues\". September 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Postmortem of Three Recent Issues",
       "year": 2025
     },
     "anthropic-2025-writing-effective-tools": {
       "citation": "Anthropic. \"Writing Effective Tools for Agents — with Agents\". 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Writing Effective Tools for Agents — with Agents",
       "year": 2025
     },
     "anthropic-2026-claude-code-auto": {
       "citation": "Anthropic. \"Claude Code Auto Mode\". March 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Claude Code Auto Mode",
       "year": 2026
     },
     "anthropic-2026-computer-use-tool": {
       "citation": "Anthropic. \"Computer use tool\". Claude documentation, consulted December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Computer use tool",
       "year": 2026
     },
     "anthropic-2026-demystifying-evals-ai": {
       "citation": "Anthropic. \"Demystifying Evals for AI Agents\". January 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Demystifying Evals for AI Agents",
       "year": 2026
     },
     "anthropic-2026-programmatic-tool-calling": {
       "citation": "Anthropic. \"Programmatic tool calling\". Claude Platform documentation, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Programmatic tool calling",
       "year": 2026
     },
     "assistants-over-documents": {
-      "citation": "Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, NotebookLM Enterprise, Open WebUI, RAGFlow; LanceDB for vector search.",
-      "kind": "documentation"
+      "citation": "Assistants over documents, from their documentation: AnythingLLM, Glean, Khoj, Gemini Notebook for business (formerly NotebookLM Enterprise), Open WebUI, RAGFlow; LanceDB for vector search.",
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "athey-2024-machine-learning-who": {
       "citation": "Athey, S., Keleher, N. and Spiess, J. \"Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal\". arXiv 2310.08672, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal",
       "year": 2024
     },
     "bainbridge-1983-ironies-automation": {
       "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Ironies of Automation",
       "year": 1983
     },
     "bass-2021-software-architecture-practice": {
       "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Architecture in Practice",
       "year": 2021
     },
     "bass-2025-engineering-ai-systems": {
       "citation": "Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps Essentials*. Addison-Wesley, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Engineering AI Systems: Architecture and DevOps Essentials",
       "year": 2025
     },
     "berryman-2025-prompt-engineering-llms": {
       "citation": "Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Prompt Engineering for LLMs",
       "year": 2025
     },
     "beurer-kellner-2025-design-patterns-securing": {
       "citation": "Beurer-Kellner, L. et al. \"Design Patterns for Securing LLM Agents against Prompt Injections\". arXiv 2506.08837, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
       "year": 2025
     },
     "beyer-2026-site-reliability-engineering": {
       "citation": "Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Site Reliability Engineering",
       "year": 2026
     },
     "bockeler-2026-harness-engineering-first": {
       "citation": "Böckeler, B. \"Harness Engineering — First Thoughts\". *Exploring Generative AI*, martinfowler.com, 17 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Harness Engineering — First Thoughts",
       "year": 2026
     },
     "breck-2017-ml-test-score": {
       "citation": "Breck, E. et al. \"The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction\". *IEEE International Conference on Big Data*, 2017.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction",
       "year": 2017
     },
     "bu-inca-2021-trust-or-think": {
       "citation": "Buçinca, Z., Malaya, M. B. and Gajos, K. Z. \"To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making\". *Proceedings of the ACM on Human-Computer Interaction*, 5(CSCW1), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
       "year": 2021
     },
@@ -989,24 +1138,28 @@
       "citation": "Coalition for Content Provenance and Authenticity. *C2PA Technical Specification*, version 2.5. October 2026.",
       "kind": "specification",
       "label": "C2PA Technical Specification",
+      "reviewed": "2027-01-01",
       "title": "C2PA Technical Specification",
       "year": 2026
     },
     "cemri-2025-why-do-multi": {
       "citation": "Cemri, M. et al. \"Why Do Multi-Agent LLM Systems Fail?\". *Advances in Neural Information Processing Systems 38*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Why Do Multi-Agent LLM Systems Fail?",
       "year": 2025
     },
     "chen-2023-frugalgpt-how-use": {
       "citation": "Chen, L., Zaharia, M. and Zou, J. \"FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance\". arXiv 2305.05176, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
       "year": 2023
     },
     "chen-2023-how-is-chatgpt": {
       "citation": "Chen, L., Zaharia, M. and Zou, J. \"How Is ChatGPT's Behavior Changing over Time?\". arXiv 2307.09009, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How Is ChatGPT's Behavior Changing over Time?",
       "year": 2023
     },
@@ -1014,36 +1167,42 @@
       "citation": "Coinbase. *x402* specification. 2025.",
       "kind": "specification",
       "label": "x402",
+      "reviewed": "2027-01-01",
       "title": "x402",
       "year": 2025
     },
     "conway-1968-how-do-committees": {
       "citation": "Conway, M. \"How Do Committees Invent?\". *Datamation*, 14(4), 1968.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How Do Committees Invent?",
       "year": 1968
     },
     "cormack-2009-reciprocal-rank-fusion": {
       "citation": "Cormack, G., Clarke, C. and Büttcher, S. \"Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods\". *ACM SIGIR Conference*, 2009.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
       "year": 2009
     },
     "cottier-2025-llm-inference-prices": {
       "citation": "Cottier, B. et al. \"LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks\". Epoch AI, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks",
       "year": 2025
     },
     "covington-2016-deep-neural-networks": {
       "citation": "Covington, P., Adams, J. and Sargin, E. \"Deep Neural Networks for YouTube Recommendations\". *ACM Conference on Recommender Systems*, 2016.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Deep Neural Networks for YouTube Recommendations",
       "year": 2016
     },
     "crtbc-2024-moffatt-v-air": {
       "citation": "Civil Resolution Tribunal of British Columbia. *Moffatt v. Air Canada*, 2024 BCCRT 149.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Moffatt v. Air Canada",
       "year": 2024
     },
@@ -1051,63 +1210,75 @@
       "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
       "kind": "specification",
       "label": "CycloneDX ML-BOM",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Bill of Materials (ML-BOM)"
     },
     "datenschutzkonferenz-2025-orientierungshilfe-zu-datenschutzrechtlichen": {
       "citation": "Datenschutzkonferenz. *Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode*. October 2025.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Orientierungshilfe zu datenschutzrechtlichen Besonderheiten generativer KI-Systeme mit RAG-Methode",
       "year": 2025
     },
     "dean-2013-tail-scale": {
       "citation": "Dean, J. and Barroso, L. A. \"The Tail at Scale\". *Communications of the ACM*, 56(2), 2013.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Tail at Scale",
       "year": 2013
     },
     "debenedetti-2025-defeating-prompt-injections": {
       "citation": "Debenedetti, E. et al. \"Defeating Prompt Injections by Design\". arXiv 2503.18813, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Defeating Prompt Injections by Design",
       "year": 2025
     },
     "dettmers-2023-qlora-efficient-finetuning": {
       "citation": "Dettmers, T. et al. \"QLoRA: Efficient Finetuning of Quantized LLMs\". *Advances in Neural Information Processing Systems 36*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
       "year": 2023
     },
     "dissanayake-2026-looks-fine-me": {
       "citation": "Dissanayake, D. et al. \"Looks Fine to Me: Understanding Oversight in Agentic Interactions\". arXiv 2610.27801, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Looks Fine to Me: Understanding Oversight in Agentic Interactions",
       "year": 2026
     },
     "documentation-aws-ai-services": {
       "citation": "Amazon Web Services. Documentation of Amazon Bedrock, Amazon Bedrock AgentCore, Amazon Bedrock Guardrails, Amazon OpenSearch Service and Amazon S3 Vectors.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "documentation-google-ai-services": {
       "citation": "Google. Documentation of Gemini Enterprise Agent Platform (formerly Vertex AI), Agent Development Kit, Model Armor and SynthID.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "documentation-microsoft-ai-services": {
       "citation": "Microsoft. Documentation of Microsoft Foundry, Foundry Agent Service, Azure AI Content Safety, Azure AI Search and Microsoft Agent Framework.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "documentation-open-source-ai-projects": {
       "citation": "Open-source projects, from their repositories: Arize Phoenix, CrewAI, DeepEval, Elasticsearch, Langfuse, LangGraph, Llama Guard, Paperclip, LlamaIndex, Milvus, MLflow, NeMo Guardrails, Ollama, OpenLIT, OpenSearch, pgvector, promptfoo, Qdrant, Ragas, Strands Agents, TrustMark, Vespa, vLLM, Weaviate.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "dong-2025-memory-injection-attacks": {
       "citation": "Dong, S. et al. \"Memory Injection Attacks on LLM Agents via Query-Only Interaction\". arXiv 2503.03704, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
       "year": 2025
     },
     "edge-2024-local-global-graph": {
       "citation": "Edge, D. et al. \"From Local to Global: A Graph RAG Approach to Query-Focused Summarization\". arXiv 2404.16130, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
       "year": 2024
     },
@@ -1118,6 +1289,7 @@
       "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
       "kind": "guideline",
       "label": "EDPB Opinion 28/2024",
+      "reviewed": "2027-01-01",
       "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
       "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
       "year": 2024
@@ -1125,12 +1297,14 @@
     "elish-2019-moral-crumple-zones": {
       "citation": "Elish, M. C. \"Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction\". *Engaging Science, Technology, and Society*, 5, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction",
       "year": 2019
     },
     "embedding-models": {
       "citation": "Embedding models, from their documentation and model cards: BGE-M3 (BAAI), Cohere Embed, Gemini Embedding, Multilingual E5, Nomic Embed, OpenAI embeddings, Qwen3 Embedding, Voyage AI.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "en-18286": {
       "aliases": [
@@ -1140,12 +1314,14 @@
       "edition": "2026",
       "kind": "standard",
       "label": "EN 18286:2026",
+      "reviewed": "2027-01-01",
       "title": "Artificial Intelligence — Quality Management System for EU AI Act Regulatory Purposes",
       "year": 2026
     },
     "es-2024-ragas-automated-evaluation": {
       "citation": "Es, S. et al. \"RAGAs: Automated Evaluation of Retrieval Augmented Generation\". *EACL System Demonstrations*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
       "year": 2024
     },
@@ -1156,6 +1332,7 @@
       "citation": "ETSI, CEN and CENELEC. *EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services*. 2026.",
       "kind": "standard",
       "label": "EN 301 549",
+      "reviewed": "2027-01-01",
       "title": "EN 301 549 V4.1.1: Accessibility Requirements for ICT Products and Services",
       "year": 2026
     },
@@ -1163,6 +1340,7 @@
       "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
       "kind": "standard",
       "label": "ETSI EN 304 223",
+      "reviewed": "2027-01-01",
       "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
       "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
       "year": 2025
@@ -1174,6 +1352,7 @@
       "citation": "Directive (EU) 2019/882 on the accessibility requirements for products and services (European Accessibility Act).",
       "kind": "law",
       "label": "Directive (EU) 2019/882",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
       "year": 2019
     },
@@ -1184,6 +1363,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -1194,6 +1374,7 @@
       "citation": "Regulation (EU) 2023/1230 on machinery. 2023.",
       "kind": "law",
       "label": "Machinery Regulation",
+      "reviewed": "2027-01-01",
       "year": 2023
     },
     "eu-regulation-2023-2854": {
@@ -1203,6 +1384,7 @@
       "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
       "kind": "law",
       "label": "Regulation (EU) 2023/2854",
+      "reviewed": "2026-12-31",
       "title": "Data Act",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "year": 2023
@@ -1214,6 +1396,7 @@
       "citation": "Regulation (EU) 2023/988 on general product safety.",
       "kind": "law",
       "label": "General Product Safety Regulation",
+      "reviewed": "2027-01-01",
       "year": 2023
     },
     "eu-regulation-2024-1689": {
@@ -1225,17 +1408,20 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
     },
     "extraction-of-documents": {
       "citation": "Extraction of documents, from their documentation: Amazon Textract, Azure Document Intelligence, Docling, Google Document AI, LlamaParse (LlamaIndex), Marker (Datalab), MinerU, Unstructured.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "finops-foundation-2026-ai-finops-overview": {
       "citation": "FinOps Foundation. *AI FinOps Overview: Managing AI Cost and Usage*. Updated December 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "AI FinOps Overview: Managing AI Cost and Usage",
       "year": 2026
     },
@@ -1243,6 +1429,7 @@
       "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
       "kind": "standard",
       "label": "FOCUS",
+      "reviewed": "2027-01-01",
       "title": "FinOps Open Cost and Usage Specification (FOCUS)",
       "url": "https://focus.finops.org/",
       "year": 2026
@@ -1250,114 +1437,133 @@
     "gama-2014-survey-concept-drift": {
       "citation": "Gama, J. et al. \"A Survey on Concept Drift Adaptation\". *ACM Computing Surveys*, 46(4), 2014.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Survey on Concept Drift Adaptation",
       "year": 2014
     },
     "gebru-2021-datasheets-datasets": {
       "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Datasheets for Datasets",
       "year": 2021
     },
     "google-cloud-2026-unit-economics-agentic": {
       "citation": "Google Cloud. *The Unit Economics of Agentic AI*. 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "The Unit Economics of Agentic AI",
       "year": 2026
     },
     "google-cloud-well-architected-framework": {
       "citation": "Google Cloud. *Well-Architected Framework: AI and ML Perspective*. Google Cloud documentation.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Well-Architected Framework: AI and ML Perspective"
     },
     "google-pair-people-ai-guidebook": {
       "citation": "Google PAIR. *People + AI Guidebook*.",
       "kind": "guideline",
       "label": "People + AI Guidebook",
+      "reviewed": "2027-01-01",
       "title": "People + AI Guidebook"
     },
     "green-software-foundation-2026-sci-ai-specification": {
-      "citation": "Green Software Foundation. *SCI for AI Specification*. 2026.",
+      "citation": "Green Software Foundation. *Software Carbon Intensity for Artificial Intelligence (SCI for AI) Specification*. Ratified 17 December 2025.",
       "kind": "specification",
       "label": "SCI for AI",
-      "title": "SCI for AI Specification",
-      "year": 2026
+      "reviewed": "2027-01-01",
+      "title": "Software Carbon Intensity for Artificial Intelligence (SCI for AI) Specification",
+      "year": 2025
     },
     "greshake-2023-not-what-you": {
       "citation": "Greshake, K. et al. \"Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". *AISec*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
       "year": 2023
     },
     "gu-2025-auditing-prompt-caching": {
       "citation": "Gu, C. et al. \"Auditing Prompt Caching in Language Model APIs\". arXiv 2502.07776, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Auditing Prompt Caching in Language Model APIs",
       "year": 2025
     },
     "hashimoto-2026-my-ai-adoption": {
       "citation": "Hashimoto, M. \"My AI Adoption Journey\". mitchellh.com, 5 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "My AI Adoption Journey",
       "year": 2026
     },
     "hinton-2015-distilling-knowledge-neural": {
       "citation": "Hinton, G., Vinyals, O. and Dean, J. \"Distilling the Knowledge in a Neural Network\". arXiv 1503.02531, 2015.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Distilling the Knowledge in a Neural Network",
       "year": 2015
     },
     "hoang-2026-graph-engineering-ai": {
       "citation": "Hoang, N. \"Graph Engineering for AI Agents: From Prompts and Loops to Workflows\". *Towards Data Science*, 14 September 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Graph Engineering for AI Agents: From Prompts and Loops to Workflows",
       "year": 2026
     },
     "hohpe-2003-enterprise-integration-patterns": {
       "citation": "Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Integration Patterns",
       "year": 2003
     },
     "hong-2025-context-rot-how": {
       "citation": "Hong, K., Troynikov, A. and Huber, J. \"Context Rot: How Increasing Input Tokens Impacts LLM Performance\". Chroma Technical Report, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
       "year": 2025
     },
     "hsieh-2024-ruler-what-s": {
       "citation": "Hsieh, C.-P. et al. \"RULER: What's the Real Context Size of Your Long-Context Language Models?\". *Conference on Language Modeling*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
       "year": 2024
     },
     "hu-2022-lora-low-rank": {
       "citation": "Hu, E. et al. \"LoRA: Low-Rank Adaptation of Large Language Models\". *International Conference on Learning Representations (ICLR)*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "LoRA: Low-Rank Adaptation of Large Language Models",
       "year": 2022
     },
     "husain-2026-loop-engineering-is": {
-      "citation": "Husain, H. \"Loop Engineering Is Dead. Enter Graph Engineering\". Article on X, September 2026.",
+      "citation": "Husain, H. \"Loop Engineering Is Dead. Enter Graph Engineering\". Article on X, July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Loop Engineering Is Dead. Enter Graph Engineering",
       "year": 2026
     },
     "huyen-2022-designing-machine-learning": {
       "citation": "Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Designing Machine Learning Systems",
       "year": 2022
     },
     "huyen-2025-ai-engineering-building": {
       "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Engineering: Building Applications with Foundation Models",
       "year": 2025
     },
     "hyndman-2021-forecasting-principles-practice": {
       "citation": "Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Forecasting: Principles and Practice",
       "year": 2021
     },
@@ -1369,6 +1575,7 @@
       "edition": "2010",
       "kind": "standard",
       "label": "IEC 61508:2010",
+      "reviewed": "2027-01-01",
       "title": "Functional safety of electrical/electronic/programmable electronic safety-related systems",
       "year": 2010
     },
@@ -1379,6 +1586,7 @@
       "citation": "IETF. *RFC 6749: The OAuth 2.0 Authorization Framework*. 2012.",
       "kind": "standard",
       "label": "RFC 6749",
+      "reviewed": "2026-12-30",
       "title": "RFC 6749: The OAuth 2.0 Authorization Framework",
       "year": 2012
     },
@@ -1389,6 +1597,7 @@
       "citation": "IETF. *RFC 8693: OAuth 2.0 Token Exchange*. 2020.",
       "kind": "standard",
       "label": "RFC 8693",
+      "reviewed": "2027-01-01",
       "title": "RFC 8693: OAuth 2.0 Token Exchange",
       "year": 2020
     },
@@ -1399,6 +1608,7 @@
       "citation": "ISO 10218-1:2025 and ISO 10218-2:2025. *Robotics — Safety requirements — Industrial robots* and *Industrial robot applications and robot cells*.",
       "kind": "standard",
       "label": "ISO 10218-1 and ISO 10218-2",
+      "reviewed": "2027-01-01",
       "title": "Robotics — Safety requirements — Industrial robots",
       "year": 2025
     },
@@ -1409,18 +1619,21 @@
       "citation": "Infocomm Media Development Authority, Singapore. *Model AI Governance Framework for Agentic AI*. January 2026, version 1.5 of May 2026.",
       "kind": "framework",
       "label": "Model AI Governance Framework for Agentic AI",
+      "reviewed": "2027-01-01",
       "title": "Model AI Governance Framework for Agentic AI",
       "year": 2026
     },
     "info-tech-research-group-2026-overlapping-ai-outages": {
       "citation": "Info-Tech Research Group. \"Overlapping AI Outages Expose an Enterprise Resilience Gap\". September 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Overlapping AI Outages Expose an Enterprise Resilience Gap",
       "year": 2026
     },
     "iptc-digital-source-type": {
       "citation": "IPTC. *Digital Source Type* vocabulary.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Digital Source Type"
     },
     "iso-3691-4": {
@@ -1431,6 +1644,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO 3691-4:2023",
+      "reviewed": "2027-01-01",
       "title": "Industrial trucks — Safety requirements and verification — Part 4: Driverless industrial trucks and their systems",
       "year": 2023
     },
@@ -1442,6 +1656,7 @@
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 9241-210:2019",
+      "reviewed": "2027-01-01",
       "title": "Ergonomics of human-system interaction — Part 210 — Human-centred design for interactive systems",
       "year": 2019
     },
@@ -1452,6 +1667,7 @@
       "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
       "kind": "standard",
       "label": "ISO/IEC 21031:2024",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
       "url": "https://www.iso.org/standard/86612.html",
       "year": 2024
@@ -1464,6 +1680,7 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 22989:2022",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Artificial intelligence — Artificial intelligence concepts and terminology",
       "url": "https://www.iso.org/standard/74296.html",
       "year": 2022
@@ -1476,6 +1693,7 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 23053:2022",
+      "reviewed": "2027-01-01",
       "title": "Framework for Artificial Intelligence (AI) Systems Using Machine Learning (ML)",
       "year": 2022
     },
@@ -1487,6 +1705,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 23894:2023",
+      "reviewed": "2027-01-01",
       "title": "Information Technology — Artificial Intelligence — Guidance on Risk Management",
       "year": 2023
     },
@@ -1494,6 +1713,7 @@
       "citation": "ISO/IEC 24970. *Artificial Intelligence — AI System Logging*. Approved, under publication in December 2026.",
       "kind": "standard",
       "label": "ISO/IEC 24970",
+      "reviewed": "2027-01-01",
       "status": "draft",
       "title": "Artificial Intelligence — AI System Logging",
       "year": 2026
@@ -1505,6 +1725,7 @@
       "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
       "kind": "standard",
       "label": "ISO/IEC 25010:2023",
+      "reviewed": "2027-01-01",
       "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
       "url": "https://www.iso.org/standard/78176.html",
       "year": 2023
@@ -1517,6 +1738,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 25059:2023",
+      "reviewed": "2027-01-01",
       "title": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems",
       "year": 2023
     },
@@ -1528,6 +1750,7 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
       "url": "https://www.iso.org/standard/27001",
       "year": 2022
@@ -1540,6 +1763,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 42001:2023",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — Management System",
       "url": "https://www.iso.org/standard/42001",
       "year": 2023
@@ -1552,6 +1776,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 42005:2025",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
       "url": "https://www.iso.org/standard/42005",
       "year": 2025
@@ -1560,6 +1785,7 @@
       "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
       "kind": "standard",
       "label": "ISO/IEC 5259 series",
+      "reviewed": "2027-01-01",
       "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
       "year": 2025
     },
@@ -1571,6 +1797,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 5338:2023",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Artificial intelligence — AI system life cycle processes",
       "year": 2023
     },
@@ -1581,6 +1808,7 @@
       "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 42010",
+      "reviewed": "2027-01-01",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
       "year": 2022
@@ -1593,6 +1821,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC TR 20226:2025",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Artificial intelligence — Environmental sustainability aspects of AI systems",
       "year": 2025
     },
@@ -1604,6 +1833,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC TS 42119-2:2025",
+      "reviewed": "2027-01-01",
       "title": "Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems",
       "year": 2025
     },
@@ -1615,12 +1845,14 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC TS 4213:2022",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Artificial intelligence — Assessment of machine learning classification performance",
       "year": 2022
     },
     "jones-2025-code-execution-mcp": {
       "citation": "Jones, A. and Kelly, C. \"Code Execution with MCP: Building More Efficient Agents\". Anthropic Engineering, 4 November 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Code Execution with MCP: Building More Efficient Agents",
       "year": 2025
     },
@@ -1628,237 +1860,278 @@
       "citation": "JSON Schema. *JSON Schema Specification*, Draft 2020-12.",
       "kind": "specification",
       "label": "JSON Schema",
+      "reviewed": "2027-01-01",
       "title": "JSON Schema Specification",
       "year": 2020
     },
     "kapoor-2024-ai-agents-that": {
       "citation": "Kapoor, S. et al. \"AI Agents That Matter\". arXiv 2407.01502, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "AI Agents That Matter",
       "year": 2024
     },
     "kapoor-2026-holistic-agent-leaderboard": {
       "citation": "Kapoor, S. et al. \"Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation\". *ICLR*, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
       "year": 2026
     },
     "karpukhin-2020-dense-passage-retrieval": {
       "citation": "Karpukhin, V. et al. \"Dense Passage Retrieval for Open-Domain Question Answering\". *Conference on Empirical Methods in Natural Language Processing*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Dense Passage Retrieval for Open-Domain Question Answering",
       "year": 2020
     },
     "kastner-2025-machine-learning-production": {
       "citation": "Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning in Production: From Models to Products",
       "year": 2025
     },
     "kim-2025-towards-science-scaling": {
       "citation": "Kim, Y. et al. \"Towards a Science of Scaling Agent Systems\". arXiv 2512.08296, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Towards a Science of Scaling Agent Systems",
       "year": 2025
     },
     "kim-2026-when-model-retires": {
       "citation": "Kim, H. L. \"When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications\". arXiv 2609.31288, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "When the Model Retires: An Empirical Study of LLM Migration in Open-Source Applications",
       "year": 2026
     },
     "kleppmann-2026-designing-data-intensive": {
       "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Designing Data-Intensive Applications",
       "year": 2026
     },
     "kohavi-2020-trustworthy-online-controlled": {
       "citation": "Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments*. Cambridge University Press, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Trustworthy Online Controlled Experiments",
       "year": 2020
     },
     "kreuzberger-2023-machine-learning-operations": {
       "citation": "Kreuzberger, D., Kühl, N. and Hirschl, S. \"Machine Learning Operations (MLOps): Overview, Definition, and Architecture\". *IEEE Access*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Operations (MLOps): Overview, Definition, and Architecture",
       "year": 2023
     },
     "kuntz-2025-os-harm-benchmark": {
       "citation": "Kuntz, T. et al. \"OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents\". arXiv 2506.14866, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
       "year": 2025
     },
     "kwa-2025-measuring-ai-ability": {
-      "citation": "Kwa, T. et al. \"Measuring AI Ability to Complete Long Tasks\". METR, 2025.",
+      "citation": "Kwa, T. et al. \"Measuring AI Ability to Complete Long Tasks\". METR, 2025. Published as \"Measuring AI Ability to Complete Long Software Tasks\", *NeurIPS*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Measuring AI Ability to Complete Long Tasks",
       "year": 2025
     },
     "kwon-2023-efficient-memory-management": {
       "citation": "Kwon, W. et al. \"Efficient Memory Management for Large Language Model Serving with PagedAttention\". *SOSP*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
       "year": 2023
     },
     "lakshmanan-2020-machine-learning-design": {
       "citation": "Lakshmanan, V., Robinson, S. and Munn, M. *Machine Learning Design Patterns*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Design Patterns",
       "year": 2020
     },
     "lakshmanan-2025-generative-ai-design": {
       "citation": "Lakshmanan, V. and Hapke, H. *Generative AI Design Patterns*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Generative AI Design Patterns",
       "year": 2025
     },
     "lee-2004-trust-automation-designing": {
       "citation": "Lee, J. D. and See, K. A. \"Trust in Automation: Designing for Appropriate Reliance\". *Human Factors*, 46(1), 2004.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Trust in Automation: Designing for Appropriate Reliance",
       "year": 2004
     },
     "leveson-2011-engineering-safer-world": {
       "citation": "Leveson, N. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press, 2011.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Engineering a Safer World: Systems Thinking Applied to Safety",
       "year": 2011
     },
     "leviathan-2023-fast-inference-transformers": {
       "citation": "Leviathan, Y., Kalman, M. and Matias, Y. \"Fast Inference from Transformers via Speculative Decoding\". *ICML*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Fast Inference from Transformers via Speculative Decoding",
       "year": 2023
     },
     "lewis-2020-retrieval-augmented-generation": {
       "citation": "Lewis, P. et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". *Advances in Neural Information Processing Systems 33*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
       "year": 2020
     },
     "li-2026-decomposing-measuring-evaluation": {
       "citation": "Li, C. et al. \"Decomposing and Measuring Evaluation Awareness\". arXiv 2605.23055, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Decomposing and Measuring Evaluation Awareness",
       "year": 2026
     },
     "liang-2023-holistic-evaluation-language": {
       "citation": "Liang, P. et al. \"Holistic Evaluation of Language Models\". *Transactions on Machine Learning Research*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Holistic Evaluation of Language Models",
       "year": 2023
     },
     "liu-2024-lost-middle-how": {
       "citation": "Liu, N. F. et al. \"Lost in the Middle: How Language Models Use Long Contexts\". *Transactions of the Association for Computational Linguistics*, 12, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Lost in the Middle: How Language Models Use Long Contexts",
       "year": 2024
     },
     "lopopolo-2026-harness-engineering-leveraging": {
       "citation": "Lopopolo, R. \"Harness Engineering: Leveraging Codex in an Agent-First World\". OpenAI, 11 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Harness Engineering: Leveraging Codex in an Agent-First World",
       "year": 2026
     },
     "lundberg-2017-unified-approach-interpreting": {
       "citation": "Lundberg, S. and Lee, S.-I. \"A Unified Approach to Interpreting Model Predictions\". *Advances in Neural Information Processing Systems 30*, 2017.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Unified Approach to Interpreting Model Predictions",
       "year": 2017
     },
     "luo-2021-characteristics-challenges-low": {
       "citation": "Luo, Y. et al. \"Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective\". *ESEM*, 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Characteristics and Challenges of Low-Code Development: The Practitioners' Perspective",
       "year": 2021
     },
     "ma-2026-demystifying-lifecycle-failures": {
       "citation": "Ma, X. et al. \"Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows\". arXiv 2509.23735, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows",
       "year": 2026
     },
     "majors-2026-observability-engineering": {
       "citation": "Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Observability Engineering",
       "year": 2026
     },
     "makridakis-2022-m5-accuracy-competition": {
       "citation": "Makridakis, S., Spiliotis, E. and Assimakopoulos, V. \"M5 Accuracy Competition: Results, Findings, and Conclusions\". *International Journal of Forecasting*, 38(4), 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "M5 Accuracy Competition: Results, Findings, and Conclusions",
       "year": 2022
     },
     "malkov-2020-efficient-robust-approximate": {
       "citation": "Malkov, Y. and Yashunin, D. \"Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs\". *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 42(4), 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
       "year": 2020
     },
     "market-model-serving-software": {
       "citation": "Serving software for models, from their documentation: Docker Model Runner, KServe, llama.cpp, LM Studio, Ollama, RamaLama, SGLang, TensorRT-LLM (NVIDIA), vLLM.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-visual-flow-agent-platforms": {
       "citation": "Visual platforms for flows and agents, from their documentation: Boomi, Copilot Studio (Microsoft), Dify (LangGenius), Langflow, Make, MuleSoft Anypoint Platform (Salesforce), n8n, Power Automate (Microsoft), Workato, Zapier.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-web-crawling-extraction": {
       "citation": "Web crawling and extraction, from their documentation: Crawl4AI, Crawlee (Apify), Firecrawl, Scrapy, Trafilatura.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "mastercard-2025-agent-pay": {
       "citation": "Mastercard. *Agent Pay*. 2025.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Agent Pay",
       "year": 2025
     },
     "memory-for-agents": {
       "citation": "Memory for agents, from their documentation: Cognee, Graphiti and Zep, Letta, Mem0.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "meta-2024-video-seal": {
       "citation": "Meta. *Video Seal* (open source). 2024.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Video Seal",
       "year": 2024
     },
     "meta-2025-agents-rule-two": {
       "citation": "Meta. \"Agents Rule of Two: A Practical Approach to AI Agent Security\". October 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Agents Rule of Two: A Practical Approach to AI Agent Security",
       "year": 2025
     },
     "metr-2026-ai-r-d": {
       "citation": "METR. \"AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure\". 20 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure",
       "year": 2026
     },
     "microsoft-2026-agentic-retrieval-azure": {
       "citation": "Microsoft. \"Agentic retrieval in Azure AI Search\". Microsoft Learn, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Agentic retrieval in Azure AI Search",
       "year": 2026
     },
     "microsoft-azure-well-architected": {
       "citation": "Microsoft. *Azure Well-Architected Framework: AI Workloads on Azure*. Microsoft Learn.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Azure Well-Architected Framework: AI Workloads on Azure"
     },
     "miller-2024-adding-error-bars": {
       "citation": "Miller, E. \"Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations\". arXiv 2411.00640, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
       "year": 2024
     },
     "mitchell-2019-model-cards-model": {
       "citation": "Mitchell, M. et al. \"Model Cards for Model Reporting\". *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\*)*, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Model Cards for Model Reporting",
       "year": 2019
     },
@@ -1875,30 +2148,35 @@
       "citation": "Model Context Protocol. \"MCP Apps\". Extension documentation, 2026.",
       "kind": "specification",
       "label": "MCP Apps",
+      "reviewed": "2027-01-01",
       "title": "MCP Apps",
       "year": 2026
     },
     "morris-2023-text-embeddings-reveal": {
       "citation": "Morris, J. X. et al. \"Text Embeddings Reveal (Almost) As Much As Text\". *EMNLP*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Text Embeddings Reveal (Almost) As Much As Text",
       "year": 2023
     },
     "nasr-2025-attacker-moves-second": {
       "citation": "Nasr, M. et al. \"The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections\". arXiv 2510.09023, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
       "year": 2025
     },
     "newman-2021-building-microservices": {
       "citation": "Newman, S. *Building Microservices*, 2nd ed. O'Reilly Media, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Microservices",
       "year": 2021
     },
     "nielsen-1993-usability-engineering": {
       "citation": "Nielsen, J. *Usability Engineering*. Morgan Kaufmann, 1993.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Usability Engineering",
       "year": 1993
     },
@@ -1909,18 +2187,21 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
       "kind": "framework",
       "label": "NIST AI 600-1",
+      "reviewed": "2027-01-01",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
     },
     "nist-2025-national-vulnerability-database": {
       "citation": "National Institute of Standards and Technology. *National Vulnerability Database*, CVE-2025-68613. 2025.",
       "kind": "dataset",
+      "reviewed": "2027-01-01",
       "title": "National Vulnerability Database",
       "year": 2025
     },
     "nist-2026-design-tenets-agent": {
       "citation": "National Institute of Standards and Technology. \"Design Tenets for Agent Identity Management Systems\". *Cybersecurity Insights*, October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Design Tenets for Agent Identity Management Systems",
       "year": 2026
     },
@@ -1931,12 +2212,14 @@
       "citation": "National Institute of Standards and Technology. *SI RMF 2.0*. NIST SP 2400-101, initial public draft, December 2026.",
       "kind": "framework",
       "label": "SI RMF 2.0",
+      "reviewed": "2027-01-01",
       "title": "SI RMF 2.0",
       "year": 2026
     },
     "nygard-2018-release-it-design": {
       "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Release It! Design and Deploy Production-Ready Software",
       "year": 2018
     },
@@ -1947,6 +2230,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10 for Agentic Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
@@ -1954,6 +2238,7 @@
       "citation": "OWASP GenAI Security Project. *Agent Control Standard*. 2026.",
       "kind": "framework",
       "label": "Agent Control Standard",
+      "reviewed": "2027-01-01",
       "title": "Agent Control Standard",
       "year": 2026
     },
@@ -1964,29 +2249,34 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
     "ong-2024-routellm-learning-route": {
       "citation": "Ong, I. et al. \"RouteLLM: Learning to Route LLMs with Preference Data\". arXiv 2406.18665, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "RouteLLM: Learning to Route LLMs with Preference Data",
       "year": 2024
     },
     "openai-2026-voice-agents": {
       "citation": "OpenAI. \"Voice agents\". API documentation, consulted December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Voice agents",
       "year": 2026
     },
     "openai-agents-sdk": {
       "citation": "OpenAI. *Agents SDK* documentation.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Agents SDK"
     },
     "opentelemetry-2026-semantic-conventions-genai": {
       "citation": "OpenTelemetry. \"Semantic Conventions for GenAI agent and framework spans\". Consulted December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Semantic Conventions for GenAI agent and framework spans",
       "year": 2026
     },
@@ -1994,6 +2284,7 @@
       "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
       "kind": "specification",
       "label": "OpenTelemetry semantic conventions for generative AI",
+      "reviewed": "2027-01-01",
       "title": "Semantic Conventions for Generative AI Systems"
     },
     "owasp-2025-ai-testing": {
@@ -2003,6 +2294,7 @@
       "citation": "OWASP. *AI Testing Guide*, version 1. November 2025.",
       "kind": "guideline",
       "label": "OWASP AI Testing Guide",
+      "reviewed": "2027-01-01",
       "title": "AI Testing Guide",
       "year": 2025
     },
@@ -2013,107 +2305,125 @@
       "citation": "OWASP Foundation. *OWASP AI Exchange*. Current edition.",
       "kind": "guideline",
       "label": "OWASP AI Exchange",
+      "reviewed": "2027-01-01",
       "title": "OWASP AI Exchange"
     },
     "packer-2023-memgpt-towards-llms": {
       "citation": "Packer, C. et al. \"MemGPT: Towards LLMs as Operating Systems\". arXiv 2310.08560, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "MemGPT: Towards LLMs as Operating Systems",
       "year": 2023
     },
     "parasuraman-1997-humans-automation-use": {
       "citation": "Parasuraman, R. and Riley, V. \"Humans and Automation: Use, Misuse, Disuse, Abuse\". *Human Factors*, 39(2), 1997.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
       "year": 1997
     },
     "park-2023-generative-agents-interactive": {
       "citation": "Park, J. S. et al. \"Generative Agents: Interactive Simulacra of Human Behavior\". *ACM Symposium on User Interface Software and Technology*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Generative Agents: Interactive Simulacra of Human Behavior",
       "year": 2023
     },
     "passi-2026-oversight-fallacy-why": {
       "citation": "Passi, S. and Singh, R. *The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop*. Data & Society, 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "The Oversight Fallacy: Why AI Agents Require More than Humans-in-the-Loop",
       "year": 2026
     },
     "petrov-2023-language-model-tokenizers": {
       "citation": "Petrov, A. et al. \"Language Model Tokenizers Introduce Unfairness Between Languages\". *Advances in Neural Information Processing Systems 36*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
       "year": 2023
     },
     "popoca-moran-2026-latency-speech-recognition": {
-      "citation": "Popoca Moran, J. et al. \"Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation\". arXiv 2611.19118, 2026.",
+      "citation": "Popoca Moran, J. et al. \"Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live\". arXiv 2611.19118, 2026.",
       "kind": "article",
-      "title": "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation",
+      "reviewed": "2027-01-01",
+      "title": "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live",
       "year": 2026
     },
     "reason-2000-human-error-models": {
       "citation": "Reason, J. \"Human Error: Models and Management\". *BMJ*, 320, 2000.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Human Error: Models and Management",
       "year": 2000
     },
     "rebedea-2023-nemo-guardrails-toolkit": {
       "citation": "Rebedea, T. et al. \"NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails\". *EMNLP: System Demonstrations*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails",
       "year": 2023
     },
     "reddy-2025-echoleak-first-real": {
       "citation": "Reddy, P. and Gujral, A. S. \"EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System\". arXiv 2509.10540, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System",
       "year": 2025
     },
     "ribeiro-2020-beyond-accuracy-behavioral": {
       "citation": "Ribeiro, M. T. et al. \"Beyond Accuracy: Behavioral Testing of NLP Models with CheckList\". *ACL*, 2020.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
       "year": 2020
     },
     "rottger-2024-xstest-test-suite": {
       "citation": "Röttger, P. et al. \"XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models\". *NAACL*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
       "year": 2024
     },
     "sambasivan-2021-everyone-wants-do": {
       "citation": "Sambasivan, N. et al. \"'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI\". *CHI Conference on Human Factors in Computing Systems*, 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "'Everyone Wants to Do the Model Work, Not the Data Work': Data Cascades in High-Stakes AI",
       "year": 2021
     },
     "schick-2023-toolformer-language-models": {
       "citation": "Schick, T. et al. \"Toolformer: Language Models Can Teach Themselves to Use Tools\". *Advances in Neural Information Processing Systems 36*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
       "year": 2023
     },
     "schroeder-2025-vcache-verified-semantic": {
       "citation": "Schroeder, L. G. et al. \"vCache: Verified Semantic Prompt Caching\". arXiv 2502.03771, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "vCache: Verified Semantic Prompt Caching",
       "year": 2025
     },
     "sculley-2015-hidden-technical-debt": {
       "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Hidden Technical Debt in Machine Learning Systems",
       "year": 2015
     },
     "shankar-2022-operationalizing-machine-learning": {
       "citation": "Shankar, S. et al. \"Operationalizing Machine Learning: An Interview Study\". 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Operationalizing Machine Learning: An Interview Study",
       "year": 2022
     },
     "shankar-2024-who-validates-validators": {
       "citation": "Shankar, S. et al. \"Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences\". *UIST*, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
       "year": 2024
     },
@@ -2128,14 +2438,16 @@
       "year": 2024
     },
     "steinberger-2026-are-we-still": {
-      "citation": "Steinberger, P. \"Are we still talking loops or did we shift to graphs yet?\" Post on X, September 2026.",
+      "citation": "Steinberger, P. \"Are we still talking loops or did we shift to graphs yet?\" Post on X, July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Are we still talking loops or did we shift to graphs yet?",
       "year": 2026
     },
     "stivers-2009-universals-cultural-variation": {
       "citation": "Stivers, T. et al. \"Universals and Cultural Variation in Turn-Taking in Conversation\". *PNAS* 106(26), 2009.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Universals and Cultural Variation in Turn-Taking in Conversation",
       "year": 2009
     },
@@ -2145,12 +2457,14 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Cloud FinOps",
       "year": 2023
     },
     "tang-2026-characterizing-large-language": {
       "citation": "Tang, Y., Zhou, Y. and Chen, H. \"Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem\". arXiv 2606.29116, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem",
       "year": 2026
     },
@@ -2158,24 +2472,28 @@
       "citation": "Tempo and Stripe. *Machine Payments Protocol*. 2026.",
       "kind": "specification",
       "label": "Machine Payments Protocol",
+      "reviewed": "2027-01-01",
       "title": "Machine Payments Protocol",
       "year": 2026
     },
     "thakur-2021-beir-heterogeneous-benchmark": {
       "citation": "Thakur, N. et al. \"BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models\". *NeurIPS Datasets and Benchmarks Track*, 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
       "year": 2021
     },
     "trail-of-bits-2025-weaponizing-image-scaling": {
       "citation": "Trail of Bits. \"Weaponizing Image Scaling Against Production AI Systems\". August 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Weaponizing Image Scaling Against Production AI Systems",
       "year": 2025
     },
     "tranquillin-2023-architecting-data-machine": {
       "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Architecting Data and Machine Learning Platforms",
       "year": 2023
     },
@@ -2183,29 +2501,34 @@
       "citation": "Universal Commerce Protocol. Specification, Google and partners. 2026.",
       "kind": "specification",
       "label": "Universal Commerce Protocol",
+      "reviewed": "2027-01-01",
       "year": 2026
     },
     "vassilev-2025-adversarial-machine-learning": {
       "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.",
       "kind": "report",
       "label": "NIST AI 100-2",
+      "reviewed": "2027-01-01",
       "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
       "year": 2025
     },
     "vaswani-2017-attention-is-all": {
       "citation": "Vaswani, A. et al. \"Attention Is All You Need\". *Advances in Neural Information Processing Systems 30*, 2017.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Attention Is All You Need",
       "year": 2017
     },
     "vendors-of-services": {
       "citation": "Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB Atlas Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "visa-2025-trusted-agent-protocol": {
       "citation": "Visa. *Trusted Agent Protocol*. 2025.",
       "kind": "specification",
       "label": "Trusted Agent Protocol",
+      "reviewed": "2027-01-01",
       "title": "Trusted Agent Protocol",
       "year": 2025
     },
@@ -2216,6 +2539,7 @@
       "citation": "W3C. *Trace Context*. W3C Recommendation, 2021.",
       "kind": "standard",
       "label": "W3C Trace Context",
+      "reviewed": "2027-01-01",
       "title": "Trace Context",
       "year": 2021
     },
@@ -2227,6 +2551,7 @@
       "citation": "W3C. *Web Content Accessibility Guidelines (WCAG) 2.2*. 2023.",
       "kind": "guideline",
       "label": "WCAG 2.2",
+      "reviewed": "2027-01-01",
       "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
       "url": "https://www.w3.org/TR/WCAG22/",
       "year": 2023
@@ -2234,6 +2559,7 @@
     "willison-2025-lethal-trifecta-ai": {
       "citation": "Willison, S. \"The Lethal Trifecta for AI Agents\". June 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Lethal Trifecta for AI Agents",
       "year": 2025
     },
@@ -2241,54 +2567,63 @@
       "citation": "Web Machine Learning Community Group. *WebMCP*. Draft Community Group Report, December 2026.",
       "kind": "specification",
       "label": "WebMCP",
+      "reviewed": "2027-01-01",
       "title": "WebMCP",
       "year": 2026
     },
     "wooldridge-2009-introduction-multiagent-systems": {
       "citation": "Wooldridge, M. *An Introduction to MultiAgent Systems*, 2nd ed. Wiley, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "An Introduction to MultiAgent Systems",
       "year": 2009
     },
     "wu-2023-autogen-enabling-next": {
       "citation": "Wu, Q. et al. \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation\". arXiv 2308.08155, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
       "year": 2023
     },
     "wu-2025-longmemeval-benchmarking-chat": {
       "citation": "Wu, D. et al. \"LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory\". *International Conference on Learning Representations*, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
       "year": 2025
     },
     "yan-2024-what-we-learned": {
       "citation": "Yan, E. et al. *What We Learned from a Year of Building with LLMs*. O'Reilly Radar, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "What We Learned from a Year of Building with LLMs",
       "year": 2024
     },
     "yao-2023-react-synergizing-reasoning": {
       "citation": "Yao, S. et al. \"ReAct: Synergizing Reasoning and Acting in Language Models\". *International Conference on Learning Representations*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
       "year": 2023
     },
     "yao-2024-bench-benchmark-tool": {
       "citation": "Yao, S. et al. \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains\". arXiv 2406.12045, 2024.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
       "year": 2024
     },
     "zetland-2025-microsoft-copilot-studio": {
       "citation": "Zetland, G. and Katz, K. \"Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip\". Tenable, 11 December 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip",
       "year": 2025
     },
     "zheng-2023-judging-llm-as": {
       "citation": "Zheng, L. et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena\". *NeurIPS*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
       "year": 2023
     }
@@ -2301,6 +2636,7 @@
       ],
       "definition": "Agent2Agent Protocol",
       "full_name": "Agent2Agent Protocol",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:19.4.3",
       "term": "A2A"
     },
@@ -2526,6 +2862,7 @@
       },
       "definition": "Approximate nearest neighbour search",
       "full_name": "Approximate nearest neighbour search",
+      "reviewed": "2027-01-01",
       "term": "ANN"
     },
     "answer-cache": {
@@ -2681,6 +3018,7 @@
       },
       "definition": "A formula for ranking texts by the terms of a question",
       "full_name": "A formula for ranking texts by the terms of a question",
+      "reviewed": "2027-01-01",
       "term": "BM25"
     },
     "bounded-authority": {
@@ -3124,6 +3462,7 @@
         "SA": "The versioned agreement between a data owner and its consumers covering schema, meaning, quality, freshness, permitted use and compatibility."
       },
       "definition": "An agreement between a data producer and its consumers on meaning, quality, freshness and changes.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:17.2.2",
       "term": "Data contract"
     },
@@ -3246,6 +3585,7 @@
         "freshness",
         "context-degradation"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.1.4",
       "term": "Drift"
     },
@@ -3277,6 +3617,7 @@
       ],
       "definition": "European Data Protection Board",
       "full_name": "European Data Protection Board",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "EDPB"
     },
@@ -3356,6 +3697,7 @@
       "not_confused_with": [
         "service-level"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:CNA:15.5.5",
       "term": "Error budget"
     },
@@ -3380,6 +3722,7 @@
       ],
       "definition": "European Telecommunications Standards Institute",
       "full_name": "European Telecommunications Standards Institute",
+      "reviewed": "2027-01-01",
       "term": "ETSI"
     },
     "evaluation": {
@@ -3558,6 +3901,7 @@
       },
       "definition": "FinOps Open Cost and Usage Specification",
       "full_name": "FinOps Open Cost and Usage Specification",
+      "reviewed": "2027-01-01",
       "term": "FOCUS"
     },
     "freshness": {
@@ -3590,6 +3934,7 @@
       },
       "definition": "General Data Protection Regulation",
       "full_name": "General Data Protection Regulation",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:11.3",
       "term": "GDPR"
     },
@@ -3754,6 +4099,7 @@
       },
       "definition": "Hierarchical navigable small world, a graph structure for approximate search",
       "full_name": "Hierarchical navigable small world, a graph structure for approximate search",
+      "reviewed": "2027-01-01",
       "term": "HNSW"
     },
     "hybrid-search": {
@@ -3824,6 +4170,7 @@
       ],
       "definition": "Infocomm Media Development Authority, Singapore",
       "full_name": "Infocomm Media Development Authority",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:19.4.5",
       "term": "IMDA"
     },
@@ -3930,6 +4277,7 @@
       "not_confused_with": [
         "tail-latency"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.3.2",
       "term": "Latency budget"
     },
@@ -3979,6 +4327,7 @@
       ],
       "definition": "Large language model",
       "full_name": "Large language model",
+      "reviewed": "2027-01-01",
       "term": "LLM"
     },
     "loop-engineering": {
@@ -4004,6 +4353,7 @@
       ],
       "definition": "Low-rank adaptation, a method of tuning with few additional parameters",
       "full_name": "Low-rank adaptation, a method of tuning with few additional parameters",
+      "reviewed": "2027-01-01",
       "term": "LoRA"
     },
     "mast-acronym": {
@@ -4012,6 +4362,7 @@
       ],
       "definition": "Multi-Agent System Failure Taxonomy",
       "full_name": "Multi-Agent System Failure Taxonomy",
+      "reviewed": "2027-01-01",
       "term": "MAST"
     },
     "mcp-acronym": {
@@ -4021,6 +4372,7 @@
       ],
       "definition": "Model Context Protocol",
       "full_name": "Model Context Protocol",
+      "reviewed": "2027-01-01",
       "term": "MCP"
     },
     "memory": {
@@ -4073,6 +4425,7 @@
       },
       "definition": "Machine learning",
       "full_name": "Machine learning",
+      "reviewed": "2027-01-01",
       "term": "ML"
     },
     "mlops-acronym": {
@@ -4084,6 +4437,7 @@
       },
       "definition": "Machine learning operations",
       "full_name": "Machine learning operations",
+      "reviewed": "2027-01-01",
       "term": "MLOps"
     },
     "model-card": {
@@ -4097,6 +4451,7 @@
       "not_confused_with": [
         "system-card"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:AIG:14.3.4",
       "term": "Model card"
     },
@@ -4175,6 +4530,7 @@
       },
       "definition": "National Institute of Standards and Technology, United States",
       "full_name": "National Institute of Standards and Technology",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.2.1",
       "term": "NIST"
     },
@@ -4240,6 +4596,7 @@
       },
       "definition": "Open Worldwide Application Security Project",
       "full_name": "Open Worldwide Application Security Project",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:19.4.5",
       "term": "OWASP"
     },
@@ -4494,7 +4851,8 @@
       },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
       "full_name": "Retrieval-augmented generation",
-      "source": "book:AIG:15.1.2",
+      "reviewed": "2027-01-01",
+      "source": "book:SEC:20.2.4",
       "term": "RAG"
     },
     "reasoning-model": {
@@ -4857,6 +5215,7 @@
       },
       "definition": "Software Package Data Exchange, a standard format for lists of software parts",
       "full_name": "Software Package Data Exchange",
+      "reviewed": "2027-01-01",
       "term": "SPDX"
     },
     "staircase": {
@@ -5124,6 +5483,7 @@
       "not_confused_with": [
         "context-window"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:AIG:4.5",
       "term": "Token"
     },
@@ -5300,6 +5660,7 @@
       },
       "definition": "Web Content Accessibility Guidelines",
       "full_name": "Web Content Accessibility Guidelines",
+      "reviewed": "2027-01-01",
       "term": "WCAG"
     },
     "workflow": {

@@ -36,7 +36,7 @@ follow from its construction. This section explains the terms that appear in eve
 models.
 
 At software level, the *AI Software Engineering Handbook* covers tokens, context and sampling from
-the view of the engineer in {AIE:2.1}.
+the view of the engineer in {AIE:2.1}. Figure 4.1 shows four properties of a model, each paired with the design answer it calls for, such as supplying sources because the model has none.
 
 ![Figure 4.1 — Properties of a model that shape the design around it](../../assets/diagrams/rendered/ch04-model-properties.png){#fig-4-1 width="100%"}
 
@@ -118,6 +118,8 @@ voice can identify a person.
 | Text to speech | Telephone, accessibility | Numbers, abbreviations, tone |
 | Generated images | Drafts, campaigns | Text in images, rights, disclosure |
 
+: Modalities beyond text: typical uses and weak points
+
 **Why it is needed.** In stores, warehouses and calls, most information does not exist as text. A
 system that expects typed questions excludes people who are holding a box. On the other hand, each
 modality adds its own errors. They multiply with those of the language model, so they must be
@@ -169,7 +171,7 @@ Models differ in more than quality. This section orders the criteria into those 
 those that weigh. It also shows how much public comparisons can contribute.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the range of sourcing options
-for models in {AIG:18.1}.
+for models in {AIG:18.1}. Figure 4.2 shows the order of choice, in which constraints exclude models before any comparison and the record names a second model and the triggers for a change.
 
 ![Figure 4.2 — Exclusion first, then comparison, then the smallest sufficient model](../../assets/diagrams/rendered/ch04-selection.png){#fig-4-2 width="100%"}
 
@@ -212,6 +214,8 @@ complete solution.
 | Stability | Different results for identical input |
 | Behaviour at the limits | Unnecessary refusals, invented answers |
 | Dependence | Effort of changing to the second-best model |
+
+: Criteria weighed in choosing a model and how each is measured
 
 **Why it is needed.** A price list compares tokens, and an enterprise pays for solved cases. A model
 with half the price per token that needs two attempts and longer instructions is not cheaper. The
@@ -301,7 +305,7 @@ A comparison is an experiment. It can be done in a week or produce wrong conclus
 This section describes a procedure that is fair, quick and repeatable.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers due diligence on suppliers and
-models in {AIG:18.2}.
+models in {AIG:18.2}. Figure 4.3 shows that both models get their own adapted instruction and a blind assessment, so the comparison can be repeated with the next candidate.
 
 ![Figure 4.3 — A comparison that can be repeated with the next model](../../assets/diagrams/rendered/ch04-comparison.png){#fig-4-3 width="100%"}
 
@@ -377,6 +381,8 @@ example in which the average would have misled.
 | Food safety | 98% | 88% | B misses the threshold |
 | Dangerous errors | 0 | 2 | Decides against B |
 
+: Two models compared by group of cases
+
 **Why it is needed.** The total line of a comparison is read first and often read alone. In the
 example, it leads to the wrong model. A team that begins with the lowest line and works its way
 upwards decides differently. The order in which numbers are presented is part of the procedure.
@@ -428,7 +434,7 @@ or on a device. The place changes cost, control and responsibility. This section
 possibilities.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers sourcing by layer and when to
-build, buy, partner or wait in {AIG:2.4}.
+build, buy, partner or wait in {AIG:2.4}. Figure 4.4 shows that the system keeps one interface while the model runs at a provider, on its own servers or on the device, each with a different trade-off.
 
 ![Figure 4.4 — The place of the model shifts control and responsibility](../../assets/diagrams/rendered/ch04-hosting.png){#fig-4-4 width="100%"}
 
@@ -448,15 +454,15 @@ Handbook* describes.
 The three large cloud platforms offer the same building blocks under different names. The table
 helps to translate a design between them. It does not compare quality or price.
 
-**Market examples (as of December 2026).**
-
 | Building block | Amazon Web Services | Google Cloud | Microsoft Azure | Open source to run yourself |
 | :--- | :--- | :--- | :--- | :--- |
 | Catalogue of hosted models | [Amazon Bedrock]{product=amazon-bedrock} | [Model Garden in Gemini Enterprise Agent Platform]{product=model-garden} (formerly Vertex AI) | [Microsoft Foundry Models]{product=microsoft-foundry-models} | Serving software for open-weight models, such as SGLang and [vLLM]{product=vllm} (Section 4.4.2) |
-| Runtime for agents | [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore} | [Agent Engine]{product=google-agent-engine} | [Foundry Agent Service]{product=microsoft-foundry-agent-service} | [Agent Development Kit]{product=google-agent-development-kit}, [LangGraph]{product=langgraph}, [Microsoft Agent Framework]{product=microsoft-agent-framework} |
+| Runtime for agents | [Amazon Bedrock AgentCore]{product=amazon-bedrock-agentcore} | [Agent Runtime]{product=google-agent-engine} | [Foundry Agent Service]{product=microsoft-foundry-agent-service} | [Agent Development Kit]{product=google-agent-development-kit}, [LangGraph]{product=langgraph}, [Microsoft Agent Framework]{product=microsoft-agent-framework} |
 | Filters for input and output | [Amazon Bedrock Guardrails]{product=amazon-bedrock-guardrails} | [Model Armor]{product=google-model-armor} | [Azure AI Content Safety]{product=azure-ai-content-safety} | [Llama Guard]{product=llama-guard}, [NeMo Guardrails]{product=nemo-guardrails} |
-| Evaluation | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations} | [Gen AI evaluation service]{product=google-gen-ai-evaluation-service} | [Foundry evaluations]{product=microsoft-foundry-evaluations} | [DeepEval]{product=deepeval}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} |
+| Evaluation | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations} | [Agent Platform evaluations]{product=google-gen-ai-evaluation-service} | [Foundry evaluations]{product=microsoft-foundry-evaluations} | [DeepEval]{product=deepeval}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} |
 | Search over embeddings | [Amazon OpenSearch Service]{product=amazon-opensearch-service}, [Amazon S3 Vectors]{product=amazon-s3-vectors} | [Vector Search]{product=google-vector-search} | [Azure AI Search]{product=azure-ai-search} | See Section 6.2.3 |
+
+: Market examples of models as a service (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -492,13 +498,13 @@ is a quick start: download a model, run it on the available processor and offer 
 For many users in production, the goal is throughput and control: many requests at the same time,
 efficient use of expensive accelerators, scaling, versions and metrics.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it is built for |
 | :--- | :--- | :--- |
 | Running a model on one computer or in a test | [Docker Model Runner]{product=docker-model-runner}, [llama.cpp]{product=llama-cpp}, [LM Studio]{product=lm-studio}, [Ollama]{product=ollama}, [RamaLama]{product=ramalama} | A model downloaded and started with one command or one window, on a laptop or workstation, often reduced in precision; a local interface compatible with common model APIs |
 | Serving a model to many users | [SGLang]{product=sglang}, [TensorRT-LLM]{product=tensorrt-llm}, [vLLM]{product=vllm} | Many requests at the same time on server accelerators, with batching, reuse of the beginning of prompts and splitting of large models across devices |
 | Platforms for serving on a cluster | [KServe]{product=kserve} | Models deployed, scaled and versioned on Kubernetes, with an engine of the row above inside |
+
+: Market examples of tools for running models yourself (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -558,6 +564,8 @@ to about 460,000.
 | New model | Test and switch | Test, licence, installation, tuning |
 | Personnel | Little | Permanent |
 
+: Cost types of hosted and self-hosted models
+
 **Why it is needed.** Calculations of this kind are often made with full utilization. Real systems
 of an enterprise are busy for ten hours on working days, which is about 30% of the month. A server
 that is idle at night has three times the cost per case that the first table showed. The honest
@@ -608,7 +616,7 @@ Choose where the model runs.
 ## 4.5 Fine-Tuning and Distillation {#sec-fine-tuning-distillation}
 
 Adapting a model has become technically easy. The decision about it has not. This section describes
-the methods, the conditions and the permanent obligations that arise from a model of one's own.
+the methods, the conditions and the permanent obligations that arise from a model of one's own. Figure 4.5 shows that a small model is trained on examples confirmed by people, and that the large model still sees a sample of its cases.
 
 ![Figure 4.5 — From confirmed examples to an adapted model and back](../../assets/diagrams/rendered/ch04-tuning.png){#fig-4-5 width="100%"}
 
@@ -761,10 +769,12 @@ comparison thus measured the models and not the search.
 | Small model | 91% | 91% | 0.7 s | 0.3 cents |
 | Small model, medium for food safety | 93% | 97% | 0.9 s | 0.5 cents |
 
+: Options for writing the assistant's answers compared
+
 **Outcome.** The fourth option was chosen. A small classifier recognizes the topic. Questions about
 food safety go to the medium model, and all others to the small one. A specialized reranker sorts
 the passages. The large model remained in use as a judge for the evaluation, since it runs there
-only once a night.
+only once a night. Figure 4.6 shows the design after the language correction described below: a classifier routes each question to a small or medium model, with food safety and other languages going to the medium one, while a large model judges every night.
 
 ![Figure 4.6 — Three tasks, three sizes of model and one judge](../../assets/diagrams/rendered/ch04-retailer-models.png){#fig-4-6 width="100%"}
 
@@ -775,7 +785,7 @@ twelve stores began on its new date with three topics. Food safety followed when
 repaired (Section 6.6).
 
 **Failure scenario.** After five weeks, the sample from the pilot showed 93% correct answers. In
-three stores, however, hardly anyone used the assistant any longer. The contact persons there
+three stores, however, hardly anyone used the assistant any longer. The contact people there
 reported politely that colleagues "preferred to call". An architect spent a day in one of the stores
 and listened. A woman from the bakery department asked a question in Romanian, received a fluent
 answer and read it twice. Then she called the regional office. "It writes nicely," she said, "but it

@@ -35,7 +35,7 @@ Documentation is useful if a person who was not involved can understand, examine
 system. This section states what it contains and how it stays true.
 
 At software level, the *AI Software Engineering Handbook* covers diagrams and documentation produced
-with agents in {AIE:16.3}.
+with agents in {AIE:16.3}. Figure 22.1 shows that the pipeline and the register supply the facts and people supply the reasons, and that three views and the system card are built from the same statements.
 
 ![Figure 22.1 — Facts come from the pipeline, and reasons come from people](../../assets/diagrams/rendered/ch22-sources.png){#fig-22-1 width="100%"}
 
@@ -48,7 +48,7 @@ not by the structure of a template.
 
 **What it includes.** The readers in the table with their questions. For each question, a place
 where the answer is, and only one. The other places refer to it. A first page with the most
-important facts: purpose, users, limits, responsible persons, current version, last evaluation.
+important facts: purpose, users, limits, responsible people, current version, last evaluation.
 {SA:5.3} discusses scope and form in general. The special questions in AI systems concern the origin
 of the data, measured quality, limits of use and supervision by people.
 
@@ -59,6 +59,8 @@ of the data, measured quality, limits of use and supervision by people.
 | User and business department | What may I rely on? | System card |
 | Auditor and authority | How do you prove it? | Evidence file |
 | Affected person | What was decided about me? | Record of the case |
+
+: Readers of the system documentation and what they ask
 
 **Why it is needed.** A template with 60 headings is filled in with 60 paragraphs. Under
 "robustness", it says that the system is robust. Nobody has asked this question, and no reader
@@ -170,7 +172,7 @@ A card is the short form of the documentation, for people who have to decide on 
 describes the kinds and how they are read.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the minimum record of the AI
-inventory in {AIG:12.1}.
+inventory in {AIG:12.1}. Figure 22.2 shows the suppliers' cards and the own evaluation flowing into a two-page system card, and the list of parts that answers where a model is used.
 
 ![Figure 22.2 — The cards of the suppliers flow into the card of the system](../../assets/diagrams/rendered/ch22-cards.png){#fig-22-2 width="100%"}
 
@@ -217,6 +219,8 @@ harmless in one and risky in another.
 | Supervision | Who decides, who can stop it | Person |
 | Data | What is stored, for how long | Register |
 | Contact and version | Owner, reporting path, number | Pipeline |
+
+: Sections of the system card and their source
 
 **Why it is needed.** Users form their own idea of what a system can do. It arises from the first
 three attempts. A card that says "Do not ask about allergens, use the product database" prevents
@@ -309,7 +313,7 @@ The trace serves operation. The record serves proof. This section explains the d
 both can arise from the same source.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the control groups of ISO/IEC
-42001 and the statement of applicability in {AIG:10.3}.
+42001 and the statement of applicability in {AIG:10.3}. Figure 22.3 shows one stream of events producing a detailed trace for 90 days, an unalterable record and a statistic without personal data.
 
 ![Figure 22.3 — One stream of events becomes a trace, a record and a statistic](../../assets/diagrams/rendered/ch22-records.png){#fig-22-3 width="100%"}
 
@@ -333,6 +337,8 @@ checked. Subsequent additions are visible as additions, with a new date.
 | Period | Weeks to months | Months to years, by rule |
 | Changes | Can be deleted | Unalterable, additions visible |
 | Access | Team, recorded | Few people, with a reason |
+
+: Trace and record compared
 
 **Why it is needed.** If the trace is also used as proof, both suffer. It would have to be kept for
 years, with all personal data, and nobody would be allowed to change its format. If there is only a
@@ -446,7 +452,7 @@ If a system counts as high-risk, requirements become design tasks. This section 
 the person who has to build. It does not replace legal advice.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the [AI Act]{source=eu-regulation-2024-1689}, its risk classes and
-its amended timetable in {AIG:11.1}.
+its amended timetable in {AIG:11.1}. Figure 22.4 shows Articles 9 to 15 turned into design properties whose evidence is produced by operation, and that an unplanned change needs a new assessment.
 
 ![Figure 22.4 — Each legal requirement becomes a property of the design and a piece of evidence](../../assets/diagrams/rendered/ch22-requirements.png){#fig-22-4 width="100%"}
 
@@ -485,7 +491,7 @@ place in the design and a proof.
 from the earlier chapters. The proof should arise from operation and not be written separately.
 Where harmonized standards exist, they are the simplest path. Since October 2026, [EN
 18286]{source=en-18286} on quality management is cited in the Official Journal. It gives a
-presumption of conformity for Articles 17(1) and 11(1). Others are still being prepared. The most
+presumption of conformity for Articles 17(1) and 11(1). In the table it supports the line for documentation and logs (11, 12), for documentation only; Article 17 has no line because the quality management system belongs to the provider as a whole, not to one system. Others are still being prepared. The most
 demanding requirement is usually data and not technology. It is therefore examined first.
 
 | Requirement | Design property | Evidence |
@@ -496,6 +502,8 @@ demanding requirement is usually data and not technology. It is therefore examin
 | Information (13) | Instructions for use with limits | System card, manual for deployers |
 | Human oversight (14) | Views that help, a button that stops | Planted errors, share of deviations |
 | Accuracy, robustness, security (15) | Gates by segment, alternatives, defence in depth | Evaluation, exercises, attacks |
+
+: High-risk requirements of the AI Act (article) mapped to design properties and evidence
 
 **Why it is needed.** Read as a legal text, the requirements seem foreign and endless. Read as a
 table, they are familiar. Two thirds of them are found in this book under other names, since they
@@ -592,7 +600,7 @@ from both sides.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers how AI questions enter the
 existing governance processes in {AIG:9.5}. It also covers the assurance case with claim, argument
-and evidence in {AIG:21.1}.
+and evidence in {AIG:21.1}. Figure 22.5 shows that an answer to an authority is collected from the file of that day and compared with the running system by a second person.
 
 ![Figure 22.5 — From the question to the answer, with a check against the running system](../../assets/diagrams/rendered/ch22-handover.png){#fig-22-5 width="100%"}
 
@@ -626,7 +634,7 @@ and the rights of the recipient.
 **What it includes.** Auditors: procedures, samples, access to records. Authorities: exactly the
 requested information, with explanations, within the period. Business customers: system card, key
 figures, answers to a questionnaire. Works council: purpose, data on employees, evaluations.
-Affected persons: a clear explanation of the decision that concerns them. Trade secrets and security
+Affected people: a clear explanation of the decision that concerns them. Trade secrets and security
 details are marked and handed over separately. What has been handed over to whom is recorded, with
 the version. Two recipients never receive contradictory statements.
 
@@ -733,10 +741,12 @@ it, with 84 pages. It had been praised by an external consultant.
 | Answer the four questions one by one | Precise | Considered too much effort for August |
 | Ask for a conversation first | Clarifies the purpose | Adopted later as a rule |
 
+: Ways of answering the request for evidence compared
+
 **Outcome.** The file was sent on the ninth day. It was well written. It described the purpose, the
 architecture with a drawing, the model, the 380 test cases, the two tools and the supervision by a
 weekly meeting. The legal department had checked each sentence for its wording. The covering letter
-stated that the file "describes the assistant in its current form".
+stated that the file "describes the assistant in its current form". Figure 22.6 shows that each bundle gets its own file of 33 generated and 13 human statements, and that the release stops if an affected statement is not confirmed.
 
 ![Figure 22.6 — The evidence file after the correction: created for a bundle, with statements that expire](../../assets/diagrams/rendered/ch22-retailer-file.png){#fig-22-6 width="100%"}
 

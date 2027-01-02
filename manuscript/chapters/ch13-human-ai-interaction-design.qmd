@@ -33,7 +33,7 @@ errors. Oversight without this measurement is an assumption.
 ## 13.1 Interaction Patterns {#sec-interaction-patterns}
 
 The chat window has become the symbol of AI. It is one form among several, and often not the best
-one. This section compares the forms and their basic rules.
+one. This section compares the forms and their basic rules. Figure 13.1 shows that how often, how clear and how serious the task is decides between five forms of interaction, and that every form lets the person correct, undo and report.
 
 ![Figure 13.1 — The task decides the form of interaction](../../assets/diagrams/rendered/ch13-patterns.png){#fig-13-1 width="100%"}
 
@@ -57,6 +57,8 @@ within the familiar screen is used more than a brilliant assistant in a separate
 | Prepared form | Checks fields and sends | Frequent tasks with a known result |
 | Queue of cases | Works through proposals | Review, approval, exceptions |
 | Work in the background | Receives results or reports | Long tasks, monitoring |
+
+: Forms of interaction and what each suits
 
 **Why it is needed.** The form is usually chosen by the product that was bought. The assistant can
 converse, so employees must converse. A store employee with a crate in both hands does not want to
@@ -152,6 +154,8 @@ second one answers, and a third one speaks. In a *direct* design, one model hear
 | Tone and interruptions | Are partly lost | Are heard better |
 | Changing one part | Simple | Only as a whole |
 
+: Chained and direct speech models compared
+
 If rights or obligations are concerned, the chain has one advantage: its answer can be examined
 before it is spoken. This does not protect against a misheard amount. For amounts, both designs need
 repetition, confirmation and a check against the system. Your own recordings decide between them.
@@ -228,7 +232,7 @@ Choose where users meet the system.
 ## 13.2 Calibrating Trust {#sec-calibrating-trust}
 
 People should rely on a system exactly as much as it deserves. This section shows how design
-supports this balance and how it can be measured.
+supports this balance and how it can be measured. Figure 13.2 shows that the person's behaviour is compared with the true quality, and that trusting too much or too little changes the presentation, not the person.
 
 ![Figure 13.2 — Trust should follow quality, not impression](../../assets/diagrams/rendered/ch13-trust.png){#fig-13-2 width="100%"}
 
@@ -322,6 +326,8 @@ before it begins, and results are evaluated by group.
 | Person followed | Good cooperation | Too much reliance |
 | Person did not follow | Too little reliance | Good supervision |
 
+: Reliance measured against the system's correctness
+
 **Why it is needed.** It is commonly assumed that person plus system is better than either. This is
 often not the case. People overrule correct proposals and accept wrong ones, and the result may be
 worse than the system alone. Only the table reveals this. The two fields that nobody reports, too
@@ -360,7 +366,7 @@ person can actually fulfil.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the forms and conditions of
 human oversight that works in {AIG:14.4}. At software level, the *AI Software Engineering Handbook*
-covers the proposal-and-approval pattern in a component in {AIE:5.5.3}.
+covers the proposal-and-approval pattern in a component in {AIE:5.5.3}. Figure 13.3 shows that consequence, reversibility and number choose the form of oversight, and that planted errors test whether any of them works.
 
 ![Figure 13.3 — Four forms of oversight, chosen by consequence and number](../../assets/diagrams/rendered/ch13-oversight.png){#fig-13-3 width="100%"}
 
@@ -385,6 +391,8 @@ explicitly.
 | Delay with objection | Happens unless somebody stops it | Medium consequences, reversible for a time |
 | Sample afterwards | A share is examined later | Many small, reversible cases |
 | Alarm on measures | A person comes when values change | Large numbers, statistical errors |
+
+: Points of human involvement and what each suits
 
 **Why it is needed.** Approval is the most expensive form and is chosen most often, because it feels
 safe. With ten cases a day it works. With 600, it becomes a ritual. The other three forms are not
@@ -449,7 +457,7 @@ nobody remembers how the work was done.
 
 ### 13.3.5 Proving Oversight
 
-**Definition.** Oversight evidence is measured proof that the persons responsible recognize errors
+**Definition.** Oversight evidence is measured proof that the people responsible recognize errors
 and intervene.
 
 **Purpose.** It distinguishes effective oversight from documented presence.
@@ -494,7 +502,7 @@ Choose the oversight for an action of an agent.
 ## 13.4 Handover Between People and Systems {#sec-handover-people-systems}
 
 No system solves everything. The quality of the transition decides how the whole is judged. This
-section describes the reasons, the content and the way back.
+section describes the reasons, the content and the way back. Figure 13.4 shows the five triggers for a handover, the package built from the state, and that the system continues only after the person has accepted and decided.
 
 ![Figure 13.4 — A handover is complete when the receiver has accepted it](../../assets/diagrams/rendered/ch13-handover.png){#fig-13-4 width="100%"}
 
@@ -518,6 +526,8 @@ early costs time, and handing over too late costs customers.
 | Limit | Mandate does not suffice | Refund above the limit |
 | Doubt | Contradictory or missing data | Two orders fit the description |
 | No progress | Repetition, two attempts | Same question a third time |
+
+: Reasons and signals for handing over to a person
 
 **Why it is needed.** Without criteria, the model decides whether it gives up. Models rarely give
 up. They try again politely, a fourth and a fifth time. What looks like patience is the most
@@ -627,7 +637,7 @@ People have a right to know with whom they are dealing, and to be able to use wh
 section connects the legal duties with good design.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the duty to tell people that it
-is AI and to mark content in {AIG:14.3}.
+is AI and to mark content in {AIG:14.3}. Figure 13.5 shows that the person is told at first contact, sees the origin of each contribution and always has another way to reach the goal.
 
 ![Figure 13.5 — Disclosure, access and an alternative belong together](../../assets/diagrams/rendered/ch13-disclosure.png){#fig-13-5 width="100%"}
 
@@ -643,7 +653,7 @@ obvious from the circumstances. The information is given at the latest at the fi
 and accessibly. In practice: a name that does not sound like a colleague, a sentence at the
 beginning and a permanent sign. On the telephone, it is spoken. When a person takes over, this is
 said as well. The question "Are you a human?" always receives a true answer, ensured by a test.
-{AIG:14.3} of the *Enterprise AI Governance Handbook* describes the duty and {AIG:11.1} its legal
+{AIG:14.3} describes the duty and {AIG:11.1} its legal
 background.
 
 **Why it is needed.** Customers do not mind an assistant. They mind having been deceived. A name, a
@@ -661,7 +671,7 @@ system.
 **What it includes.** Internally: a sign on proposals, summaries and automatically filled fields,
 which disappears only after a check. Externally: a notice on synthetic images, sound and video, and
 machine-readable marking by the provider. For decisions: that a system was involved, on which data,
-and how one can object. Article 86 of the [AI Act]{source=eu-regulation-2024-1689} gives persons affected by certain high-risk
+and how one can object. Article 86 of the [AI Act]{source=eu-regulation-2024-1689} gives people affected by certain high-risk
 decisions a right to an explanation. The information must be generated during operation, for it
 cannot be reconstructed afterwards.
 
@@ -759,14 +769,14 @@ in each application, and it is tested after the usual processing steps. Incoming
 proves nothing, because marks are lost or never applied. A present mark is a clue, and a
 suspicious case still goes to a person.
 
-**Market examples (as of December 2026).**
-
 | Technique | Examples | What to check |
 | :--- | :--- | :--- |
 | Signed metadata | C2PA Content Credentials; IPTC digital source type | Whether the publishing chain keeps the manifest |
 | Watermark for images and video | [Google SynthID]{product=google-synthid}; [Meta Video Seal]{product=meta-video-seal} (open source); [TrustMark]{product=trustmark} (open source) | Robustness after cropping and compression |
 | Watermark for text | [SynthID Text]{product=synthid-text} (open source) | Strength falls with short or edited text |
 | Detection services | Offers of the model providers and of specialized firms | Error rates on your own material |
+
+: Market examples of marking generated content (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -819,10 +829,12 @@ had six weeks and wanted to use the existing case system.
 | Second model approves | Fast, any number | Rejected: no person decides |
 | Summary with approval button | About one minute per case | Chosen |
 
+: Forms of approval compared for the returns agent
+
 **Outcome.** Each request showed the customer, the amount, a summary of three sentences and a line
 of green ticks: order found, photo checked, policy applied. One click on "Approve" was sufficient. A
 refusal required a reason with at least 20 characters. The queue displayed the number of open cases
-and the average time.
+and the average time. Figure 13.6 shows that sorting the 620 weekly refunds by amount and evidence left about 140 for a person, who then took 41 seconds and found 17 of 20 planted errors instead of 3.
 
 ![Figure 13.6 — Approvals before and after the redesign](../../assets/diagrams/rendered/ch13-retailer-approvals.png){#fig-13-6 width="100%"}
 
@@ -872,7 +884,7 @@ forgotten that deciding takes time.
 - [ ] Reliance was measured with cases in which the system was wrong.
 - [ ] Each oversight point has a form that suits its number of cases.
 - [ ] Approval requests show evidence, and consent and refusal need the same effort.
-- [ ] Planted errors show whether the persons responsible find them.
+- [ ] Planted errors show whether the people responsible find them.
 - [ ] Every handover contains a package from stored state, and somebody accepts it.
 - [ ] People learn at the first contact that they are dealing with an AI.
 - [ ] People with disabilities tested the system, and another way exists.
@@ -933,7 +945,8 @@ forgotten that deciding takes time.
   Services*. 2026.
 - OpenAI. "Voice agents". API documentation, consulted December 2026.
 - Popoca Moran, J. et al. "Latency, Speech Recognition and Turn-Taking in Voice Agents for Spanish
-  Phone Negotiation". arXiv 2611.19118, 2026.
+  Phone Negotiation: An Externally Measured Comparison of Pipecat, LiveKit and GPT-Live". arXiv
+  2611.19118, 2026.
 - Stivers, T. et al. "Universals and Cultural Variation in Turn-Taking in Conversation". *PNAS*
   106(26), 2009.
 - Model Context Protocol. "MCP Apps". Extension documentation, 2026.

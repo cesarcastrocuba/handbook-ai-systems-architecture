@@ -33,7 +33,7 @@ allowed. Let predictive models calculate and generative ones explain.
 ## 9.1 Forecasting Architecture {#sec-forecasting-architecture}
 
 Forecasts estimate future quantities from past ones. This section describes the parts of a
-forecasting system and the questions that must be answered before the model is chosen.
+forecasting system and the questions that must be answered before the model is chosen. Figure 9.1 shows that the decision sets the horizon and detail of the forecast, that rules turn it into an order, and that actual demand is compared with a simple benchmark.
 
 ![Figure 9.1 — A forecast is only one step on the way to a decision](../../assets/diagrams/rendered/ch09-forecast.png){#fig-9-1 width="100%"}
 
@@ -94,6 +94,8 @@ only the knowledge of that time.
 | Decision trees over all series | Many influences, robust | Trade with prices, weather, promotions |
 | Neural networks | Complex patterns, very many series | Large volumes with an experienced team |
 | Foundation models for time series | No training of their own | New series, quick start |
+
+: Families of predictive models and what each suits
 
 **Why it is needed.** The choice is often discussed for months and explains only a small part of the
 result. In the retailer's experiments, the difference between the best two families was 0.6 points.
@@ -161,7 +163,7 @@ Decide how the forecast becomes a decision.
 ## 9.2 Recommendation and Ranking {#sec-recommendation-ranking}
 
 Many systems do not decide whether but in which order something is shown. This section describes the
-usual architecture and its effects on what people get to see.
+usual architecture and its effects on what people get to see. Figure 9.2 shows that rules act on a few hundred candidates before the ranking model, and that one of the ten places is kept for exploration.
 
 ![Figure 9.2 — From millions of items to ten places](../../assets/diagrams/rendered/ch09-ranking.png){#fig-9-2 width="100%"}
 
@@ -313,7 +315,7 @@ Choose the basis of a ranking.
 ## 9.3 Classification and Anomaly Detection {#sec-classification-anomaly}
 
 Many decisions consist of an assignment: this or that, normal or conspicuous. This section shows how
-thresholds, rare cases and people work together.
+thresholds, rare cases and people work together. Figure 9.3 shows two thresholds that split cases into automatic yes, review by a person and automatic no, with a random sample kept to learn the truth.
 
 ![Figure 9.3 — Two thresholds and three ways](../../assets/diagrams/rendered/ch09-threshold.png){#fig-9-3 width="100%"}
 
@@ -371,6 +373,8 @@ of them, and gives a false alarm in 1% of the honest cases.
 | :--- | :--- | :--- |
 | 100 cases of fraud | 90 | 10 |
 | 99,900 honest returns | 999 | 98,901 |
+
+: Alarms for a rare case: fraud among honest cases
 
 **Why it is needed.** This model is right in 99% of cases, and nevertheless eleven out of twelve
 alarms concern honest people. Whoever only hears "99%" will block accounts. Whoever sees the table
@@ -441,7 +445,7 @@ Decide which kind of model classifies.
 ## 9.4 Batch, Online and Streaming Inference {#sec-batch-online-streaming}
 
 The same model can calculate at night, on request or continuously. This section compares the three
-ways and their operation.
+ways and their operation. Figure 9.4 shows that the time left to react decides between batch, online, streaming and hybrid, while the same feature definitions serve all four.
 
 ![Figure 9.4 — How fresh must the answer be, and how fast?](../../assets/diagrams/rendered/ch09-inference.png){#fig-9-4 width="100%"}
 
@@ -517,6 +521,8 @@ value applies if the two disagree. Separate monitoring of both parts. The table 
 | Streaming | Seconds after the event | Continuous | High, runs permanently |
 | Hybrid | Like online | Minutes to the moment | Low to medium |
 
+: Ways of serving predictions compared
+
 **Why it is needed.** The decision between "nightly" and "real time" is often presented as a
 question of principle. Most good systems do both. The retailer's correction at noon uses only two
 numbers: sales until eleven o'clock and the forecast of the night. This small calculation brought a
@@ -565,7 +571,7 @@ Choose the way of calculating by the time that remains for a reaction.
 ## 9.5 Combining Predictive and Generative Models {#sec-predictive-generative}
 
 The two families have complementary strengths. This section shows sensible divisions of labour and
-warns against confusing them.
+warns against confusing them. Figure 9.5 shows the division of work: the generative model reads texts and explains, the predictive model calculates, and code checks the explanation against the numbers.
 
 ![Figure 9.5 — One calculates, the other understands and explains](../../assets/diagrams/rendered/ch09-combination.png){#fig-9-5 width="100%"}
 
@@ -588,6 +594,8 @@ retailer.
 | Complaint by e-mail | Priority by value and history | Reads the reason and drafts a reply |
 | Supplier selection | Expected reliability | Summarizes contracts |
 | Product search | Orders the hits | Understands the question |
+
+: Tasks for predictive and generative models in retail
 
 **Why it is needed.** "We now do this with the language model" sometimes replaces a system that
 works. For the priority of complaints, a team replaced a small model with a large one. The result
@@ -706,11 +714,13 @@ to build its own model on bought infrastructure, because fresh food is part of i
 | Foundation model for time series, no training | 18% | Rejected for now: weak on promotions, used for new products |
 | Decision trees over all stores and products | 15% | Chosen |
 
+: Forecasting approaches compared for fresh food
+
 **Outcome.** Each night, the system calculates 1.3 million quantities, with three quantiles each.
 The run takes 70 minutes. A rule layer turns them into orders with package sizes and shelf space.
 Deviations above 20% go to planners with a reason. If the run fails, the benchmark supplies the
 quantities. The rollout proceeded in four steps from 12 to 220 stores; the 40 acquired stores came
-in the last step.
+in the last step. Figure 9.6 shows the nightly path to orders by 05:00, the correction for goods that sold out early, and the planner who sees every deviation above 20%.
 
 ![Figure 9.6 — The nightly path and the correction for empty shelves](../../assets/diagrams/rendered/ch09-retailer-forecast.png){#fig-9-6 width="100%"}
 

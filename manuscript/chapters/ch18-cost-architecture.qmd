@@ -32,7 +32,7 @@ cost at every level at which a process can repeat itself.
 ## 18.1 What Drives Cost {#sec-what-drives-cost}
 
 The price of a model stands on a public list. The cost of a system does not. This section shows
-where it arises.
+where it arises. Figure 18.1 shows the chain from the price per token to the cost of a solved case, which adds hidden calls, errors and the work of people.
 
 ![Figure 18.1 — From the price list to the cost of a completed task](../../assets/diagrams/rendered/ch18-drivers.png){#fig-18-1 width="100%"}
 
@@ -56,6 +56,8 @@ the part that is determined by the architecture.
 | People | Handover, approval, correction | Errors and unclear cases |
 | Operation | Platform, monitoring, on-call service | Number of systems |
 | Change | New models, new sources, rebuilding of indexes | Time |
+
+: Groups of cost of an AI system
 
 **Why it is needed.** A team spent three months lowering its model invoice from 4,000 to 2,500 euros
 a month. In the same period, 14 employees corrected the outputs for 60 hours a week. Nobody had put
@@ -166,7 +168,7 @@ A total amount says nothing about whether a system is worthwhile. One case does.
 calculates it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the total cost of a use case,
-including the human share in {AIG:4.2}.
+including the human share in {AIG:4.2}. Figure 18.2 shows that the consumption of all cases and the cost of handovers and wrong answers are divided by the solved cases only.
 
 ![Figure 18.2 — The unit is the completed task, and its cost has two sources](../../assets/diagrams/rendered/ch18-unit.png){#fig-18-2 width="100%"}
 
@@ -210,6 +212,8 @@ when a measurement deviates by more than 15%.
 | Handed over, 3.10 euros each | 124 euros | 99 euros |
 | Wrongly solved, 6 euros each | 3 cases, 18 euros | 2 cases, 12 euros |
 | Sum | 146 euros | 123 euros |
+
+: Cost of 100 cases in two designs
 
 **Why it is needed.** Discussions on cost are often discussions between numbers that measure
 different things. The platform team knows the invoice, customer service knows the minutes, and
@@ -305,6 +309,8 @@ be tried.
 At software level, the *AI Software Engineering Handbook* covers cost tactics in the code in
 {AIE:9.2}.
 
+Figure 18.3 shows the order of the cost levers, from avoiding calls to reserved capacity, with the evaluation set run after each step.
+
 ![Figure 18.3 — First avoid, then shorten, then buy more cheaply](../../assets/diagrams/rendered/ch18-levers.png){#fig-18-3 width="100%"}
 
 ### 18.3.1 The Order of the Levers
@@ -328,6 +334,8 @@ calls with half the length cost a quarter. The levers that also save time are de
 | 4 | Smaller model for suitable steps | 40–80% less for the step |
 | 5 | Delayed processing for background tasks | About half the price |
 | 6 | Reserved or own capacity | Depends on the degree of use |
+
+: Order of the cost levers and their typical effect
 
 **Why it is needed.** "Let us take the cheaper model" is the first proposal in nearly every
 discussion, as it consists of changing one line. It is the fourth in the list. It touches quality,
@@ -466,7 +474,7 @@ Choose how a system that is too expensive is changed.
 A system that can spend money without a limit will do so one day. This section places the brakes.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers FinOps for AI across the
-portfolio in {AIG:4.5}.
+portfolio in {AIG:4.5}. Figure 18.4 shows a separate limit for each level at which work can repeat itself, from 800 tokens per call to 1.5 times the normal daily cost of the application.
 
 ![Figure 18.4 — Each level at which something can repeat itself has its own limit](../../assets/diagrams/rendered/ch18-limits.png){#fig-18-4 width="100%"}
 
@@ -528,6 +536,8 @@ maximum times a small factor. Test environments have their own, much lower ones.
 | User and day | Misuse, script | 5 euros |
 | Application and day | Error in a new version | 1.5 times the normal day |
 
+: Cost limits at every level
+
 **Why it is needed.** A limit per run seems sufficient until something starts runs. A limit per user
 seems sufficient until a new version makes all users expensive at once. The question for each level
 is: what could repeat itself here? The answer "nothing" should be mistrusted. In the closing case of
@@ -563,7 +573,7 @@ are significant and teams can influence them. A free allowance for experiments, 
 does not begin with an application. Central payment for what serves everybody, such as evaluation
 and safety. No surcharge on safe paths, since otherwise teams look for others. The business bears
 the cost of its use and receives the benefit too. The rules of the platform are found in
-{AIG:16.5.2} of the *Enterprise AI Governance Handbook*.
+{AIG:16.5.2}.
 
 **Why it is needed.** If everything is free, the largest model is used for everything. If every
 experiment costs money, nobody experiments, and the ideas move to private accounts. Both have been
@@ -599,7 +609,7 @@ Choose what happens when a daily limit is reached.
 ## 18.5 Cost of Agents {#sec-cost-of-agents}
 
 Agents consume differently from single calls. They read their own history again and again, and they
-decide themselves how long they work.
+decide themselves how long they work. Figure 18.5 shows the three ways an agent ends, and that when nothing new happens it stores its state and waits instead of trying again.
 
 ![Figure 18.5 — An agent ends by success, by lack of progress or by a limit](../../assets/diagrams/rendered/ch18-agents.png){#fig-18-5 width="100%"}
 
@@ -623,6 +633,8 @@ one call what used to need five (Chapter 8).
 | 10 | 150,000 | 3 |
 | 20 | 500,000 | 10 |
 | 40 | 1,800,000 | 36 |
+
+: Tokens read as agent steps grow
 
 **Why it is needed.** The pilot had tasks of six steps and cost four cents. In operation, there are
 tasks with 40. Everyone expects seven times the cost, and it is thirty times. The table should be
@@ -712,7 +724,7 @@ onwards. The team then asked the recipients which articles they needed. There we
 weekly run now costs 16 euros.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"The agent stops when it is finished." It stops when it considers itself finished, and with a
+Trusting the agent to stop when it is finished. It stops when it considers itself finished, and with a
 defective tool this may never happen. Every agent needs three endings that do not depend on its
 judgement: a limit for steps, a limit for the case and a rule for lack of progress.
 :::
@@ -745,6 +757,8 @@ three ways.
 | Revised process with the same model | 7.2 cents | Chosen |
 | Reserved capacity with a discount | 11.9 cents | Postponed until the volume is stable |
 
+: Ways compared to lower the cost of a conversation
+
 **Outcome.** Most of the cost had been caused by reading. Each turn of the conversation sent the
 complete history, all tool descriptions and up to 20 passages.
 
@@ -757,6 +771,10 @@ complete history, all tool descriptions and up to 20 passages.
 | Rewriting and classification | 1.0 | 0.6 |
 | Tools, traces, evaluation | 1.8 | 1.7 |
 | Sum | 14.0 | 7.2 |
+
+: Cost of one conversation before and after, by step
+
+Figure 18.6 shows that the fixed path costs 7.2 cents, that the agent for difficult cases has a budget of 1.50 euros per case over all runs, and that the report names the top 1%.
 
 ![Figure 18.6 — The cost of a conversation, with limits after the correction](../../assets/diagrams/rendered/ch18-retailer-cost.png){#fig-18-6 width="100%"}
 
@@ -851,6 +869,7 @@ was Mother's Day. The conversation now costs 7.4 cents. The additional 0.2 pay f
 - ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.
 - ISO/IEC TR 20226:2025. *Information technology — Artificial intelligence — Environmental
   sustainability aspects of AI systems*.
-- Green Software Foundation. *SCI for AI Specification*. 2026.
+- Green Software Foundation. *Software Carbon Intensity for Artificial Intelligence (SCI for AI)
+  Specification*. Ratified 17 December 2025.
 
 <!-- /library -->

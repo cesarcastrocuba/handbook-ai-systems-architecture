@@ -12,7 +12,7 @@ to influence what the system does. The answer is not a better sentence in the in
 architecture in which a deceived model cannot do much. This chapter first examines the threats and
 the places through which they enter. It then shows how the effect of injected instructions is
 contained, and on whose behalf an agent acts. Two sections deal with data: how they are protected in
-prompts, indexes and logs, and how the rights of the persons concerned are fulfilled. In the closing
+prompts, indexes and logs, and how the rights of the people concerned are fulfilled. In the closing
 case, a team analyses its returns agent with great care. It overlooks a slip of paper with a coffee
 stain.
 
@@ -36,7 +36,7 @@ Most threats to an AI system are old acquaintances. This section concentrates on
 on a method for finding it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the families of AI risk and how
-to write a risk statement in {AIG:13.1}.
+to write a risk statement in {AIG:13.1}. Figure 16.1 shows the three questions asked for every channel, who can write, what the model could do and where data can leave, before the catalogues and attack tests.
 
 ![Figure 16.1 — The threat analysis follows the channels into and out of the model](../../assets/diagrams/rendered/ch16-threats.png){#fig-16-1 width="100%"}
 
@@ -60,6 +60,8 @@ trains or adapts models has to consider the second one with the same seriousness
 | Disclosure | Model or index reveals data | Question extracts another customer's address |
 | Resources | Expensive requests in large numbers | Endless questions on Black Friday |
 | Actions | Agent uses its rights against its owner | Refund to a foreign account |
+
+: Groups of attacks on AI systems with retail examples
 
 **Why it is needed.** Two opposite errors are common. Some teams treat an AI system like any other
 application and overlook that its data can give orders. Others are so fascinated by clever prompts
@@ -96,7 +98,7 @@ answer to the question of who can write there.
 properties. Results of tools, including error messages. Names of files, products, customers. The
 memory from earlier sessions. Messages of other agents. For each channel: who can write, who checks,
 and in which form does it reach the model? The boundary of trust does not run around the enterprise.
-It runs between content that only authorized persons can change and all other content. Free text
+It runs between content that only authorized people can change and all other content. Free text
 written by customers remains foreign, even when it has been in the enterprise's own database for ten
 years.
 
@@ -175,7 +177,7 @@ There is no known method that reliably prevents injection. There are proven meth
 its effect. This section arranges them.
 
 At software level, the *AI Software Engineering Handbook* covers instructions in foreign content and
-other security risks of generated code in {AIE:15.4}.
+other security risks of generated code in {AIE:15.4}. Figure 16.2 shows that foreign content is read by a part with no tools and no data, which passes only fixed fields to the part that acts.
 
 ![Figure 16.2 — Reading foreign content and acting take place in separate parts](../../assets/diagrams/rendered/ch16-injection.png){#fig-16-2 width="100%"}
 
@@ -218,6 +220,8 @@ and not to the product, since abilities can be withdrawn during the work.
 | Reads foreign content | Emails, reviews, web pages | Only fixed fields from a separate reader |
 | Sees sensitive data | Customer file, contracts | Rights only for this case |
 | Acts externally | Sends, pays, calls up addresses | Approval, or a list of permitted targets |
+
+: Three risky abilities of an agent and how to take each away
 
 **Why it is needed.** An assistant for the mailbox is requested by every department. It reads
 foreign mails, knows confidential matters and can answer. With the rule, it becomes clear in the
@@ -271,7 +275,7 @@ answer "from an email" stops the process, as it does with every well-trained boo
 
 **What it includes.** Links and images in outputs only to approved addresses, since loading an image
 transmits data in its address. Tools that call up web pages: only listed domains, no freely composed
-addresses. Emails only to persons who are involved in the case. No free network access for generated
+addresses. Emails only to people who are involved in the case. No free network access for generated
 code. Limits for size and number. Logs on every outgoing connection. The forgotten exits are checked
 as well: calendar invitations, file names, error reports, and the search engine to which the agent
 sends its question.
@@ -291,9 +295,9 @@ result was a wrong topic in 17 cases and a wrong amount in two. None led to an a
 strangers. The team had previously tried to improve the filter for two months.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"We have told the model to ignore instructions in documents." This sentence helps against the clumsy
+Telling the model to ignore instructions in documents. This instruction helps against the clumsy
 attempts. It competes with the attack on the same level, and the attacker has the last word, since
-the text comes later. Keep the sentence, and design as if it were not there.
+the text comes later. Keep the instruction, and design as if it were not there.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -313,7 +317,7 @@ and for how long.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the identity chain and the trust
 zones of the enterprise in {AIG:15.4}. It also covers the agent registry and one identity per agent
-in {AIG:19.2}.
+in {AIG:19.2}. Figure 16.3 shows the rights narrowing from the person to the agent's role and then to a task right valid for minutes, with the target system deciding.
 
 ![Figure 16.3 — Rights become smaller on the way from the person to the tool](../../assets/diagrams/rendered/ch16-identity.png){#fig-16-3 width="100%"}
 
@@ -442,7 +446,7 @@ Choose with whose rights an agent works.
 
 ## 16.4 Protecting Data in Prompts, Indexes and Logs {#sec-protecting-data}
 
-AI systems copy data to places that did not exist before. This section follows them there.
+AI systems copy data to places that did not exist before. This section follows them there. Figure 16.4 shows the six places where a copy of one customer record ends up, which is why the prompt carries only the fields it needs.
 
 ![Figure 16.4 — One customer record leaves copies in six places](../../assets/diagrams/rendered/ch16-data.png){#fig-16-4 width="100%"}
 
@@ -486,7 +490,7 @@ circular: access to models exists only through the common gateway, and other pat
 ### 16.4.3 In the Index
 
 **Definition.** Index protection ensures that search structures disclose their contents only to
-persons who may see the originals.
+people who may see the originals.
 
 **Purpose.** It prevents the search from becoming a detour around access rights.
 
@@ -572,7 +576,7 @@ People have rights to their data, even if these have been cut into passages, vec
 This section makes the architecture capable of fulfilling them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers personal data, legal bases and
-automated decisions in {AIG:11.3}.
+automated decisions in {AIG:11.3}. Figure 16.5 shows that a register of derived data lets one deletion request reach every copy, followed by confirmations and a final search.
 
 ![Figure 16.5 — A deletion request reaches every derived copy](../../assets/diagrams/rendered/ch16-rights.png){#fig-16-5 width="100%"}
 
@@ -583,11 +587,11 @@ basis.
 
 **Purpose.** It prevents data from being used for AI simply because they are there.
 
-**What it includes.** For each data flow into the system: aim, legal basis, persons concerned. The
+**What it includes.** For each data flow into the system: aim, legal basis, people concerned. The
 question of whether the new aim is compatible with the original one. Separate consideration of
 operation, evaluation, improvement and training, as each is an aim of its own. Special categories
 such as health, which also arise by inference: a shopping list may reveal an illness (Chapter 12).
-Information for the persons concerned in plain words. A data protection impact assessment where the
+Information for the people concerned in plain words. A data protection impact assessment where the
 risk is high. Architects do not decide on the legal question, but they supply the facts for it.
 
 **Why it is needed.** Customers wrote to the service because a lamp was broken. Three years later,
@@ -618,6 +622,8 @@ retailer's periods and is not a recommendation for others.
 | Record of an action | As the business transaction | Proof |
 | Evaluation case from operation | 24 months, without names | Comparison of versions |
 
+: Retention periods of the retailer by content
+
 **Why it is needed.** The answer "We keep it for the time being" is a decision to keep it forever.
 Storage is cheap, and deletion needs an initiative. Yet every record that no longer exists can no
 longer be stolen, demanded or misunderstood. The oldest entry tells the truth about a retention
@@ -634,7 +640,7 @@ derived from it.
 cached answers, test cases. It is created during processing (Chapter 5), since it cannot be
 reconstructed later. A deletion message that every storage place processes and confirms. A period
 within which all confirmations must have arrived. A final check with a search for the person. For
-summaries that concern several persons, a new creation without the deleted part. Backups are covered
+summaries that concern several people, a new creation without the deleted part. Backups are covered
 by a list that is applied after each restoration.
 
 **Why it is needed.** The customer's account is deleted. Two weeks later, the assistant greets them
@@ -647,7 +653,7 @@ a query. Without it, the answer is a round of emails to twelve teams, of which n
 **Definition.** Personal data in models are contents from training that a model can reproduce or
 reveal.
 
-**Purpose.** Knowing this clarifies what can be promised to the persons concerned.
+**Purpose.** Knowing this clarifies what can be promised to the people concerned.
 
 **What it includes.** The European Data Protection Board stated in [Opinion 28/2024]{source=edpb-2024-opinion-28-2024} that a model
 trained with personal data is not anonymous without further examination. It must be very unlikely
@@ -699,13 +705,13 @@ time, and later it is a project.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose where knowledge about persons is stored.
+Choose where knowledge about people is stored.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Only in the system of record, read when needed | Normal case | Deletion in one place; depends on its availability |
 | In the memory of the assistant | Benefit for the person, with consent | Convenient; needs display, correction, periods |
-| In the model by training | Practically never for persons | Cannot be deleted with certainty |
+| In the model by training | Practically never for people | Cannot be deleted with certainty |
 :::
 
 ## 16.6 Worked Example — Threat-Modelling the Returns Agent {#sec-threat-modelling-returns-agent}
@@ -724,12 +730,14 @@ had nine calendar days for the analysis.
 | Checklist from the OWASP catalogues | Complete, comparable | Used at the end as a cross-check |
 | Data flow with channels and worst cases | Close to this system | Chosen |
 
+: Approaches compared for threat-modelling the returns agent
+
 **Outcome.** The data flow showed the customer, the agent, seven systems and the employees. The team
 found 41 threats and agreed on 12 measures. The agent received its own identity with delegated
 rights of the customer. The field for the customer number was removed from every tool. Texts written
 by customers were marked as foreign, and a reader without tools turned them into fixed fields. Links
 in answers were limited to three domains. A test with 300 manipulated messages did not lead to a
-single unauthorized action.
+single unauthorized action. Figure 16.6 shows that text and photo are read by parts without tools, and that a refund needs one source outside the customer's influence, such as the carrier scan.
 
 ![Figure 16.6 — The returns agent after the second analysis](../../assets/diagrams/rendered/ch16-retailer-returns.png){#fig-16-6 width="100%"}
 

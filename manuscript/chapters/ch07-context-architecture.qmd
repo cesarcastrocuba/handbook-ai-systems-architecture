@@ -33,7 +33,7 @@ parts. What is not needed for this step does not belong in it.
 ## 7.1 The Context Window as a Budget {#sec-context-budget}
 
 Windows have become very large. This section shows why space is nevertheless scarce, and how it is
-divided.
+divided. Figure 7.1 shows that each part of the context gets its own limit at assembly, and that evaluation decides whether a part may grow.
 
 ![Figure 7.1 — Every part of the context has a source, a limit and an owner](../../assets/diagrams/rendered/ch07-budget.png){#fig-7-1 width="100%"}
 
@@ -92,6 +92,8 @@ part wants more: what does it bring in the evaluation?
 | Knowledge | 40–60% | Better order, fewer passages |
 | History | 10–20% | Compact older parts |
 | Answer | 5–15% | Limit form and length |
+
+: Shares of the context budget by part
 
 **Why it is needed.** Without a budget, each part grows for good reasons. After every complaint,
 somebody adds a sentence, and nobody ever removes one. After a year, the instruction has 4,000 words
@@ -163,7 +165,7 @@ The fixed part of the context describes the desired behaviour. This section trea
 software, with structure, versions and owners.
 
 At software level, the *AI Software Engineering Handbook* covers the structure and modularity of
-prompts as code in {AIE:6.2}.
+prompts as code in {AIE:6.2}. Figure 7.2 shows that security, the business and the team each own a part of the versioned template, while facts and guarantees stay outside it in sources, code and rights.
 
 ![Figure 7.2 — Instructions are built from parts with different owners](../../assets/diagrams/rendered/ch07-instructions.png){#fig-7-2 width="100%"}
 
@@ -205,6 +207,8 @@ content belongs instead.
 | Password, key | Secret store, never in the context |
 | "Calculate the total" | Function in code |
 | "Do not show data of other customers" | Filter with the user's identity |
+
+: Content that does not belong in the instruction and its correct place
 
 **Why it is needed.** An instruction is influence and not enforcement. It works in 98 of 100 cases,
 which feels like "always" in the test. For tone and form, this is enough. For money, privacy and
@@ -294,7 +298,7 @@ The variable part decides whether the model can answer this question. This secti
 information is loaded, in which order it stands and how it is marked.
 
 At software level, the *AI Software Engineering Handbook* covers assembling context in code with a
-typed builder in {AIE:6.3}.
+typed builder in {AIE:6.3}. Figure 7.3 shows the order of the context: the parts that are the same for every call come first and are read from the cache, and the question comes last.
 
 ![Figure 7.3 — Stable parts first, the question last](../../assets/diagrams/rendered/ch07-order.png){#fig-7-3 width="100%"}
 
@@ -335,6 +339,8 @@ The table compares them.
 | Volume in the context | Fixed, partly unused | Grows with the task |
 | Risk | Necessary item missing | Wrong path, endless search |
 | Suited for | Questions and forms | Research, long tasks |
+
+: Context loaded in advance or on demand
 
 **Why it is needed.** An assistant for customers has two seconds and knows its questions. An agent
 that investigates a supplier dispute does not know at the beginning which of 300 documents matters.
@@ -448,7 +454,7 @@ Decide who selects the context.
 ## 7.4 Compaction and Long Tasks {#sec-compaction-long-tasks}
 
 Conversations and tasks grow beyond any budget. This section shows how a system forgets the right
-things.
+things. Figure 7.4 shows that the history is compacted early into notes, that a subtask works in its own context and returns a short result, and that the complete record is kept in storage.
 
 ![Figure 7.4 — The working context stays small, the record stays complete](../../assets/diagrams/rendered/ch07-compaction.png){#fig-7-4 width="100%"}
 
@@ -565,7 +571,7 @@ Choose how a long history is handled.
 ## 7.5 Context Quality and Failure Modes {#sec-context-failure-modes}
 
 A context can be complete and still wrong. This section names the typical defects and shows how they
-are found.
+are found. Figure 7.5 shows that a wrong answer is diagnosed by reading the context, and that each of the five defects has its own remedy.
 
 ![Figure 7.5 — Five defects of a context and their remedy](../../assets/diagrams/rendered/ch07-failures.png){#fig-7-5 width="100%"}
 
@@ -646,7 +652,7 @@ of rules and samples.
 **Purpose.** It moves the search for errors to the place where most of them arise.
 
 **What it includes.** Recording of the composition: versions, identifiers, lengths, time. A tool
-that restores the full context for authorized persons. Automatic checks: length per part, missing
+that restores the full context for authorized people. Automatic checks: length per part, missing
 values, double passages, mixed identifiers. A weekly reading of ten contexts by the team, together
 with an expert. A first question at each wrong answer: could it have been right with this context?
 The answer divides the errors into two very different groups.
@@ -697,6 +703,8 @@ over without logging off.
 | Generous selection, full conversation | 19,000 | Rejected: over budget at full extension |
 | Strict budget with fixed parts | 6,000 | Chosen |
 
+: Context designs compared for the assistant
+
 **Outcome.** The budget was fixed as shown in the table. Each part has an owner, and the assembly
 rejects contexts that exceed a limit.
 
@@ -708,6 +716,10 @@ rejects contexts that exceed a limit.
 | State: store, country, language, date | 100 | Application |
 | Last two questions and answers | 800 | Application |
 | Answer | 500 | Store operations |
+
+: Context budget of the assistant by part
+
+Figure 7.6 shows how the budget is divided, with a fixed part of 1,600 tokens read from the cache, and that history expires so one employee's question does not reach the next.
 
 ![Figure 7.6 — The budget and the boundary between two employees](../../assets/diagrams/rendered/ch07-retailer-context.png){#fig-7-6 width="100%"}
 

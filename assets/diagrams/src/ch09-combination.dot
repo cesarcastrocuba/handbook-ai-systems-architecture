@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  t [label="Texts, images"]; g [label="Generative model\nreads: features"]; d [label="Tables"]; p [class="focal", label="Predictive model\ncalculates"]; e [label="Generative model\nexplains"]; c [label="Code compares\nwith the numbers"]; h [label="Person decides"];
  t -> g; g -> p; d -> p; p -> e; e -> c; c -> h; p -> h;
 }

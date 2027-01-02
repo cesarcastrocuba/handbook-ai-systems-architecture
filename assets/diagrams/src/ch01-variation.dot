@@ -1,4 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  r [label="One request"]; 
  s [label="Sampling\nin the model"]; c [label="Different context\nretrieved"]; v [label="Changed version\nof any part"];
  d [class="focal", label="A distribution\nof answers"];

@@ -93,7 +93,7 @@ and effects have been examined (Section 16.1.4).
 ## G.6 Laws
 
 The table lists what a design must provide. Which duties apply to an enterprise, and from when, is
-the subject of {AIG:11.1} and {AIG:11.2} in the *Enterprise AI Governance Handbook*. The legal
+the subject of {AIG:11.1} and {AIG:11.2}. The legal
 function decides.
 
 | Law | Edition and state | Consequence for a design | See |
@@ -117,7 +117,7 @@ function decides.
 | Reference | Issuer and edition | Use for a design | See |
 | :--- | :--- | :--- | :--- |
 | [ISO/IEC 24970]{source=iso-iec-24970} | ISO/IEC, approved, under publication in December 2026 | Logging in AI systems; not yet published | 22 |
-| [EN 18286]{source=en-18286} | CEN and CENELEC, 2026 | Quality management of providers for Article 17 of the [AI Act]{source=eu-regulation-2024-1689} | 22 |
+| [EN 18286]{source=en-18286} | CEN and CENELEC, 2026 | Quality management of providers; presumption of conformity for Articles 17(1) and 11(1) of the [AI Act]{source=eu-regulation-2024-1689} | 22 |
 | [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 | Management system of the enterprise for AI | 22 |
 | [ISO/IEC 42005]{source=iso-iec-42005} | ISO/IEC, 2025 | Impact assessment of AI systems | 15, 22 |
 | [ISO/IEC 23894]{source=iso-iec-23894} | ISO/IEC, 2023 | Guidance on risk management for AI | 15 |
