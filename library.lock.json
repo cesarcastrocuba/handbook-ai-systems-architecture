@@ -1,5 +1,5 @@
 {
-  "commit": "3ffd638968296512f5606442f08ad69ef3313661",
+  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-bedrock": {
@@ -17,7 +17,7 @@
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Amazon Bedrock AgentCore Runtime",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/agentcore/"
     },
@@ -41,7 +41,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Amazon OpenSearch Service",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/opensearch-service/"
     },
@@ -49,7 +49,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Amazon S3 Vectors",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/s3/features/vectors/"
     },
@@ -57,7 +57,7 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Amazon Textract",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://aws.amazon.com/textract/"
     },
@@ -101,7 +101,7 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Azure Document Intelligence",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/ai-services/document-intelligence/"
     },
@@ -229,7 +229,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Gemini Embedding",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://ai.google.dev/gemini-api/docs/embeddings"
     },
@@ -282,7 +282,7 @@
       "category": "document-extraction",
       "licence": "commercial service",
       "name": "Google Document AI",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/document-ai"
     },
@@ -340,7 +340,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "KServe",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kserve.github.io/website/"
     },
@@ -479,7 +479,7 @@
       "category": "agent-runtime",
       "licence": "proprietary service",
       "name": "Microsoft Foundry Agent Service",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/foundry/agents/overview"
     },
@@ -490,7 +490,7 @@
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Foundry evaluations",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/foundry/concepts/observability"
     },
@@ -654,7 +654,7 @@
       "category": "vector-search",
       "licence": "commercial",
       "name": "Oracle AI Vector Search",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/database/ai-vector-search/"
     },
@@ -673,7 +673,7 @@
       "category": "vector-search",
       "licence": "PostgreSQL License",
       "name": "pgvector",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/pgvector/pgvector"
     },
@@ -681,7 +681,7 @@
       "category": "vector-search",
       "licence": "commercial service",
       "name": "Pinecone",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.pinecone.io/"
     },
@@ -753,7 +753,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "SGLang",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.sglang.ai/"
     },
@@ -817,7 +817,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "vLLM",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.vllm.ai/"
     },
@@ -825,6 +825,7 @@
       "category": "embedding-models",
       "licence": "commercial service",
       "name": "Voyage AI",
+      "notes": "Acquired by MongoDB (announced February 2025).",
       "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.voyageai.com/"
@@ -915,7 +916,7 @@
       "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
       "kind": "specification",
       "label": "Model Context Protocol",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Model Context Protocol Specification",
       "year": 2026
     },
@@ -989,8 +990,9 @@
     "anthropic-2024-introducing-contextual-retrieval": {
       "citation": "Anthropic. \"Introducing Contextual Retrieval\". 2024.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Introducing Contextual Retrieval",
+      "url": "https://www.anthropic.com/engineering/contextual-retrieval",
       "year": 2024
     },
     "anthropic-2025-effective-context-engineering": {
@@ -1078,8 +1080,9 @@
     "bass-2021-software-architecture-practice": {
       "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Software Architecture in Practice",
+      "url": "https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/",
       "year": 2021
     },
     "bass-2025-engineering-ai-systems": {
@@ -1181,8 +1184,9 @@
     "cormack-2009-reciprocal-rank-fusion": {
       "citation": "Cormack, G., Clarke, C. and Büttcher, S. \"Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods\". *ACM SIGIR Conference*, 2009.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
+      "url": "https://www.doi.org/10.1145/1571941.1572114",
       "year": 2009
     },
     "cottier-2025-llm-inference-prices": {
@@ -1278,7 +1282,7 @@
     "edge-2024-local-global-graph": {
       "citation": "Edge, D. et al. \"From Local to Global: A Graph RAG Approach to Query-Focused Summarization\". arXiv 2404.16130, 2024.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
       "year": 2024
     },
@@ -1289,7 +1293,7 @@
       "citation": "European Data Protection Board. *Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models*. December 2024.",
       "kind": "guideline",
       "label": "EDPB Opinion 28/2024",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Opinion 28/2024 on Certain Data Protection Aspects Related to the Processing of Personal Data in the Context of AI Models",
       "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-282024-certain-data-protection-aspects_en",
       "year": 2024
@@ -1321,7 +1325,7 @@
     "es-2024-ragas-automated-evaluation": {
       "citation": "Es, S. et al. \"RAGAs: Automated Evaluation of Retrieval Augmented Generation\". *EACL System Demonstrations*, 2024.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
       "year": 2024
     },
@@ -1444,7 +1448,7 @@
     "gebru-2021-datasheets-datasets": {
       "citation": "Gebru, T. et al. \"Datasheets for Datasets\". *Communications of the ACM*, 64(12), 2021.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Datasheets for Datasets",
       "year": 2021
     },
@@ -1479,8 +1483,9 @@
     "greshake-2023-not-what-you": {
       "citation": "Greshake, K. et al. \"Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". *AISec*, 2023.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2302.12173",
       "year": 2023
     },
     "gu-2025-auditing-prompt-caching": {
@@ -1514,8 +1519,9 @@
     "hohpe-2003-enterprise-integration-patterns": {
       "citation": "Hohpe, G. and Woolf, B. *Enterprise Integration Patterns*. Addison-Wesley, 2003.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Enterprise Integration Patterns",
+      "url": "https://martinfowler.com/books/eip.html",
       "year": 2003
     },
     "hong-2025-context-rot-how": {
@@ -1549,7 +1555,7 @@
     "huyen-2022-designing-machine-learning": {
       "citation": "Huyen, C. *Designing Machine Learning Systems*. O'Reilly Media, 2022.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Designing Machine Learning Systems",
       "year": 2022
     },
@@ -1563,8 +1569,9 @@
     "hyndman-2021-forecasting-principles-practice": {
       "citation": "Hyndman, R. and Athanasopoulos, G. *Forecasting: Principles and Practice*, 3rd ed. OTexts, 2021.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Forecasting: Principles and Practice",
+      "url": "https://otexts.com/fpp3/",
       "year": 2021
     },
     "iec-61508": {
@@ -1785,7 +1792,7 @@
       "citation": "ISO/IEC 5259 series. *Artificial intelligence — Data quality for analytics and machine learning (ML)*, Parts 1 to 5. 2024 and 2025.",
       "kind": "standard",
       "label": "ISO/IEC 5259 series",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Artificial intelligence — Data quality for analytics and machine learning (ML)",
       "year": 2025
     },
@@ -1909,7 +1916,7 @@
     "kleppmann-2026-designing-data-intensive": {
       "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Designing Data-Intensive Applications",
       "year": 2026
     },
@@ -1986,7 +1993,7 @@
     "lewis-2020-retrieval-augmented-generation": {
       "citation": "Lewis, P. et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\". *Advances in Neural Information Processing Systems 33*, 2020.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
       "year": 2020
     },
@@ -2044,6 +2051,7 @@
       "kind": "book",
       "reviewed": "2027-01-01",
       "title": "Observability Engineering",
+      "url": "https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/",
       "year": 2026
     },
     "makridakis-2022-m5-accuracy-competition": {
@@ -2056,7 +2064,7 @@
     "malkov-2020-efficient-robust-approximate": {
       "citation": "Malkov, Y. and Yashunin, D. \"Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs\". *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 42(4), 2020.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
       "year": 2020
     },
@@ -2142,6 +2150,7 @@
       "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
       "kind": "framework",
       "label": "MITRE ATLAS",
+      "reviewed": "2027-01-01",
       "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
     },
     "model-context-protocol-2026-mcp-apps": {
@@ -2155,7 +2164,7 @@
     "morris-2023-text-embeddings-reveal": {
       "citation": "Morris, J. X. et al. \"Text Embeddings Reveal (Almost) As Much As Text\". *EMNLP*, 2023.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Text Embeddings Reveal (Almost) As Much As Text",
       "year": 2023
     },
@@ -2320,6 +2329,7 @@
       "kind": "article",
       "reviewed": "2027-01-01",
       "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+      "url": "https://doi.org/10.1518/001872097778543886",
       "year": 1997
     },
     "park-2023-generative-agents-interactive": {
@@ -2409,8 +2419,9 @@
     "sculley-2015-hidden-technical-debt": {
       "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Hidden Technical Debt in Machine Learning Systems",
+      "url": "https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
       "year": 2015
     },
     "shankar-2022-operationalizing-machine-learning": {
@@ -2434,6 +2445,7 @@
       "citation": "SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.",
       "kind": "specification",
       "label": "SPDX 3.0",
+      "reviewed": "2027-01-01",
       "title": "SPDX Specification 3.0",
       "year": 2024
     },
@@ -2457,7 +2469,7 @@
       ],
       "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Cloud FinOps",
       "year": 2023
     },
