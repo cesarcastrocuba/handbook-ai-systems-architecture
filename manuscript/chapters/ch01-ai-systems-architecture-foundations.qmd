@@ -36,7 +36,7 @@ purchased part with unusual properties. This section draws the system around it,
 decides where its boundary lies.
 
 At software level, the *AI Software Engineering Handbook* covers software with models and software
-written by agents in {AIE:1.1}. Figure 1.1 shows that the people and their work sit inside the boundary of the system, and that controls run across all five parts rather than sitting in one of them.
+written by agents in {AIE:1.1}. Figure 1.1 shows the five parts inside the boundary of the AI system, the people and their work outside it but reaching it through interaction, and controls that run across all five parts rather than sitting in one of them. Section 1.1.5 explains why those people still belong inside the boundary of the design.
 
 ![Figure 1.1 — The parts of an AI system and the people who use it](../../assets/diagrams/rendered/ch01-parts.png){#fig-1-1 width="100%"}
 
@@ -737,9 +737,9 @@ the scope.
 : Scope decisions for the store knowledge assistant
 
 The leading qualities were chosen in the same workshop: no dangerous statement on food safety, a
-visible source for each answer, and a first reaction within three seconds. Figure 1.6 shows that the boundary drawn around the store assistant includes employees, rule owners and the regional office, and not only the software.
+visible source for each answer, and a first reaction within three seconds. Figure 1.6 shows that the boundary of the design drawn around the store assistant includes employees, rule owners and the regional office, and not only the software.
 
-![Figure 1.6 — The boundary of the store assistant includes people](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
+![Figure 1.6 — The design boundary of the store assistant includes people](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-6 width="100%"}
 
 **Costs and measures.** Scoping took nine working days. The first configuration consisted of one
 model, two instructions, one index, one tool and 60 evaluation cases from recorded phone notes. It

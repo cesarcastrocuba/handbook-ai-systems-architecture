@@ -491,7 +491,7 @@ place in the design and a proof.
 from the earlier chapters. The proof should arise from operation and not be written separately.
 Where harmonized standards exist, they are the simplest path. Since October 2026, [EN
 18286]{source=en-18286} on quality management is cited in the Official Journal. It gives a
-presumption of conformity for Articles 17(1) and 11(1). Others are still being prepared. The most
+presumption of conformity for Articles 17(1) and 11(1). In the table it supports the line for documentation and logs (11, 12), for documentation only; Article 17 has no line because the quality management system belongs to the provider as a whole, not to one system. Others are still being prepared. The most
 demanding requirement is usually data and not technology. It is therefore examined first.
 
 | Requirement | Design property | Evidence |

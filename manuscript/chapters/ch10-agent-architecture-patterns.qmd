@@ -714,7 +714,7 @@ Choose how an action is released to the agent.
 ## 10.5 When Not to Use an Agent {#sec-when-not-agent}
 
 The best decision about an agent is sometimes to do without one. This section provides criteria and
-simpler alternatives. Figure 10.6 shows that an agent is chosen only when all three questions are answered yes, and that each no leads to a workflow, to preparing people or to waiting.
+simpler alternatives. Figure 10.6 shows that an agent is chosen only when all five questions are answered yes: a no to the first leads to a workflow, a no to the second or third to preparation for people, and a no to the fourth or fifth to waiting.
 
 ![Figure 10.6 — Five questions before building an agent](../../assets/diagrams/rendered/ch10-questions.png){#fig-10-6 width="100%"}
 

@@ -33,7 +33,7 @@ Facts that are already in a leading system are never remembered but looked up.
 ## 12.1 Kinds of Memory {#sec-kinds-memory}
 
 The word "memory" covers very different things. This section arranges them by purpose, duration and
-owner. Figure 12.1 shows that whatever a leading system already holds is looked up, not remembered, and that the four other kinds of memory share rules on consent, display, correction and expiry.
+owner. Figure 12.1 shows that whatever a leading system already holds is looked up, not remembered, and that the two kinds of memory about people, episodes and facts, carry the rules on consent, display, correction and expiry.
 
 ![Figure 12.1 — Four kinds of memory with different rules](../../assets/diagrams/rendered/ch12-kinds.png){#fig-12-1 width="100%"}
 
