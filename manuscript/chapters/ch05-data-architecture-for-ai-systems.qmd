@@ -720,9 +720,9 @@ The table shows the two profiles.
 
 : Data profiles of the order assistant and the fresh-food forecast
 
-Figure 5.6 shows that the order assistant and the fresh-food forecast share 11 of the 17 data contracts and the checks, while a wall keeps the 1,100 evaluation cases out of the index.
+Figure 5.6 shows the flows after the correction described below: the order assistant and the fresh-food forecast share 11 of the 17 data contracts and the checks, and a wall keeps the 1,100 evaluation cases out of the index.
 
-![Figure 5.6 — Common beginning, separate last step and a wall in front of the evaluation](../../assets/diagrams/rendered/ch05-retailer-flows.png){#fig-5-6 width="100%"}
+![Figure 5.6 — Common beginning, separate last step and a wall in front of the evaluation, after the correction](../../assets/diagrams/rendered/ch05-retailer-flows.png){#fig-5-6 width="100%"}
 
 **Costs and measures.** The common part took 14 weeks and replaced an estimated 22 weeks of separate
 work. Eleven of the 17 data contracts served both systems. A test of the deletion procedure found

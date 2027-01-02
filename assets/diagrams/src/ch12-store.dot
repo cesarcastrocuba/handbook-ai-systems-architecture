@@ -1,5 +1,4 @@
-digraph G { rankdir=LR;
+digraph G { rankdir=TB;
  m [label="Model proposes"]; u [label="User confirms"]; g [class="focal", label="Memory service:\nrules, origin,\nexpiry"]; f [label="Fields in the\ncustomer system"]; t [label="Short confirmed\nstatements"]; r [label="Review and test"]; p [label="Procedures with\nversions"]; v [label="Page for the user"];
- m -> g; u -> g; g -> f; g -> t; g -> r; r -> p; f -> v; t -> v;
- f -> g [style=dashed, label="recall, delete", constraint=false]; t -> g [style=dashed, constraint=false]; p -> g [style=dashed, constraint=false];
+ m -> g; u -> g; g -> f; g -> t; g -> r; r -> p; v -> g [label="recall, correct, delete"];
 }

@@ -361,6 +361,7 @@ These works are listed in Appendix G and complete the sources of the chapters.
   *Industrial robot applications and robot cells*.
 - Regulation (EU) 2023/1230 on machinery. 2023.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
+- European Commission. *The General-Purpose AI Code of Practice*. July 2025.
 
 <!-- /library -->
 
@@ -406,7 +407,7 @@ recommendations. Their documentation is updated continuously and is cited withou
   Power Automate (Microsoft), Workato, Zapier.
 - Vendors of services, from their documentation: Datadog LLM Observability, LangSmith, MongoDB Atlas
   Vector Search, Oracle AI Vector Search, Pinecone, Weights & Biases Weave.
-- Agentic Commerce Protocol information site. "Agentic Commerce: A Map of Protocols, 2024-2026".
-  2026.
+- Salkever, A. "There Is No One Agentic Commerce Protocol". Agentic AI Foundation (AAIF) blog, 6
+  October 2026.
 
 <!-- /library -->
